@@ -1095,7 +1095,7 @@ function pickBook(){if($('.ovl.bkp'))return;const o=document.createElement('div'
   ${NW.pick?'':'<div class="row" style="justify-content:flex-end"><button class="btn ghost" data-bkx="1">Cancel</button></div>'}</div>`;
  document.body.append(o);
  const close=()=>{o.parentNode&&o.parentNode.removeChild(o);NW.pick=false;onboard()};
- $$('[data-book]',o).forEach(b=>b.onclick=()=>{const id=b.dataset.book;try{localStorage.setItem('lb-book',id)}catch(e){}if(id===B.id)return close();location.href=location.pathname+'#start';location.reload()});
+ $$('[data-book]',o).forEach(b=>b.onclick=()=>{const id=b.dataset.book;try{localStorage.setItem('lb-book',id)}catch(e){}if(id===B.id)return close();location.replace(location.pathname+'?b='+encodeURIComponent(id)+'#start')});
  const x=$('[data-bkx]',o);if(x)x.onclick=close;o.addEventListener('keydown',e=>{if(e.key==='Escape'&&!NW.pick)close()});$('[data-book]',o).focus()}
 
 /* ---------- boot ---------- */

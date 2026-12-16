@@ -332,7 +332,7 @@ label.row,label.chip{min-height:40px;cursor:pointer}
 <footer><div class="wrap" style="padding-block:22px"><span id="foot"></span></div></footer>
 <div class="toast" id="toast"></div>
 <script>window.NW={ch:{},add(d){this.ch[d.n]=d}};</script>
-<script src="books.js?v=ce72ddd104"></script>
+<script src="books.js?v=5427ee7d3a"></script>
 <script>(function(){var q=new URLSearchParams(location.search).get('b'),id=q;try{id=q||localStorage.getItem('lb-book')}catch(e){}
 var b=NW.books.find(function(x){return x.id===id});if(!b){NW.pick=true;b=NW.books.find(function(x){return x.def})||NW.books[0]}
 else{try{localStorage.setItem('lb-book',b.id)}catch(e){}}
@@ -1095,7 +1095,7 @@ function pickBook(){if($('.ovl.bkp'))return;const o=document.createElement('div'
   ${NW.pick?'':'<div class="row" style="justify-content:flex-end"><button class="btn ghost" data-bkx="1">Cancel</button></div>'}</div>`;
  document.body.append(o);
  const close=()=>{o.parentNode&&o.parentNode.removeChild(o);NW.pick=false;onboard()};
- $$('[data-book]',o).forEach(b=>b.onclick=()=>{const id=b.dataset.book;try{localStorage.setItem('lb-book',id)}catch(e){}if(id===B.id)return close();location.href=location.pathname+'#start';location.reload()});
+ $$('[data-book]',o).forEach(b=>b.onclick=()=>{const id=b.dataset.book;try{localStorage.setItem('lb-book',id)}catch(e){}if(id===B.id)return close();location.replace(location.pathname+'?b='+encodeURIComponent(id)+'#start')});
  const x=$('[data-bkx]',o);if(x)x.onclick=close;o.addEventListener('keydown',e=>{if(e.key==='Escape'&&!NW.pick)close()});$('[data-book]',o).focus()}
 
 /* ---------- boot ---------- */

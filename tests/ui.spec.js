@@ -270,3 +270,16 @@ test("Arbeitsbuch tab: every A1 Lektion 1 AB exercise can be solved to 100%", as
   expect(bad).toEqual([]);
   expect(errors).toEqual([]);
 });
+
+test("choosing a book works even when the link names another book (?b=)", async ({ page }) => {
+  await page.addInitScript(() => { if (!sessionStorage.getItem("seeded")) { localStorage.clear(); localStorage.setItem("lb-onb", "1"); sessionStorage.setItem("seeded", "1"); } });
+  await page.goto("/?b=stw-a1#uebungen");
+  await page.waitForSelector("#app > *");
+  await expect(page.locator("#bkpick")).toContainText("Starten wir! A1");
+  await page.click("#bkpick");
+  await page.locator('[data-book="stw-a2"]').click();
+  await page.waitForSelector("#app > *");
+  await expect(page.locator("#bkpick")).toContainText("Starten wir! A2");
+  await expect(page.locator("#chsel option").first()).toContainText("Lektion 1");
+  expect(await page.evaluate(() => NW.book.id)).toBe("stw-a2");
+});
