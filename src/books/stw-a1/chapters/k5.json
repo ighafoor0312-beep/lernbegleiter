@@ -1,417 +1,4549 @@
 {
-"n": 5,
-"title": "Freizeit",
-"titleEn": "Free time",
-"titleFa": "وقت آزاد",
-"kb": [55, 66],
-"ub": [73, 90],
-"lws": [89, 90],
-"gx": 64,
-"topics": [
-"Wortschatz: Freizeit und Hobbys | Zeiteinheiten | Tageszeiten | Wochentage | Monate",
-"Grammatik: Verbkonjugation: Verben mit Vokalwechsel, trennbare Verben | Modalverben können, müssen | Satzklammer | lokale Präposition in + Akkusativ | temporale Präposition am + Tag",
-"Aussprache: der Vokal u kurz und lang | ü und ö | Vokale kurz und lang (triffst, liest) | Wortakzent: Wochentage und Monate",
-"Starten wir! Freizeit · A Hobbys · B Ich spiele gerne ... · C Wochenende · D Stress",
-"Xtra Lesen: Freizeit rund um die Uhr"
-],
-"cando": [
-["Ich kann sagen, was Spaß macht und was Stress ist (Das macht Spaß. / Das ist Stress.).", "Starten wir! 1–3 · A 1–3", "Starten wir! 1–3 · A 1–3"],
-["Ich kann meine Hobbys nennen und auf ein Kursposter schreiben.", "A 4–11", "A 4–10 · B 1"],
-["Ich kann sagen, wohin ich gehe (in den Park, ins Kino, in die Stadt).", "A 6–9", "A 7–9 · B 8–9"],
-["Ich kann über Freizeitaktivitäten sprechen und fragen (Liest du gerne? Triffst du oft Freunde?).", "B 4–13", "B 3–13"],
-["Ich kann sagen, ob etwas stimmt oder nicht (Das stimmt. / Das ist falsch.).", "B 14", "B 14a"],
-["Ich kann Wochentage, Monate und Zeiteinheiten nennen.", "B 2 · C 1–4", "B 2a · C 1–3 · C 12"],
-["Ich kann sagen, was man am Wochenende machen kann (Wir können schwimmen.).", "C 5–12", "C 4–11 · D 2"],
-["Ich kann Zeitangaben machen (am Samstag, um neun Uhr, abends).", "D 1–5", "D 1–6"],
-["Ich kann sagen und fragen, was ich am Wochenende machen muss.", "D 6–13", "D 7–14"],
-["Ich kann über meinen Sonntag schreiben und kurze Texte über Arbeit rund um die Uhr verstehen.", "D 14 · Xtra Lesen", "D 13b"]
-],
-"cats": [
-["sport", "Sport", "Sport", "ورزش"],
-["ausgehen", "ausgehen", "Going out", "بیرون رفتن و تفریح"],
-["freizeit", "über Freizeit sprechen", "Talking about free time", "گپ زدن دربارهٔ وقت آزاد"],
-["internet", "Internet", "Internet", "انترنت"],
-["wochentage", "Wochentage", "Days of the week", "روزهای هفته"],
-["richtig", "richtig oder falsch?", "True or false?", "درست یا غلط؟"],
-["arbeiten", "arbeiten", "Working", "کار کردن"],
-["monate", "Monate", "Months", "ماه‌ها"],
-["zeit", "Zeitangaben", "Time expressions", "بیان وقت"],
-["weitere", "weitere Wörter", "More words", "کلمه‌های دیگر"]
-],
-"vocab": [
-["sport", "Golf spielen", "", "to play golf", "گالف بازی کردن", "Am Sonntag spielt Herr Wagner Golf.", "On Sunday Mr Wagner plays golf.", "آقای واگنر روز یکشنبه گالف بازی می‌کند."],
-["sport", "snowboarden", "", "to snowboard", "اسنوبورد بازی کردن", "Snowboarden macht sehr viel Spaß!", "Snowboarding is a lot of fun!", "اسنوبورد بازی کردن بسیار خوش‌آیند است!"],
-["sport", "Rad fahren", "du fährst Rad, er fährt Rad", "to cycle, to ride a bike", "بایسکل‌رانی کردن", "Fährst du gerne Rad? – Ja, sehr gerne.", "Do you like cycling? – Yes, very much.", "بایسکل‌رانی را خوش داری؟ – بلی، بسیار."],
-["sport", "das Rad", "¨-er", "bike, bicycle", "بایسکل", "Das Rad ist neu und sehr schön.", "The bike is new and very nice.", "بایسکل نو و بسیار مقبول است."],
-["sport", "schwimmen", "", "to swim", "آب‌بازی کردن", "Farid schwimmt sehr gut.", "Farid swims very well.", "فرید بسیار خوب آب‌بازی می‌کند."],
-["sport", "wandern", "", "to hike, to go walking", "پیاده‌گردی کردن", "Am Sonntag wandern wir gerne.", "On Sundays we like to go hiking.", "روز یکشنبه پیاده‌گردی را خوش داریم."],
-["sport", "walken", "", "to power-walk (Nordic walking)", "تیز قدم زدن", "Meine Mutter walkt morgens eine Stunde.", "My mother power-walks for an hour in the mornings.", "مادرم صبح‌ها یک ساعت تیز قدم می‌زند."],
-["sport", "Aerobic machen", "", "to do aerobics", "ایروبیک کردن", "Nadia macht am Dienstag Aerobic.", "Nadia does aerobics on Tuesday.", "نادیه روز سه‌شنبه ایروبیک می‌کند."],
-["sport", "das Aerobic", "Sg.", "aerobics", "ایروبیک", "Das Aerobic ist heute um sieben Uhr.", "Aerobics is at seven o'clock today.", "ایروبیک امروز ساعت هفت است."],
-["sport", "der Kurs", "-e", "course, class", "کورس", "Der Yoga-Kurs ist am Mittwoch.", "The yoga class is on Wednesday.", "کورس یوگا روز چهارشنبه است."],
-["sport", "das Fitness-Studio", "-s", "gym, fitness studio", "جمنازیوم", "Ich gehe abends ins Fitness-Studio.", "I go to the gym in the evenings.", "من شام‌ها به جمنازیوم می‌روم."],
-["sport", "der Pool", "-s", "swimming pool", "حوض آب‌بازی", "Das Hotel hat einen Pool.", "The hotel has a pool.", "هوتل یک حوض آب‌بازی دارد."],
-["ausgehen", "Wohin?", "", "Where (to)?", "به کجا؟", "Wohin gehst du heute?", "Where are you going today?", "امروز به کجا می‌روی؟"],
-["ausgehen", "gehen", "", "to go", "رفتن", "Wir gehen heute ins Kino.", "We're going to the cinema today.", "امروز به سینما می‌رویم."],
-["ausgehen", "tanzen", "", "to dance", "رقصیدن", "Laila tanzt sehr gerne.", "Laila loves dancing.", "لیلا رقصیدن را بسیار خوش دارد."],
-["ausgehen", "treffen", "du triffst, er trifft", "to meet", "دیدن، ملاقات کردن", "Am Freitag triffst du Karim, oder?", "You're meeting Karim on Friday, aren't you?", "روز جمعه کریم را می‌بینی، درست است؟"],
-["ausgehen", "besuchen", "", "to visit", "به دیدن کسی رفتن", "Am Sonntag besuche ich meine Familie.", "On Sunday I visit my family.", "روز یکشنبه به دیدن فامیلم می‌روم."],
-["ausgehen", "einladen", "du lädst ein, er lädt ein", "to invite", "دعوت کردن", "Er lädt am Samstag Freunde ein.", "He's inviting friends on Saturday.", "او روز شنبه دوستان را دعوت می‌کند."],
-["ausgehen", "feiern", "", "to celebrate, to party", "جشن گرفتن", "Wir feiern am Wochenende eine Party.", "We're having a party at the weekend.", "آخر هفته یک جشن می‌گیریم."],
-["ausgehen", "das Kino", "-s", "cinema", "سینما", "Das Kino ist neu und sehr groß.", "The cinema is new and very big.", "سینما نو و بسیار کلان است."],
-["ausgehen", "die Disco", "-s", "disco", "دیسکو", "Gehst du am Samstag in die Disco?", "Are you going to the disco on Saturday?", "روز شنبه به دیسکو می‌روی؟"],
-["ausgehen", "der Club", "-s", "club", "کلپ", "Der Club ist super, die Musik ist toll.", "The club is great, the music is fantastic.", "کلپ عالی است، موسیقی آن بسیار خوب است."],
-["ausgehen", "das Konzert", "-e", "concert", "کنسرت", "Das Konzert ist am Freitag um acht Uhr.", "The concert is on Friday at eight o'clock.", "کنسرت روز جمعه ساعت هشت است."],
-["ausgehen", "das Theater", "-", "theatre", "تیاتر", "Wir gehen heute Abend ins Theater.", "We're going to the theatre this evening.", "امشب به تیاتر می‌رویم."],
-["freizeit", "die Freizeit", "Sg.", "free time, leisure", "وقت آزاد", "Was machst du in der Freizeit?", "What do you do in your free time?", "در وقت آزاد چه می‌کنی؟"],
-["freizeit", "der Stress", "Sg.", "stress", "فشار کار، استرس", "Ich habe heute viel Stress.", "I'm very stressed today.", "امروز زیر فشار زیاد هستم."],
-["freizeit", "Das ist Stress.", "", "That's stressful.", "این خسته‌کننده است.", "Einkaufen am Samstag? Das ist Stress!", "Shopping on Saturday? That's stressful!", "سودا در روز شنبه؟ این خسته‌کننده است!"],
-["freizeit", "der Spaß", "¨-e", "fun", "خوشی، کیف", "Wir haben viel Spaß.", "We're having a lot of fun.", "ما بسیار خوش می‌گذرانیم."],
-["freizeit", "Das macht Spaß.", "", "That's fun.", "این خوش‌آیند است.", "Tanzen? Das macht Spaß!", "Dancing? That's fun!", "رقصیدن؟ بسیار خوش‌آیند است!"],
-["freizeit", "der Park", "-s", "park", "پارک", "Der Park ist schön und groß.", "The park is beautiful and big.", "پارک مقبول و کلان است."],
-["freizeit", "die Sauna", "-s", "sauna", "سونا", "Das Fitness-Studio hat auch eine Sauna.", "The gym also has a sauna.", "جمنازیوم سونا هم دارد."],
-["freizeit", "spielen", "", "to play", "بازی کردن", "Die Kinder spielen gerne Fußball.", "The children like playing football.", "اطفال فوتبال بازی کردن را خوش دارند."],
-["freizeit", "Klavier spielen", "", "to play the piano", "پیانو نواختن", "Mina spielt jeden Tag Klavier.", "Mina plays the piano every day.", "مینا هر روز پیانو می‌نوازد."],
-["freizeit", "das Klavier", "-e", "piano", "پیانو", "Das Klavier ist sehr alt.", "The piano is very old.", "پیانو بسیار کهنه است."],
-["freizeit", "fernsehen", "du siehst fern, er sieht fern", "to watch TV", "تلویزیون دیدن", "Abends sieht mein Vater oft fern.", "My father often watches TV in the evening.", "پدرم شام‌ها اکثراً تلویزیون می‌بیند."],
-["freizeit", "lesen", "du liest, er liest", "to read", "خواندن", "Liest du gerne Bücher?", "Do you like reading books?", "کتاب خواندن را خوش داری؟"],
-["internet", "Computerspiele spielen", "", "to play computer games", "بازی کمپیوتری کردن", "Mein Bruder spielt abends Computerspiele.", "My brother plays computer games in the evening.", "برادرم شام‌ها بازی کمپیوتری می‌کند."],
-["internet", "das Computerspiel", "-e", "computer game", "بازی کمپیوتری", "Das Computerspiel ist neu und toll.", "The computer game is new and great.", "این بازی کمپیوتری نو و عالی است."],
-["internet", "posten", "", "to post (online)", "پست کردن", "Sie postet viele Fotos.", "She posts lots of photos.", "او عکس‌های زیادی پست می‌کند."],
-["internet", "surfen", "", "to surf (the internet or on water)", "گشت زدن در انترنت؛ موج‌سواری", "Ich surfe abends im Internet.", "I surf the internet in the evenings.", "شام‌ها در انترنت گشت می‌زنم."],
-["wochentage", "der Montag", "-e", "Monday", "دوشنبه", "Am Montag habe ich Deutschkurs.", "On Monday I have German class.", "روز دوشنبه کورس آلمانی دارم."],
-["wochentage", "der Dienstag", "-e", "Tuesday", "سه‌شنبه", "Am Dienstag gehe ich ins Fitness-Studio.", "On Tuesday I go to the gym.", "روز سه‌شنبه به جمنازیوم می‌روم."],
-["wochentage", "der Mittwoch", "-e", "Wednesday", "چهارشنبه", "Der Mittwoch ist mein Lieblingstag.", "Wednesday is my favourite day.", "چهارشنبه روز دلخواه من است."],
-["wochentage", "der Donnerstag", "-e", "Thursday", "پنجشنبه", "Am Donnerstag spielen wir Fußball.", "On Thursday we play football.", "روز پنجشنبه فوتبال بازی می‌کنیم."],
-["wochentage", "der Freitag", "-e", "Friday", "جمعه", "Am Freitag gehen wir tanzen.", "On Friday we go dancing.", "روز جمعه به رقص می‌رویم."],
-["wochentage", "der Samstag", "-e", "Saturday", "شنبه", "Am Samstag kaufe ich ein.", "On Saturday I go shopping.", "روز شنبه سودا می‌خرم."],
-["wochentage", "der Sonntag", "-e", "Sunday", "یکشنبه", "Am Sonntag schlafe ich lange.", "On Sunday I sleep in.", "روز یکشنبه زیاد می‌خوابم."],
-["wochentage", "am (+ Tag)", "", "on (+ day)", "در روزِ", "Wann kommst du? – Am Montag.", "When are you coming? – On Monday.", "کی می‌آیی؟ – روز دوشنبه."],
-["richtig", "falsch", "", "wrong, false", "غلط", "Das ist falsch. Der Kurs ist am Dienstag.", "That's wrong. The class is on Tuesday.", "این غلط است. کورس روز سه‌شنبه است."],
-["richtig", "Das stimmt.", "", "That's right. That's true.", "درست است.", "Heute ist Freitag. – Das stimmt.", "Today is Friday. – That's right.", "امروز جمعه است. – درست است."],
-["richtig", "Das stimmt nicht.", "", "That's not right. That's not true.", "درست نیست.", "Du liest nie! – Das stimmt nicht.", "You never read! – That's not true.", "تو هیچ وقت نمی‌خوانی! – درست نیست."],
-["arbeiten", "das Krankenhaus", "¨-er", "hospital", "شفاخانه", "Das Krankenhaus schließt nie.", "The hospital never closes.", "شفاخانه هیچ وقت بسته نمی‌شود."],
-["arbeiten", "der Arzt", "¨-e", "doctor (male)", "داکتر", "Der Arzt arbeitet auch nachts.", "The doctor also works at night.", "داکتر شب‌ها هم کار می‌کند."],
-["arbeiten", "die Krankenschwester", "-n", "nurse (female)", "نرس", "Meine Schwester ist Krankenschwester.", "My sister is a nurse.", "خواهرم نرس است."],
-["arbeiten", "die Tankstelle", "-n", "petrol station", "تانک تیل", "Die Tankstelle schließt um elf Uhr.", "The petrol station closes at eleven.", "تانک تیل ساعت یازده بسته می‌شود."],
-["arbeiten", "das Call-Center", "-", "call centre", "کال سنتر", "Das Call-Center öffnet um sechs Uhr.", "The call centre opens at six o'clock.", "کال سنتر ساعت شش باز می‌شود."],
-["arbeiten", "der Call-Center-Agent", "-en", "call centre agent", "کارمند کال سنتر", "Der Call-Center-Agent arbeitet oft nachts.", "The call centre agent often works at night.", "کارمند کال سنتر اکثراً شب‌ها کار می‌کند."],
-["arbeiten", "der Airport", "-s", "airport", "میدان هوایی", "Der Airport in Frankfurt ist sehr groß.", "The airport in Frankfurt is very big.", "میدان هوایی فرانکفورت بسیار کلان است."],
-["arbeiten", "der Flughafen", "¨-", "airport", "میدان هوایی", "Der Flughafen schließt nie.", "The airport never closes.", "میدان هوایی هیچ وقت بسته نمی‌شود."],
-["arbeiten", "die Polizei", "Sg.", "police", "پولیس", "Die Polizei arbeitet rund um die Uhr.", "The police work around the clock.", "پولیس شبانه‌روز کار می‌کند."],
-["monate", "der Januar", "-e", "January", "جنوری", "Der Januar hat 31 Tage.", "January has 31 days.", "جنوری 31 روز دارد."],
-["monate", "der Februar", "-e", "February", "فبروری", "Der Februar ist kurz.", "February is short.", "فبروری کوتاه است."],
-["monate", "der März", "-e", "March", "مارچ", "Der März ist mein Lieblingsmonat.", "March is my favourite month.", "مارچ ماه دلخواه من است."],
-["monate", "der April", "-e", "April", "اپریل", "Der April hat 30 Tage.", "April has 30 days.", "اپریل 30 روز دارد."],
-["monate", "der Mai", "-e", "May", "می", "Der Mai ist sehr schön.", "May is very lovely.", "ماه می بسیار مقبول است."],
-["monate", "der Juni", "-s", "June", "جون", "Der Juni ist warm und schön.", "June is warm and nice.", "جون گرم و مقبول است."],
-["monate", "der Juli", "-s", "July", "جولای", "Der Juli ist lang und warm.", "July is long and warm.", "جولای دراز و گرم است."],
-["monate", "der August", "-e", "August", "آگست", "Der August ist super: Ich habe frei.", "August is great: I'm off work.", "آگست عالی است: من رخصت هستم."],
-["monate", "der September", "-", "September", "سپتمبر", "Der September ist nicht so warm.", "September is not so warm.", "سپتمبر آن قدر گرم نیست."],
-["monate", "der Oktober", "-", "October", "اکتوبر", "Ist der Oktober lang? – Ja, er hat 31 Tage.", "Is October long? – Yes, it has 31 days.", "اکتوبر دراز است؟ – بلی، 31 روز دارد."],
-["monate", "der November", "-", "November", "نومبر", "Der November ist kalt und grau.", "November is cold and grey.", "نومبر سرد و خاکستری است."],
-["monate", "der Dezember", "-", "December", "دسمبر", "Der Dezember ist der Monat zwölf.", "December is month twelve.", "دسمبر ماه دوازدهم است."],
-["zeit", "die Sekunde", "-n", "second", "ثانیه", "Moment, nur zehn Sekunden!", "One moment, just ten seconds!", "یک لحظه، فقط ده ثانیه!"],
-["zeit", "die Minute", "-n", "minute", "دقیقه", "Ich brauche noch fünf Minuten.", "I need five more minutes.", "پنج دقیقهٔ دیگر وقت لازم دارم."],
-["zeit", "die Stunde", "-n", "hour", "ساعت", "Ich lerne jeden Tag eine Stunde Deutsch.", "I study German for an hour every day.", "هر روز یک ساعت آلمانی می‌خوانم."],
-["zeit", "die Woche", "-n", "week", "هفته", "Eine Woche hat sieben Tage.", "A week has seven days.", "یک هفته هفت روز دارد."],
-["zeit", "das Jahr", "-e", "year", "سال", "Ein Jahr hat zwölf Monate.", "A year has twelve months.", "یک سال دوازده ماه دارد."],
-["zeit", "das Wochenende", "-n", "weekend", "آخر هفته", "Das Wochenende ist immer zu kurz.", "The weekend is always too short.", "آخر هفته همیشه بسیار کوتاه است."],
-["zeit", "Was machst du am Wochenende?", "", "What are you doing at the weekend?", "آخر هفته چه می‌کنی؟", "Was machst du am Wochenende? – Ich besuche Oma.", "What are you doing at the weekend? – I'm visiting grandma.", "آخر هفته چه می‌کنی؟ – به دیدن مادرکلان می‌روم."],
-["zeit", "am Wochenende", "", "at the weekend", "در آخر هفته", "Am Wochenende stehe ich spät auf.", "At the weekend I get up late.", "در آخر هفته دیر از خواب بیدار می‌شوم."],
-["zeit", "rund um die Uhr", "", "around the clock, 24 hours a day", "شبانه‌روز", "Die Tankstelle ist rund um die Uhr offen.", "The petrol station is open around the clock.", "تانک تیل شبانه‌روز باز است."],
-["zeit", "öffnen", "", "to open", "باز کردن، باز شدن", "Das Kino öffnet um zwei Uhr.", "The cinema opens at two o'clock.", "سینما ساعت دو باز می‌شود."],
-["zeit", "schließen", "", "to close", "بستن، بسته شدن", "Der Supermarkt schließt um acht Uhr.", "The supermarket closes at eight o'clock.", "سوپرمارکیت ساعت هشت بسته می‌شود."],
-["zeit", "gleich", "", "in a moment, right away", "همین حالا، فوراً", "Moment, ich komme gleich!", "Just a moment, I'm coming right away!", "یک لحظه، همین حالا می‌آیم!"],
-["zeit", "jetzt", "", "now", "حالا", "Ich habe jetzt keine Zeit.", "I don't have time now.", "حالا وقت ندارم."],
-["zeit", "morgens", "", "in the morning(s)", "صبح‌ها", "Morgens trinke ich Tee.", "In the mornings I drink tea.", "صبح‌ها چای می‌نوشم."],
-["zeit", "vormittags", "", "in the morning (before noon)", "پیش از چاشت", "Vormittags lerne ich Deutsch.", "In the mornings I study German.", "پیش از چاشت آلمانی می‌خوانم."],
-["zeit", "mittags", "", "at midday, at lunchtime", "چاشت‌ها", "Mittags essen wir oft Reis.", "At lunchtime we often eat rice.", "چاشت‌ها اکثراً برنج می‌خوریم."],
-["zeit", "nachmittags", "", "in the afternoon(s)", "بعد از چاشت", "Nachmittags gehe ich in den Park.", "In the afternoon I go to the park.", "بعد از چاشت به پارک می‌روم."],
-["zeit", "abends", "", "in the evening(s)", "شام‌ها", "Abends sehe ich gerne fern.", "In the evenings I like watching TV.", "شام‌ها تلویزیون دیدن را خوش دارم."],
-["zeit", "nachts", "", "at night", "شب‌ها", "Nachts schlafe ich acht Stunden.", "At night I sleep for eight hours.", "شب‌ها هشت ساعت می‌خوابم."],
-["weitere", "plus", "", "plus", "جمع", "Drei plus vier ist sieben.", "Three plus four is seven.", "سه جمع چهار می‌شود هفت."],
-["weitere", "minus", "", "minus", "منفی", "Zehn minus drei ist sieben.", "Ten minus three is seven.", "ده منفی سه می‌شود هفت."],
-["weitere", "kurz", "", "short", "کوتاه", "Die Pause ist nur kurz.", "The break is only short.", "تفریح فقط کوتاه است."],
-["weitere", "lang", "", "long", "دراز، طولانی", "Der Film ist sehr lang.", "The film is very long.", "فلم بسیار طولانی است."],
-["weitere", "können", "du kannst, er kann", "can, to be able to", "توانستن", "Kannst du am Samstag kommen?", "Can you come on Saturday?", "روز شنبه آمده می‌توانی؟"],
-["weitere", "wissen", "du weißt, er weiß", "to know (a fact)", "دانستن", "Wo ist Karim? – Ich weiß es nicht.", "Where is Karim? – I don't know.", "کریم کجاست؟ – نمی‌دانم."],
-["weitere", "Ich weiß noch nicht.", "", "I don't know yet.", "هنوز نمی‌دانم.", "Was machst du am Sonntag? – Ich weiß noch nicht.", "What are you doing on Sunday? – I don't know yet.", "روز یکشنبه چه می‌کنی؟ – هنوز نمی‌دانم."],
-["weitere", "noch nicht", "", "not yet", "هنوز نه", "Ich bin noch nicht fertig.", "I'm not ready yet.", "هنوز آماده نیستم."],
-["weitere", "noch", "", "still; (also) still to do", "هنوز", "Ich muss noch einkaufen.", "I still have to go shopping.", "هنوز باید سودا بخرم."],
-["weitere", "müssen", "du musst, er muss", "must, to have to", "مجبور بودن، باید", "Am Montag muss ich früh aufstehen.", "On Monday I have to get up early.", "روز دوشنبه باید وقت از خواب بیدار شوم."],
-["weitere", "auch", "", "also, too", "هم", "Ich spiele auch gerne Tennis.", "I like playing tennis too.", "من تنیس بازی کردن را هم خوش دارم."],
-["weitere", "kennen", "", "to know (a person, a place)", "شناختن", "Kennst du den Club?", "Do you know the club?", "این کلپ را می‌شناسی؟"],
-["weitere", "aufräumen", "", "to tidy up", "جمع و جور کردن", "Ich räume am Samstag immer auf.", "I always tidy up on Saturday.", "روز شنبه همیشه خانه را جمع و جور می‌کنم."],
-["weitere", "waschen", "du wäschst, er wäscht", "to wash", "شستن", "Er wäscht am Sonntag die T-Shirts.", "He washes the T-shirts on Sunday.", "او روز یکشنبه پیراهن‌ها را می‌شوید."],
-["weitere", "kommen", "", "to come", "آمدن", "Kommst du bitte? Es ist schon sieben.", "Are you coming, please? It's already seven.", "لطفاً می‌آیی؟ ساعت هفت شد."]
-],
-"families": [
-{"c": "Hobbys: Nomen + Verb", "w": ["Rad fahren", "Klavier spielen", "Freunde treffen", "Musik hören", "Computerspiele spielen", "Aerobic machen", "die Familie besuchen"]},
-{"c": "Wohin? in den / ins / in die", "w": ["in den Park", "in den Club", "ins Kino", "ins Theater", "ins Fitness-Studio", "in die Disco", "in die Stadt"]},
-{"c": "die Wochentage", "w": ["der Montag", "der Dienstag", "der Mittwoch", "der Donnerstag", "der Freitag", "der Samstag", "der Sonntag"]},
-{"c": "die Tageszeiten", "w": ["morgens", "vormittags", "mittags", "nachmittags", "abends", "nachts"]},
-{"c": "die Zeit", "w": ["die Sekunde", "die Minute", "die Stunde", "der Tag", "die Woche", "der Monat", "das Jahr"]},
-{"c": "rund um die Uhr arbeiten", "w": ["das Krankenhaus", "der Arzt", "die Krankenschwester", "die Tankstelle", "der Flughafen", "die Polizei"]}
-],
-"grammar": [
-{"id": "g1", "tag": "praesens", "title": "Verben mit Vokalwechsel: treffen, fahren, lesen, fernsehen, einladen",
-"en": "Some verbs change their stem vowel, but only for du and er/es/sie: e → i (treffen → du triffst, er trifft), e → ie (lesen → du liest, sehen → du siehst), a → ä (fahren → du fährst, einladen → du lädst ein). ich, wir, ihr and sie/Sie keep the normal vowel. You already know sprechen (du sprichst) and essen (du isst). Learn these forms with the verb.",
-"fa": "بعضی فعل‌ها حرف صدادار ریشه را تغییر می‌دهند، اما فقط برای du و er/es/sie. e به i: treffen، du triffst، er trifft. e به ie: lesen، du liest؛ sehen، du siehst. a به ä: fahren، du fährst؛ einladen، du lädst ein. شکل‌های ich، wir، ihr و sie/Sie همان حرف عادی را دارند. sprechen و essen را از قبل می‌شناسید: du sprichst، du isst.",
-"table": {"head": ["", "treffen", "fahren", "lesen", "fernsehen", "einladen"], "rows": [
-["ich", "treffe", "fahre", "lese", "sehe fern", "lade ein"],
-["du", "triffst", "fährst", "liest", "siehst fern", "lädst ein"],
-["er / es / sie", "trifft", "fährt", "liest", "sieht fern", "lädt ein"],
-["wir", "treffen", "fahren", "lesen", "sehen fern", "laden ein"],
-["ihr", "trefft", "fahrt", "lest", "seht fern", "ladet ein"],
-["sie / Sie", "treffen", "fahren", "lesen", "sehen fern", "laden ein"]]},
-"examples": [
-["*Triffst* du am Samstag Freunde?", "Are you meeting friends on Saturday?", "روز شنبه دوستان را *می‌بینی*؟"],
-["Karim *fährt* gerne Rad.", "Karim likes cycling.", "کریم بایسکل‌رانی را خوش *دارد*."],
-["Nadia *liest* abends ein Buch.", "Nadia reads a book in the evening.", "نادیه شام‌ها کتاب *می‌خواند*."],
-["Mein Vater *sieht* oft *fern*.", "My father often watches TV.", "پدرم اکثراً تلویزیون *می‌بیند*."],
-["Er *lädt* am Freitag Freunde *ein*.", "He's inviting friends on Friday.", "او روز جمعه دوستان را دعوت *می‌کند*."]],
-"tip": "The vowel only changes for du and er/es/sie – the 'singular you and he/she' forms. ihr fahrt, ihr lest: no change!",
-"tipFa": "حرف صدادار فقط برای du و er/es/sie تغییر می‌کند. برای ihr تغییر نمی‌کند: ihr fahrt، ihr lest."},
-{"id": "g2", "tag": "modal", "title": "Modalverben: können und müssen",
-"en": "können = to be able to / can (a possibility: Du kannst lesen.). müssen = to have to / must (a necessity: Ich muss telefonieren.). ich and er/es/sie have the same form and no ending: ich kann, er kann; ich muss, sie muss. The second verb stays in the infinitive (the -en form).",
-"fa": "können یعنی «توانستن» و امکان را نشان می‌دهد: Du kannst lesen. müssen یعنی «باید» یا «مجبور بودن»: Ich muss telefonieren. شکل ich و er/es/sie یکی است و پسوند ندارد: ich kann، er kann؛ ich muss، sie muss. فعل دوم به شکل مصدر می‌ماند. در دری هم بعد از «باید» فعل تغییر می‌کند، اما در آلمانی فعل دوم همیشه مصدر است.",
-"table": {"head": ["", "können", "müssen"], "rows": [
-["ich", "kann", "muss"],
-["du", "kannst", "musst"],
-["er / es / sie", "kann", "muss"],
-["wir", "können", "müssen"],
-["ihr", "könnt", "müsst"],
-["sie / Sie", "können", "müssen"]]},
-"examples": [
-["Wir *können* am Samstag *schwimmen*.", "We can go swimming on Saturday.", "روز شنبه آب‌بازی کرده *می‌توانیم*."],
-["*Kannst* du Klavier *spielen*?", "Can you play the piano?", "پیانو نواخته *می‌توانی*؟"],
-["Ich *muss* noch *einkaufen*.", "I still have to go shopping.", "هنوز *باید* سودا بخرم."],
-["Laila *muss* am Sonntag *arbeiten*.", "Laila has to work on Sunday.", "لیلا روز یکشنبه *باید* کار کند."],
-["Ihr *müsst* Grammatik *lernen*.", "You have to study grammar.", "شما *باید* گرامر بخوانید."]],
-"tip": "ich kann = er kann, ich muss = er muss: no -t for er/sie! Only müssen has the umlaut in wir/ihr/sie: müssen, müsst – but du musst, ich muss.",
-"tipFa": "ich kann مثل er kann، ich muss مثل er muss: برای er و sie پسوند t نیست. حرف ü فقط در wir، ihr و sie است: müssen، müsst؛ اما du musst و ich muss."},
-{"id": "g3", "tag": "verbpos", "title": "Satzklammer: Modalverb + Infinitiv, trennbare Verben",
-"en": "German puts a 'bracket' around the sentence. With a modal verb, the modal is in position 2 and the infinitive goes to the very end. With a separable verb (aufstehen, einkaufen, fernsehen, einladen, aufräumen), the verb is in position 2 and the prefix goes to the end. If a time comes first (Am Samstag …), the verb stays in position 2 and the subject comes after it.",
-"fa": "آلمانی دور جمله یک «قوس» می‌سازد. با فعل وجهی، فعل وجهی در جای دوم و مصدر در آخر جمله می‌آید. با فعل جداشدنی مثل aufstehen، einkaufen، fernsehen، einladen و aufräumen، فعل در جای دوم و پیشوند آن در آخر جمله می‌آید. اگر وقت در اول جمله بیاید، مثلاً Am Samstag، فعل باز هم در جای دوم است و فاعل بعد از فعل می‌آید.",
-"table": {"head": ["Position 1", "Position 2", "Mitte", "Ende"], "rows": [
-["Wir", "können", "am Samstag", "schwimmen."],
-["Am Sonntag", "muss", "ich", "aufräumen."],
-["Ich", "stehe", "um sieben Uhr", "auf."],
-["Abends", "sieht", "er oft", "fern."],
-["Wann", "stehst", "du am Samstag", "auf?"]]},
-"examples": [
-["Du *kannst* am Sonntag *wandern*.", "You can go hiking on Sunday.", "روز یکشنبه پیاده‌گردی کرده *می‌توانی*."],
-["Am Samstag *muss* ich *einkaufen*.", "On Saturday I have to go shopping.", "روز شنبه *باید* سودا بخرم."],
-["Ich *stehe* um sieben Uhr *auf*.", "I get up at seven o'clock.", "من ساعت هفت از خواب بیدار *می‌شوم*."],
-["Wann *räumst* du *auf*?", "When are you tidying up?", "کی خانه را جمع و جور *می‌کنی*؟"]],
-"tip": "Picture two hands holding the sentence: the conjugated verb in position 2 is one hand, the infinitive or the prefix at the end is the other.",
-"tipFa": "جمله را مثل چیزی در بین دو دست تصور کنید: فعل صرف‌شده در جای دوم یک دست است و مصدر یا پیشوند در آخر جمله دست دیگر."},
-{"id": "g4", "tag": "praeposition", "title": "Wohin? – in + Akkusativ: in den, ins, in die",
-"en": "To say where you are going (Wohin?), use in + accusative: masculine der → in den (in den Park, in den Club), neuter das → ins (= in das: ins Kino, ins Fitness-Studio), feminine die → in die (in die Stadt, in die Disco). Only the masculine article changes, like in the accusative you learned in Lektion 4.",
-"fa": "برای گفتن این‌که به کجا می‌روید، یعنی Wohin، از in با حالت مفعولی استفاده کنید. مذکر der می‌شود in den: in den Park. خنثی das می‌شود ins، یعنی in das: ins Kino. مؤنث die می‌شود in die: in die Stadt. فقط حرف تعریف مذکر تغییر می‌کند، مثل حالت مفعولی در درس 4.",
-"table": {"head": ["Artikel", "Wohin?", "Beispiel"], "rows": [
-["der Park", "in den", "Ich gehe in den Park."],
-["das Kino", "ins (= in das)", "Ich gehe ins Kino."],
-["die Stadt", "in die", "Ich gehe in die Stadt."]]},
-"examples": [
-["Wir *gehen* ins Kino.", "We're going to the cinema.", "ما به سینما *می‌رویم*."],
-["Ich *gehe* in den Park und jogge.", "I go to the park and jog.", "به پارک *می‌روم* و می‌دوم."],
-["*Gehst* du heute in die Disco?", "Are you going to the disco today?", "امروز به دیسکو *می‌روی*؟"],
-["Farid *geht* ins Fitness-Studio.", "Farid goes to the gym.", "فرید به جمنازیوم *می‌رود*."]],
-"tip": "der → den, das → ins, die → die. Learn three phrases by heart: in den Park, ins Kino, in die Stadt.",
-"tipFa": "der می‌شود den، das می‌شود ins، die همان die می‌ماند. این سه جمله را حفظ کنید: in den Park، ins Kino، in die Stadt."},
-{"id": "g5", "tag": "temporal", "title": "Zeitangaben: am + Tag, um + Uhrzeit, morgens, abends …",
-"en": "Days and the weekend take am: am Montag, am Samstag, am Wochenende. Clock times take um: um neun Uhr. Times of day as adverbs end in -s and are written small: morgens, vormittags, mittags, nachmittags, abends, nachts (= every morning, every evening …). A time expression can start the sentence – then the verb comes next.",
-"fa": "برای روزها و آخر هفته am می‌آید: am Montag، am Samstag، am Wochenende. برای ساعت um می‌آید: um neun Uhr. وقت‌های روز به شکل قید با s تمام می‌شوند و با حرف کوچک نوشته می‌شوند: morgens، vormittags، mittags، nachmittags، abends، nachts، یعنی «هر صبح، هر شام». اگر وقت در اول جمله بیاید، بعد از آن فعل می‌آید.",
-"table": {"head": ["Wann?", "Präposition / Form", "Beispiel"], "rows": [
-["Tag", "am", "am Freitag"],
-["Wochenende", "am", "am Wochenende"],
-["Uhrzeit", "um", "um acht Uhr"],
-["Tageszeit", "-s", "morgens, abends, nachts"]]},
-"examples": [
-["Am Sonntag *besuche* ich meine Familie.", "On Sunday I visit my family.", "روز یکشنبه به دیدن فامیلم *می‌روم*."],
-["Der Film *ist* um acht Uhr.", "The film is at eight o'clock.", "فلم ساعت هشت *است*."],
-["Abends *treffe* ich Freunde.", "In the evenings I meet friends.", "شام‌ها دوستانم را *می‌بینم*."],
-["Was *machst* du am Wochenende?", "What are you doing at the weekend?", "آخر هفته چه *می‌کنی*؟"]],
-"tip": "am for the day, um for the clock: Am Samstag um neun.",
-"tipFa": "am برای روز، um برای ساعت: Am Samstag um neun."}
-],
-"redemittel": [
-{"t": "Über Hobbys sprechen", "items": ["Was machst du in der Freizeit?", "Was sind deine Hobbys?", "Ich spiele gerne … / Ich lese gerne.", "Liest du gerne? – Ja, … / Nein, …", "Ich gehe gerne ins Kino / in den Park / in die Disco."]},
-{"t": "Spaß oder Stress?", "items": ["… macht Spaß.", "Das macht Spaß!", "… ist Stress.", "Das ist Stress!"]},
-{"t": "Etwas vorschlagen", "items": ["Was machen wir am Wochenende?", "Wir können … schwimmen / ins Kino gehen.", "Ich weiß noch nicht.", "Gute Idee! / Okay."]},
-{"t": "Sagen, was man machen muss", "items": ["Ich muss noch …", "Was musst du am Wochenende machen?", "Ich habe keine Zeit. Ich muss …", "Gleich! / Ich komme gleich."]},
-{"t": "Zeitangaben und Zustimmung", "items": ["Wann? – Am Samstag. / Um neun Uhr. / Abends.", "Am Wochenende …", "Das stimmt. / Das stimmt nicht.", "Das ist richtig. / Das ist falsch."]}
-],
-"exercises": [
-{"id": "e1", "ub": "Starten wir! 2 · A 6 · C 4", "sec": "Wortschatz", "tag": "wortschatz", "t": "Hobbys: Was passt?", "h": "Welches Verb passt? Ordnen Sie zu.", "en": "Which verb goes with each word? Match.", "fa": "کدام فعل با هر کلمه مناسب است؟ وصل کنید.", "rule": "Many hobbies are fixed combinations: Klavier spielen, Rad fahren, die Familie besuchen, ins Kino gehen, Musik hören, im Internet surfen, ein Buch lesen. Learn them as pairs.", "ruleFa": "بسیاری از سرگرمی‌ها ترکیب ثابت هستند: Klavier spielen، Rad fahren، die Familie besuchen، ins Kino gehen، Musik hören، im Internet surfen، ein Buch lesen. آن‌ها را جفت جفت حفظ کنید.", "type": "match",
-"pairs": [["Klavier", "spielen"], ["Rad", "fahren"], ["die Familie", "besuchen"], ["ins Kino", "gehen"], ["Musik", "hören"], ["im Internet", "surfen"], ["ein Buch", "lesen"]], "extra": ["tanzen"]},
-{"id": "e2", "ub": "D 4b · D 6", "sec": "Wortschatz", "tag": "wortschatz", "t": "Morgens, mittags, abends", "h": "Wann ist das? Ordnen Sie die Tageszeiten zu.", "en": "When is it? Match the times of day.", "fa": "این کی است؟ وقت‌های روز را وصل کنید.", "rule": "morgens ≈ 6–9 Uhr, vormittags ≈ 9–12 Uhr, mittags ≈ 12–14 Uhr, nachmittags ≈ 14–18 Uhr, abends ≈ 18–22 Uhr, nachts ≈ 22–6 Uhr.", "ruleFa": "morgens تقریباً ساعت 6 تا 9، vormittags 9 تا 12، mittags 12 تا 14، nachmittags 14 تا 18، abends 18 تا 22، nachts 22 تا 6.", "type": "match",
-"pairs": [["06:30 Uhr – Ich stehe auf.", "morgens"], ["10:00 Uhr – Ich lerne Deutsch.", "vormittags"], ["12:30 Uhr – Wir essen Reis.", "mittags"], ["16:00 Uhr – Ich gehe in den Park.", "nachmittags"], ["20:00 Uhr – Ich sehe fern.", "abends"], ["02:00 Uhr – Ich schlafe.", "nachts"]]},
-{"id": "e3", "ub": "B 6a–d · B 10b", "sec": "Grammatik", "tag": "praesens", "t": "Verben mit Vokalwechsel", "h": "Ergänzen Sie die Verben in der richtigen Form.", "en": "Fill in the verbs in the correct form.", "fa": "فعل‌ها را به شکل درست بنویسید.", "rule": "Only du and er/es/sie change the vowel: e → i (triffst, trifft, sprichst, isst), e → ie (liest, siehst), a → ä (fährt, lädt). Separable verbs: prefix at the end (sieht … fern, lädt … ein).", "ruleFa": "فقط du و er/es/sie حرف صدادار را تغییر می‌دهند: e به i مثل triffst، e به ie مثل liest، a به ä مثل fährt و lädt. در فعل جداشدنی پیشوند در آخر جمله می‌آید: sieht … fern، lädt … ein.", "type": "gap", "lines": true,
-"text": "Karim {fährt} am Sonntag Rad. (fahren)\n{Liest} du gerne Bücher? (lesen)\nAm Freitag {trifft} Laila Freunde. (treffen)\nDu {siehst} abends oft {fern}. (fernsehen)\nEr {lädt} am Samstag Freunde {ein}. (einladen)\n{Triffst} du am Wochenende Nadia? (treffen)\nWas {isst} du gerne? (essen)\nMina {spricht} sehr gut Deutsch. (sprechen)"},
-{"id": "e4", "ub": "A 7a–c · A 9 · B 8 · B 9", "sec": "Grammatik", "tag": "praeposition", "t": "in den, ins oder in die?", "h": "Wohin gehen die Leute? Wählen Sie.", "en": "Where are the people going? Choose.", "fa": "مردم به کجا می‌روند؟ انتخاب کنید.", "rule": "Wohin? in + accusative: der Park/Club/Kurs → in den, das Kino/Theater/Fitness-Studio → ins, die Stadt/Disco → in die.", "ruleFa": "برای Wohin از in با حالت مفعولی استفاده کنید: der Park، Club، Kurs با in den؛ das Kino، Theater، Fitness-Studio با ins؛ die Stadt، Disco با in die.", "type": "choice", "lines": true,
-"text": "Am Samstag gehen wir [ins*|in den|in die] Kino.\nIch gehe morgens [in den*|ins|in die] Park und jogge.\nKommst du mit [in die*|in den|ins] Disco?\nFarid geht abends [ins*|in die|in den] Fitness-Studio.\nWir fahren [in die*|ins|in den] Stadt und kaufen ein.\nGehst du heute [in den*|ins|in die] Club?\nAm Freitag gehen Nadia und Jonas [ins*|in die|in den] Theater.\nIch gehe am Dienstag [in den*|ins|in die] Deutschkurs."},
-{"id": "e5", "ub": "B 2a · C 1 · D 1", "sec": "Wortschatz", "tag": "wortschatz", "t": "Die Wochentage", "h": "Sortieren Sie die Wochentage. Beginnen Sie mit Montag.", "en": "Put the days of the week in order. Start with Monday.", "fa": "روزهای هفته را به ترتیب بچینید. با دوشنبه شروع کنید.", "rule": "In Germany the week starts on Monday: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. All days are masculine (der) and take am: am Montag.", "ruleFa": "در آلمان هفته از دوشنبه شروع می‌شود: Montag، Dienstag، Mittwoch، Donnerstag، Freitag، Samstag، Sonntag. همهٔ روزها مذکر هستند و با am می‌آیند: am Montag.", "type": "order",
-"items": ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]},
-{"id": "e6", "ub": "C 2a–b · C 3b", "sec": "Wortschatz", "tag": "wortschatz", "t": "Sekunde, Minute, Stunde …", "h": "Was ist gleich? Ordnen Sie zu.", "en": "What is the same? Match.", "fa": "کدام برابر است؟ وصل کنید.", "rule": "60 Sekunden = eine Minute, 60 Minuten = eine Stunde, 24 Stunden = ein Tag, 7 Tage = eine Woche, 12 Monate = ein Jahr. die Minute, die Stunde, die Woche – but der Tag, der Monat, das Jahr.", "ruleFa": "60 ثانیه یک دقیقه، 60 دقیقه یک ساعت، 24 ساعت یک روز، 7 روز یک هفته و 12 ماه یک سال است. die Minute، die Stunde، die Woche؛ اما der Tag، der Monat، das Jahr.", "type": "match",
-"pairs": [["60 Sekunden", "eine Minute"], ["60 Minuten", "eine Stunde"], ["24 Stunden", "ein Tag"], ["7 Tage", "eine Woche"], ["12 Monate", "ein Jahr"], ["Samstag und Sonntag", "das Wochenende"]], "extra": ["ein Monat"]},
-{"id": "e7", "ub": "C 6 · C 7 · C 8a", "sec": "Grammatik", "tag": "modal", "t": "Was können wir machen?", "h": "Ergänzen Sie können in der richtigen Form.", "en": "Fill in können in the correct form.", "fa": "können را به شکل درست بنویسید.", "rule": "ich kann, du kannst, er/sie kann, wir können, ihr könnt, sie/Sie können. The second verb goes to the end in the infinitive.", "ruleFa": "ich kann، du kannst، er/sie kann، wir können، ihr könnt، sie/Sie können. فعل دوم به شکل مصدر در آخر جمله می‌آید.", "type": "gap", "lines": true,
-"text": "Am Samstag {können} wir schwimmen. (können)\n{Kannst} du am Sonntag Rad fahren? (können)\nIch {kann} heute nicht ins Kino gehen. (können)\nNadia {kann} sehr gut Klavier spielen. (können)\nIhr {könnt} am Wochenende wandern. (können)\nHerr Wagner, {können} Sie am Montag kommen? (können)"},
-{"id": "e8", "ub": "D 7 · D 8 · D 9", "sec": "Grammatik", "tag": "modal", "t": "Ich muss noch …", "h": "Wählen Sie die richtige Form von müssen.", "en": "Choose the correct form of müssen.", "fa": "شکل درست müssen را انتخاب کنید.", "rule": "ich muss, du musst, er/sie muss, wir müssen, ihr müsst, sie/Sie müssen. ich and er/sie: muss (no -t).", "ruleFa": "ich muss، du musst، er/sie muss، wir müssen، ihr müsst، sie/Sie müssen. برای ich و er/sie شکل muss است، بدون t.", "type": "choice", "lines": true,
-"text": "Ich [muss*|musst|müssen] um sechs Uhr aufstehen.\nDu [musst*|muss|müsst] noch einkaufen.\nWir [müssen*|müsst|muss] am Samstag aufräumen.\nKarim [muss*|müssen|musst] heute lange arbeiten.\nIhr [müsst*|müssen|musst] Grammatik lernen.\nFrau Becker, [müssen*|muss|müsst] Sie am Sonntag arbeiten?"},
-{"id": "e9", "ub": "D 12a–b", "sec": "Grammatik", "tag": "modal", "t": "müssen oder können?", "h": "Was passt: müssen oder können? Wählen Sie.", "en": "Which fits: müssen (have to) or können (can)? Choose.", "fa": "کدام مناسب است: müssen یعنی «باید» یا können یعنی «توانستن»؟ انتخاب کنید.", "rule": "müssen = it is necessary, there is no choice. können = it is possible, you have the choice.", "ruleFa": "müssen یعنی لازم است و راه دیگری نیست. können یعنی ممکن است و اختیار دارید.", "type": "choice", "lines": true,
-"text": "Es ist schon acht Uhr! Der Kurs ist um halb neun. Ich [muss*|kann] jetzt gehen.\nHeute ist Sonntag. Wir [können*|müssen] lange schlafen.\nWir haben keine Milch. Ich [muss*|kann] einkaufen.\nIch habe heute frei. Wir [können*|müssen] in den Park gehen.\nDas Fitness-Studio ist rund um die Uhr offen. Ihr [könnt*|müsst] auch nachts trainieren.\nMama kommt um sechs. Wir [müssen*|können] noch aufräumen."},
-{"id": "e10", "ub": "C 8b · D 11", "sec": "Grammatik", "tag": "verbpos", "t": "Satzklammer mit Modalverben", "h": "Bilden Sie Sätze. Das Modalverb steht auf Position 2, der Infinitiv am Ende.", "en": "Build sentences. The modal verb is in position 2, the infinitive at the end.", "fa": "جمله بسازید. فعل وجهی در جای دوم و مصدر در آخر جمله می‌آید.", "rule": "Modal verb in position 2 + infinitive at the end: Wir können am Samstag schwimmen. In a question with a W-word: Was musst du … machen? In a yes/no question the modal comes first.", "ruleFa": "فعل وجهی در جای دوم و مصدر در آخر جمله: Wir können am Samstag schwimmen. در سؤال با کلمهٔ پرسشی: Was musst du … machen. در سؤال بلی یا نه فعل وجهی اول می‌آید.", "type": "build",
-"items": [["Wir / am Samstag / können / schwimmen", "Wir können am Samstag schwimmen"], ["Ich / noch / muss / einkaufen", "Ich muss noch einkaufen"], ["Du / gut / kannst / Klavier spielen", "Du kannst gut Klavier spielen"], ["Am Sonntag / wir / müssen / aufräumen", "Am Sonntag müssen wir aufräumen"], ["kannst / du / Rad fahren (Ja-/Nein-Frage)", "Kannst du Rad fahren"], ["Was / am Wochenende / musst / du / machen (W-Frage)", "Was musst du am Wochenende machen"]]},
-{"id": "e11", "ub": "D 3 · D 5 · D 6a–b", "sec": "Grammatik", "tag": "trennbar", "t": "Trennbare Verben im Satz", "h": "Bilden Sie Sätze mit trennbaren Verben.", "en": "Build sentences with separable verbs.", "fa": "با فعل‌های جداشدنی جمله بسازید.", "rule": "Separable verb: the verb part is in position 2 (or 1 in a yes/no question), the prefix goes to the end: aufstehen → Ich stehe … auf. einkaufen → Sie kauft … ein.", "ruleFa": "در فعل جداشدنی بخش فعل در جای دوم می‌آید، در سؤال بلی یا نه در جای اول، و پیشوند در آخر جمله: aufstehen می‌شود Ich stehe … auf.", "type": "build",
-"items": [["Ich / um sieben Uhr / aufstehen", "Ich stehe um sieben Uhr auf"], ["Er / abends oft / fernsehen", "Er sieht abends oft fern"], ["Nadia / am Samstag / einkaufen", "Nadia kauft am Samstag ein"], ["Wir / am Freitag / Freunde / einladen", "Wir laden am Freitag Freunde ein"], ["Wann / du / am Sonntag / aufstehen (W-Frage)", "Wann stehst du am Sonntag auf"], ["aufräumen / du / am Samstag (Ja-/Nein-Frage)", "Räumst du am Samstag auf"]]},
-{"id": "e12", "ub": "D 1 · D 6b · D 14", "sec": "Grammatik", "tag": "temporal", "t": "am oder um?", "h": "Ergänzen Sie am oder um.", "en": "Fill in am or um.", "fa": "am یا um را بنویسید.", "rule": "am + day / Wochenende (am Montag, am Wochenende). um + clock time (um neun Uhr, um halb acht).", "ruleFa": "am برای روز و آخر هفته: am Montag، am Wochenende. um برای ساعت: um neun Uhr، um halb acht.", "type": "gap", "lines": true, "bank": true,
-"text": "{Am} Samstag stehe ich {um} neun Uhr auf.\n{Am} Wochenende treffe ich Freunde.\nDer Film ist {um} acht Uhr.\nWann gehst du ins Fitness-Studio? – {Am} Dienstag {um} sechs.\nDas Kino öffnet {um} zwei Uhr.\nWas machst du {am} Sonntag?"},
-{"id": "e13", "ub": "C 9 · C 10 · D 14", "sec": "Sprechen", "tag": "sprechen", "t": "Was machen wir am Samstag?", "h": "Sortieren Sie das Gespräch.", "en": "Put the conversation in the correct order.", "fa": "گفتگو را به ترتیب درست بچینید.", "rule": "Ask (Was machen wir …?), make a suggestion with können (Wir können …), react (Gute Idee! / Hm …), agree on a time (Um … Uhr?).", "ruleFa": "اول بپرسید، بعد با können پیشنهاد بدهید، بعد جواب بدهید، مثلاً Gute Idee، و در آخر وقت را تعیین کنید.", "type": "order",
-"items": ["Was machen wir am Samstag?", "Ich weiß noch nicht. Wir können ins Kino gehen.", "Ins Kino? Hm, ich sehe nicht so gerne Filme. Wir können schwimmen.", "Gute Idee! Wann?", "Um zehn Uhr? Nachmittags muss ich arbeiten.", "Okay, um zehn. Bis Samstag!"]},
-{"id": "e14", "ub": "B 14a · Xtra Lesen", "sec": "Lesen", "tag": "lesen", "exam": "A1", "t": "Arbeit und Freizeit", "h": "Lesen Sie den Text. Richtig oder falsch?", "en": "Read the text. True (richtig) or false (falsch)?", "fa": "متن را بخوانید. درست یا غلط؟", "rule": "Find the key words in the text: nachts, morgens, fünf Tage, am Wochenende. Then compare them with each sentence.", "ruleFa": "کلمه‌های مهم را در متن پیدا کنید: nachts، morgens، fünf Tage، am Wochenende. بعد آن‌ها را با هر جمله مقایسه کنید.", "type": "choice", "lines": true,
-"text": "Ich heiße Rahim und ich bin Taxifahrer in Hamburg. Ich arbeite fünf Tage pro Woche, oft nachts. Morgens schlafe ich. Nachmittags spiele ich Fußball oder ich lese. Am Wochenende habe ich frei. Dann besuche ich meine Familie oder ich gehe ins Fitness-Studio. Freizeit ist wichtig!\n1. Rahim arbeitet oft nachts. [richtig*|falsch]\n2. Rahim schläft abends. [falsch*|richtig]\n3. Rahim arbeitet sieben Tage pro Woche. [falsch*|richtig]\n4. Am Wochenende hat Rahim frei. [richtig*|falsch]\n5. Am Wochenende geht Rahim manchmal ins Fitness-Studio. [richtig*|falsch]"}
-],
-"listen": [
-{"id": "L1", "title": "Was machst du in der Freizeit?", "sub": "Radio survey · a young man talks about his hobbies",
-"lines": [
-["T", "Hallo! Wir machen eine Umfrage für das Radio. Was machst du in der Freizeit?"],
-["C", "Ich mache viel Sport. Ich fahre gerne Rad, und ich schwimme."],
-["T", "Und am Wochenende?"],
-["C", "Am Samstag treffe ich Freunde. Wir gehen oft in einen Club und tanzen."],
-["T", "Liest du auch gerne?"],
-["C", "Nein, ich lese nicht so gerne. Aber abends sehe ich oft fern."],
-["T", "Und deine Freundin? Was macht sie gerne?"],
-["C", "Sie spielt Klavier, und sie liest sehr viel."]],
-"q": [
-["Was macht der Mann gerne?", ["Rad fahren und schwimmen.", "Klavier spielen.", "Golf spielen."], 0],
-["Wann trifft er Freunde?", ["Am Freitag.", "Am Samstag.", "Am Sonntag."], 1],
-["Was macht er abends oft?", ["Er liest.", "Er sieht fern.", "Er tanzt."], 1],
-["Wer spielt Klavier?", ["Der Mann.", "Die Freundin.", "Die Frau vom Radio."], 1]]},
-{"id": "L2", "title": "Ein Wochenende mit dem Fitness-Studio", "sub": "Dialogue · two friends plan the weekend (können)",
-"lines": [
-["C", "Du, Mina, was machen wir am Wochenende?"],
-["T", "Ich weiß noch nicht. Das Fitness-Studio hat ein Programm. Am Samstag können wir schwimmen oder Aerobic machen."],
-["C", "Aerobic? Das mache ich nicht so gerne."],
-["T", "Okay. Und am Sonntag kann man wandern."],
-["C", "Wandern finde ich super! Wann?"],
-["T", "Um neun Uhr. Und abends ist eine Party."],
-["C", "Toll! Kann ich auch Freunde einladen?"],
-["T", "Klar! Und am Sonntag können wir auch in die Sauna gehen."]],
-"q": [
-["Was können sie am Samstag machen?", ["Schwimmen oder Aerobic machen.", "Wandern.", "Golf spielen."], 0],
-["Was macht der Mann nicht so gerne?", ["Wandern.", "Aerobic.", "Schwimmen."], 1],
-["Wann ist das Wandern?", ["Am Samstag um neun.", "Am Sonntag um neun.", "Am Sonntag abends."], 1],
-["Was ist am Sonntagabend?", ["Ein Konzert.", "Eine Party.", "Ein Film."], 1]]},
-{"id": "L3", "title": "Samstag – so viel Stress!", "sub": "Phone call · Lisa has to do a lot (müssen)",
-"lines": [
-["J", "Hallo Lisa, hier ist Paul. Kommst du heute mit ins Kino?"],
-["I", "Ach, Paul, ich habe heute keine Zeit. Ich muss so viel machen!"],
-["J", "Was musst du denn machen?"],
-["I", "Vormittags muss ich einkaufen. Dann muss ich aufräumen und waschen."],
-["J", "Und nachmittags?"],
-["I", "Nachmittags muss ich Deutsch lernen. Am Montag ist der Test."],
-["J", "Und abends? Der Film ist um acht Uhr."],
-["I", "Um acht? Hm, okay. Abends kann ich kommen!"],
-["J", "Super! Bis später!"]],
-"q": [
-["Wohin möchte Paul gehen?", ["Ins Theater.", "Ins Kino.", "In die Disco."], 1],
-["Was muss Lisa vormittags machen?", ["Einkaufen.", "Deutsch lernen.", "Arbeiten."], 0],
-["Wann ist der Test?", ["Am Samstag.", "Am Sonntag.", "Am Montag."], 2],
-["Um wie viel Uhr ist der Film?", ["Um sechs Uhr.", "Um acht Uhr.", "Um zehn Uhr."], 1]]}
-],
-"pron": {"title": "Aussprache: Vokale kurz oder lang",
-"en": "German vowels can be short or long, and this can change the meaning. A vowel is usually short before two consonants (Mutter, und, triffst, isst) and long before one consonant, before h, or in ie (gut, Bruder, fährst, liest, siehst). Listen: is the stressed vowel short or long?",
-"fa": "حرف‌های صدادار در آلمانی کوتاه یا دراز هستند و این گاهی معنی را تغییر می‌دهد. حرف صدادار پیش از دو حرف بی‌صدا معمولاً کوتاه است: Mutter، und، triffst، isst. پیش از یک حرف بی‌صدا، پیش از h و در ie معمولاً دراز است: gut، Bruder، fährst، liest، siehst. گوش کنید: حرف صدادار تکیه‌دار کوتاه است یا دراز؟",
-"opts": ["kurz", "lang"],
-"items": [["gut", "lang"], ["Mutter", "kurz"], ["Bruder", "lang"], ["und", "kurz"], ["besuchen", "lang"], ["Butter", "kurz"], ["triffst", "kurz"], ["liest", "lang"], ["fährst", "lang"], ["isst", "kurz"], ["siehst", "lang"], ["sprichst", "kurz"]]},
-"dict": [
-"Am Samstag gehen wir ins Kino.",
-"Liest du gerne Bücher?",
-"Ich muss noch einkaufen und aufräumen.",
-"Wir können am Sonntag schwimmen.",
-"Abends sieht mein Bruder oft fern.",
-"Das Fitness-Studio ist rund um die Uhr offen."
-],
-"writing": {"task": "Schreiben Sie über Ihren Sonntag (30–50 Wörter): Wann stehen Sie auf? Was machen Sie vormittags, nachmittags und abends? Was müssen Sie machen? Was können Sie machen?",
-"en": "Write about your Sunday (30–50 words): When do you get up? What do you do in the morning, afternoon and evening? What do you have to do? What can you do?",
-"fa": "دربارهٔ روز یکشنبهٔ خود بنویسید، 30 تا 50 کلمه: کی از خواب بیدار می‌شوید؟ پیش از چاشت، بعد از چاشت و شام چه می‌کنید؟ چه کاری باید بکنید؟ چه کاری کرده می‌توانید؟",
-"min": 30, "max": 50,
-"model": "Am Sonntag stehe ich um neun Uhr auf und frühstücke lange. Vormittags muss ich aufräumen und waschen. Nachmittags besuche ich meine Familie. Abends treffe ich Freunde. Wir können ins Kino gehen, oder wir sehen fern. Der Sonntag macht Spaß!",
-"checks": [
-["Sunday (am Sonntag)", "\\bam sonntag\\b"],
-["When you get up (stehe … auf)", "\\bstehe\\b[^.!?]*\\bauf\\b"],
-["A clock time (um … Uhr)", "\\bum \\w+ uhr\\b|\\bum \\d"],
-["A time of day (vormittags, abends …)", "\\b(morgens|vormittags|mittags|nachmittags|abends|nachts)\\b"],
-["Something you must do (muss)", "\\b(muss|müssen)\\b"],
-["Something you can do (kann / können)", "\\b(kann|können)\\b"]]},
-"speaking": [
-{"task": "Sprechen Sie über Ihre Hobbys: Was machen Sie gerne? Was machen Sie oft, was nie? Wohin gehen Sie am Wochenende?",
-"en": "Talk about your hobbies: What do you like doing? What do you do often, what never? Where do you go at the weekend?",
-"fa": "دربارهٔ سرگرمی‌های خود گپ بزنید: چه کاری را خوش دارید؟ چه کاری را اکثراً و چه کاری را هیچ وقت نمی‌کنید؟ آخر هفته به کجا می‌روید؟",
-"redemittel": ["Meine Hobbys sind …", "Ich … gerne / oft / manchmal.", "Ich … nie.", "Am Wochenende gehe ich ins … / in den … / in die …", "Das macht Spaß!"],
-"model": "Meine Hobbys sind Sport und Musik. Ich fahre gerne Rad und ich schwimme oft. Abends höre ich Musik oder ich lese. Ich sehe nie fern. Am Wochenende treffe ich Freunde. Wir gehen ins Kino oder in einen Club. Das macht Spaß!"},
-{"task": "Ihr Wochenende: Was müssen Sie am Samstag und Sonntag machen? Was können Sie machen? Sagen Sie auch, wann.",
-"en": "Your weekend: What do you have to do on Saturday and Sunday? What can you do? Also say when.",
-"fa": "آخر هفتهٔ شما: روز شنبه و یکشنبه چه کاری باید بکنید؟ چه کاری کرده می‌توانید؟ وقت آن را هم بگویید.",
-"redemittel": ["Am Samstag muss ich …", "Vormittags / Nachmittags / Abends …", "Ich kann …", "Um … Uhr …", "Am Sonntag stehe ich … auf."],
-"model": "Am Samstag muss ich vormittags einkaufen und aufräumen. Nachmittags kann ich in den Park gehen. Abends treffe ich Freunde. Am Sonntag stehe ich um zehn Uhr auf. Ich kann lange frühstücken und fernsehen. Aber ich muss auch Deutsch lernen."}
-],
-"contrast": [
-{"de": "Ich muss am Samstag einkaufen.", "en": "I have to go shopping on Saturday.", "fa": "من روز شنبه باید سودا بخرم.",
-"note": "German splits the verb: the modal muss is in position 2 and the infinitive einkaufen goes to the very end (Satzklammer). English keeps 'have to go shopping' together. Dari also keeps «باید سودا بخرم» together at the end of the sentence.",
-"noteFa": "آلمانی فعل را دو بخش می‌کند: muss در جای دوم و مصدر einkaufen در آخر جمله می‌آید. در دری «باید سودا بخرم» با هم در آخر جمله می‌آید، اما در آلمانی «باید» در جای دوم است."},
-{"de": "Am Sonntag sehe ich fern.", "en": "On Sunday I watch TV.", "fa": "روز یکشنبه تلویزیون می‌بینم.",
-"note": "When a time comes first, the German verb still has position 2, so the subject ich moves behind it: Am Sonntag sehe ich … The prefix fern goes to the end. In Dari the time can also come first, but the verb stays at the end.",
-"noteFa": "اگر وقت در اول جمله بیاید، فعل آلمانی باز هم در جای دوم است و ich بعد از فعل می‌آید: Am Sonntag sehe ich. پیشوند fern در آخر جمله می‌رود. در دری هم وقت می‌تواند اول بیاید، اما فعل در آخر جمله می‌ماند."}
-],
-"reading": [
-{"id": "R1", "type": "Blog", "title": "Endlich Wochenende!",
-"text": "Hallo! Ich heiße Sara und ich wohne in Köln. Von Montag bis Freitag arbeite ich viel. Ich bin Krankenschwester und arbeite oft nachts. Das ist Stress!\n\nAber am Wochenende habe ich frei. Am Samstag stehe ich um zehn Uhr auf und frühstücke lange. Vormittags muss ich einkaufen und aufräumen. Nachmittags gehe ich in den Park und jogge.\n\nAbends treffe ich Freunde. Wir gehen ins Kino oder in einen Club und tanzen. Am Sonntag besuche ich meine Familie in Bonn. Meine Mutter kocht immer Pizza. Das macht Spaß!",
-"gloss": [["Krankenschwester", "nurse", "نرس"], ["nachts", "at night", "شب‌ها"], ["frei", "free, off work", "رخصت، آزاد"], ["frühstücke", "I have breakfast", "صبحانه می‌خورم"], ["einkaufen", "to go shopping", "سودا خریدن"], ["aufräumen", "to tidy up", "جمع و جور کردن"], ["jogge", "I jog", "می‌دوم"], ["besuche", "I visit", "به دیدن … می‌روم"]],
-"tasks": [
-{"kind": "tf", "items": [["Sara arbeitet oft nachts.", true], ["Am Samstag steht Sara um sieben Uhr auf.", false], ["Nachmittags geht Sara in den Park.", true], ["Am Sonntag trifft Sara Freunde.", false], ["Saras Mutter kocht Pizza.", true]]},
-{"kind": "mc", "items": [["Was macht Sara am Samstag vormittags?", ["Sie joggt.", "Sie kauft ein und räumt auf.", "Sie arbeitet."], 1], ["Wohin geht Sara abends?", ["Ins Kino oder in einen Club.", "Ins Theater.", "Ins Fitness-Studio."], 0]]},
-{"kind": "find", "items": [["Wo wohnt Sara?", "in Köln/Köln"], ["Wo wohnt Saras Familie?", "in Bonn/Bonn"]]}]},
-{"id": "R2", "type": "Anzeige", "title": "Rund um die Uhr in Neustadt",
-"text": "FITNESS-STUDIO TOPSPORT: Wir sind rund um die Uhr für Sie da! Montag bis Sonntag, 24 Stunden. Kurse: Yoga, Aerobic und Pilates. Sauna und Pool inklusive.\n\nKINO CAPITOL: Filme jeden Tag ab 14 Uhr. Am Freitag und Samstag auch nachts: Kino um Mitternacht!\n\nTANKSTELLE NORD: Wir schließen nie! Hier können Sie tanken und auch Brot, Kaffee und Getränke kaufen.\n\nMUSIKSCHULE ALLEGRO: Sie möchten Klavier spielen? Kurse am Dienstag und Donnerstag, nachmittags und abends. Info: 0176 55 32 10.",
-"gloss": [["rund um die Uhr", "around the clock", "شبانه‌روز"], ["inklusive", "included", "شامل"], ["ab", "from", "از"], ["Mitternacht", "midnight", "نیمه‌شب"], ["schließen", "close", "بسته می‌شویم"], ["tanken", "fill up (with petrol)", "تیل گرفتن"], ["Getränke", "drinks", "نوشیدنی‌ها"]],
-"tasks": [
-{"kind": "tf", "items": [["Das Fitness-Studio ist 24 Stunden offen.", true], ["Das Kino öffnet um 14 Uhr.", true], ["Die Tankstelle schließt um 22 Uhr.", false], ["Die Klavierkurse sind am Montag.", false]]},
-{"kind": "mc", "items": [["Welche Kurse hat das Fitness-Studio?", ["Yoga, Aerobic und Pilates.", "Klavier und Gitarre.", "Schwimmen und Golf."], 0], ["Wann ist das Kino auch nachts offen?", ["Am Montag.", "Am Freitag und Samstag.", "Am Sonntag."], 1]]},
-{"kind": "find", "items": [["Welche Telefonnummer hat die Musikschule?", "0176 55 32 10/0176553210"], ["Wie heißt das Kino?", "Capitol/Kino Capitol/CAPITOL"]]}]}
-],
-"dialog": {"title": "Pläne fürs Wochenende",
-"scene": "Ihr Freund Jonas ruft an. Er möchte am Wochenende etwas mit Ihnen machen.",
-"sceneEn": "Your friend Jonas calls. He'd like to do something with you at the weekend.",
-"sceneFa": "دوست شما یوناس تیلفون می‌کند. او می‌خواهد آخر هفته با شما کاری بکند.",
-"turns": [
-{"p": "Hallo! Hier ist Jonas. Sag mal, was machst du am Samstag?", "voice": "C",
-"task": "Say when you get up on Saturday and what you do in the morning.",
-"taskFa": "بگویید روز شنبه کی از خواب بیدار می‌شوید و صبح چه می‌کنید.",
-"model": "Am Samstag stehe ich um neun Uhr auf. Vormittags muss ich einkaufen.",
-"need": [["A time (um … Uhr / vormittags / morgens)", "\\bum\\b|vormittags|morgens|uhr"], ["A sentence with ich", "\\bich\\b"]]},
-{"p": "Und nachmittags? Wir können schwimmen gehen!", "voice": "C",
-"task": "Say you can't – you have to do something else (use muss).",
-"taskFa": "بگویید نمی‌توانید، چون باید کار دیگری بکنید. از muss استفاده کنید.",
-"model": "Nachmittags kann ich nicht. Ich muss Deutsch lernen.",
-"need": [["müssen (muss)", "\\bmuss\\b"]]},
-{"p": "Schade. Und am Sonntag? Hast du am Sonntag Zeit?", "voice": "C",
-"task": "Say yes and suggest an activity with können (Wir können …).",
-"taskFa": "بگویید بلی و با können یک کار پیشنهاد بدهید: Wir können.",
-"model": "Ja, am Sonntag habe ich Zeit. Wir können ins Kino gehen.",
-"need": [["Ja", "\\bja\\b"], ["A suggestion with können", "k(ö|oe)nnen|\\bkann\\b"]]},
-{"p": "Ins Kino? Super Idee! Um wie viel Uhr?", "voice": "C",
-"task": "Suggest a time (um … Uhr).",
-"taskFa": "یک وقت پیشنهاد بدهید: um … Uhr.",
-"model": "Um acht Uhr. Der Film ist um acht.",
-"need": [["A time with um", "\\bum\\b"]]},
-{"p": "Okay! Und dann gehen wir in einen Club und tanzen?", "voice": "C",
-"task": "Answer and say whether you like dancing (gerne / nicht so gerne).",
-"taskFa": "جواب بدهید و بگویید رقصیدن را خوش دارید یا نه: gerne یا nicht so gerne.",
-"model": "Ja, gerne! Ich tanze sehr gerne.",
-"need": [["gerne / gern", "\\bgerne?\\b"]]}
-]}
+ "n": 5,
+ "title": "Freizeit",
+ "titleEn": "Free time",
+ "titleFa": "وقت آزاد",
+ "kb": [
+  55,
+  66
+ ],
+ "ub": [
+  73,
+  90
+ ],
+ "lws": [
+  89,
+  90
+ ],
+ "gx": 64,
+ "topics": [
+  "Wortschatz: Freizeit und Hobbys | Zeiteinheiten | Tageszeiten | Wochentage | Monate",
+  "Grammatik: Verbkonjugation: Verben mit Vokalwechsel, trennbare Verben | Modalverben können, müssen | Satzklammer | lokale Präposition in + Akkusativ | temporale Präposition am + Tag",
+  "Aussprache: der Vokal u kurz und lang | ü und ö | Vokale kurz und lang (triffst, liest) | Wortakzent: Wochentage und Monate",
+  "Starten wir! Freizeit · A Hobbys · B Ich spiele gerne ... · C Wochenende · D Stress",
+  "Xtra Lesen: Freizeit rund um die Uhr"
+ ],
+ "cando": [
+  [
+   "Ich kann sagen, was Spaß macht und was Stress ist (Das macht Spaß. / Das ist Stress.).",
+   "Starten wir! 1–3 · A 1–3",
+   "Starten wir! 1–3 · A 1–3"
+  ],
+  [
+   "Ich kann meine Hobbys nennen und auf ein Kursposter schreiben.",
+   "A 4–11",
+   "A 4–10 · B 1"
+  ],
+  [
+   "Ich kann sagen, wohin ich gehe (in den Park, ins Kino, in die Stadt).",
+   "A 6–9",
+   "A 7–9 · B 8–9"
+  ],
+  [
+   "Ich kann über Freizeitaktivitäten sprechen und fragen (Liest du gerne? Triffst du oft Freunde?).",
+   "B 4–13",
+   "B 3–13"
+  ],
+  [
+   "Ich kann sagen, ob etwas stimmt oder nicht (Das stimmt. / Das ist falsch.).",
+   "B 14",
+   "B 14a"
+  ],
+  [
+   "Ich kann Wochentage, Monate und Zeiteinheiten nennen.",
+   "B 2 · C 1–4",
+   "B 2a · C 1–3 · C 12"
+  ],
+  [
+   "Ich kann sagen, was man am Wochenende machen kann (Wir können schwimmen.).",
+   "C 5–12",
+   "C 4–11 · D 2"
+  ],
+  [
+   "Ich kann Zeitangaben machen (am Samstag, um neun Uhr, abends).",
+   "D 1–5",
+   "D 1–6"
+  ],
+  [
+   "Ich kann sagen und fragen, was ich am Wochenende machen muss.",
+   "D 6–13",
+   "D 7–14"
+  ],
+  [
+   "Ich kann über meinen Sonntag schreiben und kurze Texte über Arbeit rund um die Uhr verstehen.",
+   "D 14 · Xtra Lesen",
+   "D 13b"
+  ]
+ ],
+ "cats": [
+  [
+   "sport",
+   "Sport",
+   "Sport",
+   "ورزش"
+  ],
+  [
+   "ausgehen",
+   "ausgehen",
+   "Going out",
+   "بیرون رفتن و تفریح"
+  ],
+  [
+   "freizeit",
+   "über Freizeit sprechen",
+   "Talking about free time",
+   "گپ زدن دربارهٔ وقت آزاد"
+  ],
+  [
+   "internet",
+   "Internet",
+   "Internet",
+   "انترنت"
+  ],
+  [
+   "wochentage",
+   "Wochentage",
+   "Days of the week",
+   "روزهای هفته"
+  ],
+  [
+   "richtig",
+   "richtig oder falsch?",
+   "True or false?",
+   "درست یا غلط؟"
+  ],
+  [
+   "arbeiten",
+   "arbeiten",
+   "Working",
+   "کار کردن"
+  ],
+  [
+   "monate",
+   "Monate",
+   "Months",
+   "ماه‌ها"
+  ],
+  [
+   "zeit",
+   "Zeitangaben",
+   "Time expressions",
+   "بیان وقت"
+  ],
+  [
+   "weitere",
+   "weitere Wörter",
+   "More words",
+   "کلمه‌های دیگر"
+  ]
+ ],
+ "vocab": [
+  [
+   "sport",
+   "Golf spielen",
+   "",
+   "to play golf",
+   "گالف بازی کردن",
+   "Am Sonntag spielt Herr Wagner Golf.",
+   "On Sunday Mr Wagner plays golf.",
+   "آقای واگنر روز یکشنبه گالف بازی می‌کند."
+  ],
+  [
+   "sport",
+   "snowboarden",
+   "",
+   "to snowboard",
+   "اسنوبورد بازی کردن",
+   "Snowboarden macht sehr viel Spaß!",
+   "Snowboarding is a lot of fun!",
+   "اسنوبورد بازی کردن بسیار خوش‌آیند است!"
+  ],
+  [
+   "sport",
+   "Rad fahren",
+   "du fährst Rad, er fährt Rad",
+   "to cycle, to ride a bike",
+   "بایسکل‌رانی کردن",
+   "Fährst du gerne Rad? – Ja, sehr gerne.",
+   "Do you like cycling? – Yes, very much.",
+   "بایسکل‌رانی را خوش داری؟ – بلی، بسیار."
+  ],
+  [
+   "sport",
+   "das Rad",
+   "¨-er",
+   "bike, bicycle",
+   "بایسکل",
+   "Das Rad ist neu und sehr schön.",
+   "The bike is new and very nice.",
+   "بایسکل نو و بسیار مقبول است."
+  ],
+  [
+   "sport",
+   "schwimmen",
+   "",
+   "to swim",
+   "آب‌بازی کردن",
+   "Farid schwimmt sehr gut.",
+   "Farid swims very well.",
+   "فرید بسیار خوب آب‌بازی می‌کند."
+  ],
+  [
+   "sport",
+   "wandern",
+   "",
+   "to hike, to go walking",
+   "پیاده‌گردی کردن",
+   "Am Sonntag wandern wir gerne.",
+   "On Sundays we like to go hiking.",
+   "روز یکشنبه پیاده‌گردی را خوش داریم."
+  ],
+  [
+   "sport",
+   "walken",
+   "",
+   "to power-walk (Nordic walking)",
+   "تیز قدم زدن",
+   "Meine Mutter walkt morgens eine Stunde.",
+   "My mother power-walks for an hour in the mornings.",
+   "مادرم صبح‌ها یک ساعت تیز قدم می‌زند."
+  ],
+  [
+   "sport",
+   "Aerobic machen",
+   "",
+   "to do aerobics",
+   "ایروبیک کردن",
+   "Nadia macht am Dienstag Aerobic.",
+   "Nadia does aerobics on Tuesday.",
+   "نادیه روز سه‌شنبه ایروبیک می‌کند."
+  ],
+  [
+   "sport",
+   "das Aerobic",
+   "Sg.",
+   "aerobics",
+   "ایروبیک",
+   "Das Aerobic ist heute um sieben Uhr.",
+   "Aerobics is at seven o'clock today.",
+   "ایروبیک امروز ساعت هفت است."
+  ],
+  [
+   "sport",
+   "der Kurs",
+   "-e",
+   "course, class",
+   "کورس",
+   "Der Yoga-Kurs ist am Mittwoch.",
+   "The yoga class is on Wednesday.",
+   "کورس یوگا روز چهارشنبه است."
+  ],
+  [
+   "sport",
+   "das Fitness-Studio",
+   "-s",
+   "gym, fitness studio",
+   "جمنازیوم",
+   "Ich gehe abends ins Fitness-Studio.",
+   "I go to the gym in the evenings.",
+   "من شام‌ها به جمنازیوم می‌روم."
+  ],
+  [
+   "sport",
+   "der Pool",
+   "-s",
+   "swimming pool",
+   "حوض آب‌بازی",
+   "Das Hotel hat einen Pool.",
+   "The hotel has a pool.",
+   "هوتل یک حوض آب‌بازی دارد."
+  ],
+  [
+   "ausgehen",
+   "Wohin?",
+   "",
+   "Where (to)?",
+   "به کجا؟",
+   "Wohin gehst du heute?",
+   "Where are you going today?",
+   "امروز به کجا می‌روی؟"
+  ],
+  [
+   "ausgehen",
+   "gehen",
+   "",
+   "to go",
+   "رفتن",
+   "Wir gehen heute ins Kino.",
+   "We're going to the cinema today.",
+   "امروز به سینما می‌رویم."
+  ],
+  [
+   "ausgehen",
+   "tanzen",
+   "",
+   "to dance",
+   "رقصیدن",
+   "Laila tanzt sehr gerne.",
+   "Laila loves dancing.",
+   "لیلا رقصیدن را بسیار خوش دارد."
+  ],
+  [
+   "ausgehen",
+   "treffen",
+   "du triffst, er trifft",
+   "to meet",
+   "دیدن، ملاقات کردن",
+   "Am Freitag triffst du Karim, oder?",
+   "You're meeting Karim on Friday, aren't you?",
+   "روز جمعه کریم را می‌بینی، درست است؟"
+  ],
+  [
+   "ausgehen",
+   "besuchen",
+   "",
+   "to visit",
+   "به دیدن کسی رفتن",
+   "Am Sonntag besuche ich meine Familie.",
+   "On Sunday I visit my family.",
+   "روز یکشنبه به دیدن فامیلم می‌روم."
+  ],
+  [
+   "ausgehen",
+   "einladen",
+   "du lädst ein, er lädt ein",
+   "to invite",
+   "دعوت کردن",
+   "Er lädt am Samstag Freunde ein.",
+   "He's inviting friends on Saturday.",
+   "او روز شنبه دوستان را دعوت می‌کند."
+  ],
+  [
+   "ausgehen",
+   "feiern",
+   "",
+   "to celebrate, to party",
+   "جشن گرفتن",
+   "Wir feiern am Wochenende eine Party.",
+   "We're having a party at the weekend.",
+   "آخر هفته یک جشن می‌گیریم."
+  ],
+  [
+   "ausgehen",
+   "das Kino",
+   "-s",
+   "cinema",
+   "سینما",
+   "Das Kino ist neu und sehr groß.",
+   "The cinema is new and very big.",
+   "سینما نو و بسیار کلان است."
+  ],
+  [
+   "ausgehen",
+   "die Disco",
+   "-s",
+   "disco",
+   "دیسکو",
+   "Gehst du am Samstag in die Disco?",
+   "Are you going to the disco on Saturday?",
+   "روز شنبه به دیسکو می‌روی؟"
+  ],
+  [
+   "ausgehen",
+   "der Club",
+   "-s",
+   "club",
+   "کلپ",
+   "Der Club ist super, die Musik ist toll.",
+   "The club is great, the music is fantastic.",
+   "کلپ عالی است، موسیقی آن بسیار خوب است."
+  ],
+  [
+   "ausgehen",
+   "das Konzert",
+   "-e",
+   "concert",
+   "کنسرت",
+   "Das Konzert ist am Freitag um acht Uhr.",
+   "The concert is on Friday at eight o'clock.",
+   "کنسرت روز جمعه ساعت هشت است."
+  ],
+  [
+   "ausgehen",
+   "das Theater",
+   "-",
+   "theatre",
+   "تیاتر",
+   "Wir gehen heute Abend ins Theater.",
+   "We're going to the theatre this evening.",
+   "امشب به تیاتر می‌رویم."
+  ],
+  [
+   "freizeit",
+   "die Freizeit",
+   "Sg.",
+   "free time, leisure",
+   "وقت آزاد",
+   "Was machst du in der Freizeit?",
+   "What do you do in your free time?",
+   "در وقت آزاد چه می‌کنی؟"
+  ],
+  [
+   "freizeit",
+   "der Stress",
+   "Sg.",
+   "stress",
+   "فشار کار، استرس",
+   "Ich habe heute viel Stress.",
+   "I'm very stressed today.",
+   "امروز زیر فشار زیاد هستم."
+  ],
+  [
+   "freizeit",
+   "Das ist Stress.",
+   "",
+   "That's stressful.",
+   "این خسته‌کننده است.",
+   "Einkaufen am Samstag? Das ist Stress!",
+   "Shopping on Saturday? That's stressful!",
+   "سودا در روز شنبه؟ این خسته‌کننده است!"
+  ],
+  [
+   "freizeit",
+   "der Spaß",
+   "¨-e",
+   "fun",
+   "خوشی، کیف",
+   "Wir haben viel Spaß.",
+   "We're having a lot of fun.",
+   "ما بسیار خوش می‌گذرانیم."
+  ],
+  [
+   "freizeit",
+   "Das macht Spaß.",
+   "",
+   "That's fun.",
+   "این خوش‌آیند است.",
+   "Tanzen? Das macht Spaß!",
+   "Dancing? That's fun!",
+   "رقصیدن؟ بسیار خوش‌آیند است!"
+  ],
+  [
+   "freizeit",
+   "der Park",
+   "-s",
+   "park",
+   "پارک",
+   "Der Park ist schön und groß.",
+   "The park is beautiful and big.",
+   "پارک مقبول و کلان است."
+  ],
+  [
+   "freizeit",
+   "die Sauna",
+   "-s",
+   "sauna",
+   "سونا",
+   "Das Fitness-Studio hat auch eine Sauna.",
+   "The gym also has a sauna.",
+   "جمنازیوم سونا هم دارد."
+  ],
+  [
+   "freizeit",
+   "spielen",
+   "",
+   "to play",
+   "بازی کردن",
+   "Die Kinder spielen gerne Fußball.",
+   "The children like playing football.",
+   "اطفال فوتبال بازی کردن را خوش دارند."
+  ],
+  [
+   "freizeit",
+   "Klavier spielen",
+   "",
+   "to play the piano",
+   "پیانو نواختن",
+   "Mina spielt jeden Tag Klavier.",
+   "Mina plays the piano every day.",
+   "مینا هر روز پیانو می‌نوازد."
+  ],
+  [
+   "freizeit",
+   "das Klavier",
+   "-e",
+   "piano",
+   "پیانو",
+   "Das Klavier ist sehr alt.",
+   "The piano is very old.",
+   "پیانو بسیار کهنه است."
+  ],
+  [
+   "freizeit",
+   "fernsehen",
+   "du siehst fern, er sieht fern",
+   "to watch TV",
+   "تلویزیون دیدن",
+   "Abends sieht mein Vater oft fern.",
+   "My father often watches TV in the evening.",
+   "پدرم شام‌ها اکثراً تلویزیون می‌بیند."
+  ],
+  [
+   "freizeit",
+   "lesen",
+   "du liest, er liest",
+   "to read",
+   "خواندن",
+   "Liest du gerne Bücher?",
+   "Do you like reading books?",
+   "کتاب خواندن را خوش داری؟"
+  ],
+  [
+   "internet",
+   "Computerspiele spielen",
+   "",
+   "to play computer games",
+   "بازی کمپیوتری کردن",
+   "Mein Bruder spielt abends Computerspiele.",
+   "My brother plays computer games in the evening.",
+   "برادرم شام‌ها بازی کمپیوتری می‌کند."
+  ],
+  [
+   "internet",
+   "das Computerspiel",
+   "-e",
+   "computer game",
+   "بازی کمپیوتری",
+   "Das Computerspiel ist neu und toll.",
+   "The computer game is new and great.",
+   "این بازی کمپیوتری نو و عالی است."
+  ],
+  [
+   "internet",
+   "posten",
+   "",
+   "to post (online)",
+   "پست کردن",
+   "Sie postet viele Fotos.",
+   "She posts lots of photos.",
+   "او عکس‌های زیادی پست می‌کند."
+  ],
+  [
+   "internet",
+   "surfen",
+   "",
+   "to surf (the internet or on water)",
+   "گشت زدن در انترنت؛ موج‌سواری",
+   "Ich surfe abends im Internet.",
+   "I surf the internet in the evenings.",
+   "شام‌ها در انترنت گشت می‌زنم."
+  ],
+  [
+   "wochentage",
+   "der Montag",
+   "-e",
+   "Monday",
+   "دوشنبه",
+   "Am Montag habe ich Deutschkurs.",
+   "On Monday I have German class.",
+   "روز دوشنبه کورس آلمانی دارم."
+  ],
+  [
+   "wochentage",
+   "der Dienstag",
+   "-e",
+   "Tuesday",
+   "سه‌شنبه",
+   "Am Dienstag gehe ich ins Fitness-Studio.",
+   "On Tuesday I go to the gym.",
+   "روز سه‌شنبه به جمنازیوم می‌روم."
+  ],
+  [
+   "wochentage",
+   "der Mittwoch",
+   "-e",
+   "Wednesday",
+   "چهارشنبه",
+   "Der Mittwoch ist mein Lieblingstag.",
+   "Wednesday is my favourite day.",
+   "چهارشنبه روز دلخواه من است."
+  ],
+  [
+   "wochentage",
+   "der Donnerstag",
+   "-e",
+   "Thursday",
+   "پنجشنبه",
+   "Am Donnerstag spielen wir Fußball.",
+   "On Thursday we play football.",
+   "روز پنجشنبه فوتبال بازی می‌کنیم."
+  ],
+  [
+   "wochentage",
+   "der Freitag",
+   "-e",
+   "Friday",
+   "جمعه",
+   "Am Freitag gehen wir tanzen.",
+   "On Friday we go dancing.",
+   "روز جمعه به رقص می‌رویم."
+  ],
+  [
+   "wochentage",
+   "der Samstag",
+   "-e",
+   "Saturday",
+   "شنبه",
+   "Am Samstag kaufe ich ein.",
+   "On Saturday I go shopping.",
+   "روز شنبه سودا می‌خرم."
+  ],
+  [
+   "wochentage",
+   "der Sonntag",
+   "-e",
+   "Sunday",
+   "یکشنبه",
+   "Am Sonntag schlafe ich lange.",
+   "On Sunday I sleep in.",
+   "روز یکشنبه زیاد می‌خوابم."
+  ],
+  [
+   "wochentage",
+   "am (+ Tag)",
+   "",
+   "on (+ day)",
+   "در روزِ",
+   "Wann kommst du? – Am Montag.",
+   "When are you coming? – On Monday.",
+   "کی می‌آیی؟ – روز دوشنبه."
+  ],
+  [
+   "richtig",
+   "falsch",
+   "",
+   "wrong, false",
+   "غلط",
+   "Das ist falsch. Der Kurs ist am Dienstag.",
+   "That's wrong. The class is on Tuesday.",
+   "این غلط است. کورس روز سه‌شنبه است."
+  ],
+  [
+   "richtig",
+   "Das stimmt.",
+   "",
+   "That's right. That's true.",
+   "درست است.",
+   "Heute ist Freitag. – Das stimmt.",
+   "Today is Friday. – That's right.",
+   "امروز جمعه است. – درست است."
+  ],
+  [
+   "richtig",
+   "Das stimmt nicht.",
+   "",
+   "That's not right. That's not true.",
+   "درست نیست.",
+   "Du liest nie! – Das stimmt nicht.",
+   "You never read! – That's not true.",
+   "تو هیچ وقت نمی‌خوانی! – درست نیست."
+  ],
+  [
+   "arbeiten",
+   "das Krankenhaus",
+   "¨-er",
+   "hospital",
+   "شفاخانه",
+   "Das Krankenhaus schließt nie.",
+   "The hospital never closes.",
+   "شفاخانه هیچ وقت بسته نمی‌شود."
+  ],
+  [
+   "arbeiten",
+   "der Arzt",
+   "¨-e",
+   "doctor (male)",
+   "داکتر",
+   "Der Arzt arbeitet auch nachts.",
+   "The doctor also works at night.",
+   "داکتر شب‌ها هم کار می‌کند."
+  ],
+  [
+   "arbeiten",
+   "die Krankenschwester",
+   "-n",
+   "nurse (female)",
+   "نرس",
+   "Meine Schwester ist Krankenschwester.",
+   "My sister is a nurse.",
+   "خواهرم نرس است."
+  ],
+  [
+   "arbeiten",
+   "die Tankstelle",
+   "-n",
+   "petrol station",
+   "تانک تیل",
+   "Die Tankstelle schließt um elf Uhr.",
+   "The petrol station closes at eleven.",
+   "تانک تیل ساعت یازده بسته می‌شود."
+  ],
+  [
+   "arbeiten",
+   "das Call-Center",
+   "-",
+   "call centre",
+   "کال سنتر",
+   "Das Call-Center öffnet um sechs Uhr.",
+   "The call centre opens at six o'clock.",
+   "کال سنتر ساعت شش باز می‌شود."
+  ],
+  [
+   "arbeiten",
+   "der Call-Center-Agent",
+   "-en",
+   "call centre agent",
+   "کارمند کال سنتر",
+   "Der Call-Center-Agent arbeitet oft nachts.",
+   "The call centre agent often works at night.",
+   "کارمند کال سنتر اکثراً شب‌ها کار می‌کند."
+  ],
+  [
+   "arbeiten",
+   "der Airport",
+   "-s",
+   "airport",
+   "میدان هوایی",
+   "Der Airport in Frankfurt ist sehr groß.",
+   "The airport in Frankfurt is very big.",
+   "میدان هوایی فرانکفورت بسیار کلان است."
+  ],
+  [
+   "arbeiten",
+   "der Flughafen",
+   "¨-",
+   "airport",
+   "میدان هوایی",
+   "Der Flughafen schließt nie.",
+   "The airport never closes.",
+   "میدان هوایی هیچ وقت بسته نمی‌شود."
+  ],
+  [
+   "arbeiten",
+   "die Polizei",
+   "Sg.",
+   "police",
+   "پولیس",
+   "Die Polizei arbeitet rund um die Uhr.",
+   "The police work around the clock.",
+   "پولیس شبانه‌روز کار می‌کند."
+  ],
+  [
+   "monate",
+   "der Januar",
+   "-e",
+   "January",
+   "جنوری",
+   "Der Januar hat 31 Tage.",
+   "January has 31 days.",
+   "جنوری 31 روز دارد."
+  ],
+  [
+   "monate",
+   "der Februar",
+   "-e",
+   "February",
+   "فبروری",
+   "Der Februar ist kurz.",
+   "February is short.",
+   "فبروری کوتاه است."
+  ],
+  [
+   "monate",
+   "der März",
+   "-e",
+   "March",
+   "مارچ",
+   "Der März ist mein Lieblingsmonat.",
+   "March is my favourite month.",
+   "مارچ ماه دلخواه من است."
+  ],
+  [
+   "monate",
+   "der April",
+   "-e",
+   "April",
+   "اپریل",
+   "Der April hat 30 Tage.",
+   "April has 30 days.",
+   "اپریل 30 روز دارد."
+  ],
+  [
+   "monate",
+   "der Mai",
+   "-e",
+   "May",
+   "می",
+   "Der Mai ist sehr schön.",
+   "May is very lovely.",
+   "ماه می بسیار مقبول است."
+  ],
+  [
+   "monate",
+   "der Juni",
+   "-s",
+   "June",
+   "جون",
+   "Der Juni ist warm und schön.",
+   "June is warm and nice.",
+   "جون گرم و مقبول است."
+  ],
+  [
+   "monate",
+   "der Juli",
+   "-s",
+   "July",
+   "جولای",
+   "Der Juli ist lang und warm.",
+   "July is long and warm.",
+   "جولای دراز و گرم است."
+  ],
+  [
+   "monate",
+   "der August",
+   "-e",
+   "August",
+   "آگست",
+   "Der August ist super: Ich habe frei.",
+   "August is great: I'm off work.",
+   "آگست عالی است: من رخصت هستم."
+  ],
+  [
+   "monate",
+   "der September",
+   "-",
+   "September",
+   "سپتمبر",
+   "Der September ist nicht so warm.",
+   "September is not so warm.",
+   "سپتمبر آن قدر گرم نیست."
+  ],
+  [
+   "monate",
+   "der Oktober",
+   "-",
+   "October",
+   "اکتوبر",
+   "Ist der Oktober lang? – Ja, er hat 31 Tage.",
+   "Is October long? – Yes, it has 31 days.",
+   "اکتوبر دراز است؟ – بلی، 31 روز دارد."
+  ],
+  [
+   "monate",
+   "der November",
+   "-",
+   "November",
+   "نومبر",
+   "Der November ist kalt und grau.",
+   "November is cold and grey.",
+   "نومبر سرد و خاکستری است."
+  ],
+  [
+   "monate",
+   "der Dezember",
+   "-",
+   "December",
+   "دسمبر",
+   "Der Dezember ist der Monat zwölf.",
+   "December is month twelve.",
+   "دسمبر ماه دوازدهم است."
+  ],
+  [
+   "zeit",
+   "die Sekunde",
+   "-n",
+   "second",
+   "ثانیه",
+   "Moment, nur zehn Sekunden!",
+   "One moment, just ten seconds!",
+   "یک لحظه، فقط ده ثانیه!"
+  ],
+  [
+   "zeit",
+   "die Minute",
+   "-n",
+   "minute",
+   "دقیقه",
+   "Ich brauche noch fünf Minuten.",
+   "I need five more minutes.",
+   "پنج دقیقهٔ دیگر وقت لازم دارم."
+  ],
+  [
+   "zeit",
+   "die Stunde",
+   "-n",
+   "hour",
+   "ساعت",
+   "Ich lerne jeden Tag eine Stunde Deutsch.",
+   "I study German for an hour every day.",
+   "هر روز یک ساعت آلمانی می‌خوانم."
+  ],
+  [
+   "zeit",
+   "die Woche",
+   "-n",
+   "week",
+   "هفته",
+   "Eine Woche hat sieben Tage.",
+   "A week has seven days.",
+   "یک هفته هفت روز دارد."
+  ],
+  [
+   "zeit",
+   "das Jahr",
+   "-e",
+   "year",
+   "سال",
+   "Ein Jahr hat zwölf Monate.",
+   "A year has twelve months.",
+   "یک سال دوازده ماه دارد."
+  ],
+  [
+   "zeit",
+   "das Wochenende",
+   "-n",
+   "weekend",
+   "آخر هفته",
+   "Das Wochenende ist immer zu kurz.",
+   "The weekend is always too short.",
+   "آخر هفته همیشه بسیار کوتاه است."
+  ],
+  [
+   "zeit",
+   "Was machst du am Wochenende?",
+   "",
+   "What are you doing at the weekend?",
+   "آخر هفته چه می‌کنی؟",
+   "Was machst du am Wochenende? – Ich besuche Oma.",
+   "What are you doing at the weekend? – I'm visiting grandma.",
+   "آخر هفته چه می‌کنی؟ – به دیدن مادرکلان می‌روم."
+  ],
+  [
+   "zeit",
+   "am Wochenende",
+   "",
+   "at the weekend",
+   "در آخر هفته",
+   "Am Wochenende stehe ich spät auf.",
+   "At the weekend I get up late.",
+   "در آخر هفته دیر از خواب بیدار می‌شوم."
+  ],
+  [
+   "zeit",
+   "rund um die Uhr",
+   "",
+   "around the clock, 24 hours a day",
+   "شبانه‌روز",
+   "Die Tankstelle ist rund um die Uhr offen.",
+   "The petrol station is open around the clock.",
+   "تانک تیل شبانه‌روز باز است."
+  ],
+  [
+   "zeit",
+   "öffnen",
+   "",
+   "to open",
+   "باز کردن، باز شدن",
+   "Das Kino öffnet um zwei Uhr.",
+   "The cinema opens at two o'clock.",
+   "سینما ساعت دو باز می‌شود."
+  ],
+  [
+   "zeit",
+   "schließen",
+   "",
+   "to close",
+   "بستن، بسته شدن",
+   "Der Supermarkt schließt um acht Uhr.",
+   "The supermarket closes at eight o'clock.",
+   "سوپرمارکیت ساعت هشت بسته می‌شود."
+  ],
+  [
+   "zeit",
+   "gleich",
+   "",
+   "in a moment, right away",
+   "همین حالا، فوراً",
+   "Moment, ich komme gleich!",
+   "Just a moment, I'm coming right away!",
+   "یک لحظه، همین حالا می‌آیم!"
+  ],
+  [
+   "zeit",
+   "jetzt",
+   "",
+   "now",
+   "حالا",
+   "Ich habe jetzt keine Zeit.",
+   "I don't have time now.",
+   "حالا وقت ندارم."
+  ],
+  [
+   "zeit",
+   "morgens",
+   "",
+   "in the morning(s)",
+   "صبح‌ها",
+   "Morgens trinke ich Tee.",
+   "In the mornings I drink tea.",
+   "صبح‌ها چای می‌نوشم."
+  ],
+  [
+   "zeit",
+   "vormittags",
+   "",
+   "in the morning (before noon)",
+   "پیش از چاشت",
+   "Vormittags lerne ich Deutsch.",
+   "In the mornings I study German.",
+   "پیش از چاشت آلمانی می‌خوانم."
+  ],
+  [
+   "zeit",
+   "mittags",
+   "",
+   "at midday, at lunchtime",
+   "چاشت‌ها",
+   "Mittags essen wir oft Reis.",
+   "At lunchtime we often eat rice.",
+   "چاشت‌ها اکثراً برنج می‌خوریم."
+  ],
+  [
+   "zeit",
+   "nachmittags",
+   "",
+   "in the afternoon(s)",
+   "بعد از چاشت",
+   "Nachmittags gehe ich in den Park.",
+   "In the afternoon I go to the park.",
+   "بعد از چاشت به پارک می‌روم."
+  ],
+  [
+   "zeit",
+   "abends",
+   "",
+   "in the evening(s)",
+   "شام‌ها",
+   "Abends sehe ich gerne fern.",
+   "In the evenings I like watching TV.",
+   "شام‌ها تلویزیون دیدن را خوش دارم."
+  ],
+  [
+   "zeit",
+   "nachts",
+   "",
+   "at night",
+   "شب‌ها",
+   "Nachts schlafe ich acht Stunden.",
+   "At night I sleep for eight hours.",
+   "شب‌ها هشت ساعت می‌خوابم."
+  ],
+  [
+   "weitere",
+   "plus",
+   "",
+   "plus",
+   "جمع",
+   "Drei plus vier ist sieben.",
+   "Three plus four is seven.",
+   "سه جمع چهار می‌شود هفت."
+  ],
+  [
+   "weitere",
+   "minus",
+   "",
+   "minus",
+   "منفی",
+   "Zehn minus drei ist sieben.",
+   "Ten minus three is seven.",
+   "ده منفی سه می‌شود هفت."
+  ],
+  [
+   "weitere",
+   "kurz",
+   "",
+   "short",
+   "کوتاه",
+   "Die Pause ist nur kurz.",
+   "The break is only short.",
+   "تفریح فقط کوتاه است."
+  ],
+  [
+   "weitere",
+   "lang",
+   "",
+   "long",
+   "دراز، طولانی",
+   "Der Film ist sehr lang.",
+   "The film is very long.",
+   "فلم بسیار طولانی است."
+  ],
+  [
+   "weitere",
+   "können",
+   "du kannst, er kann",
+   "can, to be able to",
+   "توانستن",
+   "Kannst du am Samstag kommen?",
+   "Can you come on Saturday?",
+   "روز شنبه آمده می‌توانی؟"
+  ],
+  [
+   "weitere",
+   "wissen",
+   "du weißt, er weiß",
+   "to know (a fact)",
+   "دانستن",
+   "Wo ist Karim? – Ich weiß es nicht.",
+   "Where is Karim? – I don't know.",
+   "کریم کجاست؟ – نمی‌دانم."
+  ],
+  [
+   "weitere",
+   "Ich weiß noch nicht.",
+   "",
+   "I don't know yet.",
+   "هنوز نمی‌دانم.",
+   "Was machst du am Sonntag? – Ich weiß noch nicht.",
+   "What are you doing on Sunday? – I don't know yet.",
+   "روز یکشنبه چه می‌کنی؟ – هنوز نمی‌دانم."
+  ],
+  [
+   "weitere",
+   "noch nicht",
+   "",
+   "not yet",
+   "هنوز نه",
+   "Ich bin noch nicht fertig.",
+   "I'm not ready yet.",
+   "هنوز آماده نیستم."
+  ],
+  [
+   "weitere",
+   "noch",
+   "",
+   "still; (also) still to do",
+   "هنوز",
+   "Ich muss noch einkaufen.",
+   "I still have to go shopping.",
+   "هنوز باید سودا بخرم."
+  ],
+  [
+   "weitere",
+   "müssen",
+   "du musst, er muss",
+   "must, to have to",
+   "مجبور بودن، باید",
+   "Am Montag muss ich früh aufstehen.",
+   "On Monday I have to get up early.",
+   "روز دوشنبه باید وقت از خواب بیدار شوم."
+  ],
+  [
+   "weitere",
+   "auch",
+   "",
+   "also, too",
+   "هم",
+   "Ich spiele auch gerne Tennis.",
+   "I like playing tennis too.",
+   "من تنیس بازی کردن را هم خوش دارم."
+  ],
+  [
+   "weitere",
+   "kennen",
+   "",
+   "to know (a person, a place)",
+   "شناختن",
+   "Kennst du den Club?",
+   "Do you know the club?",
+   "این کلپ را می‌شناسی؟"
+  ],
+  [
+   "weitere",
+   "aufräumen",
+   "",
+   "to tidy up",
+   "جمع و جور کردن",
+   "Ich räume am Samstag immer auf.",
+   "I always tidy up on Saturday.",
+   "روز شنبه همیشه خانه را جمع و جور می‌کنم."
+  ],
+  [
+   "weitere",
+   "waschen",
+   "du wäschst, er wäscht",
+   "to wash",
+   "شستن",
+   "Er wäscht am Sonntag die T-Shirts.",
+   "He washes the T-shirts on Sunday.",
+   "او روز یکشنبه پیراهن‌ها را می‌شوید."
+  ],
+  [
+   "weitere",
+   "kommen",
+   "",
+   "to come",
+   "آمدن",
+   "Kommst du bitte? Es ist schon sieben.",
+   "Are you coming, please? It's already seven.",
+   "لطفاً می‌آیی؟ ساعت هفت شد."
+  ]
+ ],
+ "families": [
+  {
+   "c": "Hobbys: Nomen + Verb",
+   "w": [
+    "Rad fahren",
+    "Klavier spielen",
+    "Freunde treffen",
+    "Musik hören",
+    "Computerspiele spielen",
+    "Aerobic machen",
+    "die Familie besuchen"
+   ]
+  },
+  {
+   "c": "Wohin? in den / ins / in die",
+   "w": [
+    "in den Park",
+    "in den Club",
+    "ins Kino",
+    "ins Theater",
+    "ins Fitness-Studio",
+    "in die Disco",
+    "in die Stadt"
+   ]
+  },
+  {
+   "c": "die Wochentage",
+   "w": [
+    "der Montag",
+    "der Dienstag",
+    "der Mittwoch",
+    "der Donnerstag",
+    "der Freitag",
+    "der Samstag",
+    "der Sonntag"
+   ]
+  },
+  {
+   "c": "die Tageszeiten",
+   "w": [
+    "morgens",
+    "vormittags",
+    "mittags",
+    "nachmittags",
+    "abends",
+    "nachts"
+   ]
+  },
+  {
+   "c": "die Zeit",
+   "w": [
+    "die Sekunde",
+    "die Minute",
+    "die Stunde",
+    "der Tag",
+    "die Woche",
+    "der Monat",
+    "das Jahr"
+   ]
+  },
+  {
+   "c": "rund um die Uhr arbeiten",
+   "w": [
+    "das Krankenhaus",
+    "der Arzt",
+    "die Krankenschwester",
+    "die Tankstelle",
+    "der Flughafen",
+    "die Polizei"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "tag": "praesens",
+   "title": "Verben mit Vokalwechsel: treffen, fahren, lesen, fernsehen, einladen",
+   "en": "Some verbs change their stem vowel, but only for du and er/es/sie: e → i (treffen → du triffst, er trifft), e → ie (lesen → du liest, sehen → du siehst), a → ä (fahren → du fährst, einladen → du lädst ein). ich, wir, ihr and sie/Sie keep the normal vowel. You already know sprechen (du sprichst) and essen (du isst). Learn these forms with the verb.",
+   "fa": "بعضی فعل‌ها حرف صدادار ریشه را تغییر می‌دهند، اما فقط برای du و er/es/sie. e به i: treffen، du triffst، er trifft. e به ie: lesen، du liest؛ sehen، du siehst. a به ä: fahren، du fährst؛ einladen، du lädst ein. شکل‌های ich، wir، ihr و sie/Sie همان حرف عادی را دارند. sprechen و essen را از قبل می‌شناسید: du sprichst، du isst.",
+   "table": {
+    "head": [
+     "",
+     "treffen",
+     "fahren",
+     "lesen",
+     "fernsehen",
+     "einladen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "treffe",
+      "fahre",
+      "lese",
+      "sehe fern",
+      "lade ein"
+     ],
+     [
+      "du",
+      "triffst",
+      "fährst",
+      "liest",
+      "siehst fern",
+      "lädst ein"
+     ],
+     [
+      "er / es / sie",
+      "trifft",
+      "fährt",
+      "liest",
+      "sieht fern",
+      "lädt ein"
+     ],
+     [
+      "wir",
+      "treffen",
+      "fahren",
+      "lesen",
+      "sehen fern",
+      "laden ein"
+     ],
+     [
+      "ihr",
+      "trefft",
+      "fahrt",
+      "lest",
+      "seht fern",
+      "ladet ein"
+     ],
+     [
+      "sie / Sie",
+      "treffen",
+      "fahren",
+      "lesen",
+      "sehen fern",
+      "laden ein"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "*Triffst* du am Samstag Freunde?",
+     "Are you meeting friends on Saturday?",
+     "روز شنبه دوستان را *می‌بینی*؟"
+    ],
+    [
+     "Karim *fährt* gerne Rad.",
+     "Karim likes cycling.",
+     "کریم بایسکل‌رانی را خوش *دارد*."
+    ],
+    [
+     "Nadia *liest* abends ein Buch.",
+     "Nadia reads a book in the evening.",
+     "نادیه شام‌ها کتاب *می‌خواند*."
+    ],
+    [
+     "Mein Vater *sieht* oft *fern*.",
+     "My father often watches TV.",
+     "پدرم اکثراً تلویزیون *می‌بیند*."
+    ],
+    [
+     "Er *lädt* am Freitag Freunde *ein*.",
+     "He's inviting friends on Friday.",
+     "او روز جمعه دوستان را دعوت *می‌کند*."
+    ]
+   ],
+   "tip": "The vowel only changes for du and er/es/sie – the 'singular you and he/she' forms. ihr fahrt, ihr lest: no change!",
+   "tipFa": "حرف صدادار فقط برای du و er/es/sie تغییر می‌کند. برای ihr تغییر نمی‌کند: ihr fahrt، ihr lest."
+  },
+  {
+   "id": "g2",
+   "tag": "modal",
+   "title": "Modalverben: können und müssen",
+   "en": "können = to be able to / can (a possibility: Du kannst lesen.). müssen = to have to / must (a necessity: Ich muss telefonieren.). ich and er/es/sie have the same form and no ending: ich kann, er kann; ich muss, sie muss. The second verb stays in the infinitive (the -en form).",
+   "fa": "können یعنی «توانستن» و امکان را نشان می‌دهد: Du kannst lesen. müssen یعنی «باید» یا «مجبور بودن»: Ich muss telefonieren. شکل ich و er/es/sie یکی است و پسوند ندارد: ich kann، er kann؛ ich muss، sie muss. فعل دوم به شکل مصدر می‌ماند. در دری هم بعد از «باید» فعل تغییر می‌کند، اما در آلمانی فعل دوم همیشه مصدر است.",
+   "table": {
+    "head": [
+     "",
+     "können",
+     "müssen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "kann",
+      "muss"
+     ],
+     [
+      "du",
+      "kannst",
+      "musst"
+     ],
+     [
+      "er / es / sie",
+      "kann",
+      "muss"
+     ],
+     [
+      "wir",
+      "können",
+      "müssen"
+     ],
+     [
+      "ihr",
+      "könnt",
+      "müsst"
+     ],
+     [
+      "sie / Sie",
+      "können",
+      "müssen"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Wir *können* am Samstag *schwimmen*.",
+     "We can go swimming on Saturday.",
+     "روز شنبه آب‌بازی کرده *می‌توانیم*."
+    ],
+    [
+     "*Kannst* du Klavier *spielen*?",
+     "Can you play the piano?",
+     "پیانو نواخته *می‌توانی*؟"
+    ],
+    [
+     "Ich *muss* noch *einkaufen*.",
+     "I still have to go shopping.",
+     "هنوز *باید* سودا بخرم."
+    ],
+    [
+     "Laila *muss* am Sonntag *arbeiten*.",
+     "Laila has to work on Sunday.",
+     "لیلا روز یکشنبه *باید* کار کند."
+    ],
+    [
+     "Ihr *müsst* Grammatik *lernen*.",
+     "You have to study grammar.",
+     "شما *باید* گرامر بخوانید."
+    ]
+   ],
+   "tip": "ich kann = er kann, ich muss = er muss: no -t for er/sie! Only müssen has the umlaut in wir/ihr/sie: müssen, müsst – but du musst, ich muss.",
+   "tipFa": "ich kann مثل er kann، ich muss مثل er muss: برای er و sie پسوند t نیست. حرف ü فقط در wir، ihr و sie است: müssen، müsst؛ اما du musst و ich muss."
+  },
+  {
+   "id": "g3",
+   "tag": "verbpos",
+   "title": "Satzklammer: Modalverb + Infinitiv, trennbare Verben",
+   "en": "German puts a 'bracket' around the sentence. With a modal verb, the modal is in position 2 and the infinitive goes to the very end. With a separable verb (aufstehen, einkaufen, fernsehen, einladen, aufräumen), the verb is in position 2 and the prefix goes to the end. If a time comes first (Am Samstag …), the verb stays in position 2 and the subject comes after it.",
+   "fa": "آلمانی دور جمله یک «قوس» می‌سازد. با فعل وجهی، فعل وجهی در جای دوم و مصدر در آخر جمله می‌آید. با فعل جداشدنی مثل aufstehen، einkaufen، fernsehen، einladen و aufräumen، فعل در جای دوم و پیشوند آن در آخر جمله می‌آید. اگر وقت در اول جمله بیاید، مثلاً Am Samstag، فعل باز هم در جای دوم است و فاعل بعد از فعل می‌آید.",
+   "table": {
+    "head": [
+     "Position 1",
+     "Position 2",
+     "Mitte",
+     "Ende"
+    ],
+    "rows": [
+     [
+      "Wir",
+      "können",
+      "am Samstag",
+      "schwimmen."
+     ],
+     [
+      "Am Sonntag",
+      "muss",
+      "ich",
+      "aufräumen."
+     ],
+     [
+      "Ich",
+      "stehe",
+      "um sieben Uhr",
+      "auf."
+     ],
+     [
+      "Abends",
+      "sieht",
+      "er oft",
+      "fern."
+     ],
+     [
+      "Wann",
+      "stehst",
+      "du am Samstag",
+      "auf?"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Du *kannst* am Sonntag *wandern*.",
+     "You can go hiking on Sunday.",
+     "روز یکشنبه پیاده‌گردی کرده *می‌توانی*."
+    ],
+    [
+     "Am Samstag *muss* ich *einkaufen*.",
+     "On Saturday I have to go shopping.",
+     "روز شنبه *باید* سودا بخرم."
+    ],
+    [
+     "Ich *stehe* um sieben Uhr *auf*.",
+     "I get up at seven o'clock.",
+     "من ساعت هفت از خواب بیدار *می‌شوم*."
+    ],
+    [
+     "Wann *räumst* du *auf*?",
+     "When are you tidying up?",
+     "کی خانه را جمع و جور *می‌کنی*؟"
+    ]
+   ],
+   "tip": "Picture two hands holding the sentence: the conjugated verb in position 2 is one hand, the infinitive or the prefix at the end is the other.",
+   "tipFa": "جمله را مثل چیزی در بین دو دست تصور کنید: فعل صرف‌شده در جای دوم یک دست است و مصدر یا پیشوند در آخر جمله دست دیگر."
+  },
+  {
+   "id": "g4",
+   "tag": "praeposition",
+   "title": "Wohin? – in + Akkusativ: in den, ins, in die",
+   "en": "To say where you are going (Wohin?), use in + accusative: masculine der → in den (in den Park, in den Club), neuter das → ins (= in das: ins Kino, ins Fitness-Studio), feminine die → in die (in die Stadt, in die Disco). Only the masculine article changes, like in the accusative you learned in Lektion 4.",
+   "fa": "برای گفتن این‌که به کجا می‌روید، یعنی Wohin، از in با حالت مفعولی استفاده کنید. مذکر der می‌شود in den: in den Park. خنثی das می‌شود ins، یعنی in das: ins Kino. مؤنث die می‌شود in die: in die Stadt. فقط حرف تعریف مذکر تغییر می‌کند، مثل حالت مفعولی در درس 4.",
+   "table": {
+    "head": [
+     "Artikel",
+     "Wohin?",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "der Park",
+      "in den",
+      "Ich gehe in den Park."
+     ],
+     [
+      "das Kino",
+      "ins (= in das)",
+      "Ich gehe ins Kino."
+     ],
+     [
+      "die Stadt",
+      "in die",
+      "Ich gehe in die Stadt."
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Wir *gehen* ins Kino.",
+     "We're going to the cinema.",
+     "ما به سینما *می‌رویم*."
+    ],
+    [
+     "Ich *gehe* in den Park und jogge.",
+     "I go to the park and jog.",
+     "به پارک *می‌روم* و می‌دوم."
+    ],
+    [
+     "*Gehst* du heute in die Disco?",
+     "Are you going to the disco today?",
+     "امروز به دیسکو *می‌روی*؟"
+    ],
+    [
+     "Farid *geht* ins Fitness-Studio.",
+     "Farid goes to the gym.",
+     "فرید به جمنازیوم *می‌رود*."
+    ]
+   ],
+   "tip": "der → den, das → ins, die → die. Learn three phrases by heart: in den Park, ins Kino, in die Stadt.",
+   "tipFa": "der می‌شود den، das می‌شود ins، die همان die می‌ماند. این سه جمله را حفظ کنید: in den Park، ins Kino، in die Stadt."
+  },
+  {
+   "id": "g5",
+   "tag": "temporal",
+   "title": "Zeitangaben: am + Tag, um + Uhrzeit, morgens, abends …",
+   "en": "Days and the weekend take am: am Montag, am Samstag, am Wochenende. Clock times take um: um neun Uhr. Times of day as adverbs end in -s and are written small: morgens, vormittags, mittags, nachmittags, abends, nachts (= every morning, every evening …). A time expression can start the sentence – then the verb comes next.",
+   "fa": "برای روزها و آخر هفته am می‌آید: am Montag، am Samstag، am Wochenende. برای ساعت um می‌آید: um neun Uhr. وقت‌های روز به شکل قید با s تمام می‌شوند و با حرف کوچک نوشته می‌شوند: morgens، vormittags، mittags، nachmittags، abends، nachts، یعنی «هر صبح، هر شام». اگر وقت در اول جمله بیاید، بعد از آن فعل می‌آید.",
+   "table": {
+    "head": [
+     "Wann?",
+     "Präposition / Form",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "Tag",
+      "am",
+      "am Freitag"
+     ],
+     [
+      "Wochenende",
+      "am",
+      "am Wochenende"
+     ],
+     [
+      "Uhrzeit",
+      "um",
+      "um acht Uhr"
+     ],
+     [
+      "Tageszeit",
+      "-s",
+      "morgens, abends, nachts"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Am Sonntag *besuche* ich meine Familie.",
+     "On Sunday I visit my family.",
+     "روز یکشنبه به دیدن فامیلم *می‌روم*."
+    ],
+    [
+     "Der Film *ist* um acht Uhr.",
+     "The film is at eight o'clock.",
+     "فلم ساعت هشت *است*."
+    ],
+    [
+     "Abends *treffe* ich Freunde.",
+     "In the evenings I meet friends.",
+     "شام‌ها دوستانم را *می‌بینم*."
+    ],
+    [
+     "Was *machst* du am Wochenende?",
+     "What are you doing at the weekend?",
+     "آخر هفته چه *می‌کنی*؟"
+    ]
+   ],
+   "tip": "am for the day, um for the clock: Am Samstag um neun.",
+   "tipFa": "am برای روز، um برای ساعت: Am Samstag um neun."
+  }
+ ],
+ "redemittel": [
+  {
+   "t": "Über Hobbys sprechen",
+   "items": [
+    "Was machst du in der Freizeit?",
+    "Was sind deine Hobbys?",
+    "Ich spiele gerne … / Ich lese gerne.",
+    "Liest du gerne? – Ja, … / Nein, …",
+    "Ich gehe gerne ins Kino / in den Park / in die Disco."
+   ]
+  },
+  {
+   "t": "Spaß oder Stress?",
+   "items": [
+    "… macht Spaß.",
+    "Das macht Spaß!",
+    "… ist Stress.",
+    "Das ist Stress!"
+   ]
+  },
+  {
+   "t": "Etwas vorschlagen",
+   "items": [
+    "Was machen wir am Wochenende?",
+    "Wir können … schwimmen / ins Kino gehen.",
+    "Ich weiß noch nicht.",
+    "Gute Idee! / Okay."
+   ]
+  },
+  {
+   "t": "Sagen, was man machen muss",
+   "items": [
+    "Ich muss noch …",
+    "Was musst du am Wochenende machen?",
+    "Ich habe keine Zeit. Ich muss …",
+    "Gleich! / Ich komme gleich."
+   ]
+  },
+  {
+   "t": "Zeitangaben und Zustimmung",
+   "items": [
+    "Wann? – Am Samstag. / Um neun Uhr. / Abends.",
+    "Am Wochenende …",
+    "Das stimmt. / Das stimmt nicht.",
+    "Das ist richtig. / Das ist falsch."
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "ub": "Starten wir! 2 · A 6 · C 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Hobbys: Was passt?",
+   "h": "Welches Verb passt? Ordnen Sie zu.",
+   "en": "Which verb goes with each word? Match.",
+   "fa": "کدام فعل با هر کلمه مناسب است؟ وصل کنید.",
+   "rule": "Many hobbies are fixed combinations: Klavier spielen, Rad fahren, die Familie besuchen, ins Kino gehen, Musik hören, im Internet surfen, ein Buch lesen. Learn them as pairs.",
+   "ruleFa": "بسیاری از سرگرمی‌ها ترکیب ثابت هستند: Klavier spielen، Rad fahren، die Familie besuchen، ins Kino gehen، Musik hören، im Internet surfen، ein Buch lesen. آن‌ها را جفت جفت حفظ کنید.",
+   "type": "match",
+   "pairs": [
+    [
+     "Klavier",
+     "spielen"
+    ],
+    [
+     "Rad",
+     "fahren"
+    ],
+    [
+     "die Familie",
+     "besuchen"
+    ],
+    [
+     "ins Kino",
+     "gehen"
+    ],
+    [
+     "Musik",
+     "hören"
+    ],
+    [
+     "im Internet",
+     "surfen"
+    ],
+    [
+     "ein Buch",
+     "lesen"
+    ]
+   ],
+   "extra": [
+    "tanzen"
+   ]
+  },
+  {
+   "id": "e2",
+   "ub": "D 4b · D 6",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Morgens, mittags, abends",
+   "h": "Wann ist das? Ordnen Sie die Tageszeiten zu.",
+   "en": "When is it? Match the times of day.",
+   "fa": "این کی است؟ وقت‌های روز را وصل کنید.",
+   "rule": "morgens ≈ 6–9 Uhr, vormittags ≈ 9–12 Uhr, mittags ≈ 12–14 Uhr, nachmittags ≈ 14–18 Uhr, abends ≈ 18–22 Uhr, nachts ≈ 22–6 Uhr.",
+   "ruleFa": "morgens تقریباً ساعت 6 تا 9، vormittags 9 تا 12، mittags 12 تا 14، nachmittags 14 تا 18، abends 18 تا 22، nachts 22 تا 6.",
+   "type": "match",
+   "pairs": [
+    [
+     "06:30 Uhr – Ich stehe auf.",
+     "morgens"
+    ],
+    [
+     "10:00 Uhr – Ich lerne Deutsch.",
+     "vormittags"
+    ],
+    [
+     "12:30 Uhr – Wir essen Reis.",
+     "mittags"
+    ],
+    [
+     "16:00 Uhr – Ich gehe in den Park.",
+     "nachmittags"
+    ],
+    [
+     "20:00 Uhr – Ich sehe fern.",
+     "abends"
+    ],
+    [
+     "02:00 Uhr – Ich schlafe.",
+     "nachts"
+    ]
+   ]
+  },
+  {
+   "id": "e3",
+   "ub": "B 6a–d · B 10b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Verben mit Vokalwechsel",
+   "h": "Ergänzen Sie die Verben in der richtigen Form.",
+   "en": "Fill in the verbs in the correct form.",
+   "fa": "فعل‌ها را به شکل درست بنویسید.",
+   "rule": "Only du and er/es/sie change the vowel: e → i (triffst, trifft, sprichst, isst), e → ie (liest, siehst), a → ä (fährt, lädt). Separable verbs: prefix at the end (sieht … fern, lädt … ein).",
+   "ruleFa": "فقط du و er/es/sie حرف صدادار را تغییر می‌دهند: e به i مثل triffst، e به ie مثل liest، a به ä مثل fährt و lädt. در فعل جداشدنی پیشوند در آخر جمله می‌آید: sieht … fern، lädt … ein.",
+   "type": "gap",
+   "lines": true,
+   "text": "Karim {fährt} am Sonntag Rad. (fahren)\n{Liest} du gerne Bücher? (lesen)\nAm Freitag {trifft} Laila Freunde. (treffen)\nDu {siehst} abends oft {fern}. (fernsehen)\nEr {lädt} am Samstag Freunde {ein}. (einladen)\n{Triffst} du am Wochenende Nadia? (treffen)\nWas {isst} du gerne? (essen)\nMina {spricht} sehr gut Deutsch. (sprechen)"
+  },
+  {
+   "id": "e4",
+   "ub": "A 7a–c · A 9 · B 8 · B 9",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "in den, ins oder in die?",
+   "h": "Wohin gehen die Leute? Wählen Sie.",
+   "en": "Where are the people going? Choose.",
+   "fa": "مردم به کجا می‌روند؟ انتخاب کنید.",
+   "rule": "Wohin? in + accusative: der Park/Club/Kurs → in den, das Kino/Theater/Fitness-Studio → ins, die Stadt/Disco → in die.",
+   "ruleFa": "برای Wohin از in با حالت مفعولی استفاده کنید: der Park، Club، Kurs با in den؛ das Kino، Theater، Fitness-Studio با ins؛ die Stadt، Disco با in die.",
+   "type": "choice",
+   "lines": true,
+   "text": "Am Samstag gehen wir [ins*|in den|in die] Kino.\nIch gehe morgens [in den*|ins|in die] Park und jogge.\nKommst du mit [in die*|in den|ins] Disco?\nFarid geht abends [ins*|in die|in den] Fitness-Studio.\nWir fahren [in die*|ins|in den] Stadt und kaufen ein.\nGehst du heute [in den*|ins|in die] Club?\nAm Freitag gehen Nadia und Jonas [ins*|in die|in den] Theater.\nIch gehe am Dienstag [in den*|ins|in die] Deutschkurs."
+  },
+  {
+   "id": "e5",
+   "ub": "B 2a · C 1 · D 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Die Wochentage",
+   "h": "Sortieren Sie die Wochentage. Beginnen Sie mit Montag.",
+   "en": "Put the days of the week in order. Start with Monday.",
+   "fa": "روزهای هفته را به ترتیب بچینید. با دوشنبه شروع کنید.",
+   "rule": "In Germany the week starts on Monday: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. All days are masculine (der) and take am: am Montag.",
+   "ruleFa": "در آلمان هفته از دوشنبه شروع می‌شود: Montag، Dienstag، Mittwoch، Donnerstag، Freitag، Samstag، Sonntag. همهٔ روزها مذکر هستند و با am می‌آیند: am Montag.",
+   "type": "order",
+   "items": [
+    "Montag",
+    "Dienstag",
+    "Mittwoch",
+    "Donnerstag",
+    "Freitag",
+    "Samstag",
+    "Sonntag"
+   ]
+  },
+  {
+   "id": "e6",
+   "ub": "C 2a–b · C 3b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Sekunde, Minute, Stunde …",
+   "h": "Was ist gleich? Ordnen Sie zu.",
+   "en": "What is the same? Match.",
+   "fa": "کدام برابر است؟ وصل کنید.",
+   "rule": "60 Sekunden = eine Minute, 60 Minuten = eine Stunde, 24 Stunden = ein Tag, 7 Tage = eine Woche, 12 Monate = ein Jahr. die Minute, die Stunde, die Woche – but der Tag, der Monat, das Jahr.",
+   "ruleFa": "60 ثانیه یک دقیقه، 60 دقیقه یک ساعت، 24 ساعت یک روز، 7 روز یک هفته و 12 ماه یک سال است. die Minute، die Stunde، die Woche؛ اما der Tag، der Monat، das Jahr.",
+   "type": "match",
+   "pairs": [
+    [
+     "60 Sekunden",
+     "eine Minute"
+    ],
+    [
+     "60 Minuten",
+     "eine Stunde"
+    ],
+    [
+     "24 Stunden",
+     "ein Tag"
+    ],
+    [
+     "7 Tage",
+     "eine Woche"
+    ],
+    [
+     "12 Monate",
+     "ein Jahr"
+    ],
+    [
+     "Samstag und Sonntag",
+     "das Wochenende"
+    ]
+   ],
+   "extra": [
+    "ein Monat"
+   ]
+  },
+  {
+   "id": "e7",
+   "ub": "C 6 · C 7 · C 8a",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "Was können wir machen?",
+   "h": "Ergänzen Sie können in der richtigen Form.",
+   "en": "Fill in können in the correct form.",
+   "fa": "können را به شکل درست بنویسید.",
+   "rule": "ich kann, du kannst, er/sie kann, wir können, ihr könnt, sie/Sie können. The second verb goes to the end in the infinitive.",
+   "ruleFa": "ich kann، du kannst، er/sie kann، wir können، ihr könnt، sie/Sie können. فعل دوم به شکل مصدر در آخر جمله می‌آید.",
+   "type": "gap",
+   "lines": true,
+   "text": "Am Samstag {können} wir schwimmen. (können)\n{Kannst} du am Sonntag Rad fahren? (können)\nIch {kann} heute nicht ins Kino gehen. (können)\nNadia {kann} sehr gut Klavier spielen. (können)\nIhr {könnt} am Wochenende wandern. (können)\nHerr Wagner, {können} Sie am Montag kommen? (können)"
+  },
+  {
+   "id": "e8",
+   "ub": "D 7 · D 8 · D 9",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "Ich muss noch …",
+   "h": "Wählen Sie die richtige Form von müssen.",
+   "en": "Choose the correct form of müssen.",
+   "fa": "شکل درست müssen را انتخاب کنید.",
+   "rule": "ich muss, du musst, er/sie muss, wir müssen, ihr müsst, sie/Sie müssen. ich and er/sie: muss (no -t).",
+   "ruleFa": "ich muss، du musst، er/sie muss، wir müssen، ihr müsst، sie/Sie müssen. برای ich و er/sie شکل muss است، بدون t.",
+   "type": "choice",
+   "lines": true,
+   "text": "Ich [muss*|musst|müssen] um sechs Uhr aufstehen.\nDu [musst*|muss|müsst] noch einkaufen.\nWir [müssen*|müsst|muss] am Samstag aufräumen.\nKarim [muss*|müssen|musst] heute lange arbeiten.\nIhr [müsst*|müssen|musst] Grammatik lernen.\nFrau Becker, [müssen*|muss|müsst] Sie am Sonntag arbeiten?"
+  },
+  {
+   "id": "e9",
+   "ub": "D 12a–b",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "müssen oder können?",
+   "h": "Was passt: müssen oder können? Wählen Sie.",
+   "en": "Which fits: müssen (have to) or können (can)? Choose.",
+   "fa": "کدام مناسب است: müssen یعنی «باید» یا können یعنی «توانستن»؟ انتخاب کنید.",
+   "rule": "müssen = it is necessary, there is no choice. können = it is possible, you have the choice.",
+   "ruleFa": "müssen یعنی لازم است و راه دیگری نیست. können یعنی ممکن است و اختیار دارید.",
+   "type": "choice",
+   "lines": true,
+   "text": "Es ist schon acht Uhr! Der Kurs ist um halb neun. Ich [muss*|kann] jetzt gehen.\nHeute ist Sonntag. Wir [können*|müssen] lange schlafen.\nWir haben keine Milch. Ich [muss*|kann] einkaufen.\nIch habe heute frei. Wir [können*|müssen] in den Park gehen.\nDas Fitness-Studio ist rund um die Uhr offen. Ihr [könnt*|müsst] auch nachts trainieren.\nMama kommt um sechs. Wir [müssen*|können] noch aufräumen."
+  },
+  {
+   "id": "e10",
+   "ub": "C 8b · D 11",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Satzklammer mit Modalverben",
+   "h": "Bilden Sie Sätze. Das Modalverb steht auf Position 2, der Infinitiv am Ende.",
+   "en": "Build sentences. The modal verb is in position 2, the infinitive at the end.",
+   "fa": "جمله بسازید. فعل وجهی در جای دوم و مصدر در آخر جمله می‌آید.",
+   "rule": "Modal verb in position 2 + infinitive at the end: Wir können am Samstag schwimmen. In a question with a W-word: Was musst du … machen? In a yes/no question the modal comes first.",
+   "ruleFa": "فعل وجهی در جای دوم و مصدر در آخر جمله: Wir können am Samstag schwimmen. در سؤال با کلمهٔ پرسشی: Was musst du … machen. در سؤال بلی یا نه فعل وجهی اول می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Wir / am Samstag / können / schwimmen",
+     "Wir können am Samstag schwimmen"
+    ],
+    [
+     "Ich / noch / muss / einkaufen",
+     "Ich muss noch einkaufen"
+    ],
+    [
+     "Du / gut / kannst / Klavier spielen",
+     "Du kannst gut Klavier spielen"
+    ],
+    [
+     "Am Sonntag / wir / müssen / aufräumen",
+     "Am Sonntag müssen wir aufräumen"
+    ],
+    [
+     "kannst / du / Rad fahren (Ja-/Nein-Frage)",
+     "Kannst du Rad fahren"
+    ],
+    [
+     "Was / am Wochenende / musst / du / machen (W-Frage)",
+     "Was musst du am Wochenende machen"
+    ]
+   ]
+  },
+  {
+   "id": "e11",
+   "ub": "D 3 · D 5 · D 6a–b",
+   "sec": "Grammatik",
+   "tag": "trennbar",
+   "t": "Trennbare Verben im Satz",
+   "h": "Bilden Sie Sätze mit trennbaren Verben.",
+   "en": "Build sentences with separable verbs.",
+   "fa": "با فعل‌های جداشدنی جمله بسازید.",
+   "rule": "Separable verb: the verb part is in position 2 (or 1 in a yes/no question), the prefix goes to the end: aufstehen → Ich stehe … auf. einkaufen → Sie kauft … ein.",
+   "ruleFa": "در فعل جداشدنی بخش فعل در جای دوم می‌آید، در سؤال بلی یا نه در جای اول، و پیشوند در آخر جمله: aufstehen می‌شود Ich stehe … auf.",
+   "type": "build",
+   "items": [
+    [
+     "Ich / um sieben Uhr / aufstehen",
+     "Ich stehe um sieben Uhr auf"
+    ],
+    [
+     "Er / abends oft / fernsehen",
+     "Er sieht abends oft fern"
+    ],
+    [
+     "Nadia / am Samstag / einkaufen",
+     "Nadia kauft am Samstag ein"
+    ],
+    [
+     "Wir / am Freitag / Freunde / einladen",
+     "Wir laden am Freitag Freunde ein"
+    ],
+    [
+     "Wann / du / am Sonntag / aufstehen (W-Frage)",
+     "Wann stehst du am Sonntag auf"
+    ],
+    [
+     "aufräumen / du / am Samstag (Ja-/Nein-Frage)",
+     "Räumst du am Samstag auf"
+    ]
+   ]
+  },
+  {
+   "id": "e12",
+   "ub": "D 1 · D 6b · D 14",
+   "sec": "Grammatik",
+   "tag": "temporal",
+   "t": "am oder um?",
+   "h": "Ergänzen Sie am oder um.",
+   "en": "Fill in am or um.",
+   "fa": "am یا um را بنویسید.",
+   "rule": "am + day / Wochenende (am Montag, am Wochenende). um + clock time (um neun Uhr, um halb acht).",
+   "ruleFa": "am برای روز و آخر هفته: am Montag، am Wochenende. um برای ساعت: um neun Uhr، um halb acht.",
+   "type": "gap",
+   "lines": true,
+   "bank": true,
+   "text": "{Am} Samstag stehe ich {um} neun Uhr auf.\n{Am} Wochenende treffe ich Freunde.\nDer Film ist {um} acht Uhr.\nWann gehst du ins Fitness-Studio? – {Am} Dienstag {um} sechs.\nDas Kino öffnet {um} zwei Uhr.\nWas machst du {am} Sonntag?"
+  },
+  {
+   "id": "e13",
+   "ub": "C 9 · C 10 · D 14",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Was machen wir am Samstag?",
+   "h": "Sortieren Sie das Gespräch.",
+   "en": "Put the conversation in the correct order.",
+   "fa": "گفتگو را به ترتیب درست بچینید.",
+   "rule": "Ask (Was machen wir …?), make a suggestion with können (Wir können …), react (Gute Idee! / Hm …), agree on a time (Um … Uhr?).",
+   "ruleFa": "اول بپرسید، بعد با können پیشنهاد بدهید، بعد جواب بدهید، مثلاً Gute Idee، و در آخر وقت را تعیین کنید.",
+   "type": "order",
+   "items": [
+    "Was machen wir am Samstag?",
+    "Ich weiß noch nicht. Wir können ins Kino gehen.",
+    "Ins Kino? Hm, ich sehe nicht so gerne Filme. Wir können schwimmen.",
+    "Gute Idee! Wann?",
+    "Um zehn Uhr? Nachmittags muss ich arbeiten.",
+    "Okay, um zehn. Bis Samstag!"
+   ]
+  },
+  {
+   "id": "e14",
+   "ub": "B 14a · Xtra Lesen",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "exam": "A1",
+   "t": "Arbeit und Freizeit",
+   "h": "Lesen Sie den Text. Richtig oder falsch?",
+   "en": "Read the text. True (richtig) or false (falsch)?",
+   "fa": "متن را بخوانید. درست یا غلط؟",
+   "rule": "Find the key words in the text: nachts, morgens, fünf Tage, am Wochenende. Then compare them with each sentence.",
+   "ruleFa": "کلمه‌های مهم را در متن پیدا کنید: nachts، morgens، fünf Tage، am Wochenende. بعد آن‌ها را با هر جمله مقایسه کنید.",
+   "type": "choice",
+   "lines": true,
+   "text": "Ich heiße Rahim und ich bin Taxifahrer in Hamburg. Ich arbeite fünf Tage pro Woche, oft nachts. Morgens schlafe ich. Nachmittags spiele ich Fußball oder ich lese. Am Wochenende habe ich frei. Dann besuche ich meine Familie oder ich gehe ins Fitness-Studio. Freizeit ist wichtig!\n1. Rahim arbeitet oft nachts. [richtig*|falsch]\n2. Rahim schläft abends. [falsch*|richtig]\n3. Rahim arbeitet sieben Tage pro Woche. [falsch*|richtig]\n4. Am Wochenende hat Rahim frei. [richtig*|falsch]\n5. Am Wochenende geht Rahim manchmal ins Fitness-Studio. [richtig*|falsch]"
+  }
+ ],
+ "listen": [
+  {
+   "id": "L1",
+   "title": "Was machst du in der Freizeit?",
+   "sub": "Radio survey · a young man talks about his hobbies",
+   "lines": [
+    [
+     "T",
+     "Hallo! Wir machen eine Umfrage für das Radio. Was machst du in der Freizeit?"
+    ],
+    [
+     "C",
+     "Ich mache viel Sport. Ich fahre gerne Rad, und ich schwimme."
+    ],
+    [
+     "T",
+     "Und am Wochenende?"
+    ],
+    [
+     "C",
+     "Am Samstag treffe ich Freunde. Wir gehen oft in einen Club und tanzen."
+    ],
+    [
+     "T",
+     "Liest du auch gerne?"
+    ],
+    [
+     "C",
+     "Nein, ich lese nicht so gerne. Aber abends sehe ich oft fern."
+    ],
+    [
+     "T",
+     "Und deine Freundin? Was macht sie gerne?"
+    ],
+    [
+     "C",
+     "Sie spielt Klavier, und sie liest sehr viel."
+    ]
+   ],
+   "q": [
+    [
+     "Was macht der Mann gerne?",
+     [
+      "Rad fahren und schwimmen.",
+      "Klavier spielen.",
+      "Golf spielen."
+     ],
+     0
+    ],
+    [
+     "Wann trifft er Freunde?",
+     [
+      "Am Freitag.",
+      "Am Samstag.",
+      "Am Sonntag."
+     ],
+     1
+    ],
+    [
+     "Was macht er abends oft?",
+     [
+      "Er liest.",
+      "Er sieht fern.",
+      "Er tanzt."
+     ],
+     1
+    ],
+    [
+     "Wer spielt Klavier?",
+     [
+      "Der Mann.",
+      "Die Freundin.",
+      "Die Frau vom Radio."
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "Ein Wochenende mit dem Fitness-Studio",
+   "sub": "Dialogue · two friends plan the weekend (können)",
+   "lines": [
+    [
+     "C",
+     "Du, Mina, was machen wir am Wochenende?"
+    ],
+    [
+     "T",
+     "Ich weiß noch nicht. Das Fitness-Studio hat ein Programm. Am Samstag können wir schwimmen oder Aerobic machen."
+    ],
+    [
+     "C",
+     "Aerobic? Das mache ich nicht so gerne."
+    ],
+    [
+     "T",
+     "Okay. Und am Sonntag kann man wandern."
+    ],
+    [
+     "C",
+     "Wandern finde ich super! Wann?"
+    ],
+    [
+     "T",
+     "Um neun Uhr. Und abends ist eine Party."
+    ],
+    [
+     "C",
+     "Toll! Kann ich auch Freunde einladen?"
+    ],
+    [
+     "T",
+     "Klar! Und am Sonntag können wir auch in die Sauna gehen."
+    ]
+   ],
+   "q": [
+    [
+     "Was können sie am Samstag machen?",
+     [
+      "Schwimmen oder Aerobic machen.",
+      "Wandern.",
+      "Golf spielen."
+     ],
+     0
+    ],
+    [
+     "Was macht der Mann nicht so gerne?",
+     [
+      "Wandern.",
+      "Aerobic.",
+      "Schwimmen."
+     ],
+     1
+    ],
+    [
+     "Wann ist das Wandern?",
+     [
+      "Am Samstag um neun.",
+      "Am Sonntag um neun.",
+      "Am Sonntag abends."
+     ],
+     1
+    ],
+    [
+     "Was ist am Sonntagabend?",
+     [
+      "Ein Konzert.",
+      "Eine Party.",
+      "Ein Film."
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "Samstag – so viel Stress!",
+   "sub": "Phone call · Lisa has to do a lot (müssen)",
+   "lines": [
+    [
+     "J",
+     "Hallo Lisa, hier ist Paul. Kommst du heute mit ins Kino?"
+    ],
+    [
+     "I",
+     "Ach, Paul, ich habe heute keine Zeit. Ich muss so viel machen!"
+    ],
+    [
+     "J",
+     "Was musst du denn machen?"
+    ],
+    [
+     "I",
+     "Vormittags muss ich einkaufen. Dann muss ich aufräumen und waschen."
+    ],
+    [
+     "J",
+     "Und nachmittags?"
+    ],
+    [
+     "I",
+     "Nachmittags muss ich Deutsch lernen. Am Montag ist der Test."
+    ],
+    [
+     "J",
+     "Und abends? Der Film ist um acht Uhr."
+    ],
+    [
+     "I",
+     "Um acht? Hm, okay. Abends kann ich kommen!"
+    ],
+    [
+     "J",
+     "Super! Bis später!"
+    ]
+   ],
+   "q": [
+    [
+     "Wohin möchte Paul gehen?",
+     [
+      "Ins Theater.",
+      "Ins Kino.",
+      "In die Disco."
+     ],
+     1
+    ],
+    [
+     "Was muss Lisa vormittags machen?",
+     [
+      "Einkaufen.",
+      "Deutsch lernen.",
+      "Arbeiten."
+     ],
+     0
+    ],
+    [
+     "Wann ist der Test?",
+     [
+      "Am Samstag.",
+      "Am Sonntag.",
+      "Am Montag."
+     ],
+     2
+    ],
+    [
+     "Um wie viel Uhr ist der Film?",
+     [
+      "Um sechs Uhr.",
+      "Um acht Uhr.",
+      "Um zehn Uhr."
+     ],
+     1
+    ]
+   ]
+  }
+ ],
+ "pron": {
+  "title": "Aussprache: Vokale kurz oder lang",
+  "en": "German vowels can be short or long, and this can change the meaning. A vowel is usually short before two consonants (Mutter, und, triffst, isst) and long before one consonant, before h, or in ie (gut, Bruder, fährst, liest, siehst). Listen: is the stressed vowel short or long?",
+  "fa": "حرف‌های صدادار در آلمانی کوتاه یا دراز هستند و این گاهی معنی را تغییر می‌دهد. حرف صدادار پیش از دو حرف بی‌صدا معمولاً کوتاه است: Mutter، und، triffst، isst. پیش از یک حرف بی‌صدا، پیش از h و در ie معمولاً دراز است: gut، Bruder، fährst، liest، siehst. گوش کنید: حرف صدادار تکیه‌دار کوتاه است یا دراز؟",
+  "opts": [
+   "kurz",
+   "lang"
+  ],
+  "items": [
+   [
+    "gut",
+    "lang"
+   ],
+   [
+    "Mutter",
+    "kurz"
+   ],
+   [
+    "Bruder",
+    "lang"
+   ],
+   [
+    "und",
+    "kurz"
+   ],
+   [
+    "besuchen",
+    "lang"
+   ],
+   [
+    "Butter",
+    "kurz"
+   ],
+   [
+    "triffst",
+    "kurz"
+   ],
+   [
+    "liest",
+    "lang"
+   ],
+   [
+    "fährst",
+    "lang"
+   ],
+   [
+    "isst",
+    "kurz"
+   ],
+   [
+    "siehst",
+    "lang"
+   ],
+   [
+    "sprichst",
+    "kurz"
+   ]
+  ]
+ },
+ "dict": [
+  "Am Samstag gehen wir ins Kino.",
+  "Liest du gerne Bücher?",
+  "Ich muss noch einkaufen und aufräumen.",
+  "Wir können am Sonntag schwimmen.",
+  "Abends sieht mein Bruder oft fern.",
+  "Das Fitness-Studio ist rund um die Uhr offen."
+ ],
+ "writing": {
+  "task": "Schreiben Sie über Ihren Sonntag (30–50 Wörter): Wann stehen Sie auf? Was machen Sie vormittags, nachmittags und abends? Was müssen Sie machen? Was können Sie machen?",
+  "en": "Write about your Sunday (30–50 words): When do you get up? What do you do in the morning, afternoon and evening? What do you have to do? What can you do?",
+  "fa": "دربارهٔ روز یکشنبهٔ خود بنویسید، 30 تا 50 کلمه: کی از خواب بیدار می‌شوید؟ پیش از چاشت، بعد از چاشت و شام چه می‌کنید؟ چه کاری باید بکنید؟ چه کاری کرده می‌توانید؟",
+  "min": 30,
+  "max": 50,
+  "model": "Am Sonntag stehe ich um neun Uhr auf und frühstücke lange. Vormittags muss ich aufräumen und waschen. Nachmittags besuche ich meine Familie. Abends treffe ich Freunde. Wir können ins Kino gehen, oder wir sehen fern. Der Sonntag macht Spaß!",
+  "checks": [
+   [
+    "Sunday (am Sonntag)",
+    "\\bam sonntag\\b"
+   ],
+   [
+    "When you get up (stehe … auf)",
+    "\\bstehe\\b[^.!?]*\\bauf\\b"
+   ],
+   [
+    "A clock time (um … Uhr)",
+    "\\bum \\w+ uhr\\b|\\bum \\d"
+   ],
+   [
+    "A time of day (vormittags, abends …)",
+    "\\b(morgens|vormittags|mittags|nachmittags|abends|nachts)\\b"
+   ],
+   [
+    "Something you must do (muss)",
+    "\\b(muss|müssen)\\b"
+   ],
+   [
+    "Something you can do (kann / können)",
+    "\\b(kann|können)\\b"
+   ]
+  ]
+ },
+ "speaking": [
+  {
+   "task": "Sprechen Sie über Ihre Hobbys: Was machen Sie gerne? Was machen Sie oft, was nie? Wohin gehen Sie am Wochenende?",
+   "en": "Talk about your hobbies: What do you like doing? What do you do often, what never? Where do you go at the weekend?",
+   "fa": "دربارهٔ سرگرمی‌های خود گپ بزنید: چه کاری را خوش دارید؟ چه کاری را اکثراً و چه کاری را هیچ وقت نمی‌کنید؟ آخر هفته به کجا می‌روید؟",
+   "redemittel": [
+    "Meine Hobbys sind …",
+    "Ich … gerne / oft / manchmal.",
+    "Ich … nie.",
+    "Am Wochenende gehe ich ins … / in den … / in die …",
+    "Das macht Spaß!"
+   ],
+   "model": "Meine Hobbys sind Sport und Musik. Ich fahre gerne Rad und ich schwimme oft. Abends höre ich Musik oder ich lese. Ich sehe nie fern. Am Wochenende treffe ich Freunde. Wir gehen ins Kino oder in einen Club. Das macht Spaß!"
+  },
+  {
+   "task": "Ihr Wochenende: Was müssen Sie am Samstag und Sonntag machen? Was können Sie machen? Sagen Sie auch, wann.",
+   "en": "Your weekend: What do you have to do on Saturday and Sunday? What can you do? Also say when.",
+   "fa": "آخر هفتهٔ شما: روز شنبه و یکشنبه چه کاری باید بکنید؟ چه کاری کرده می‌توانید؟ وقت آن را هم بگویید.",
+   "redemittel": [
+    "Am Samstag muss ich …",
+    "Vormittags / Nachmittags / Abends …",
+    "Ich kann …",
+    "Um … Uhr …",
+    "Am Sonntag stehe ich … auf."
+   ],
+   "model": "Am Samstag muss ich vormittags einkaufen und aufräumen. Nachmittags kann ich in den Park gehen. Abends treffe ich Freunde. Am Sonntag stehe ich um zehn Uhr auf. Ich kann lange frühstücken und fernsehen. Aber ich muss auch Deutsch lernen."
+  }
+ ],
+ "contrast": [
+  {
+   "de": "Ich muss am Samstag einkaufen.",
+   "en": "I have to go shopping on Saturday.",
+   "fa": "من روز شنبه باید سودا بخرم.",
+   "note": "German splits the verb: the modal muss is in position 2 and the infinitive einkaufen goes to the very end (Satzklammer). English keeps 'have to go shopping' together. Dari also keeps «باید سودا بخرم» together at the end of the sentence.",
+   "noteFa": "آلمانی فعل را دو بخش می‌کند: muss در جای دوم و مصدر einkaufen در آخر جمله می‌آید. در دری «باید سودا بخرم» با هم در آخر جمله می‌آید، اما در آلمانی «باید» در جای دوم است."
+  },
+  {
+   "de": "Am Sonntag sehe ich fern.",
+   "en": "On Sunday I watch TV.",
+   "fa": "روز یکشنبه تلویزیون می‌بینم.",
+   "note": "When a time comes first, the German verb still has position 2, so the subject ich moves behind it: Am Sonntag sehe ich … The prefix fern goes to the end. In Dari the time can also come first, but the verb stays at the end.",
+   "noteFa": "اگر وقت در اول جمله بیاید، فعل آلمانی باز هم در جای دوم است و ich بعد از فعل می‌آید: Am Sonntag sehe ich. پیشوند fern در آخر جمله می‌رود. در دری هم وقت می‌تواند اول بیاید، اما فعل در آخر جمله می‌ماند."
+  }
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Blog",
+   "title": "Endlich Wochenende!",
+   "text": "Hallo! Ich heiße Sara und ich wohne in Köln. Von Montag bis Freitag arbeite ich viel. Ich bin Krankenschwester und arbeite oft nachts. Das ist Stress!\n\nAber am Wochenende habe ich frei. Am Samstag stehe ich um zehn Uhr auf und frühstücke lange. Vormittags muss ich einkaufen und aufräumen. Nachmittags gehe ich in den Park und jogge.\n\nAbends treffe ich Freunde. Wir gehen ins Kino oder in einen Club und tanzen. Am Sonntag besuche ich meine Familie in Bonn. Meine Mutter kocht immer Pizza. Das macht Spaß!",
+   "gloss": [
+    [
+     "Krankenschwester",
+     "nurse",
+     "نرس"
+    ],
+    [
+     "nachts",
+     "at night",
+     "شب‌ها"
+    ],
+    [
+     "frei",
+     "free, off work",
+     "رخصت، آزاد"
+    ],
+    [
+     "frühstücke",
+     "I have breakfast",
+     "صبحانه می‌خورم"
+    ],
+    [
+     "einkaufen",
+     "to go shopping",
+     "سودا خریدن"
+    ],
+    [
+     "aufräumen",
+     "to tidy up",
+     "جمع و جور کردن"
+    ],
+    [
+     "jogge",
+     "I jog",
+     "می‌دوم"
+    ],
+    [
+     "besuche",
+     "I visit",
+     "به دیدن … می‌روم"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Sara arbeitet oft nachts.",
+       true
+      ],
+      [
+       "Am Samstag steht Sara um sieben Uhr auf.",
+       false
+      ],
+      [
+       "Nachmittags geht Sara in den Park.",
+       true
+      ],
+      [
+       "Am Sonntag trifft Sara Freunde.",
+       false
+      ],
+      [
+       "Saras Mutter kocht Pizza.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was macht Sara am Samstag vormittags?",
+       [
+        "Sie joggt.",
+        "Sie kauft ein und räumt auf.",
+        "Sie arbeitet."
+       ],
+       1
+      ],
+      [
+       "Wohin geht Sara abends?",
+       [
+        "Ins Kino oder in einen Club.",
+        "Ins Theater.",
+        "Ins Fitness-Studio."
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wo wohnt Sara?",
+       "in Köln/Köln"
+      ],
+      [
+       "Wo wohnt Saras Familie?",
+       "in Bonn/Bonn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Anzeige",
+   "title": "Rund um die Uhr in Neustadt",
+   "text": "FITNESS-STUDIO TOPSPORT: Wir sind rund um die Uhr für Sie da! Montag bis Sonntag, 24 Stunden. Kurse: Yoga, Aerobic und Pilates. Sauna und Pool inklusive.\n\nKINO CAPITOL: Filme jeden Tag ab 14 Uhr. Am Freitag und Samstag auch nachts: Kino um Mitternacht!\n\nTANKSTELLE NORD: Wir schließen nie! Hier können Sie tanken und auch Brot, Kaffee und Getränke kaufen.\n\nMUSIKSCHULE ALLEGRO: Sie möchten Klavier spielen? Kurse am Dienstag und Donnerstag, nachmittags und abends. Info: 0176 55 32 10.",
+   "gloss": [
+    [
+     "rund um die Uhr",
+     "around the clock",
+     "شبانه‌روز"
+    ],
+    [
+     "inklusive",
+     "included",
+     "شامل"
+    ],
+    [
+     "ab",
+     "from",
+     "از"
+    ],
+    [
+     "Mitternacht",
+     "midnight",
+     "نیمه‌شب"
+    ],
+    [
+     "schließen",
+     "close",
+     "بسته می‌شویم"
+    ],
+    [
+     "tanken",
+     "fill up (with petrol)",
+     "تیل گرفتن"
+    ],
+    [
+     "Getränke",
+     "drinks",
+     "نوشیدنی‌ها"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Das Fitness-Studio ist 24 Stunden offen.",
+       true
+      ],
+      [
+       "Das Kino öffnet um 14 Uhr.",
+       true
+      ],
+      [
+       "Die Tankstelle schließt um 22 Uhr.",
+       false
+      ],
+      [
+       "Die Klavierkurse sind am Montag.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Welche Kurse hat das Fitness-Studio?",
+       [
+        "Yoga, Aerobic und Pilates.",
+        "Klavier und Gitarre.",
+        "Schwimmen und Golf."
+       ],
+       0
+      ],
+      [
+       "Wann ist das Kino auch nachts offen?",
+       [
+        "Am Montag.",
+        "Am Freitag und Samstag.",
+        "Am Sonntag."
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Welche Telefonnummer hat die Musikschule?",
+       "0176 55 32 10/0176553210"
+      ],
+      [
+       "Wie heißt das Kino?",
+       "Capitol/Kino Capitol/CAPITOL"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Pläne fürs Wochenende",
+  "scene": "Ihr Freund Jonas ruft an. Er möchte am Wochenende etwas mit Ihnen machen.",
+  "sceneEn": "Your friend Jonas calls. He'd like to do something with you at the weekend.",
+  "sceneFa": "دوست شما یوناس تیلفون می‌کند. او می‌خواهد آخر هفته با شما کاری بکند.",
+  "turns": [
+   {
+    "p": "Hallo! Hier ist Jonas. Sag mal, was machst du am Samstag?",
+    "voice": "C",
+    "task": "Say when you get up on Saturday and what you do in the morning.",
+    "taskFa": "بگویید روز شنبه کی از خواب بیدار می‌شوید و صبح چه می‌کنید.",
+    "model": "Am Samstag stehe ich um neun Uhr auf. Vormittags muss ich einkaufen.",
+    "need": [
+     [
+      "A time (um … Uhr / vormittags / morgens)",
+      "\\bum\\b|vormittags|morgens|uhr"
+     ],
+     [
+      "A sentence with ich",
+      "\\bich\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Und nachmittags? Wir können schwimmen gehen!",
+    "voice": "C",
+    "task": "Say you can't – you have to do something else (use muss).",
+    "taskFa": "بگویید نمی‌توانید، چون باید کار دیگری بکنید. از muss استفاده کنید.",
+    "model": "Nachmittags kann ich nicht. Ich muss Deutsch lernen.",
+    "need": [
+     [
+      "müssen (muss)",
+      "\\bmuss\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Schade. Und am Sonntag? Hast du am Sonntag Zeit?",
+    "voice": "C",
+    "task": "Say yes and suggest an activity with können (Wir können …).",
+    "taskFa": "بگویید بلی و با können یک کار پیشنهاد بدهید: Wir können.",
+    "model": "Ja, am Sonntag habe ich Zeit. Wir können ins Kino gehen.",
+    "need": [
+     [
+      "Ja",
+      "\\bja\\b"
+     ],
+     [
+      "A suggestion with können",
+      "k(ö|oe)nnen|\\bkann\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Ins Kino? Super Idee! Um wie viel Uhr?",
+    "voice": "C",
+    "task": "Suggest a time (um … Uhr).",
+    "taskFa": "یک وقت پیشنهاد بدهید: um … Uhr.",
+    "model": "Um acht Uhr. Der Film ist um acht.",
+    "need": [
+     [
+      "A time with um",
+      "\\bum\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Okay! Und dann gehen wir in einen Club und tanzen?",
+    "voice": "C",
+    "task": "Answer and say whether you like dancing (gerne / nicht so gerne).",
+    "taskFa": "جواب بدهید و بگویید رقصیدن را خوش دارید یا نه: gerne یا nicht so gerne.",
+    "model": "Ja, gerne! Ich tanze sehr gerne.",
+    "need": [
+     [
+      "gerne / gern",
+      "\\bgerne?\\b"
+     ]
+    ]
+   }
+  ]
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Hobbys"
+  ],
+  [
+   "B",
+   "Ich spiele gerne …"
+  ],
+  [
+   "C",
+   "Wochenende"
+  ],
+  [
+   "D",
+   "Stress"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1",
+   "ub": "Starten wir! 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Hobbys finden",
+   "h": "Finden Sie die Hobbys in der Buchstabenschlange und schreiben Sie sie. – qwlesenxtanzenbkochenpyogarschwimmenzm",
+   "en": "Find the hobbies in the letter snake and write them.",
+   "fa": "سرگرمی‌ها را در ردیف حروف پیدا کنید و بنویسید.",
+   "rule": "Hobbies are often verbs: lesen, tanzen, kochen, schwimmen – or nouns: Yoga, Sport, Musik.",
+   "ruleFa": "سرگرمی‌ها اغلب فعل هستند: lesen، tanzen، kochen، schwimmen. یا اسم: Yoga، Sport، Musik.",
+   "type": "gap",
+   "text": "1 {lesen}\n2 {tanzen}\n3 {kochen}\n4 {Yoga}\n5 {schwimmen}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2",
+   "ub": "Starten wir! 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Welches Verb passt?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "gehen (ins Kino, in den Park), spielen (Fußball, Gitarre), fahren (Rad), treffen (Freunde), besuchen (die Familie), hören (Musik), surfen (im Internet).",
+   "ruleFa": "gehen برای جای، spielen برای بازی و ساز، Rad fahren، Freunde treffen، die Familie besuchen، Musik hören، im Internet surfen.",
+   "type": "choice",
+   "text": "ins Schwimmbad [gehen*|spielen]\nFußball [spielen*|fahren]\nRad [fahren*|hören]\nFreunde [treffen*|surfen]\nim Internet [surfen*|besuchen]\ndie Oma [besuchen*|gehen]\nRadio [hören*|treffen]\nGitarre [spielen*|gehen]\nins Café [gehen*|fahren]",
+   "lines": true
+  },
+  {
+   "id": "ab-SW3",
+   "ub": "Starten wir! 3",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Und du?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Ich gehe ins Kino / in den Park / in die Stadt. Ich fahre Rad. Ich höre Musik.",
+   "ruleFa": "Ich gehe ins Kino، in den Park یا in die Stadt. Ich fahre Rad. Ich höre Musik.",
+   "type": "gap",
+   "text": "◆ Ich höre {Musik}. Und du? ○ Ich surfe im {Internet}.\n◆ Ich spiele {Fußball}. Und du? ○ Ich treffe {Freunde}.\n◆ Ich gehe in den {Park}. Und du? ○ Ich gehe in die Stadt.\n◆ Ich fahre {Rad}. Und du? ○ Ich gehe ins {Kino}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A1",
+   "ub": "A 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Silben-Hobbys",
+   "h": "Setzen Sie die Silben zusammen und schreiben Sie das Hobby.",
+   "en": "Put the syllables together and write the hobby.",
+   "fa": "هجاها را کنار هم بگذارید و سرگرمی را بنویسید.",
+   "rule": "fern+sehen = fernsehen (watch TV), snow+boarden, fei+ern (celebrate), tan+zen, le+sen.",
+   "ruleFa": "fernsehen یعنی تلویزیون دیدن، snowboarden، feiern یعنی جشن گرفتن، tanzen یعنی رقصیدن، lesen یعنی خواندن.",
+   "type": "gap",
+   "text": "📺 fern + sehen → {fernsehen}\n📖 le + sen → {lesen}\n🏂 snow + boar + den → {snowboarden}\n💃 tan + zen → {tanzen}\n🎉 fei + ern → {feiern}",
+   "lines": true
+  },
+  {
+   "id": "ab-A2",
+   "ub": "A 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Spaß oder Stress?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Das macht Spaß! = That's fun. Das ist Stress! = That's stressful.",
+   "ruleFa": "Das macht Spaß یعنی این مزه دارد. Das ist Stress یعنی این فشار است.",
+   "type": "choice",
+   "text": "Fünf Termine, zwei Handys, keine Pause: [Das ist Stress.*|Das macht Spaß.]\nMusik, Freunde, tanzen: [Das macht Spaß.*|Das ist Stress.]\nDer Bus ist weg und der Kurs fängt an: [Das ist Stress.*|Das macht Spaß.]\nMit der Familie im Park grillen: [Das macht Spaß.*|Das ist Stress.]",
+   "lines": true
+  },
+  {
+   "id": "ab-A3",
+   "ub": "A 3",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Spaß und Stress",
+   "h": "Was macht Ihnen Spaß? Was ist Stress? Schreiben Sie.",
+   "en": "What is fun for you? What is stress? Write.",
+   "fa": "چه چیزی برای شما مزه دارد؟ چه چیزی فشار است؟ بنویسید.",
+   "rule": "Das macht Spaß: …, … Das ist Stress: …, …",
+   "ruleFa": "Das macht Spaß: … Das ist Stress: …",
+   "type": "write",
+   "model": "Das macht Spaß: kochen, Fußball spielen, Freunde treffen. Das ist Stress: Hausaufgaben, Termine, früh aufstehen.",
+   "min": 6,
+   "max": 40,
+   "checks": [
+    [
+     "Das macht Spaß",
+     "spa(ß|ss)"
+    ],
+    [
+     "Das ist Stress",
+     "stress"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A4",
+   "ub": "A 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Freizeit-Wörter",
+   "h": "Ordnen Sie die Buchstaben und ergänzen Sie die Freizeit-Wörter.",
+   "en": "Unscramble the letters and complete the leisure words.",
+   "fa": "حروف را مرتب کنید و کلمه‌های اوقات فراغت را کامل کنید.",
+   "rule": "Nouns have capital letters (Sport, Kino), verbs don't (einkaufen, fernsehen).",
+   "ruleFa": "اسم‌ها مثل Sport و Kino با حرف کلان نوشته می‌شوند و فعل‌ها با حرف کوچک.",
+   "type": "gap",
+   "text": "Omid: Ich mache viel {Sport} (rotpS) und gehe in den {Park} (krPa). Ich treffe gerne {Freunde} (ednuerF).\nMina: Ich gehe gerne in die Stadt und {kaufe} (feuak) ein. Ich besuche oft meine {Familie} (ilimaeF).\nJonas: Ich spiele {Gitarre} (rratieG) und gehe ins {Kino} (noiK). Und ich fahre gerne {Rad} (daR).\nAylin: Ich gehe gerne in die {Disco} (scoiD) und sehe abends {fern} (nerf).",
+   "lines": true
+  },
+  {
+   "id": "ab-A5",
+   "ub": "A 5",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Gegenteile",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Opposites: der Spaß – der Stress, die Arbeit – die Freizeit, einsteigen – aussteigen, teuer – billig …",
+   "ruleFa": "متضادها: der Spaß – der Stress، die Arbeit – die Freizeit، einsteigen – aussteigen، teuer – billig.",
+   "type": "match",
+   "pairs": [
+    [
+     "die Arbeit",
+     "die Freizeit"
+    ],
+    [
+     "einsteigen",
+     "aussteigen"
+    ],
+    [
+     "anmachen",
+     "ausmachen"
+    ],
+    [
+     "der Mann",
+     "die Frau"
+    ],
+    [
+     "teuer",
+     "billig"
+    ],
+    [
+     "immer",
+     "nie"
+    ],
+    [
+     "groß",
+     "klein"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A6",
+   "ub": "A 6",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Was machst du gerne?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "ich mache, ich spiele, ich höre · du machst · wir gehen, wir feiern.",
+   "ruleFa": "ich mache، ich spiele، ich höre · du machst · wir gehen، wir feiern.",
+   "type": "gap",
+   "text": "◆ Was machst du gerne?\n○ Ich {spiele} gerne Fußball und {höre} Musik. Manchmal {besuche} ich meine Oma. Und du? Was {machst} du gerne?\n◆ Ich {gehe} gerne ins Kino und {feiere} gerne. Und ich {fahre} Rad.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A7a",
+   "ub": "A 7a",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wohin? in den, ins, in die",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Wohin? in + accusative: der Park → in den Park, das Kino → ins Kino (in das), die Stadt → in die Stadt.",
+   "ruleFa": "برای Wohin بعد از in اکوزاتیف می‌آید: der Park → in den Park، das Kino → ins Kino، die Stadt → in die Stadt.",
+   "type": "choice",
+   "text": "der Park → Wir gehen [in den*|ins|in die] Park.\ndas Kino → Ich gehe [ins*|in den|in die] Kino.\ndie Stadt → Ich fahre [in die*|in den|ins] Stadt.",
+   "lines": true
+  },
+  {
+   "id": "ab-A7b",
+   "ub": "A 7b",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wohin gehen sie?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "in den Park, ins Kino, in die Stadt, ins Café.",
+   "ruleFa": "in den Park، ins Kino، in die Stadt، ins Café.",
+   "type": "gap",
+   "text": "🌳 Lena und Tom gehen {in den Park}.\n🎬 Farid und Aylin gehen {ins Kino}.\n🛍️ Frau Keller fährt {in die Stadt}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A7c",
+   "ub": "A 7c",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Und wohin gehen wir?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "der → in den · das → ins · die → in die.",
+   "ruleFa": "der → in den · das → ins · die → in die.",
+   "type": "choice",
+   "text": "das Fitness-Studio: Wir gehen [ins*|in den|in die] Fitness-Studio.\nder Deutschkurs: Sara geht [in den*|ins|in die] Deutschkurs.\ndie Disco: Dann geht sie [in die*|ins|in den] Disco.\ndas Restaurant: Jonas und Mina gehen [ins*|in den|in die] Restaurant.\nder Club: Dann gehen sie [in den*|ins|in die] Club.\ndie Bibliothek: Omid fährt [in die*|in den|ins] Bibliothek.\ndas Café: Lena geht [ins*|in den|in die] Café.",
+   "lines": true
+  },
+  {
+   "id": "ab-A8",
+   "ub": "A 8",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Satzbau: gern, oft, manchmal",
+   "h": "Ordnen Sie die Wörter. Schreiben Sie die Sätze.",
+   "en": "Put the words in order. Write the sentences.",
+   "fa": "کلمه‌ها را مرتب کنید و جمله بنویسید.",
+   "rule": "Verb in position 2. gern / oft / manchmal come after the verb: Ich gehe gerne ins Kino.",
+   "ruleFa": "فعل در جای دوم است. gern، oft و manchmal بعد از فعل می‌آیند: Ich gehe gerne ins Kino.",
+   "type": "build",
+   "items": [
+    [
+     "gerne / gehe / Ich / ins Schwimmbad",
+     "Ich gehe gerne ins Schwimmbad"
+    ],
+    [
+     "gehe / in den Park / Und ich / gerne",
+     "Und ich gehe gerne in den Park"
+    ],
+    [
+     "gehe / Ich / manchmal / in die Stadt",
+     "Ich gehe manchmal in die Stadt"
+    ],
+    [
+     "Ich / ins Kino / gehe / oft",
+     "Ich gehe oft ins Kino"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "in den, ins oder in die?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "der Kurs → in den · das Kino → ins · die Stadt → in die.",
+   "ruleFa": "der Kurs → in den · das Kino → ins · die Stadt → in die.",
+   "type": "gap",
+   "text": "◆ Was macht ihr? ○ Wir gehen {in den} Deutschkurs und dann {ins} Schwimmbad.\n◆ Gehst du {ins} Kino? ○ Nein, ich gehe {in die} Stadt und kaufe ein.\n◆ Gehen wir {in die} Disco? ○ Nein, ich gehe {in den} Park und jogge.\n◆ Ich habe Hunger. ○ Komm, wir gehen {ins} Restaurant!",
+   "lines": true
+  },
+  {
+   "id": "ab-A10a",
+   "ub": "A 10a",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "du oder Sie?",
+   "h": "Schreiben Sie die Frage in der Sie-Form.",
+   "en": "Write the question in the Sie form.",
+   "fa": "سوال را به شکل Sie بنویسید.",
+   "rule": "du: Spielst du …? → Sie: Spielen Sie …? (verb -en + Sie)",
+   "ruleFa": "با du: Spielst du؟ با Sie: Spielen Sie؟ فعل با en و بعد Sie.",
+   "type": "build",
+   "items": [
+    [
+     "Spielst du Gitarre?",
+     "Spielen Sie Gitarre"
+    ],
+    [
+     "Hörst du Musik?",
+     "Hören Sie Musik"
+    ],
+    [
+     "Machst du Sport?",
+     "Machen Sie Sport"
+    ],
+    [
+     "Gehst du ins Kino?",
+     "Gehen Sie ins Kino"
+    ],
+    [
+     "Fährst du Rad?",
+     "Fahren Sie Rad"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A10b",
+   "ub": "A 10b",
+   "sec": "Schreiben",
+   "tag": "praeposition",
+   "t": "Was machen Sie heute noch?",
+   "h": "Was machen Sie heute noch? Wohin gehen Sie? Schreiben Sie drei Sätze.",
+   "en": "What else are you doing today? Where are you going? Write three sentences.",
+   "fa": "امروز دیگر چه کار می‌کنید؟ کجا می‌روید؟ سه جمله بنویسید.",
+   "rule": "Ich gehe ins … / in den … / in die … Ich treffe … Ich spiele …",
+   "ruleFa": "Ich gehe ins، in den یا in die … Ich treffe … Ich spiele …",
+   "type": "write",
+   "model": "Ich gehe in den Park. Dann treffe ich Freunde. Am Abend gehe ich ins Kino.",
+   "min": 9,
+   "max": 50,
+   "checks": [
+    [
+     "ins / in den / in die",
+     "\\b(ins|in den|in die)\\b"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A11a",
+   "ub": "A 11a",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "u: kurz oder lang?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "u is long before one consonant (gut, Bruder) and short before two (Mutter, und).",
+   "ruleFa": "u پیش از یک حرف بی‌صدا کشیده است، مثل gut و Bruder. پیش از دو حرف بی‌صدا کوتاه است، مثل Mutter و und.",
+   "type": "choice",
+   "text": "gut [lang*|kurz]\nMutter [kurz*|lang]\nBruder [lang*|kurz]\nund [kurz*|lang]\nBuch [lang*|kurz]\nhundert [kurz*|lang]\nZug [lang*|kurz]\nButter [kurz*|lang]",
+   "lines": true,
+   "say": [
+    [
+     "C",
+     "gut"
+    ],
+    [
+     "T",
+     "Mutter"
+    ],
+    [
+     "C",
+     "Bruder"
+    ],
+    [
+     "T",
+     "und"
+    ],
+    [
+     "C",
+     "Buch"
+    ],
+    [
+     "T",
+     "hundert"
+    ],
+    [
+     "C",
+     "Zug"
+    ],
+    [
+     "T",
+     "Butter"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A11b",
+   "ub": "A 11b",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "u kurz und lang",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Long u: gut, Bruder, Buch. Short u: Mutter, und, hundert.",
+   "ruleFa": "u کشیده: gut، Bruder، Buch. u کوتاه: Mutter، und، hundert.",
+   "type": "repeat",
+   "items": [
+    "gut",
+    "Bruder",
+    "Buch",
+    "Mutter",
+    "und",
+    "hundert",
+    "Kuchen",
+    "Fußball"
+   ]
+  },
+  {
+   "id": "ab-A11c",
+   "ub": "A 11c",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "ü und ö",
+   "h": "Hören und wiederholen Sie. ü: Sagen Sie i und machen Sie die Lippen rund wie bei u. ö: Sagen Sie e und machen Sie die Lippen rund wie bei o.",
+   "en": "Listen and repeat. ü: say i with round lips like u. ö: say e with round lips like o.",
+   "fa": "گوش کنید و تکرار کنید. برای ü صدای i را بگویید و لب‌ها را مثل u گرد کنید. برای ö صدای e را بگویید و لب‌ها را مثل o گرد کنید.",
+   "rule": "ü = i with round lips; ö = e with round lips.",
+   "ruleFa": "ü مثل i با لب‌های گرد است و ö مثل e با لب‌های گرد.",
+   "type": "repeat",
+   "items": [
+    "über",
+    "Tür",
+    "Bücher",
+    "grün",
+    "fünfzehn",
+    "schön",
+    "Köln",
+    "Möhre",
+    "hören"
+   ]
+  },
+  {
+   "id": "ab-B1",
+   "ub": "B 1",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Meine Hobbys",
+   "h": "Was sind Ihre Hobbys? Schreiben Sie.",
+   "en": "What are your hobbies? Write.",
+   "fa": "سرگرمی‌های شما چیست؟ بنویسید.",
+   "rule": "Meine Hobbys sind … / Ich … gerne.",
+   "ruleFa": "Meine Hobbys sind … یا Ich … gerne.",
+   "type": "write",
+   "model": "Meine Hobbys sind Fußball spielen, kochen und Musik hören.",
+   "min": 4,
+   "max": 40,
+   "checks": [
+    [
+     "Hobbys / gerne",
+     "hobbys|gern"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B2a",
+   "ub": "B 2a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Die Wochentage",
+   "h": "Welcher Wochentag ist das auf Deutsch? Ordnen Sie zu.",
+   "en": "Which weekday is it in German? Match.",
+   "fa": "این روز هفته به آلمانی کدام است؟ وصل کنید.",
+   "rule": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. Many are like English (Monday – Montag).",
+   "ruleFa": "Montag دوشنبه، Dienstag سه‌شنبه، Mittwoch چهارشنبه، Donnerstag پنجشنبه، Freitag جمعه، Samstag شنبه، Sonntag یکشنبه.",
+   "type": "match",
+   "pairs": [
+    [
+     "Monday",
+     "Montag"
+    ],
+    [
+     "Tuesday",
+     "Dienstag"
+    ],
+    [
+     "Wednesday",
+     "Mittwoch"
+    ],
+    [
+     "Thursday",
+     "Donnerstag"
+    ],
+    [
+     "Friday",
+     "Freitag"
+    ],
+    [
+     "Saturday",
+     "Samstag"
+    ],
+    [
+     "Sunday",
+     "Sonntag"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B2b",
+   "ub": "B 2b",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Mein Lieblingstag",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "am + day: am Freitag, am Wochenende. zu Hause = at home.",
+   "ruleFa": "am پیش از روز: am Freitag، am Wochenende. zu Hause یعنی در خانه.",
+   "type": "match",
+   "pairs": [
+    [
+     "Am Freitag",
+     "gehen wir immer ins Café Orient."
+    ],
+    [
+     "Am Wochenende bin",
+     "ich nie zu Hause."
+    ],
+    [
+     "Der Sonntag",
+     "ist mein Lieblingstag."
+    ],
+    [
+     "Am Montag",
+     "habe ich immer Deutschkurs."
+    ]
+   ]
+  },
+  {
+   "id": "ab-B2c",
+   "ub": "B 2c",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "immer, oft, manchmal, nie",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "100 % = immer · 70 % = oft · 30 % = manchmal · 0 % = nie.",
+   "ruleFa": "۱۰۰ فیصد یعنی immer، ۷۰ فیصد oft، ۳۰ فیصد manchmal و صفر فیصد nie.",
+   "type": "choice",
+   "text": "(100 %) Am Wochenende spiele ich [immer*|nie] Fußball.\n(0 %) Am Sonntag bin ich [nie*|oft] im Büro.\n(30 %) [Manchmal*|Immer] kochen wir mit Freunden.\n(0 %) Ins Theater gehe ich [nie*|manchmal].\n(70 %) Ich trinke gerne Tee und esse auch sehr [oft*|nie] Kuchen.",
+   "lines": true
+  },
+  {
+   "id": "ab-B2d",
+   "ub": "B 2d",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Was machen sie am Wochenende?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "immer (100 %), oft, manchmal, nie (0 %).",
+   "ruleFa": "immer یعنی همیشه، oft یعنی اکثراً، manchmal یعنی گاهی، nie یعنی هرگز.",
+   "type": "gap",
+   "text": "Mina: Am Mittwoch gehen wir {immer} ins Schwimmbad. Das ist mein Lieblingstag.\nFarid: Am Wochenende bin ich {nie} zu Hause. Ich treffe immer Freunde.\nAylin: Der Samstag ist super! Wir kochen und essen zusammen. Oder {manchmal} gehen wir ins Restaurant. Wir essen sehr {oft} Kebab.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B3",
+   "ub": "B 3",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Am Wochenende gehen wir …",
+   "h": "Schreiben Sie den Satz. Beginnen Sie mit dem Wort in Klammern.",
+   "en": "Write the sentence. Start with the word in brackets.",
+   "fa": "جمله را بنویسید. با کلمهٔ داخل قوس شروع کنید.",
+   "rule": "The verb is always in position 2. If you start with am Wochenende, the subject comes after the verb: Am Wochenende gehen wir …",
+   "ruleFa": "فعل همیشه در جای دوم است. اگر جمله با am Wochenende شروع شود، فاعل بعد از فعل می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "gehen / ins Kino / am Wochenende / wir (Wir …)",
+     "Wir gehen am Wochenende ins Kino"
+    ],
+    [
+     "gehen / ins Kino / am Wochenende / wir (Am Wochenende …)",
+     "Am Wochenende gehen wir ins Kino"
+    ],
+    [
+     "gehen / ins Café / am Freitag / ich (Am Freitag …)",
+     "Am Freitag gehe ich ins Café"
+    ],
+    [
+     "sein / am Sonntag / zu Hause / ich (Am Sonntag …)",
+     "Am Sonntag bin ich zu Hause"
+    ],
+    [
+     "am Samstag / ich / treffen / meine Freunde (Am Samstag …)",
+     "Am Samstag treffe ich meine Freunde"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B4",
+   "ub": "B 4",
+   "sec": "Hören",
+   "tag": "zahlen",
+   "t": "Hören: Freizeit in Hamburg",
+   "h": "Hören Sie und ergänzen Sie.",
+   "en": "Listen and fill in the gaps.",
+   "fa": "گوش کنید و جاهای خالی را پر کنید.",
+   "rule": "Big numbers: tausend = 1000. zweitausendfünfhundert = 2500.",
+   "ruleFa": "عددهای بزرگ: tausend یعنی هزار. zweitausendfünfhundert یعنی 2500.",
+   "type": "gap",
+   "text": "{2500} Restaurants · {60} Clubs · {35} Kinos · {40} Theater",
+   "lines": true,
+   "say": [
+    [
+     "T",
+     "Hamburg hat zweitausendfünfhundert Restaurants, sechzig Clubs, fünfunddreißig Kinos und vierzig Theater."
+    ]
+   ]
+  },
+  {
+   "id": "ab-B5",
+   "ub": "B 5",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Fragen schreiben",
+   "h": "Schreiben Sie die Fragen richtig.",
+   "en": "Write the questions correctly.",
+   "fa": "سوال‌ها را درست بنویسید.",
+   "rule": "W-question: W-word + verb + subject. Yes/no question: verb first.",
+   "ruleFa": "سوال با کلمهٔ W: کلمهٔ سوالی، فعل، فاعل. سوال بله/نه با فعل شروع می‌شود.",
+   "type": "build",
+   "items": [
+    [
+     "WASMACHSTDUAMWOCHENENDE?",
+     "Was machst du am Wochenende"
+    ],
+    [
+     "WOHINGEHSTDU?",
+     "Wohin gehst du"
+    ],
+    [
+     "WASSINDDEINEHOBBYS?",
+     "Was sind deine Hobbys"
+    ],
+    [
+     "GEHSTDUHEUTEINSKINO?",
+     "Gehst du heute ins Kino"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B6a",
+   "ub": "B 6a",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "treffen, fahren, lesen …",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Vowel change in du and er/sie/es: treffen → triffst, fahren → fährst, lesen → liest, einladen → lädst ein, fernsehen → siehst fern.",
+   "ruleFa": "تغییر حرف صدادار برای du و er: treffen → triffst، fahren → fährst، lesen → liest، einladen → lädst ein، fernsehen → siehst fern.",
+   "type": "gap",
+   "text": "treffen: du {triffst} · er {trifft}\nfahren: du {fährst} · sie {fährt}\nlesen: du {liest} · es {liest}\neinladen: du {lädst} ein · er {lädt} ein\nfernsehen: du {siehst} fern · sie {sieht} fern",
+   "lines": true
+  },
+  {
+   "id": "ab-B6b",
+   "ub": "B 6b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Das ist Jonas",
+   "h": "Ergänzen Sie die Verben in der richtigen Form.",
+   "en": "Fill in the verbs in the right form.",
+   "fa": "فعل‌ها را به شکل درست بنویسید.",
+   "rule": "er spricht, fährt, trifft, lädt … ein, isst, liest, sieht … fern.",
+   "ruleFa": "er spricht، fährt، trifft، lädt … ein، isst، liest، sieht … fern.",
+   "type": "gap",
+   "text": "Er heißt Jonas und er {spricht} (sprechen) gut Dari. Jonas {fährt} (fahren) gerne Rad. Er {trifft} (treffen) gerne seine Freunde oder er {lädt} seine Freunde ein (einladen). Jonas {isst} (essen) gerne Kebab. Er {liest} (lesen) viel und er {sieht} manchmal fern (fernsehen)."
+  },
+  {
+   "id": "ab-B6c",
+   "ub": "B 6c",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Das ist Sara",
+   "h": "Ergänzen Sie die Verben in der richtigen Form.",
+   "en": "Fill in the verbs in the right form.",
+   "fa": "فعل‌ها را به شکل درست بنویسید.",
+   "rule": "sie liest, fährt, trifft, lädt … ein, sieht … fern, kocht, liebt, spricht.",
+   "ruleFa": "sie liest، fährt، trifft، lädt … ein، sieht … fern، kocht، liebt، spricht.",
+   "type": "gap",
+   "text": "Sara {liest} (lesen) viel und sie {fährt} (fahren) gerne Bus. Am Wochenende {trifft} (treffen) sie immer ihre Freundinnen. Manchmal {lädt} sie auch Freunde ein (einladen). Sara {sieht} gerne fern (fernsehen) und sie {kocht} (kochen) gerne. Und sie {liebt} (lieben) Sprachen. Sie {spricht} (sprechen) Dari, Deutsch und Englisch."
+  },
+  {
+   "id": "ab-B6d",
+   "ub": "B 6d",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Fragen in der du-Form",
+   "h": "Schreiben Sie die Frage in der du-Form.",
+   "en": "Write the question in the du form.",
+   "fa": "سوال را به شکل du بنویسید.",
+   "rule": "Yes/no question: verb (du-form) first: Liest du gerne? Triffst du …? Lädst du … ein?",
+   "ruleFa": "سوال بله/نه با فعل شروع می‌شود: Liest du gerne؟ Triffst du …؟ Lädst du … ein؟",
+   "type": "build",
+   "items": [
+    [
+     "… ? – Ja, ich lese sehr gerne.",
+     "Liest du gerne"
+    ],
+    [
+     "… am Sonntag? – Nein, ich treffe meine Freunde am Freitag.",
+     "Triffst du deine Freunde am Sonntag"
+    ],
+    [
+     "… gerne? – Ja, ich fahre gerne Rad.",
+     "Fährst du gerne Rad"
+    ],
+    [
+     "… gerne? – Ja, ich esse gerne Pizza.",
+     "Isst du gerne Pizza"
+    ],
+    [
+     "…? – Ja, ich lade oft Freunde ein.",
+     "Lädst du oft Freunde ein"
+    ],
+    [
+     "…? – Nein, ich spreche nicht Russisch.",
+     "Sprichst du Russisch"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B7",
+   "ub": "B 7",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Geheimschrift",
+   "h": "Hier ist 1 = i, 3 = e, 7 = t. Schreiben Sie richtig.",
+   "en": "Here 1 = i, 3 = e, 7 = t. Write it correctly.",
+   "fa": "اینجا 1 یعنی i، 3 یعنی e و 7 یعنی t. درست بنویسید.",
+   "rule": "Replace the numbers: 1 → i, 3 → e, 7 → t. Nouns start with a capital letter.",
+   "ruleFa": "عددها را عوض کنید: 1 به i، 3 به e و 7 به t. اسم‌ها با حرف کلان شروع می‌شوند.",
+   "type": "build",
+   "items": [
+    [
+     "Was s1nd d31n3 Hobbys?",
+     "Was sind deine Hobbys"
+    ],
+    [
+     "1ch arb3173 v13l.",
+     "Ich arbeite viel"
+    ],
+    [
+     "1ch mach3 Spor7.",
+     "Ich mache Sport"
+    ],
+    [
+     "1ch g3h3 1n d3n Park.",
+     "Ich gehe in den Park"
+    ],
+    [
+     "1ch l3s3 g3rn3.",
+     "Ich lese gerne"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B8",
+   "ub": "B 8",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "in den, ins oder in die?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "der → in den · das → ins · die → in die.",
+   "ruleFa": "der → in den · das → ins · die → in die.",
+   "type": "choice",
+   "text": "der Kurs → [in den*|ins|in die]\ndas Theater → [ins*|in den|in die]\ndie Stadt → [in die*|in den|ins]\nder Park → [in den*|ins|in die]\nder Club → [in den*|ins|in die]\ndie Disco → [in die*|in den|ins]\ndas Fitness-Studio → [ins*|in den|in die]\ndas Konzert → [ins*|in den|in die]",
+   "lines": true
+  },
+  {
+   "id": "ab-B9",
+   "ub": "B 9",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wohin geht ihr?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "die Stadt, die Disco → in die · das Kino, das Theater, das Café → ins · der Park → in den.",
+   "ruleFa": "die Stadt و die Disco → in die · das Kino، das Theater و das Café → ins · der Park → in den.",
+   "type": "gap",
+   "text": "◆ Wohin geht ihr denn? ○ Wir gehen {in die} Stadt und dann {ins} Kino.\n◆ Gehen wir {ins} Theater? ○ Nein, wir gehen {in die} Disco.\n◆ Ich gehe {in den} Park. Ich möchte joggen. ○ Ich nicht. Ich gehe {ins} Café.",
+   "lines": true
+  },
+  {
+   "id": "ab-B10a",
+   "ub": "B 10a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Welches Verb passt?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "ins Kino gehen, Pizza essen, Klavier spielen, Musik hören, die Familie besuchen.",
+   "ruleFa": "ins Kino gehen، Pizza essen، Klavier spielen، Musik hören، die Familie besuchen.",
+   "type": "choice",
+   "text": "Am Freitag [gehen*|sehen] Omid und ich ins Kino.\nDann gehen wir ins Restaurant und [essen*|machen] Pizza.\nAm Samstag [spiele*|fahre] ich Gitarre.\nAm Abend [hören*|tanzen] wir Musik.\nAm Sonntag [besuche*|kaufe] ich meine Familie.",
+   "lines": true
+  },
+  {
+   "id": "ab-B10b",
+   "ub": "B 10b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Der Infinitiv",
+   "h": "Schreiben Sie den Infinitiv.",
+   "en": "Write the infinitive.",
+   "fa": "مصدر را بنویسید.",
+   "rule": "Infinitive = the dictionary form: liest → lesen, trifft → treffen, lädt ein → einladen.",
+   "ruleFa": "مصدر شکل فعل در قاموس است: liest → lesen، trifft → treffen، lädt ein → einladen.",
+   "type": "gap",
+   "text": "Sie macht oft Sport. → {machen}\nSie hört Musik. → {hören}\nEr lädt Freunde ein. → {einladen}\nDu triffst Lena. → {treffen}\nIch fahre Rad. → {fahren}\nSie liest viel. → {lesen}\nEr spricht Dari. → {sprechen}\nWir sehen fern. → {fernsehen}",
+   "lines": true
+  },
+  {
+   "id": "ab-B11",
+   "ub": "B 11",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Satz-Karten",
+   "h": "Schreiben Sie die Sätze richtig.",
+   "en": "Write the sentences correctly.",
+   "fa": "جمله‌ها را درست بنویسید.",
+   "rule": "Subject + verb + gerne / oft / manchmal + rest.",
+   "ruleFa": "فاعل، فعل، بعد gerne یا oft یا manchmal، بعد بقیه.",
+   "type": "build",
+   "items": [
+    [
+     "Tennis / Ich spiele oft",
+     "Ich spiele oft Tennis"
+    ],
+    [
+     "ins Kino / Ich gehe manchmal",
+     "Ich gehe manchmal ins Kino"
+    ],
+    [
+     "fern / Ich sehe viel",
+     "Ich sehe viel fern"
+    ],
+    [
+     "gerne Yoga / Ich mache",
+     "Ich mache gerne Yoga"
+    ],
+    [
+     "manchmal Freunde ein / Ich lade",
+     "Ich lade manchmal Freunde ein"
+    ],
+    [
+     "meine Oma / Ich besuche gerne",
+     "Ich besuche gerne meine Oma"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B12",
+   "ub": "B 12",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Und du?",
+   "h": "Schreiben Sie Fragen in der du-Form.",
+   "en": "Write questions in the du form.",
+   "fa": "سوال‌ها را به شکل du بنویسید.",
+   "rule": "Ich spiele → Spielst du …? · Ich sehe fern → Siehst du … fern? · Ich lade … ein → Lädst du … ein?",
+   "ruleFa": "Ich spiele → Spielst du؟ · Ich sehe fern → Siehst du … fern؟ · Ich lade … ein → Lädst du … ein؟",
+   "type": "build",
+   "items": [
+    [
+     "Ich spiele oft Tennis.",
+     "Spielst du oft Tennis"
+    ],
+    [
+     "Ich sehe viel fern.",
+     "Siehst du viel fern"
+    ],
+    [
+     "Ich mache gerne Yoga.",
+     "Machst du gerne Yoga"
+    ],
+    [
+     "Ich lade manchmal Freunde ein.",
+     "Lädst du manchmal Freunde ein"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B13",
+   "ub": "B 13",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Was machen Sie gerne?",
+   "h": "Und Sie? Was machen Sie gerne? Wie oft? Schreiben Sie.",
+   "en": "And you? What do you like doing? How often? Write.",
+   "fa": "و شما؟ چه کاری را دوست دارید؟ چند وقت یک بار؟ بنویسید.",
+   "rule": "Ich … gerne … · Am Wochenende … ich oft / manchmal …",
+   "ruleFa": "Ich … gerne … · Am Wochenende … ich oft یا manchmal …",
+   "type": "write",
+   "model": "Ich spiele gerne Volleyball. Am Wochenende treffe ich oft Freunde. Manchmal gehe ich ins Kino.",
+   "min": 10,
+   "max": 60,
+   "checks": [
+    [
+     "gerne",
+     "\\bgern(e)?\\b"
+    ],
+    [
+     "oft / manchmal / immer / nie",
+     "\\b(oft|manchmal|immer|nie)\\b"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B14a",
+   "ub": "B 14a",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Das stimmt!",
+   "h": "Positiv 🙂 oder negativ 🙁? Wählen Sie.",
+   "en": "Positive 🙂 or negative 🙁? Choose.",
+   "fa": "مثبت 🙂 است یا منفی 🙁؟ انتخاب کنید.",
+   "rule": "Agree: Das stimmt. / Das ist richtig. Disagree: Das stimmt nicht. / Das ist falsch.",
+   "ruleFa": "موافقت: Das stimmt یا Das ist richtig. مخالفت: Das stimmt nicht یا Das ist falsch.",
+   "type": "choice",
+   "text": "Das stimmt. [🙂*|🙁]\nDas ist falsch. [🙁*|🙂]\nDas stimmt nicht. [🙁*|🙂]\nDas ist richtig. [🙂*|🙁]",
+   "lines": true
+  },
+  {
+   "id": "ab-B14b",
+   "ub": "B 14b",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Vokale: kurz oder lang?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Short vowel before two consonants (triffst, isst); long vowel with ie, ä+one consonant, h (liest, fährst, siehst).",
+   "ruleFa": "حرف صدادار پیش از دو حرف بی‌صدا کوتاه است، مثل triffst و isst. با ie یا h کشیده است، مثل liest و siehst.",
+   "type": "choice",
+   "text": "triffst [kurz*|lang]\nfährst [lang*|kurz]\nnimmst [kurz*|lang]\nliest [lang*|kurz]\nisst [kurz*|lang]\nsiehst [lang*|kurz]\nsprichst [kurz*|lang]",
+   "lines": true,
+   "say": [
+    [
+     "C",
+     "triffst"
+    ],
+    [
+     "T",
+     "fährst"
+    ],
+    [
+     "C",
+     "nimmst"
+    ],
+    [
+     "T",
+     "liest"
+    ],
+    [
+     "C",
+     "isst"
+    ],
+    [
+     "T",
+     "siehst"
+    ],
+    [
+     "C",
+     "sprichst"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B14c",
+   "ub": "B 14c",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "du-Formen sprechen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Short: triffst, nimmst, isst, sprichst. Long: fährst, liest, lädst, siehst.",
+   "ruleFa": "کوتاه: triffst، nimmst، isst، sprichst. کشیده: fährst، liest، lädst، siehst.",
+   "type": "repeat",
+   "items": [
+    "triffst",
+    "fährst",
+    "nimmst",
+    "liest",
+    "isst",
+    "lädst",
+    "siehst",
+    "sprichst"
+   ]
+  },
+  {
+   "id": "ab-B14d",
+   "ub": "B 14d",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Wochentage: Wo ist der Akzent?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Weekdays are stressed on the first syllable: MONtag, DIENStag … Mittwoch too: MITTwoch.",
+   "ruleFa": "روزهای هفته روی هجای اول تکیه دارند: MONtag، DIENStag، MITTwoch.",
+   "type": "choice",
+   "text": "[MON-tag*|mon-TAG]\n[DIENS-tag*|diens-TAG]\n[MITT-woch*|mitt-WOCH]\n[DON-ners-tag*|don-NERS-tag]\n[FREI-tag*|frei-TAG]\n[SAMS-tag*|sams-TAG]\n[SONN-tag*|sonn-TAG]",
+   "lines": true,
+   "say": [
+    [
+     "C",
+     "Montag"
+    ],
+    [
+     "T",
+     "Dienstag"
+    ],
+    [
+     "C",
+     "Mittwoch"
+    ],
+    [
+     "T",
+     "Donnerstag"
+    ],
+    [
+     "C",
+     "Freitag"
+    ],
+    [
+     "T",
+     "Samstag"
+    ],
+    [
+     "C",
+     "Sonntag"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B14e",
+   "ub": "B 14e",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Wochentage sprechen",
+   "h": "Hören und wiederholen Sie. Achten Sie auf den Akzent.",
+   "en": "Listen and repeat. Pay attention to the stress.",
+   "fa": "گوش کنید و تکرار کنید. به تکیه دقت کنید.",
+   "rule": "Stress on the first syllable: MONtag, DIENStag, MITTwoch …",
+   "ruleFa": "تکیه روی هجای اول: MONtag، DIENStag، MITTwoch.",
+   "type": "repeat",
+   "items": [
+    "Montag",
+    "Dienstag",
+    "Mittwoch",
+    "Donnerstag",
+    "Freitag",
+    "Samstag",
+    "Sonntag"
+   ]
+  },
+  {
+   "id": "ab-C1",
+   "ub": "C 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wochentage rechnen",
+   "h": "Welcher Wochentag ist das? Schreiben Sie.",
+   "en": "Which weekday is it? Write.",
+   "fa": "کدام روز هفته است؟ بنویسید.",
+   "rule": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag.",
+   "ruleFa": "Montag، Dienstag، Mittwoch، Donnerstag، Freitag، Samstag، Sonntag.",
+   "type": "gap",
+   "text": "Dienstag plus zwei = {Donnerstag}\nDonnerstag plus eins = {Freitag}\nSamstag plus drei = {Dienstag}\nFreitag minus vier = {Montag}\nMontag minus zwei = {Samstag}\nMittwoch plus vier = {Sonntag}\nSonntag plus drei = {Mittwoch}",
+   "lines": true
+  },
+  {
+   "id": "ab-C2a",
+   "ub": "C 2a",
+   "sec": "Wortschatz",
+   "tag": "zahlen",
+   "t": "Zeit",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "60 Sekunden = 1 Minute · 60 Minuten = 1 Stunde · 24 Stunden = 1 Tag · 7 Tage = 1 Woche · 12 Monate = 1 Jahr.",
+   "ruleFa": "۶۰ ثانیه یک دقیقه، ۶۰ دقیقه یک ساعت، ۲۴ ساعت یک روز، ۷ روز یک هفته، ۱۲ ماه یک سال.",
+   "type": "gap",
+   "text": "Eine Minute hat sechzig {Sekunden}.\nEine Stunde hat sechzig {Minuten}.\nEin Tag hat {vierundzwanzig} Stunden.\nEine Woche hat {sieben} Tage.\nEin Jahr hat zwölf {Monate}.",
+   "lines": true
+  },
+  {
+   "id": "ab-C2b",
+   "ub": "C 2b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "kurz oder lang?",
+   "h": "Kurz oder lang? Was denken Sie? Wählen Sie.",
+   "en": "Short or long? What do you think? Choose.",
+   "fa": "کوتاه است یا طولانی؟ نظر شما چیست؟ انتخاب کنید.",
+   "rule": "Das ist kurz. = It is short. Das ist lang. = It is long.",
+   "ruleFa": "Das ist kurz یعنی کوتاه است و Das ist lang یعنی طولانی است.",
+   "type": "choice",
+   "text": "Ein Wochenende am Meer: Das ist [kurz*|lang].\nDrei Stunden Mathe-Prüfung: Das ist [lang*|kurz].\nFünf Minuten Pause: Das ist [kurz*|lang].\nZehn Stunden im Bus: Das ist [lang*|kurz].",
+   "lines": true
+  },
+  {
+   "id": "ab-C3a",
+   "ub": "C 3a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Die Monate",
+   "h": "Ordnen Sie die Buchstaben und schreiben Sie den Monat.",
+   "en": "Unscramble the letters and write the month.",
+   "fa": "حروف را مرتب کنید و نام ماه را بنویسید.",
+   "rule": "Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember.",
+   "ruleFa": "Januar، Februar، März، April، Mai، Juni، Juli، August، September، Oktober، November، Dezember.",
+   "type": "gap",
+   "text": "rauJan → {Januar}\nzärM → {März}\nliprA → {April}\niuJn → {Juni}\nustuAg → {August}\nkObtore → {Oktober}\nvorNembe → {November}\nmeDzbeer → {Dezember}",
+   "lines": true
+  },
+  {
+   "id": "ab-C3b",
+   "ub": "C 3b",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "der, die oder das?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "All days and months are der (der Montag, der Mai). Time: die Sekunde, die Minute, die Stunde, die Woche · der Tag, der Monat · das Jahr.",
+   "ruleFa": "همهٔ روزها و ماه‌ها der هستند. die Sekunde، die Minute، die Stunde، die Woche · der Tag، der Monat · das Jahr.",
+   "type": "choice",
+   "text": "[der*|die|das] Freitag\n[der*|die|das] Juli\n[die*|der|das] Woche\n[das*|der|die] Jahr\n[die*|der|das] Stunde\n[der*|die|das] Monat\n[die*|der|das] Minute\n[der*|die|das] Tag",
+   "lines": true
+  },
+  {
+   "id": "ab-C4",
+   "ub": "C 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Sport in der Natur",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "schwimmen, wandern, Rad fahren, Golf spielen, walken, joggen.",
+   "ruleFa": "schwimmen شنا، wandern پیاده‌روی در کوه، Rad fahren بایسکل‌رانی، Golf spielen، walken، joggen.",
+   "type": "gap",
+   "text": "🏊 Im See kann man {schwimmen}.\n⛰️ In den Bergen kann man {wandern}.\n🚴 Auf dem Radweg kann man Rad {fahren}.\n⛳ Auf dem Golfplatz kann man Golf {spielen}.\n🏃 Im Park kann man {joggen}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C5",
+   "ub": "C 5",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Ein Wochenende am See",
+   "h": "Lesen Sie das Programm. Was finden Sie cool? Schreiben Sie. – Wochenende am See: Am Samstag: schwimmen, Boot fahren, grillen, Volleyball spielen. Am Sonntag: wandern, Yoga, Frühstück am See, Musik am Abend.",
+   "en": "Read the programme. What do you find cool? Write.",
+   "fa": "برنامه را بخوانید. چه چیزی را جالب می‌دانید؟ بنویسید.",
+   "rule": "Ich finde … cool. / … finde ich super.",
+   "ruleFa": "Ich finde … cool یا … finde ich super.",
+   "type": "write",
+   "model": "Ich finde schwimmen, grillen und Musik am Abend cool.",
+   "min": 4,
+   "max": 40,
+   "checks": [
+    [
+     "cool / super / toll",
+     "cool|super|toll"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C6",
+   "ub": "C 6",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "Wo ist können?",
+   "h": "Ist das eine Form von können? Wählen Sie.",
+   "en": "Is it a form of können? Choose.",
+   "fa": "آیا این شکلی از فعل können است؟ انتخاب کنید.",
+   "rule": "können: ich kann, du kannst, er/sie kann, wir können, ihr könnt, sie/Sie können.",
+   "ruleFa": "können: ich kann، du kannst، er kann، wir können، ihr könnt، sie können.",
+   "type": "choice",
+   "text": "Wir können am Samstag schwimmen. [können*|kein können]\nIhr könnt Volleyball spielen. [können*|kein können]\nDu kennst Lena. [kein können*|können]\nDu kannst Boot fahren. [können*|kein können]\nWir kochen am Abend. [kein können*|können]",
+   "lines": true
+  },
+  {
+   "id": "ab-C7",
+   "ub": "C 7",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "können",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "ich kann, du kannst, er/es/sie kann, wir können, ihr könnt, sie/Sie können.",
+   "ruleFa": "ich kann، du kannst، er و es و sie kann، wir können، ihr könnt، sie و Sie können.",
+   "type": "gap",
+   "text": "ich kann · du {kannst} · er/es/sie {kann} · wir {können} · ihr {könnt} · sie/Sie {können}"
+  },
+  {
+   "id": "ab-C8a",
+   "ub": "C 8a",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "können in der richtigen Form",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "können: kann, kannst, kann, können, könnt, können.",
+   "ruleFa": "können: kann، kannst، kann، können، könnt، können.",
+   "type": "gap",
+   "text": "Omid und Mina {können} ins Schwimmbad gehen.\nDu {kannst} am Sonntag in den Park gehen.\nIhr {könnt} auch Freunde besuchen.\nWir {können} Musik hören.\nSara {kann} am Samstag auch Rad fahren.\nUnd ich {kann} am Wochenende lesen.",
+   "lines": true
+  },
+  {
+   "id": "ab-C8b",
+   "ub": "C 8b",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "Satzklammer mit können",
+   "h": "Ordnen Sie die Wörter und schreiben Sie die Sätze.",
+   "en": "Put the words in order and write the sentences.",
+   "fa": "کلمه‌ها را مرتب کنید و جمله بنویسید.",
+   "rule": "können in position 2, the infinitive at the end: Wir können am Samstag schwimmen.",
+   "ruleFa": "können در جای دوم و مصدر در آخر جمله: Wir können am Samstag schwimmen.",
+   "type": "build",
+   "items": [
+    [
+     "können / Wir / grillen",
+     "Wir können grillen"
+    ],
+    [
+     "können / auch / wandern / Wir",
+     "Wir können auch wandern"
+    ],
+    [
+     "könnt / Ihr / Volleyball / spielen",
+     "Ihr könnt Volleyball spielen"
+    ],
+    [
+     "Oder ihr / ins Schwimmbad / könnt / gehen",
+     "Oder ihr könnt ins Schwimmbad gehen"
+    ],
+    [
+     "kannst / Und / du / joggen",
+     "Und du kannst joggen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C9",
+   "ub": "C 9",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "Welcher Satz ist richtig?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "können + infinitive at the END: Ihr könnt ins Schwimmbad gehen.",
+   "ruleFa": "können و مصدر در آخر جمله: Ihr könnt ins Schwimmbad gehen.",
+   "type": "choice",
+   "text": "Können wir auch grillen? [Ja, klar! Ihr könnt am Abend grillen.*|Ja, klar! Ihr könnt grillen am Abend.|Ja, klar! Ihr grillen könnt am Abend.]\nKönnen wir da auch schwimmen? [Ja, wir können schwimmen und Boot fahren.*|Ja, wir schwimmen können und Boot fahren.|Ja, wir könne schwimmen und Boot fahren.]\nKönnen wir auch wandern? [Ja, wir können am Sonntag wandern.*|Ja, wir kann am Sonntag wandern.|Ja, wir können wandern am Sonntag.]",
+   "lines": true
+  },
+  {
+   "id": "ab-C10",
+   "ub": "C 10",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Geheimschrift 2",
+   "h": "Hier ist 4 = a, 3 = e, 1 = i. Schreiben Sie richtig.",
+   "en": "Here 4 = a, 3 = e, 1 = i. Write it correctly.",
+   "fa": "اینجا 4 یعنی a، 3 یعنی e و 1 یعنی i. درست بنویسید.",
+   "rule": "Replace the numbers: 4 → a, 3 → e, 1 → i. Nouns and the first word start with a capital letter.",
+   "ruleFa": "عددها را عوض کنید: 4 به a، 3 به e و 1 به i. اسم‌ها و کلمهٔ اول با حرف کلان.",
+   "type": "build",
+   "items": [
+    [
+     "Und w4s m4ch3n w1r 4m Sonnt4g?",
+     "Und was machen wir am Sonntag"
+    ],
+    [
+     "1ch w31ß noch n1cht.",
+     "Ich weiß noch nicht"
+    ],
+    [
+     "W1r könn3n w4nd3rn.",
+     "Wir können wandern"
+    ],
+    [
+     "Und w1r könn3n gr1ll3n.",
+     "Und wir können grillen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C11",
+   "ub": "C 11",
+   "sec": "Hören",
+   "tag": "schreiben",
+   "t": "Diktat: Am Wochenende",
+   "h": "Hören Sie und schreiben Sie die Sätze.",
+   "en": "Listen and write the sentences.",
+   "fa": "گوش کنید و جمله‌ها را بنویسید.",
+   "rule": "können + infinitive at the end. Weekdays start with a capital letter.",
+   "ruleFa": "können و مصدر در آخر جمله. روزهای هفته با حرف کلان شروع می‌شوند.",
+   "type": "dict",
+   "items": [
+    "Am Samstag habe ich frei.",
+    "Wir können an den See fahren.",
+    "Dort können wir schwimmen und grillen.",
+    "Am Sonntag besuche ich meine Familie."
+   ]
+  },
+  {
+   "id": "ab-C12",
+   "ub": "C 12",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Monate: der Akzent",
+   "h": "Hören und wiederholen Sie. Achten Sie auf den Akzent.",
+   "en": "Listen and repeat. Pay attention to the stress.",
+   "fa": "گوش کنید و تکرار کنید. به تکیه دقت کنید.",
+   "rule": "JAnuar, FEbruar, Ap-RIL, JUni, JUli, Au-GUST, Sep-TEM-ber, Ok-TO-ber, No-VEM-ber, De-ZEM-ber.",
+   "ruleFa": "JAnuar، FEbruar، ApRIL، JUni، JUli، AuGUST، SepTEMber، OkTOber، NoVEMber، DeZEMber.",
+   "type": "repeat",
+   "items": [
+    "Januar",
+    "Februar",
+    "April",
+    "Juni",
+    "Juli",
+    "August",
+    "September",
+    "Oktober",
+    "November",
+    "Dezember"
+   ]
+  },
+  {
+   "id": "ab-D1",
+   "ub": "D 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Abkürzungen: Mo, Di …",
+   "h": "Wann? Schreiben Sie am + Wochentag.",
+   "en": "When? Write am + weekday.",
+   "fa": "چه وقت؟ am و روز هفته را بنویسید.",
+   "rule": "Short forms: Mo, Di, Mi, Do, Fr, Sa, So. When? → am Montag, am Dienstag …",
+   "ruleFa": "مخفف‌ها: Mo، Di، Mi، Do، Fr، Sa، So. برای چه وقت: am Montag، am Dienstag …",
+   "type": "gap",
+   "text": "Mo → {am Montag}\nDi → {am Dienstag}\nMi → {am Mittwoch}\nDo → {am Donnerstag}\nFr → {am Freitag}\nSa → {am Samstag}\nSo → {am Sonntag}",
+   "lines": true
+  },
+  {
+   "id": "ab-D2",
+   "ub": "D 2",
+   "sec": "Schreiben",
+   "tag": "modal",
+   "t": "Am Wochenende kann ich …",
+   "h": "Was können Sie am Wochenende machen? Schreiben Sie.",
+   "en": "What can you do at the weekend? Write.",
+   "fa": "در آخر هفته چه کارهایی می‌توانید انجام دهید؟ بنویسید.",
+   "rule": "Am Wochenende kann ich … + infinitive at the end.",
+   "ruleFa": "Am Wochenende kann ich … و مصدر در آخر جمله.",
+   "type": "write",
+   "model": "Am Wochenende kann ich lange schlafen. Ich kann Freunde treffen und Fußball spielen.",
+   "min": 8,
+   "max": 50,
+   "checks": [
+    [
+     "kann ich / ich kann",
+     "\\bkann\\b"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D3",
+   "ub": "D 3",
+   "sec": "Grammatik",
+   "tag": "trennbar",
+   "t": "Lenas Samstag: Infinitiv",
+   "h": "Schreiben Sie den Infinitiv.",
+   "en": "Write the infinitive.",
+   "fa": "مصدر را بنویسید.",
+   "rule": "Separable verbs: steht … auf → aufstehen, räumt … auf → aufräumen, kauft … ein → einkaufen, sieht … fern → fernsehen.",
+   "ruleFa": "فعل‌های جداشدنی: steht … auf → aufstehen، räumt … auf → aufräumen، kauft … ein → einkaufen، sieht … fern → fernsehen.",
+   "type": "gap",
+   "text": "Lena steht am Samstag um acht Uhr auf. → {aufstehen}\nSie duscht. → {duschen}\nDann frühstückt sie. → {frühstücken}\nVormittags räumt sie auf. → {aufräumen}\nDann kauft sie ein. → {einkaufen}\nAbends sieht sie fern. → {fernsehen}\nDann trifft sie Freunde. → {treffen}\nManchmal lädt sie Freunde ein. → {einladen}",
+   "lines": true
+  },
+  {
+   "id": "ab-D4a",
+   "ub": "D 4a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Tageszeiten",
+   "h": "Ordnen Sie die Buchstaben. Schreiben Sie die Tageszeit.",
+   "en": "Unscramble the letters. Write the time of day.",
+   "fa": "حروف را مرتب کنید و بخش روز را بنویسید.",
+   "rule": "morgens, vormittags, mittags, nachmittags, abends, nachts.",
+   "ruleFa": "morgens صبح، vormittags پیش از چاشت، mittags چاشت، nachmittags بعد از چاشت، abends شام، nachts شب.",
+   "type": "gap",
+   "text": "snergom → {morgens}\ngattivmors → {vormittags}\ngastmit → {mittags}\nsgattimhcan → {nachmittags}\nsdneba → {abends}\nsthcan → {nachts}",
+   "lines": true
+  },
+  {
+   "id": "ab-D4b",
+   "ub": "D 4b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wann ist das?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "07:00 morgens · 10:00 vormittags · 12:00 mittags · 15:00 nachmittags · 19:00 abends · 23:00 nachts.",
+   "ruleFa": "07:00 morgens · 10:00 vormittags · 12:00 mittags · 15:00 nachmittags · 19:00 abends · 23:00 nachts.",
+   "type": "match",
+   "pairs": [
+    [
+     "07:00",
+     "morgens"
+    ],
+    [
+     "10:00",
+     "vormittags"
+    ],
+    [
+     "12:00",
+     "mittags"
+    ],
+    [
+     "15:00",
+     "nachmittags"
+    ],
+    [
+     "19:00",
+     "abends"
+    ],
+    [
+     "23:00",
+     "nachts"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D5",
+   "ub": "D 5",
+   "sec": "Grammatik",
+   "tag": "trennbar",
+   "t": "W-Fragen mit trennbaren Verben",
+   "h": "Schreiben Sie die Fragen.",
+   "en": "Write the questions.",
+   "fa": "سوال‌ها را بنویسید.",
+   "rule": "W-word + verb + du + … + prefix at the end: Wann stehst du am Samstag auf? Yes/no: Räumst du … auf?",
+   "ruleFa": "کلمهٔ سوالی، فعل، du و پیشوند در آخر: Wann stehst du am Samstag auf؟ سوال بله/نه: Räumst du … auf؟",
+   "type": "build",
+   "items": [
+    [
+     "wann / aufstehen / du / am Sonntag",
+     "Wann stehst du am Sonntag auf"
+    ],
+    [
+     "frühstücken / was / du",
+     "Was frühstückst du"
+    ],
+    [
+     "was / du / anziehen",
+     "Was ziehst du an"
+    ],
+    [
+     "aufräumen / du / am Samstag",
+     "Räumst du am Samstag auf"
+    ],
+    [
+     "fernsehen / du / abends gerne",
+     "Siehst du abends gerne fern"
+    ],
+    [
+     "einladen / Freunde / wann / du",
+     "Wann lädst du Freunde ein"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D6a",
+   "ub": "D 6a",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Wann macht er das?",
+   "h": "Ordnen Sie die Wörter. Schreiben Sie die Sätze.",
+   "en": "Put the words in order. Write the sentences.",
+   "fa": "کلمه‌ها را مرتب کنید و جمله بنویسید.",
+   "rule": "Subject + verb + time + rest (+ prefix): Er kauft nachmittags gerne ein.",
+   "ruleFa": "فاعل، فعل، وقت، بقیه و در آخر پیشوند: Er kauft nachmittags gerne ein.",
+   "type": "build",
+   "items": [
+    [
+     "Reis / ich / mittags oft / essen",
+     "Ich esse mittags oft Reis"
+    ],
+    [
+     "nachmittags gerne / er / einkaufen",
+     "Er kauft nachmittags gerne ein"
+    ],
+    [
+     "spielen / sie / Gitarre / abends",
+     "Sie spielt abends Gitarre"
+    ],
+    [
+     "gehen / morgens oft / ich / in den Park",
+     "Ich gehe morgens oft in den Park"
+    ],
+    [
+     "sie / fernsehen / abends immer",
+     "Sie sieht abends immer fern"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D6b",
+   "ub": "D 6b",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Mit der Tageszeit beginnen",
+   "h": "Beginnen Sie den Satz mit der Tageszeit.",
+   "en": "Start the sentence with the time of day.",
+   "fa": "جمله را با بخش روز شروع کنید.",
+   "rule": "Verb stays in position 2: Morgens stehe ich … auf.",
+   "ruleFa": "فعل در جای دوم می‌ماند: Morgens stehe ich … auf.",
+   "type": "build",
+   "items": [
+    [
+     "Ich stehe morgens um sechs Uhr auf.",
+     "Morgens stehe ich um sechs Uhr auf"
+    ],
+    [
+     "Er kauft vormittags ein.",
+     "Vormittags kauft er ein"
+    ],
+    [
+     "Sie geht mittags ins Café.",
+     "Mittags geht sie ins Café"
+    ],
+    [
+     "Wir gehen nachmittags in den Park.",
+     "Nachmittags gehen wir in den Park"
+    ],
+    [
+     "Sie sieht abends immer fern.",
+     "Abends sieht sie immer fern"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D6c",
+   "ub": "D 6c",
+   "sec": "Schreiben",
+   "tag": "verbpos",
+   "t": "Mein Tag",
+   "h": "Und Sie? Was machen Sie morgens, mittags, abends …? Schreiben Sie.",
+   "en": "And you? What do you do in the morning, at noon, in the evening …? Write.",
+   "fa": "و شما؟ صبح، چاشت و شام چه کار می‌کنید؟ بنویسید.",
+   "rule": "Morgens … ich … · Mittags … · Abends …",
+   "ruleFa": "Morgens … ich … · Mittags … · Abends …",
+   "type": "write",
+   "model": "Morgens trinke ich Tee. Vormittags lerne ich Deutsch. Abends koche ich mit meiner Familie.",
+   "min": 9,
+   "max": 60,
+   "checks": [
+    [
+     "eine Tageszeit",
+     "morgens|vormittags|mittags|nachmittags|abends|nachts"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D7",
+   "ub": "D 7",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "müssen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "müssen = must / have to. Infinitive at the end: Ich muss Grammatik lernen.",
+   "ruleFa": "müssen یعنی باید. مصدر در آخر جمله: Ich muss Grammatik lernen.",
+   "type": "match",
+   "pairs": [
+    [
+     "Ich muss heute",
+     "Hausaufgaben machen."
+    ],
+    [
+     "Wir müssen am Samstag",
+     "die Wohnung aufräumen."
+    ],
+    [
+     "Du musst viel",
+     "Wasser trinken."
+    ],
+    [
+     "Freizeit",
+     "muss Spaß machen."
+    ]
+   ]
+  },
+  {
+   "id": "ab-D8",
+   "ub": "D 8",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "müssen: die Formen",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "ich muss, du musst, er/es/sie muss, wir müssen, ihr müsst, sie/Sie müssen.",
+   "ruleFa": "ich muss، du musst، er و es و sie muss، wir müssen، ihr müsst، sie و Sie müssen.",
+   "type": "gap",
+   "text": "ich {muss} lernen · du {musst} joggen · er {muss} schlafen · wir {müssen} einkaufen · ihr {müsst} duschen · sie {müssen} aufstehen"
+  },
+  {
+   "id": "ab-D9",
+   "ub": "D 9",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "müssen in der richtigen Form",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "muss, musst, muss, müssen, müsst, müssen.",
+   "ruleFa": "muss، musst، muss، müssen، müsst، müssen.",
+   "type": "gap",
+   "text": "◆ Was machst du? ○ Ich {muss} Wörter lernen. Um sechs ist der Deutschkurs.\n◆ Und was macht ihr am Wochenende? ○ Wir {müssen} arbeiten.\n◆ Ist Obst gesund? ○ Ja, klar! Du {musst} viel Obst essen.\n◆ Ihr {müsst} mal wieder Oma besuchen. ○ Ja, am Sonntag.\n◆ Wo ist Farid? ○ Er {muss} noch sein Zimmer aufräumen.",
+   "lines": true
+  },
+  {
+   "id": "ab-D10",
+   "ub": "D 10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was macht sie?",
+   "h": "Setzen Sie die Silben zusammen.",
+   "en": "Put the syllables together.",
+   "fa": "هجاها را کنار هم بگذارید.",
+   "rule": "schreiben, waschen, posten (Fotos online stellen).",
+   "ruleFa": "schreiben یعنی نوشتن، waschen یعنی شستن، posten یعنی گذاشتن عکس در انترنت.",
+   "type": "gap",
+   "text": "✍️ schrei + ben → {schreiben}\n🧺 wa + schen → {waschen}\n📱 pos + ten → {posten}",
+   "lines": true
+  },
+  {
+   "id": "ab-D11",
+   "ub": "D 11",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "Nur Stress!",
+   "h": "Ordnen Sie die Wörter und schreiben Sie die Sätze mit müssen.",
+   "en": "Put the words in order and write the sentences with müssen.",
+   "fa": "کلمه‌ها را مرتب کنید و جمله‌ها را با müssen بنویسید.",
+   "rule": "müssen in position 2 (muss, musst, müssen), infinitive at the end.",
+   "ruleFa": "müssen در جای دوم و مصدر در آخر جمله.",
+   "type": "build",
+   "items": [
+    [
+     "müssen / Ich / einkaufen",
+     "Ich muss einkaufen"
+    ],
+    [
+     "müssen / mein Zimmer / aufräumen / Ich",
+     "Ich muss mein Zimmer aufräumen"
+    ],
+    [
+     "Du / deine Oma / besuchen / müssen",
+     "Du musst deine Oma besuchen"
+    ],
+    [
+     "müssen / Er / gehen / zum Arzt",
+     "Er muss zum Arzt gehen"
+    ],
+    [
+     "Mina und Sara / telefonieren / müssen / noch",
+     "Mina und Sara müssen noch telefonieren"
+    ],
+    [
+     "müssen / Wir / waschen / am Wochenende",
+     "Wir müssen am Wochenende waschen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D12a",
+   "ub": "D 12a",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "müssen oder können?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "müssen = it is necessary. können = it is possible.",
+   "ruleFa": "müssen یعنی لازم است. können یعنی امکان دارد.",
+   "type": "choice",
+   "text": "◆ Wir haben keine Milch. ○ Ich weiß. Ich [muss*|kann] einkaufen.\n◆ Es ist zwölf! ○ Super! Jetzt [kann*|muss] ich Pause machen.\n◆ Sonntag! ○ Toll, wir [können*|müssen] lange schlafen.\n◆ Es ist schon acht! ○ Oh nein, ich [muss*|kann] ins Büro gehen.\n◆ Gehen wir ins Schwimmbad? ○ Nein, ich [muss*|kann] lernen. Die Prüfung ist morgen.",
+   "lines": true
+  },
+  {
+   "id": "ab-D12b",
+   "ub": "D 12b",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "Was ist richtig?",
+   "h": "Farids Post: Welche Form ist richtig? Wählen Sie.",
+   "en": "Farid's post: which form is correct? Choose.",
+   "fa": "پست Farid: کدام شکل درست است؟ انتخاب کنید.",
+   "rule": "ich muss + infinitive at the end. der Samstag / der Sonntag ist …",
+   "ruleFa": "ich muss و مصدر در آخر جمله. der Samstag و der Sonntag ist …",
+   "type": "choice",
+   "text": "Der Samstag [ist*|isst] schrecklich!\nIch [muss einkaufen*|einkaufen muss].\nIch muss die Wohnung aufräumen und [waschen*|wascht].\nUnd [der*|das] Sonntag? Nur Stress!\nIch muss [ins Fitness-Studio gehen*|gehen ins Fitness-Studio].\nUnd ich [muss*|müss] meine Familie besuchen.",
+   "lines": true
+  },
+  {
+   "id": "ab-D13a",
+   "ub": "D 13a",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "Fragen mit müssen",
+   "h": "Schreiben Sie die Fragen mit müssen (du-Form).",
+   "en": "Write the questions with müssen (du form).",
+   "fa": "سوال‌ها را با müssen به شکل du بنویسید.",
+   "rule": "W-word + musst + du + … + infinitive: Was musst du am Wochenende machen?",
+   "ruleFa": "کلمهٔ سوالی، musst، du و مصدر در آخر: Was musst du am Wochenende machen؟",
+   "type": "build",
+   "items": [
+    [
+     "was / am Wochenende machen – Einkaufen und waschen.",
+     "Was musst du am Wochenende machen"
+    ],
+    [
+     "wann / Deutsch lernen – Am Montag.",
+     "Wann musst du Deutsch lernen"
+    ],
+    [
+     "was / aufräumen – Mein Zimmer.",
+     "Was musst du aufräumen"
+    ],
+    [
+     "wann / deine Oma besuchen – Am Sonntag.",
+     "Wann musst du deine Oma besuchen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D13b",
+   "ub": "D 13b",
+   "sec": "Schreiben",
+   "tag": "modal",
+   "t": "Was muss ich am Wochenende machen?",
+   "h": "Und Sie? Was müssen Sie am Wochenende immer machen? Schreiben Sie.",
+   "en": "And you? What do you always have to do at the weekend? Write.",
+   "fa": "و شما؟ در آخر هفته همیشه چه کارهایی باید انجام دهید؟ بنویسید.",
+   "rule": "Am Wochenende muss ich … + infinitive.",
+   "ruleFa": "Am Wochenende muss ich … و مصدر در آخر.",
+   "type": "write",
+   "model": "Am Wochenende muss ich immer einkaufen und waschen. Ich muss auch meine Mutter anrufen.",
+   "min": 8,
+   "max": 50,
+   "checks": [
+    [
+     "muss",
+     "\\bmuss\\b"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D14",
+   "ub": "D 14",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Fragen schreiben",
+   "h": "Schreiben Sie die Frage zur Antwort.",
+   "en": "Write the question for the answer.",
+   "fa": "برای جواب سوال بنویسید.",
+   "rule": "Wann …? (time) · Wie spät ist es? · Was machst du …? · Kommst du …? (yes/no)",
+   "ruleFa": "Wann برای وقت، Wie spät ist es برای ساعت، Was machst du برای کار، Kommst du برای بله/نه.",
+   "type": "build",
+   "items": [
+    [
+     "… ? – Ins Kino? Abends. (wann / wir / ins Kino gehen)",
+     "Wann gehen wir ins Kino"
+    ],
+    [
+     "… ? – Halb drei. (wie spät / es / sein)",
+     "Wie spät ist es"
+    ],
+    [
+     "… ? – Ich stehe um sechs Uhr auf. (wann / du / aufstehen)",
+     "Wann stehst du auf"
+    ],
+    [
+     "… ? – Am Wochenende? Ich treffe Freunde. (was / du / am Wochenende / machen)",
+     "Was machst du am Wochenende"
+    ],
+    [
+     "… ? – Ja, gleich. (du / kommen)",
+     "Kommst du"
+    ]
+   ]
+  }
+ ]
 }
