@@ -1,626 +1,4430 @@
 {
-  "n": 3,
-  "title": "Essen und Trinken",
-  "titleEn": "Food and drink",
-  "titleFa": "خوردن و نوشیدن",
-  "kb": [33, 44],
-  "ub": [41, 58],
-  "lws": [57, 58],
-  "gx": 42,
-  "topics": [
-    "Wortschatz: Lebensmittel | Getränke | Farben | Preise | Mengen und Geld | Häufigkeitsangaben",
-    "Grammatik: Verbkonjugation sein, haben, Verben mit Vokalwechsel | Imperativ (du / Sie) | Nomen: Singular – Plural | Nullartikel | Verbposition im Satz | W-Fragen, Ja-/Nein-Fragen",
-    "Aussprache: Vokale a und o lang und kurz | Akzent im Satz | -ig am Wortende",
-    "Starten wir! Essen und Trinken · A Obst und Gemüse · B Tiere essen? · C Toast-Show! · D Farben essen",
-    "Xtra Lesen: Frühstück international"
+ "n": 3,
+ "title": "Essen und Trinken",
+ "titleEn": "Food and drink",
+ "titleFa": "خوردن و نوشیدن",
+ "kb": [
+  33,
+  44
+ ],
+ "ub": [
+  41,
+  58
+ ],
+ "lws": [
+  57,
+  58
+ ],
+ "gx": 42,
+ "topics": [
+  "Wortschatz: Lebensmittel | Getränke | Farben | Preise | Mengen und Geld | Häufigkeitsangaben",
+  "Grammatik: Verbkonjugation sein, haben, Verben mit Vokalwechsel | Imperativ (du / Sie) | Nomen: Singular – Plural | Nullartikel | Verbposition im Satz | W-Fragen, Ja-/Nein-Fragen",
+  "Aussprache: Vokale a und o lang und kurz | Akzent im Satz | -ig am Wortende",
+  "Starten wir! Essen und Trinken · A Obst und Gemüse · B Tiere essen? · C Toast-Show! · D Farben essen",
+  "Xtra Lesen: Frühstück international"
+ ],
+ "cando": [
+  [
+   "Ich kann Lebensmittel und Getränke auf Deutsch nennen.",
+   "Starten wir! 1 · A 1–5",
+   "Starten wir! 1–2 · A 1–5"
   ],
-  "cando": [
-    ["Ich kann Lebensmittel und Getränke auf Deutsch nennen.", "Starten wir! 1 · A 1–5", "Starten wir! 1–2 · A 1–5"],
-    ["Ich kann fragen, wie etwas auf Deutsch heißt und wie man es schreibt.", "A 6–7", "A 6–7"],
-    ["Ich kann um eine Wiederholung bitten (Noch einmal, bitte.).", "A 6–7", "A 6–7"],
-    ["Ich kann sagen, was ich gerne esse und trinke und wie oft (nie, manchmal, oft, immer).", "B 4–9", "B 3–10"],
-    ["Ich kann sagen, was wir haben und was wir brauchen.", "B 10–12", "B 11–12"],
-    ["Ich kann Farben nennen und Lebensmitteln zuordnen.", "B 13–16 · D 9", "B 13 · D 9"],
-    ["Ich kann über mein Frühstück sprechen und eine kleine Umfrage machen.", "C 1–13", "C 1–12"],
-    ["Ich kann nach Preisen und Mengen fragen und sagen, ob etwas teuer oder billig ist.", "D 1–5", "D 1–5"],
-    ["Ich kann einfache Tipps für gesundes Essen verstehen und geben (Imperativ).", "D 6–12", "D 6–12"],
-    ["Ich kann eine Einkaufsliste für mein Lieblingsessen schreiben.", "D 13–14", "D 13"]
+  [
+   "Ich kann fragen, wie etwas auf Deutsch heißt und wie man es schreibt.",
+   "A 6–7",
+   "A 6–7"
   ],
-  "cats": [
-    ["obst", "Obst und Gemüse", "Fruit and vegetables", "میوه و سبزی"],
-    ["getraenke", "Getränke", "Drinks", "نوشیدنی‌ها"],
-    ["lebensmittel", "Lebensmittel", "Food", "مواد خوراکی"],
-    ["einkaufen", "einkaufen", "Shopping", "سودا کردن"],
-    ["menge", "Wie viel?", "How much?", "چقدر؟"],
-    ["essengehen", "essen gehen", "Eating out", "بیرون غذا خوردن"],
-    ["weitere", "weitere Wörter", "More words", "کلمه‌های دیگر"],
-    ["deutsch", "Deutsch lernen", "Learning German", "آلمانی یاد گرفتن"],
-    ["haeufig", "Häufigkeit", "How often", "چند بار"],
-    ["farben", "Farben", "Colours", "رنگ‌ها"]
+  [
+   "Ich kann um eine Wiederholung bitten (Noch einmal, bitte.).",
+   "A 6–7",
+   "A 6–7"
   ],
-  "vocab": [
-    ["obst", "das Obst", "Sg.", "fruit", "میوه", "Obst ist gut und gesund.", "Fruit is good and healthy.", "میوه خوب و صحی است."],
-    ["obst", "die Banane", "-n", "banana", "کیله", "Kauf bitte Bananen!", "Please buy bananas!", "لطفاً کیله بخر!"],
-    ["obst", "die Orange", "-n", "orange", "مالته", "Eine Orange kostet fünfzig Cent.", "An orange costs fifty cents.", "یک مالته پنجاه سنت قیمت دارد."],
-    ["obst", "der Apfel", "¨", "apple", "سیب", "Wir essen gerne Äpfel.", "We like eating apples.", "ما سیب خوردن را خوش داریم."],
-    ["obst", "die Zitrone", "-n", "lemon", "لیمو", "Die Zitrone ist gelb.", "The lemon is yellow.", "لیمو زرد است."],
-    ["obst", "das Gemüse", "Sg.", "vegetables", "سبزی", "Ich esse viel Gemüse.", "I eat a lot of vegetables.", "من زیاد سبزی می‌خورم."],
-    ["obst", "die Kartoffel", "-n", "potato", "کچالو", "Kartoffeln sind billig.", "Potatoes are cheap.", "کچالو ارزان است."],
-    ["obst", "die Möhre", "-n", "carrot", "زردک", "Möhren sind gesund und billig.", "Carrots are healthy and cheap.", "زردک صحی و ارزان است."],
-    ["obst", "der Salat", "-e", "salad; lettuce", "سلاته", "Der Salat ist sehr gut.", "The salad is very good.", "سلاته بسیار خوب است."],
-
-    ["getraenke", "trinken", "", "to drink", "نوشیدن", "Was trinkst du gerne?", "What do you like to drink?", "چه چیزی نوشیدن را خوش داری؟"],
-    ["getraenke", "das Getränk", "-e", "drink", "نوشیدنی", "Tee ist mein Lieblingsgetränk.", "Tea is my favourite drink.", "چای نوشیدنی دلخواه من است."],
-    ["getraenke", "der Orangensaft", "¨-e", "orange juice", "آب مالته", "Zum Frühstück trinke ich Orangensaft.", "For breakfast I drink orange juice.", "برای صبحانه آب مالته می‌نوشم."],
-    ["getraenke", "das Wasser", "Sg.", "water", "آب", "Trink bitte viel Wasser!", "Please drink a lot of water!", "لطفاً زیاد آب بنوش!"],
-    ["getraenke", "der Apfelsaft", "¨-e", "apple juice", "آب سیب", "Der Apfelsaft kostet zwei Euro.", "The apple juice costs two euros.", "آب سیب دو یورو قیمت دارد."],
-    ["getraenke", "der Wein", "-e", "wine", "شراب", "Der Wein ist sehr teuer.", "The wine is very expensive.", "شراب بسیار گران است."],
-    ["getraenke", "die Cola", "-s", "cola", "کوکاکولا", "Die Kinder trinken gerne Cola.", "The children like drinking cola.", "اطفال نوشیدن کوکاکولا را خوش دارند."],
-    ["getraenke", "die Milch", "Sg.", "milk", "شیر", "Ich trinke Kaffee mit Milch.", "I drink coffee with milk.", "من قهوه را با شیر می‌نوشم."],
-    ["getraenke", "der Milchkaffee", "-s", "milky coffee, café au lait", "قهوهٔ شیردار", "Ein Milchkaffee, bitte!", "A milky coffee, please!", "یک قهوهٔ شیردار، لطفاً!"],
-
-    ["lebensmittel", "essen", "du isst, er isst", "to eat", "خوردن", "Isst du gerne Fisch?", "Do you like eating fish?", "ماهی خوردن را خوش داری؟"],
-    ["lebensmittel", "die Lebensmittel (Pl.)", "Pl.", "food, groceries", "مواد خوراکی", "Die Lebensmittel sind hier billig.", "The groceries are cheap here.", "مواد خوراکی این‌جا ارزان است."],
-    ["lebensmittel", "die Marmelade", "-n", "jam", "مربا", "Ich esse Brot mit Marmelade.", "I eat bread with jam.", "من نان را با مربا می‌خورم."],
-    ["lebensmittel", "das Milchprodukt", "-e", "dairy product", "محصول لبنی", "Käse und Joghurt sind Milchprodukte.", "Cheese and yoghurt are dairy products.", "پنیر و ماست محصولات لبنی هستند."],
-    ["lebensmittel", "der Käse", "Sg.", "cheese", "پنیر", "Hundert Gramm Käse, bitte.", "A hundred grams of cheese, please.", "صد گرام پنیر، لطفاً."],
-    ["lebensmittel", "der Joghurt", "Sg.", "yoghurt", "ماست", "Ich esse gerne Joghurt mit Obst.", "I like eating yoghurt with fruit.", "من ماست را با میوه خوش دارم."],
-    ["lebensmittel", "die Butter", "Sg.", "butter", "مسکه", "Brötchen mit Butter – das schmeckt mir!", "Bread rolls with butter – I like that!", "نان گرد با مسکه – این برایم مزه می‌دهد!"],
-    ["lebensmittel", "das Öl", "Sg.", "oil", "روغن", "Haben wir noch Öl?", "Do we still have oil?", "هنوز روغن داریم؟"],
-    ["lebensmittel", "der Reis", "Sg.", "rice", "برنج", "In Afghanistan essen wir oft Reis.", "In Afghanistan we often eat rice.", "در افغانستان ما اکثراً برنج می‌خوریم."],
-    ["lebensmittel", "das Fleisch", "Sg.", "meat", "گوشت", "Mein Bruder isst nie Fleisch.", "My brother never eats meat.", "برادرم هیچ‌وقت گوشت نمی‌خورد."],
-    ["lebensmittel", "der Fisch", "-e", "fish", "ماهی", "Wir essen manchmal Fisch mit Reis.", "We sometimes eat fish with rice.", "ما گاهی ماهی را با برنج می‌خوریم."],
-    ["lebensmittel", "das Hähnchen", "-", "chicken", "مرغ", "Das Hähnchen kostet sieben Euro.", "The chicken costs seven euros.", "مرغ هفت یورو قیمت دارد."],
-    ["lebensmittel", "der Hamburger", "-", "hamburger", "همبرگر", "Tom isst oft Hamburger.", "Tom often eats hamburgers.", "تام اکثراً همبرگر می‌خورد."],
-    ["lebensmittel", "das Brot", "-e", "bread", "نان", "Wir brauchen noch Brot.", "We still need bread.", "ما هنوز به نان ضرورت داریم."],
-    ["lebensmittel", "die Lasagne", "-n", "lasagne", "لازانیا", "Die Lasagne ist vegetarisch.", "The lasagne is vegetarian.", "این لازانیا بدون گوشت است."],
-    ["lebensmittel", "das Croissant", "-s", "croissant", "کروسان", "Manchmal esse ich ein Croissant.", "Sometimes I eat a croissant.", "گاهی یک کروسان می‌خورم."],
-    ["lebensmittel", "das Brötchen", "-", "bread roll", "نان گرد کوچک", "Sechs Brötchen, bitte.", "Six bread rolls, please.", "شش نان گرد کوچک، لطفاً."],
-    ["lebensmittel", "der Toast", "-s", "toast", "توست", "Ich esse Toast mit Honig.", "I eat toast with honey.", "من توست را با عسل می‌خورم."],
-    ["lebensmittel", "der Honig", "Sg.", "honey", "عسل", "Der Honig ist sehr gut.", "The honey is very good.", "عسل بسیار خوب است."],
-    ["lebensmittel", "das Ei", "-er", "egg", "تخم", "Zum Frühstück esse ich zwei Eier.", "For breakfast I eat two eggs.", "برای صبحانه دو تخم می‌خورم."],
-    ["lebensmittel", "die Wurst", "¨-e", "sausage", "سوسیج", "Wurst ist typisch deutsch.", "Sausage is typically German.", "سوسیج مخصوص آلمان است."],
-    ["lebensmittel", "der Schinken", "Sg.", "ham", "گوشت ران دودی", "Isst du gerne Schinken?", "Do you like eating ham?", "گوشت ران دودی را خوش داری؟"],
-
-    ["einkaufen", "einkaufen", "", "to do the shopping", "سودا کردن", "Wer kauft heute ein?", "Who is doing the shopping today?", "امروز کی سودا می‌کند؟"],
-    ["einkaufen", "einkaufen gehen", "", "to go shopping", "به سودا رفتن", "Ich gehe jetzt einkaufen.", "I'm going shopping now.", "من حالا به سودا می‌روم."],
-    ["einkaufen", "kaufen", "", "to buy", "خریدن", "Kauf bitte zwei Kilo Kartoffeln!", "Please buy two kilos of potatoes!", "لطفاً دو کیلو کچالو بخر!"],
-    ["einkaufen", "brauchen", "", "to need", "ضرورت داشتن", "Wir brauchen Milch und Eier.", "We need milk and eggs.", "ما به شیر و تخم ضرورت داریم."],
-    ["einkaufen", "der Preis", "-e", "price", "قیمت", "Die Preise sind hier gut.", "The prices are good here.", "قیمت‌ها این‌جا خوب است."],
-    ["einkaufen", "der Cent", "-s", "cent", "سنت", "Die Banane kostet neunzig Cent.", "The banana costs ninety cents.", "کیله نود سنت قیمت دارد."],
-    ["einkaufen", "der Euro", "-s", "euro", "یورو", "Das Brot kostet drei Euro.", "The bread costs three euros.", "نان سه یورو قیمت دارد."],
-    ["einkaufen", "billig", "", "cheap", "ارزان", "Ein Euro? Das ist billig!", "One euro? That's cheap!", "یک یورو؟ این ارزان است!"],
-    ["einkaufen", "teuer", "", "expensive", "گران", "Zehn Euro? Das ist aber teuer!", "Ten euros? That's really expensive!", "ده یورو؟ این بسیار گران است!"],
-    ["einkaufen", "kosten", "", "to cost", "قیمت داشتن", "Die Tomaten kosten drei Euro.", "The tomatoes cost three euros.", "بادنجان رومی سه یورو قیمت دارد."],
-    ["einkaufen", "Was kostet / kosten …?", "", "What does … cost? / What do … cost?", "… چند است؟", "Was kostet der Käse? – Zwei Euro.", "What does the cheese cost? – Two euros.", "پنیر چند است؟ – دو یورو."],
-    ["einkaufen", "Wie viel kostet / kosten …?", "", "How much is … / are …?", "… چقدر قیمت دارد؟", "Wie viel kosten die Eier?", "How much are the eggs?", "تخم‌ها چقدر قیمت دارند؟"],
-
-    ["menge", "das Kilo", "Sg.", "kilo", "کیلو", "Ein Kilo Äpfel, bitte.", "A kilo of apples, please.", "یک کیلو سیب، لطفاً."],
-    ["menge", "das Gramm", "Sg.", "gram", "گرام", "Ich möchte hundert Gramm Schinken.", "I'd like a hundred grams of ham.", "من صد گرام گوشت ران دودی می‌خواهم."],
-    ["menge", "die Flasche", "-n", "bottle", "بوتل", "Zwei Flaschen Wasser, bitte.", "Two bottles of water, please.", "دو بوتل آب، لطفاً."],
-    ["menge", "das Stück", "-e", "piece", "دانه", "Eier? Ja, sechs Stück, bitte.", "Eggs? Yes, six, please.", "تخم؟ بلی، شش دانه، لطفاً."],
-    ["menge", "der Liter", "-", "litre", "لیتر", "Ein Liter Milch kostet neunzig Cent.", "A litre of milk costs ninety cents.", "یک لیتر شیر نود سنت قیمت دارد."],
-    ["menge", "viel", "", "a lot, much", "زیاد", "Trinken Sie viel Wasser!", "Drink a lot of water!", "زیاد آب بنوشید!"],
-    ["menge", "wenig", "", "little, not much", "کم", "Ich esse wenig Fleisch.", "I eat little meat.", "من کم گوشت می‌خورم."],
-
-    ["essengehen", "essen gehen", "", "to eat out", "بیرون غذا خوردن", "Heute gehen wir essen.", "Today we're eating out.", "امروز ما برای غذا خوردن بیرون می‌رویم."],
-    ["essengehen", "das Restaurant", "-s", "restaurant", "رستورانت", "Das Restaurant ist klein, aber gut.", "The restaurant is small but good.", "رستورانت کوچک است، اما خوب است."],
-    ["essengehen", "Noch einmal, bitte.", "", "Once more, please.", "یک بار دیگر، لطفاً.", "Wie bitte? Noch einmal, bitte.", "Pardon? Once more, please.", "ببخشید؟ یک بار دیگر، لطفاً."],
-    ["essengehen", "der Koch", "¨-e", "cook, chef", "آشپز", "Der Koch kommt aus Italien.", "The chef comes from Italy.", "آشپز از ایتالیا است."],
-    ["essengehen", "die Köchin", "-nen", "female cook, chef", "آشپز زن", "Die Köchin kocht vegetarisch.", "The cook cooks vegetarian food.", "آشپز زن غذای بدون گوشت می‌پزد."],
-    ["essengehen", "der Grill", "Sg.", "grill, barbecue", "منقل", "Der Grill ist heiß.", "The grill is hot.", "منقل داغ است."],
-    ["essengehen", "das Essen", "Sg.", "food; meal", "غذا", "Das Essen ist super!", "The food is great!", "غذا عالی است!"],
-    ["essengehen", "der Gast", "¨-e", "guest", "مهمان", "Heute kommen acht Gäste.", "Eight guests are coming today.", "امروز هشت مهمان می‌آیند."],
-    ["essengehen", "Das schmeckt mir.", "", "I like (the taste of) that.", "این برایم مزه می‌دهد.", "Hm, Lasagne! Das schmeckt mir.", "Mmm, lasagne! I like that.", "هم، لازانیا! این برایم مزه می‌دهد."],
-    ["essengehen", "das Lieblingsessen", "Sg.", "favourite food", "غذای دلخواه", "Mein Lieblingsessen ist Kabuli Palau.", "My favourite food is Kabuli Palau.", "غذای دلخواه من قابلی پلو است."],
-    ["essengehen", "Was ist dein Lieblingsessen?", "", "What is your favourite food?", "غذای دلخواه تو چیست؟", "Was ist dein Lieblingsessen, Farid?", "What is your favourite food, Farid?", "فرید، غذای دلخواه تو چیست؟"],
-
-    ["weitere", "der Familienvater", "¨", "father of a family", "پدر فامیل", "Ahmad ist Familienvater und kocht gerne.", "Ahmad is a family man and likes cooking.", "احمد پدر فامیل است و آشپزی را خوش دارد."],
-    ["weitere", "der Student", "-en", "student", "محصل", "Der Student isst oft Pizza.", "The student often eats pizza.", "محصل اکثراً پیتزا می‌خورد."],
-    ["weitere", "die Studentin", "-nen", "female student", "محصل دختر", "Mina ist Studentin und isst vegetarisch.", "Mina is a student and eats vegetarian.", "مینا محصل است و غذای بدون گوشت می‌خورد."],
-    ["weitere", "richtig", "", "right, correct", "درست", "Ist das richtig? – Ja, richtig!", "Is that right? – Yes, right!", "این درست است؟ – بلی، درست!"],
-
-    ["deutsch", "Wie heißt das auf Deutsch?", "", "What's that called in German?", "این به آلمانی چه نام دارد؟", "Wie heißt das auf Deutsch? – Das ist eine Möhre.", "What's that in German? – That's a carrot.", "این به آلمانی چه نام دارد؟ – این یک زردک است."],
-    ["deutsch", "Und wie schreibt man das?", "", "And how do you spell that?", "و این را چطور می‌نویسند؟", "Und wie schreibt man das? – M-Ö-H-R-E.", "And how do you spell that? – M-Ö-H-R-E.", "و این را چطور می‌نویسند؟ – M-Ö-H-R-E."],
-    ["deutsch", "schreiben", "", "to write", "نوشتن", "Schreiben Sie bitte die Wörter.", "Please write the words.", "لطفاً کلمه‌ها را بنویسید."],
-    ["deutsch", "der Deutschlehrer", "-", "German teacher", "معلم آلمانی", "Mein Deutschlehrer kommt aus Berlin.", "My German teacher comes from Berlin.", "معلم آلمانی من از برلین است."],
-    ["deutsch", "die Deutschlehrerin", "-nen", "female German teacher", "معلم زن آلمانی", "Frau Klein ist Deutschlehrerin.", "Ms Klein is a German teacher.", "خانم کلاین معلم آلمانی است."],
-
-    ["weitere", "nur", "", "only", "فقط", "Ich trinke nur Wasser.", "I only drink water.", "من فقط آب می‌نوشم."],
-    ["weitere", "sehr", "", "very", "بسیار", "Die Lasagne ist sehr gut.", "The lasagne is very good.", "لازانیا بسیار خوب است."],
-    ["weitere", "für", "", "for", "برای", "Ich koche für meine Familie.", "I cook for my family.", "من برای فامیلم آشپزی می‌کنم."],
-    ["weitere", "das Leben", "-", "life", "زندگی", "Das Leben in Berlin ist schön.", "Life in Berlin is nice.", "زندگی در برلین مقبول است."],
-    ["weitere", "haben", "du hast, er hat", "to have", "داشتن", "Hast du Hunger? – Ja, sehr!", "Are you hungry? – Yes, very!", "گرسنه هستی؟ – بلی، بسیار!"],
-    ["weitere", "kochen", "", "to cook", "آشپزی کردن، پختن", "Mein Vater kocht sehr gut.", "My father cooks very well.", "پدرم بسیار خوب آشپزی می‌کند."],
-    ["weitere", "vegetarisch", "", "vegetarian", "بدون گوشت", "Wir essen montags vegetarisch.", "On Mondays we eat vegetarian.", "ما روزهای دوشنبه غذای بدون گوشت می‌خوریم."],
-    ["weitere", "der Tourist", "-en", "tourist", "سیاح", "Viele Touristen essen hier.", "Many tourists eat here.", "سیاحان زیادی این‌جا غذا می‌خورند."],
-    ["weitere", "die Touristin", "-nen", "female tourist", "سیاح زن", "Die Touristin kommt aus Japan.", "The tourist comes from Japan.", "سیاح زن از جاپان است."],
-    ["weitere", "als", "", "as (a job or role)", "به حیث", "Er arbeitet als Koch.", "He works as a cook.", "او به حیث آشپز کار می‌کند."],
-    ["weitere", "der Berliner", "-", "Berliner (man from Berlin)", "مرد برلینی", "Der Berliner isst gerne Currywurst.", "The Berliner likes eating currywurst.", "مرد برلینی کری‌وورست را خوش دارد."],
-    ["weitere", "die Berlinerin", "-nen", "Berliner (woman from Berlin)", "زن برلینی", "Lena ist Berlinerin.", "Lena is from Berlin.", "لینا برلینی است."],
-    ["weitere", "die Adresse", "-n", "address", "آدرس", "Wie ist die Adresse, bitte?", "What is the address, please?", "آدرس چیست، لطفاً؟"],
-    ["weitere", "die Webseite", "-n", "website", "ویب‌سایت", "Die Webseite ist sehr gut.", "The website is very good.", "ویب‌سایت بسیار خوب است."],
-    ["weitere", "das Tier", "-e", "animal", "حیوان", "Ich liebe Tiere.", "I love animals.", "من حیوانات را دوست دارم."],
-    ["weitere", "der Vegetarier", "-", "vegetarian", "گیاه‌خوار", "Bist du Vegetarier? – Ja.", "Are you a vegetarian? – Yes.", "تو گیاه‌خوار هستی؟ – بلی."],
-    ["weitere", "die Vegetarierin", "-nen", "female vegetarian", "گیاه‌خوار زن", "Meine Schwester ist Vegetarierin.", "My sister is a vegetarian.", "خواهرم گیاه‌خوار است."],
-    ["weitere", "gut", "", "good", "خوب", "Der Kaffee ist gut.", "The coffee is good.", "قهوه خوب است."],
-    ["weitere", "wir", "", "we", "ما", "Wir sind Vegetarier.", "We are vegetarians.", "ما گیاه‌خوار هستیم."],
-    ["weitere", "ihr", "", "you (plural, informal)", "شما، جمع غیر رسمی", "Was esst ihr gerne?", "What do you (all) like eating?", "شما چه چیزی خوردن را خوش دارید؟"],
-    ["weitere", "gesund", "", "healthy", "صحی، صحتمند", "Obst und Gemüse sind gesund.", "Fruit and vegetables are healthy.", "میوه و سبزی صحی است."],
-
-    ["haeufig", "nie", "", "never", "هیچ‌وقت", "Ich trinke nie Kaffee.", "I never drink coffee.", "من هیچ‌وقت قهوه نمی‌نوشم."],
-    ["haeufig", "manchmal", "", "sometimes", "گاهی", "Manchmal essen wir Pizza.", "Sometimes we eat pizza.", "گاهی ما پیتزا می‌خوریم."],
-    ["haeufig", "oft", "", "often", "اکثراً", "Ich esse oft Reis mit Gemüse.", "I often eat rice with vegetables.", "من اکثراً برنج با سبزی می‌خورم."],
-    ["haeufig", "immer", "", "always", "همیشه", "Zum Frühstück trinkt Ali immer Tee.", "For breakfast Ali always drinks tea.", "علی برای صبحانه همیشه چای می‌نوشد."],
-
-    ["weitere", "aber", "", "but", "اما", "Ich esse Fisch, aber kein Fleisch.", "I eat fish, but no meat.", "من ماهی می‌خورم، اما گوشت نمی‌خورم."],
-    ["weitere", "mit", "", "with", "با", "Ich esse Reis mit Hähnchen.", "I eat rice with chicken.", "من برنج را با مرغ می‌خورم."],
-    ["weitere", "frühstücken", "", "to have breakfast", "صبحانه خوردن", "Sonntags frühstücken wir zusammen.", "On Sundays we have breakfast together.", "روزهای یکشنبه ما با هم صبحانه می‌خوریم."],
-    ["weitere", "das Frühstück", "Sg.", "breakfast", "صبحانه", "Das Frühstück ist fertig!", "Breakfast is ready!", "صبحانه آماده است!"],
-    ["weitere", "zum Frühstück", "", "for breakfast", "برای صبحانه", "Was isst du zum Frühstück?", "What do you eat for breakfast?", "برای صبحانه چه می‌خوری؟"],
-    ["weitere", "sagen", "", "to say", "گفتن", "Was sagst du? Ist das teuer?", "What do you say? Is that expensive?", "چه می‌گویی؟ این گران است؟"],
-    ["weitere", "hören", "", "to hear, to listen", "شنیدن", "Hörst du gerne Musik?", "Do you like listening to music?", "موسیقی شنیدن را خوش داری؟"],
-    ["weitere", "typisch", "", "typical(ly)", "مخصوص، معمول", "Brötchen sind typisch deutsch.", "Bread rolls are typically German.", "نان گرد کوچک مخصوص آلمان است."],
-
-    ["farben", "die Farbe", "-n", "colour", "رنگ", "Welche Farbe hat die Banane?", "What colour is the banana?", "کیله چه رنگ دارد؟"],
-    ["farben", "die Lieblingsfarbe", "-n", "favourite colour", "رنگ دلخواه", "Meine Lieblingsfarbe ist Blau.", "My favourite colour is blue.", "رنگ دلخواه من آبی است."],
-    ["farben", "der Regenbogen", "¨", "rainbow", "رنگین‌کمان", "Der Regenbogen hat viele Farben.", "The rainbow has many colours.", "رنگین‌کمان رنگ‌های زیادی دارد."],
-    ["farben", "rot", "", "red", "سرخ", "Tomaten sind rot.", "Tomatoes are red.", "بادنجان رومی سرخ است."],
-    ["farben", "braun", "", "brown", "نسواری", "Das Brot ist braun.", "The bread is brown.", "نان نسواری است."],
-    ["farben", "gelb", "", "yellow", "زرد", "Die Banane ist gelb.", "The banana is yellow.", "کیله زرد است."],
-    ["farben", "orange", "", "orange (colour)", "نارنجی", "Orangensaft ist orange.", "Orange juice is orange.", "آب مالته نارنجی است."],
-    ["farben", "blau", "", "blue", "آبی", "Meine Tasse ist blau.", "My cup is blue.", "پیالهٔ من آبی است."],
-    ["farben", "schwarz", "", "black", "سیاه", "Der Kaffee ist schwarz.", "The coffee is black.", "قهوه سیاه است."],
-    ["farben", "weiß", "", "white", "سفید", "Milch ist weiß.", "Milk is white.", "شیر سفید است."],
-    ["farben", "grün", "", "green", "سبز", "Der Salat ist grün.", "The lettuce is green.", "سلاته سبز است."],
-    ["farben", "lila", "", "purple", "بنفش", "Lila ist meine Lieblingsfarbe.", "Purple is my favourite colour.", "بنفش رنگ دلخواه من است."]
+  [
+   "Ich kann sagen, was ich gerne esse und trinke und wie oft (nie, manchmal, oft, immer).",
+   "B 4–9",
+   "B 3–10"
   ],
-  "families": [
-    {"c": "Obst und Gemüse", "w": ["die Banane", "der Apfel", "die Orange", "die Zitrone", "die Kartoffel", "die Möhre", "die Tomate"]},
-    {"c": "Getränke", "w": ["das Wasser", "der Tee", "der Kaffee", "die Milch", "der Orangensaft", "der Apfelsaft"]},
-    {"c": "Frühstück", "w": ["das Brötchen", "die Butter", "die Marmelade", "der Honig", "der Käse", "das Ei", "der Joghurt"]},
-    {"c": "Lieblings-", "w": ["das Lieblingsessen", "die Lieblingsfarbe", "das Lieblingsgetränk", "das Lieblingsfrühstück", "das Lieblingsobst"]},
-    {"c": "Mengen", "w": ["das Kilo", "das Gramm", "der Liter", "die Flasche", "das Stück"]},
-    {"c": "Frauen: -in", "w": ["die Köchin", "die Studentin", "die Touristin", "die Berlinerin", "die Vegetarierin", "die Deutschlehrerin"]}
+  [
+   "Ich kann sagen, was wir haben und was wir brauchen.",
+   "B 10–12",
+   "B 11–12"
   ],
-  "grammar": [
-    {"id": "g1", "tag": "praesens",
-     "title": "Verben: sein, haben, essen, brauchen, kosten",
-     "en": "sein and haben are irregular – learn them by heart. essen changes its vowel e → i with du and er/es/sie: du isst, er isst (the s of the stem merges with -st, so du isst, not du issst). brauchen is regular. kosten has only two forms: es kostet (one thing) and sie kosten (several things).",
-     "fa": "فعل‌های sein و haben بی‌قاعده هستند و باید حفظ شوند. در فعل essen برای du و er یا sie حرف e به i تبدیل می‌شود: du isst، er isst. فعل brauchen باقاعده است. فعل kosten فقط دو شکل دارد: es kostet برای یک چیز و sie kosten برای چند چیز. در دری هم فعل با فاعل تغییر می‌کند: می‌خورم، می‌خوری، می‌خورد.",
-     "table": {"head": ["", "sein", "haben", "essen", "brauchen"],
-       "rows": [
-         ["ich", "bin", "habe", "esse", "brauche"],
-         ["du", "bist", "hast", "isst", "brauchst"],
-         ["er / es / sie", "ist", "hat", "isst", "braucht"],
-         ["wir", "sind", "haben", "essen", "brauchen"],
-         ["ihr", "seid", "habt", "esst", "braucht"],
-         ["sie / Sie", "sind", "haben", "essen", "brauchen"]
-       ]},
-     "examples": [
-       ["Ich *bin* Vegetarierin.", "I am a vegetarian.", "من گیاه‌خوار هستم."],
-       ["*Hast* du noch Brot?", "Do you still have bread?", "هنوز نان داری؟"],
-       ["Mein Vater *isst* gerne Fisch.", "My father likes eating fish.", "پدرم ماهی خوردن را خوش دارد."],
-       ["Wir *brauchen* Milch und Butter.", "We need milk and butter.", "ما به شیر و مسکه ضرورت داریم."],
-       ["Die Äpfel *kosten* zwei Euro.", "The apples cost two euros.", "سیب‌ها دو یورو قیمت دارند."]
-     ],
-     "tip": "essen: e → i only for du and er/es/sie – the 'singular you and he/she' forms. ich esse, but du isst!",
-     "tipFa": "در essen حرف e فقط برای du و er یا sie به i تبدیل می‌شود. ich esse، اما du isst!"},
-    {"id": "g2", "tag": "imperativ",
-     "title": "Imperativ (du / Sie)",
-     "en": "Use the imperative for tips, requests and instructions. du-form: take the du-form, drop du and the ending -st: du kaufst → Kauf! du isst → Iss! (essen and sprechen keep the e → i change). Sie-form: the verb comes first, then Sie: Kaufen Sie! Add bitte to be polite.",
-     "fa": "امر برای نصیحت، خواهش و رهنمایی است. شکل du: از شکل du کلمهٔ du و پسوند st را حذف کنید: du kaufst می‌شود Kauf، و du isst می‌شود Iss. در essen و sprechen تغییر e به i باقی می‌ماند. شکل Sie: اول فعل و بعد Sie می‌آید: Kaufen Sie. برای مؤدب بودن bitte اضافه کنید. در دری هم امر کوتاه است: بخر، بخورید.",
-     "table": {"head": ["Infinitiv", "du", "Sie"],
-       "rows": [
-         ["kaufen", "Kauf bitte!", "Kaufen Sie bitte!"],
-         ["trinken", "Trink!", "Trinken Sie!"],
-         ["essen", "Iss!", "Essen Sie!"],
-         ["sprechen", "Sprich!", "Sprechen Sie!"],
-         ["kommen", "Komm!", "Kommen Sie!"],
-         ["hören", "Hör!", "Hören Sie!"],
-         ["machen", "Mach!", "Machen Sie!"]
-       ]},
-     "examples": [
-       ["*Kauf* bitte ein Kilo Tomaten!", "Please buy a kilo of tomatoes!", "لطفاً یک کیلو بادنجان رومی بخر!"],
-       ["*Iss* viel Obst und Gemüse!", "Eat lots of fruit and vegetables!", "زیاد میوه و سبزی بخور!"],
-       ["*Trinken* Sie viel Wasser!", "Drink a lot of water!", "زیاد آب بنوشید!"],
-       ["*Machen* Sie Sport!", "Do sport!", "ورزش کنید!"],
-       ["*Komm*, das Essen ist fertig!", "Come, the food is ready!", "بیا، غذا آماده است!"]
-     ],
-     "tip": "du-form trick: du kaufst → kauf(st) → Kauf! Just cut off du and -st.",
-     "tipFa": "ترفند شکل du: از du kaufst کلمهٔ du و st را قطع کنید، می‌ماند Kauf!"},
-    {"id": "g3", "tag": "artikel",
-     "title": "Nomen: Singular und Plural · Nullartikel",
-     "en": "The plural article is always die. The ending varies, so learn every noun with its plural: -(e)n, umlaut (¨), no ending (-), -s, -e / ¨-e, -er / ¨-er. When you talk about food in general (what you like, eat, buy), use no article: Ich esse gerne Käse. Ich trinke Tee. Kauf bitte Äpfel!",
-     "fa": "حرف تعریف جمع همیشه die است. پسوند جمع فرق می‌کند، پس هر اسم را با جمعش یاد بگیرید: n یا en، علامت ¨، بدون پسوند، s، e، er. وقتی به طور عمومی دربارهٔ خوراک گپ می‌زنید، حرف تعریف نمی‌آید: Ich esse gerne Käse. در دری هم می‌گوییم «پنیر را خوش دارم» بدون حرف تعریف.",
-     "table": {"head": ["Endung", "Singular", "Plural"],
-       "rows": [
-         ["-(e)n", "die Tomate", "die Tomaten"],
-         ["¨", "der Apfel", "die Äpfel"],
-         ["-", "das Brötchen", "die Brötchen"],
-         ["-s", "das Croissant", "die Croissants"],
-         ["-e / ¨-e", "der Fisch / die Wurst", "die Fische / die Würste"],
-         ["-er / ¨-er", "das Ei / der Mann", "die Eier / die Männer"]
-       ]},
-     "examples": [
-       ["Ich *esse* gerne Käse.", "I like eating cheese.", "من پنیر خوردن را خوش دارم."],
-       ["Wir *brauchen* sechs Eier.", "We need six eggs.", "ما به شش تخم ضرورت داریم."],
-       ["Die Äpfel *sind* billig.", "The apples are cheap.", "سیب‌ها ارزان هستند."],
-       ["*Trinkst* du gerne Tee?", "Do you like drinking tea?", "چای نوشیدن را خوش داری؟"]
-     ],
-     "tip": "Words with -chen (das Brötchen, das Hähnchen) are always das and have no plural ending.",
-     "tipFa": "کلمه‌هایی که با chen تمام می‌شوند، مثل das Brötchen و das Hähnchen، همیشه das هستند و در جمع پسوند نمی‌گیرند."},
-    {"id": "g4", "tag": "verbpos",
-     "title": "Verbposition: Aussage, W-Frage, Ja-/Nein-Frage",
-     "en": "In a statement and in a W-question the conjugated verb is always in position 2. If a word like oft, manchmal or gerne comes first, the subject moves behind the verb: Ich trinke oft Tee. → Oft trinke ich Tee. In a yes/no question the verb comes first: Trinkst du gerne Tee?",
-     "fa": "در جملهٔ خبری و در سؤال با کلمهٔ سؤالی فعل صرف‌شده همیشه در جای دوم است. اگر کلمه‌ای مثل oft، manchmal یا gerne اول بیاید، فاعل بعد از فعل می‌رود: Oft trinke ich Tee. در سؤال بلی یا نی فعل اول می‌آید: Trinkst du gerne Tee? در دری فعل در آخر جمله است.",
-     "table": {"head": ["Position 1", "Position 2", "Rest"],
-       "rows": [
-         ["Ich", "trinke", "oft Tee."],
-         ["Oft", "trinke", "ich Tee."],
-         ["Was", "trinkst", "du gerne?"],
-         ["Wie viel", "kostet", "der Käse?"],
-         ["Trinkst", "du", "gerne Tee? (Ja/Nein-Frage)"]
-       ]},
-     "examples": [
-       ["Manchmal *esse* ich ein Croissant.", "Sometimes I eat a croissant.", "گاهی من یک کروسان می‌خورم."],
-       ["Zum Frühstück *trinkt* Ali immer Tee.", "For breakfast Ali always drinks tea.", "علی برای صبحانه همیشه چای می‌نوشد."],
-       ["Was *isst* du gerne?", "What do you like eating?", "تو چه چیزی خوردن را خوش داری؟"],
-       ["*Isst* du gerne Fisch? – Ja, sehr.", "Do you like eating fish? – Yes, very much.", "ماهی خوردن را خوش داری؟ – بلی، بسیار."]
-     ],
-     "tip": "The verb is the 'second child': in statements and W-questions it always stands in place 2 – only in yes/no questions does it jump to place 1.",
-     "tipFa": "فعل همیشه نفر دوم است: در جملهٔ خبری و سؤال با کلمهٔ سؤالی در جای دوم. فقط در سؤال بلی یا نی به جای اول می‌رود."}
+  [
+   "Ich kann Farben nennen und Lebensmitteln zuordnen.",
+   "B 13–16 · D 9",
+   "B 13 · D 9"
   ],
-  "redemittel": [
-    {"t": "Nachfragen im Deutschkurs", "items": ["Wie heißt das auf Deutsch?", "Und wie schreibt man das?", "Wie bitte?", "Noch einmal, bitte.", "Danke! – Bitte."]},
-    {"t": "Über Essen und Trinken sprechen", "items": ["Was isst / trinkst du gerne?", "Ich esse gerne … / Ich trinke oft …", "Ich esse nie Fleisch. Ich bin Vegetarier(in).", "Was ist dein Lieblingsessen?", "Das schmeckt mir!", "Was isst du zum Frühstück?"]},
-    {"t": "Einkaufen und Preise", "items": ["Was kostet / kosten …?", "Wie viel kostet / kosten …?", "Ein Kilo / Ein Liter / Eine Flasche …, bitte.", "Das ist billig. / Das ist aber teuer!", "Wir brauchen … / Wir haben noch …"]},
-    {"t": "Tipps geben", "items": ["Iss viel Obst!", "Trink viel Wasser!", "Essen Sie wenig Fleisch!", "Machen Sie Sport!", "Kauf bitte …!"]}
+  [
+   "Ich kann über mein Frühstück sprechen und eine kleine Umfrage machen.",
+   "C 1–13",
+   "C 1–12"
   ],
-  "exercises": [
-    {"id": "e1", "ub": "Starten wir! 1 · A 2 · A 5 · B 1", "sec": "Wortschatz", "tag": "wortschatz",
-     "t": "Obst, Gemüse, Getränk oder Milchprodukt?",
-     "h": "Was ist das? Wählen Sie.",
-     "en": "What is it? Choose the right group.",
-     "fa": "این چیست؟ گروه درست را انتخاب کنید.",
-     "rule": "Obst: Banane, Apfel, Orange, Zitrone · Gemüse: Kartoffel, Möhre, Tomate, Salat · Getränke: Wasser, Saft, Wein, Cola · Milchprodukte: Milch, Käse, Joghurt, Butter.",
-     "ruleFa": "میوه: Banane، Apfel، Orange، Zitrone. سبزی: Kartoffel، Möhre، Tomate، Salat. نوشیدنی: Wasser، Saft، Wein، Cola. محصولات لبنی: Milch، Käse، Joghurt، Butter.",
-     "type": "choice", "lines": true,
-     "text": "die Banane – [Obst*|Gemüse|Getränk]\ndie Möhre – [Obst|Gemüse*|Milchprodukt]\nder Apfelsaft – [Getränk*|Obst|Gemüse]\nder Joghurt – [Getränk|Gemüse|Milchprodukt*]\ndie Kartoffel – [Gemüse*|Obst|Getränk]\ndie Zitrone – [Milchprodukt|Obst*|Gemüse]\nder Käse – [Milchprodukt*|Getränk|Obst]\nder Wein – [Gemüse|Milchprodukt|Getränk*]"},
-    {"id": "e2", "ub": "A 3 · A 4", "sec": "Wortschatz", "tag": "artikel",
-     "t": "der, die oder das?",
-     "h": "Welcher Artikel passt? Wählen Sie.",
-     "en": "Which article is correct? Choose.",
-     "fa": "کدام حرف تعریف درست است؟ انتخاب کنید.",
-     "rule": "Learn every noun with its article. Help: -chen is always das (das Hähnchen, das Brötchen); many nouns with -e are die (die Banane, die Möhre).",
-     "ruleFa": "هر اسم را با حرف تعریفش یاد بگیرید. کمک: کلمه‌های با chen همیشه das هستند، مثل das Hähnchen. بسیاری از اسم‌های با e در آخر die هستند، مثل die Banane.",
-     "type": "choice", "lines": true,
-     "text": "[der*|die|das] Apfel\n[der|die*|das] Milch\n[der|die|das*] Ei\n[der*|die|das] Käse\n[der|die*|das] Butter\n[der|die|das*] Brot\n[der*|die|das] Fisch\n[der|die*|das] Wurst\n[der|die|das*] Hähnchen\n[der*|die|das] Salat"},
-    {"id": "e3", "ub": "A 6 · A 7", "sec": "Sprechen", "tag": "sprechen",
-     "t": "Wie heißt das auf Deutsch?",
-     "h": "Ordnen Sie den Dialog.",
-     "en": "Put the dialogue in the right order.",
-     "fa": "گفتگو را به ترتیب درست بچینید.",
-     "rule": "Ask for a word: Wie heißt das auf Deutsch? Ask for the spelling: Und wie schreibt man das? If you don't understand: Noch einmal, bitte.",
-     "ruleFa": "برای پرسیدن یک کلمه: Wie heißt das auf Deutsch? برای پرسیدن املا: Und wie schreibt man das? اگر نفهمیدید: Noch einmal, bitte.",
-     "type": "order",
-     "items": ["Wie heißt das auf Deutsch?", "Das ist eine Möhre.", "Noch einmal, bitte.", "Eine Möhre.", "Und wie schreibt man das?", "M-Ö-H-R-E.", "Danke!"]},
-    {"id": "e4", "ub": "A 11 · A 12", "sec": "Grammatik", "tag": "artikel",
-     "t": "Ein Apfel – zwei Äpfel",
-     "h": "Ergänzen Sie den Plural.",
-     "en": "Fill in the plural form.",
-     "fa": "شکل جمع را بنویسید.",
-     "rule": "Plural endings: -(e)n (Tomaten, Kartoffeln), ¨ (Äpfel), - (Brötchen), -s (Croissants), -e / ¨-e (Fische, Würste, Gäste), -er (Eier).",
-     "ruleFa": "پسوندهای جمع: n یا en مثل Tomaten، علامت ¨ مثل Äpfel، بدون پسوند مثل Brötchen، s مثل Croissants، e یا ¨e مثل Fische و Würste، er مثل Eier.",
-     "type": "gap", "lines": true,
-     "text": "ein Apfel – zwei {Äpfel}\neine Tomate – drei {Tomaten}\nein Ei – sechs {Eier}\nein Brötchen – vier {Brötchen}\nein Croissant – zwei {Croissants}\nein Fisch – zwei {Fische}\neine Wurst – drei {Würste}\nein Gast – acht {Gäste}"},
-    {"id": "e5", "ub": "B 3b · B 7 · B 8", "sec": "Grammatik", "tag": "praesens",
-     "t": "essen und sein",
-     "h": "Ergänzen Sie essen oder sein in der richtigen Form.",
-     "en": "Fill in essen or sein in the correct form (cue in brackets).",
-     "fa": "فعل essen یا sein را به شکل درست بنویسید. فعل در قوس داده شده است.",
-     "rule": "essen: ich esse, du isst, er/sie isst, wir essen, ihr esst, sie essen. sein: ich bin, du bist, er ist, wir sind, ihr seid, sie sind.",
-     "ruleFa": "صرف essen: ich esse، du isst، er isst، wir essen، ihr esst، sie essen. صرف sein: ich bin، du bist، er ist، wir sind، ihr seid، sie sind.",
-     "type": "gap", "lines": true,
-     "text": "{Isst} du gerne Fisch? (essen)\nIch {esse} nie Fleisch. (essen)\nIch {bin} Vegetarierin. (sein)\nMein Vater {isst} oft Hähnchen. (essen)\n{Seid} ihr Vegetarier? (sein)\nNein, wir {essen} gerne Fleisch. (essen)\nWas {esst} ihr zum Frühstück? (essen)\nFisch {ist} gut und gesund. (sein)"},
-    {"id": "e6", "ub": "B 2a · B 2b · D 5b", "sec": "Wortschatz", "tag": "wortschatz",
-     "t": "Wie viel?",
-     "h": "Welche Menge passt? Wählen Sie.",
-     "en": "Which quantity fits? Choose.",
-     "fa": "کدام مقدار مناسب است؟ انتخاب کنید.",
-     "rule": "Liter for liquids (Milch, Saft), Kilo and Gramm for things you weigh (Kartoffeln, Käse), Flasche for bottles (Wein, Wasser), Stück for things you count (Eier). After a number, Kilo, Gramm and Liter stay in the singular.",
-     "ruleFa": "Liter برای مایعات مثل شیر و آب میوه؛ Kilo و Gramm برای چیزهایی که وزن می‌شوند مثل کچالو و پنیر؛ Flasche برای بوتل مثل شراب و آب؛ Stück برای چیزهایی که شمرده می‌شوند مثل تخم. بعد از عدد، Kilo و Gramm و Liter مفرد می‌مانند.",
-     "type": "choice", "lines": true,
-     "text": "Ein [Liter*|Kilo|Stück] Milch, bitte.\nZwei [Kilo*|Liter|Flaschen] Kartoffeln, bitte.\nHundert [Gramm*|Liter|Flaschen] Käse, bitte.\nEine [Flasche*|Kilo|Stück] Wein, bitte.\nEier? Sechs [Stück*|Liter|Gramm], bitte.\nZwei [Flaschen*|Flasche|Kilos] Wasser, bitte.\nEin [Kilo*|Liter|Flasche] Äpfel, bitte."},
-    {"id": "e7", "ub": "B 11 · B 12", "sec": "Grammatik", "tag": "praesens",
-     "t": "Was brauchen wir? Was haben wir?",
-     "h": "Ergänzen Sie brauchen oder haben in der richtigen Form.",
-     "en": "Complete the dialogue with brauchen or haben in the correct form.",
-     "fa": "گفتگو را با شکل درست brauchen یا haben تکمیل کنید.",
-     "rule": "brauchen is regular: ich brauche, du brauchst, er braucht, wir brauchen, ihr braucht. haben is irregular: du hast, er hat (no b!), ihr habt.",
-     "ruleFa": "brauchen باقاعده است: ich brauche، du brauchst، er braucht، wir brauchen، ihr braucht. haben بی‌قاعده است: du hast و er hat بدون حرف b، و ihr habt.",
-     "type": "gap", "lines": true,
-     "text": "Leila, ich gehe einkaufen. Was {brauchen} wir? (brauchen)\nWir {haben} noch Reis. (haben)\nAber wir {brauchen} Öl und Butter. (brauchen)\n{Hast} du Milch? (haben)\nNein. Und Omid {braucht} Joghurt. (brauchen)\nTom und Lisa, {braucht} ihr auch etwas? (brauchen)\nJa, Tom {hat} Hunger. Wir möchten Brötchen. (haben)"},
-    {"id": "e8", "ub": "B 13 · D 9", "sec": "Wortschatz", "tag": "wortschatz",
-     "t": "Farben",
-     "h": "Welche Farbe passt? Ordnen Sie zu. Eine Farbe passt nicht.",
-     "en": "Which colour fits? Match. One colour is extra.",
-     "fa": "کدام رنگ مناسب است؟ وصل کنید. یک رنگ اضافه است.",
-     "rule": "Colours after sein have no ending: Die Banane ist gelb. Tomaten sind rot.",
-     "ruleFa": "رنگ بعد از sein پسوند نمی‌گیرد: Die Banane ist gelb. Tomaten sind rot.",
-     "type": "match",
-     "pairs": [["Tomaten sind …", "rot"], ["Bananen sind …", "gelb"], ["Salat ist …", "grün"], ["Milch ist …", "weiß"], ["Möhren sind …", "orange"], ["Brot ist …", "braun"], ["Der Himmel ist …", "blau"]],
-     "extra": ["lila"]},
-    {"id": "e9", "ub": "C 5 · C 8 · C 9 · C 11a", "sec": "Grammatik", "tag": "verbpos",
-     "t": "Das Verb auf Position 2",
-     "h": "Bilden Sie Sätze. Beginnen Sie mit dem Wort vor den Punkten.",
-     "en": "Build sentences. Start with the word before the dots. The verb is in position 2; in a yes/no question it comes first.",
-     "fa": "جمله بسازید. با کلمهٔ پیش از نقطه‌ها شروع کنید. فعل در جای دوم است؛ در سؤال بلی یا نی فعل اول می‌آید.",
-     "rule": "Position 2 = verb. If oft, manchmal, gerne or zum Frühstück comes first, the subject goes after the verb: Oft trinke ich Tee. Yes/no question: verb first.",
-     "ruleFa": "جای دوم مخصوص فعل است. اگر oft، manchmal، gerne یا zum Frühstück اول بیاید، فاعل بعد از فعل می‌آید: Oft trinke ich Tee. در سؤال بلی یا نی فعل اول است.",
-     "type": "build",
-     "items": [
-       ["Oft … (ich / trinke / Tee)", "Oft trinke ich Tee"],
-       ["Manchmal … (wir / essen / Fisch)", "Manchmal essen wir Fisch"],
-       ["Gerne … (isst / Mina / Joghurt mit Obst)", "Gerne isst Mina Joghurt mit Obst"],
-       ["Zum Frühstück … (trinkt / Ali / Tee / immer)", "Zum Frühstück trinkt Ali immer Tee"],
-       ["Was … ? (isst / du / gerne)", "Was isst du gerne"],
-       ["Ja/Nein-Frage: (trinkst / du / Kaffee / gerne)", "Trinkst du gerne Kaffee"]
-     ]},
-    {"id": "e10", "ub": "B 6 · D 3 · D 4", "sec": "Grammatik", "tag": "fragen",
-     "t": "Was? Wie viel? Wo? Woher?",
-     "h": "Was ist richtig? Wählen Sie.",
-     "en": "Choose the correct question word or verb form.",
-     "fa": "کلمهٔ سؤالی یا شکل فعل درست را انتخاب کنید.",
-     "rule": "Prices: Was / Wie viel kostet + one thing? – kosten + several things. Wo? = place, Woher? = origin, Wie? = name. Yes/no question: verb first, no question word.",
-     "ruleFa": "برای قیمت: Was یا Wie viel kostet برای یک چیز و kosten برای چند چیز. Wo برای جا، Woher برای اصلیت، Wie برای نام. در سؤال بلی یا نی فعل اول می‌آید و کلمهٔ سؤالی ندارد.",
-     "type": "choice", "lines": true,
-     "text": "[Wie viel*|Wo|Wer] kosten die Eier? – Zwei Euro.\nWas [kosten*|kostet] die Tomaten?\nWas [kostet*|kosten] der Wein?\n[Wo*|Was|Wie viel] wohnst du? – In Köln.\n[Was*|Wer|Wo] trinkst du gerne? – Tee.\n[Woher*|Wie viel|Was] kommst du? – Aus Afghanistan.\n[Wie*|Wo|Woher] heißt das auf Deutsch? – Das ist ein Ei.\n[Isst*|Was isst] du gerne Fisch? – Ja, sehr."},
-    {"id": "e11", "ub": "D 6 · D 8 · D 12a", "sec": "Grammatik", "tag": "imperativ",
-     "t": "Tipps in der du-Form",
-     "h": "Ergänzen Sie den Imperativ in der du-Form.",
-     "en": "Fill in the du-form imperative of the verb in brackets.",
-     "fa": "شکل امر با du را برای فعل داخل قوس بنویسید.",
-     "rule": "du-form imperative = du-form without du and without -st: du kaufst → Kauf! essen and sprechen keep e → i: Iss! Sprich!",
-     "ruleFa": "امر با du یعنی شکل du بدون du و بدون st: du kaufst می‌شود Kauf. در essen و sprechen حرف i می‌ماند: Iss، Sprich.",
-     "type": "gap", "lines": true,
-     "text": "{Kauf} bitte ein Kilo Äpfel! (kaufen)\n{Trink} viel Wasser! Das ist gesund. (trinken)\n{Iss} viel Obst und Gemüse! (essen)\n{Sprich} bitte Deutsch! (sprechen)\n{Komm}, das Essen ist fertig! (kommen)\n{Hör} mal, das ist super! (hören)\n{Mach} viel Sport! (machen)\n{Geh} bitte einkaufen! (gehen)"},
-    {"id": "e12", "ub": "D 11b · D 12a", "sec": "Grammatik", "tag": "imperativ",
-     "t": "Tipps in der Sie-Form",
-     "h": "Schreiben Sie Tipps in der Sie-Form.",
-     "en": "Write tips in the Sie-form: verb first, then Sie.",
-     "fa": "نصیحت‌ها را با شکل Sie بنویسید: اول فعل، بعد Sie.",
-     "rule": "Sie-form imperative: infinitive + Sie + rest: Essen Sie viel Obst! bitte comes after Sie.",
-     "ruleFa": "امر با Sie: مصدر، بعد Sie و بعد بقیهٔ جمله: Essen Sie viel Obst! کلمهٔ bitte بعد از Sie می‌آید.",
-     "type": "build",
-     "items": [
-       ["essen / viel Obst", "Essen Sie viel Obst"],
-       ["trinken / viel Wasser", "Trinken Sie viel Wasser"],
-       ["kaufen / Gemüse", "Kaufen Sie Gemüse"],
-       ["machen / Sport", "Machen Sie Sport"],
-       ["kochen / vegetarisch", "Kochen Sie vegetarisch"],
-       ["sprechen / bitte / Deutsch", "Sprechen Sie bitte Deutsch"]
-     ]},
-    {"id": "e13", "ub": "A 9 · C 4", "sec": "Lesen", "tag": "lesen", "exam": "A1",
-     "t": "Kurze Texte: Essen und Trinken",
-     "h": "Lesen Sie die Texte. Welche Überschrift passt? Eine Überschrift passt nicht.",
-     "en": "Read the short texts. Which headline fits? One headline is extra.",
-     "fa": "متن‌های کوتاه را بخوانید. کدام عنوان مناسب است؟ یک عنوان اضافه است.",
-     "rule": "Look for key words: nie Fleisch → Vegetarier; Kaffee + Brötchen + Euro → Frühstück im Café; Milch + Joghurt + Cent → Milchprodukte billig.",
-     "ruleFa": "به کلمه‌های کلیدی توجه کنید: nie Fleisch یعنی گیاه‌خوار؛ Kaffee و Brötchen و قیمت یعنی صبحانه در کافه؛ Milch و Joghurt و Cent یعنی محصولات لبنی ارزان.",
-     "type": "match", "long": true,
-     "pairs": [
-       ["Hallo, ich bin Jonas. Ich esse nie Fleisch und nie Fisch. Ich liebe Gemüse, Reis und Käse.", "Ich bin Vegetarier."],
-       ["Café Sonne: Kaffee oder Tee, zwei Brötchen, Butter, Marmelade und ein Ei. Alles nur 6,50 Euro!", "Frühstück im Café"],
-       ["Heute im Supermarkt: Ein Liter Milch kostet nur 79 Cent. Joghurt: zwei Stück 1 Euro.", "Milchprodukte billig"],
-       ["Hallo Freunde! Ich koche heute für acht Gäste: Lasagne, Salat und Obst. Kommt ihr auch?", "Essen bei Freunden"],
-       ["Maria trinkt immer Wasser oder Tee. Cola und Wein trinkt sie nie.", "Nur Wasser und Tee"]
-     ],
-     "extra": ["Fleisch ist gesund"]},
-    {"id": "e14", "ub": "C 11b · D 5c", "sec": "Sprechen", "tag": "sprechen",
-     "t": "Was passt?",
-     "h": "Welche Antwort passt? Wählen Sie.",
-     "en": "Which reply fits? Choose.",
-     "fa": "کدام جواب مناسب است؟ انتخاب کنید.",
-     "rule": "Useful reactions: Noch einmal, bitte. (repeat) · Das ist aber teuer! / Das ist billig! (prices) · Das schmeckt mir! (taste) · Ja, gerne! (accept).",
-     "ruleFa": "واکنش‌های مفید: Noch einmal, bitte برای تکرار؛ Das ist aber teuer یا Das ist billig برای قیمت؛ Das schmeckt mir برای مزه؛ Ja, gerne برای قبول کردن.",
-     "type": "choice", "lines": true,
-     "text": "Wie heißt das auf Deutsch? – [Das ist eine Zitrone.*|Das schmeckt mir.|Ich bin Vegetarier.]\nZ-I-T-R-O-N-E. – [Noch einmal, bitte.*|Wie viel kostet das?|Ich trinke nie Tee.]\nDer Wein kostet 45 Euro. – [Das ist aber teuer!*|Das ist billig!|Das ist gesund!]\nEin Kilo Bananen kostet 99 Cent. – [Das ist billig!*|Das ist aber teuer!|Ich bin Studentin.]\nWas ist dein Lieblingsessen? – [Pizza!*|Rot.|Zwei Euro.]\nMöchtest du Lasagne? – [Ja, gerne! Das schmeckt mir.*|Ja, das ist richtig.|Nein, ich bin Köchin.]\nBist du Vegetarier? – [Ja, ich esse nie Fleisch.*|Ja, ich esse oft Fleisch.|Nein, Tee mit Zitrone.]"}
+  [
+   "Ich kann nach Preisen und Mengen fragen und sagen, ob etwas teuer oder billig ist.",
+   "D 1–5",
+   "D 1–5"
   ],
-  "listen": [
-    {"id": "L1", "title": "Auf dem Markt", "sub": "Dialogue · buying fruit and vegetables",
-     "lines": [
-       ["T", "Guten Tag! Was möchten Sie?"],
-       ["C", "Guten Tag. Ein Kilo Tomaten, bitte. Was kosten die Tomaten?"],
-       ["T", "Ein Kilo kostet zwei Euro achtzig."],
-       ["C", "Gut. Und was kosten die Kartoffeln?"],
-       ["T", "Die Kartoffeln sind heute sehr billig. Ein Kilo nur neunzig Cent."],
-       ["C", "Super! Dann zwei Kilo Kartoffeln, bitte. Und Äpfel?"],
-       ["T", "Die Äpfel sind auch sehr gut."],
-       ["C", "Hm, nein danke. Äpfel haben wir noch. Aber sechs Eier, bitte."],
-       ["T", "Gern. Das macht zusammen sechs Euro fünfzig."],
-       ["C", "Bitte schön. Danke und auf Wiedersehen!"]
-     ],
-     "q": [
-       ["Was kostet ein Kilo Tomaten?", ["90 Cent", "2,80 Euro", "6,50 Euro"], 1],
-       ["Wie viel Kilo Kartoffeln kauft der Mann?", ["ein Kilo", "zwei Kilo", "sechs Kilo"], 1],
-       ["Warum kauft der Mann keine Äpfel?", ["Die Äpfel sind teuer.", "Er isst nie Obst.", "Er hat noch Äpfel."], 2],
-       ["Was kostet alles zusammen?", ["6,50 Euro", "2,80 Euro", "9,90 Euro"], 0]
-     ]},
-    {"id": "L2", "title": "Umfrage: Was essen Sie zum Frühstück?", "sub": "Street survey · 3 speakers · exam style",
-     "lines": [
-       ["T", "Ich heiße Hana und bin Studentin. Zum Frühstück trinke ich nur Milchkaffee. Ich esse nie etwas. Keine Zeit!"],
-       ["J", "Mein Name ist Josef, ich komme aus Wien. Ich bin Familienvater. Wir frühstücken immer zusammen: Brötchen, Butter, Honig und Eier. Die Kinder trinken Kakao."],
-       ["C", "Ich bin Omid und komme aus Afghanistan. Zum Frühstück esse ich gerne Brot mit Käse. Und ich trinke immer Tee, sehr viel Tee!"]
-     ],
-     "statements": [
-       "Ich trinke zum Frühstück nur Kaffee.",
-       "Ich esse oft Müsli mit Obst.",
-       "Meine Familie frühstückt zusammen.",
-       "Ich frühstücke im Restaurant.",
-       "Ich esse Brot mit Käse und trinke Tee.",
-       "Ich trinke nie Tee."
-     ],
-     "key": [0, 2, 4]},
-    {"id": "L3", "title": "Sprachnachricht: Kauf bitte …!", "sub": "Voice message · a shopping list",
-     "lines": [
-       ["T", "Hallo Tarek, hier ist Lena. Gehst du heute einkaufen? Wir brauchen Milch, Butter und Brot."],
-       ["T", "Kauf bitte auch zwei Kilo Kartoffeln und sechs Eier. Wir haben noch Reis, aber wir haben kein Öl. Kauf bitte eine Flasche Öl."],
-       ["T", "Heute Abend kochen wir für Sara und Max. Sie sind Vegetarier. Also bitte kein Fleisch und keine Wurst! Danke und bis später!"]
-     ],
-     "q": [
-       ["Was haben Lena und Tarek noch?", ["Öl", "Reis", "Butter"], 1],
-       ["Wie viele Eier kauft Tarek?", ["zwei", "zehn", "sechs"], 2],
-       ["Wer kommt heute Abend zum Essen?", ["Sara und Max", "Lenas Eltern", "Tareks Bruder"], 0],
-       ["Warum kauft Tarek kein Fleisch?", ["Fleisch ist teuer.", "Sara und Max sind Vegetarier.", "Lena isst nie Fleisch."], 1]
-     ]}
+  [
+   "Ich kann einfache Tipps für gesundes Essen verstehen und geben (Imperativ).",
+   "D 6–12",
+   "D 6–12"
   ],
-  "pron": {
-    "title": "Aussprache: Vokale a und o – lang oder kurz?",
-    "en": "The vowels a and o can be long or short. Long: Abend, Name, Brot, Obst. Short: Apfel, Wasser, kommen, toll. Often a vowel before two consonants (ss, ff, ll, pf) is short. Also note: -ig at the end of a word sounds like ich (wenig, billig, Honig). Listen: is the a or o long or short?",
-    "fa": "حرف‌های a و o می‌توانند کشیده یا کوتاه باشند. کشیده: Abend، Name، Brot، Obst. کوتاه: Apfel، Wasser، kommen، toll. اکثراً حرف صدادار پیش از دو حرف بی‌صدا، مثل ss و ff و ll و pf، کوتاه است. همچنین ig در آخر کلمه مثل ich تلفظ می‌شود: wenig، billig، Honig. گوش کنید: a یا o کشیده است یا کوتاه؟",
-    "opts": ["lang", "kurz"],
-    "items": [
-      ["Abend", "lang"], ["Name", "lang"], ["Tag", "lang"], ["Brot", "lang"], ["Obst", "lang"], ["Polen", "lang"],
-      ["Apfel", "kurz"], ["Wasser", "kurz"], ["Flasche", "kurz"], ["kommen", "kurz"], ["toll", "kurz"], ["Kartoffel", "kurz"]
-    ]
+  [
+   "Ich kann eine Einkaufsliste für mein Lieblingsessen schreiben.",
+   "D 13–14",
+   "D 13"
+  ]
+ ],
+ "cats": [
+  [
+   "obst",
+   "Obst und Gemüse",
+   "Fruit and vegetables",
+   "میوه و سبزی"
+  ],
+  [
+   "getraenke",
+   "Getränke",
+   "Drinks",
+   "نوشیدنی‌ها"
+  ],
+  [
+   "lebensmittel",
+   "Lebensmittel",
+   "Food",
+   "مواد خوراکی"
+  ],
+  [
+   "einkaufen",
+   "einkaufen",
+   "Shopping",
+   "سودا کردن"
+  ],
+  [
+   "menge",
+   "Wie viel?",
+   "How much?",
+   "چقدر؟"
+  ],
+  [
+   "essengehen",
+   "essen gehen",
+   "Eating out",
+   "بیرون غذا خوردن"
+  ],
+  [
+   "weitere",
+   "weitere Wörter",
+   "More words",
+   "کلمه‌های دیگر"
+  ],
+  [
+   "deutsch",
+   "Deutsch lernen",
+   "Learning German",
+   "آلمانی یاد گرفتن"
+  ],
+  [
+   "haeufig",
+   "Häufigkeit",
+   "How often",
+   "چند بار"
+  ],
+  [
+   "farben",
+   "Farben",
+   "Colours",
+   "رنگ‌ها"
+  ]
+ ],
+ "vocab": [
+  [
+   "obst",
+   "das Obst",
+   "Sg.",
+   "fruit",
+   "میوه",
+   "Obst ist gut und gesund.",
+   "Fruit is good and healthy.",
+   "میوه خوب و صحی است."
+  ],
+  [
+   "obst",
+   "die Banane",
+   "-n",
+   "banana",
+   "کیله",
+   "Kauf bitte Bananen!",
+   "Please buy bananas!",
+   "لطفاً کیله بخر!"
+  ],
+  [
+   "obst",
+   "die Orange",
+   "-n",
+   "orange",
+   "مالته",
+   "Eine Orange kostet fünfzig Cent.",
+   "An orange costs fifty cents.",
+   "یک مالته پنجاه سنت قیمت دارد."
+  ],
+  [
+   "obst",
+   "der Apfel",
+   "¨",
+   "apple",
+   "سیب",
+   "Wir essen gerne Äpfel.",
+   "We like eating apples.",
+   "ما سیب خوردن را خوش داریم."
+  ],
+  [
+   "obst",
+   "die Zitrone",
+   "-n",
+   "lemon",
+   "لیمو",
+   "Die Zitrone ist gelb.",
+   "The lemon is yellow.",
+   "لیمو زرد است."
+  ],
+  [
+   "obst",
+   "das Gemüse",
+   "Sg.",
+   "vegetables",
+   "سبزی",
+   "Ich esse viel Gemüse.",
+   "I eat a lot of vegetables.",
+   "من زیاد سبزی می‌خورم."
+  ],
+  [
+   "obst",
+   "die Kartoffel",
+   "-n",
+   "potato",
+   "کچالو",
+   "Kartoffeln sind billig.",
+   "Potatoes are cheap.",
+   "کچالو ارزان است."
+  ],
+  [
+   "obst",
+   "die Möhre",
+   "-n",
+   "carrot",
+   "زردک",
+   "Möhren sind gesund und billig.",
+   "Carrots are healthy and cheap.",
+   "زردک صحی و ارزان است."
+  ],
+  [
+   "obst",
+   "der Salat",
+   "-e",
+   "salad; lettuce",
+   "سلاته",
+   "Der Salat ist sehr gut.",
+   "The salad is very good.",
+   "سلاته بسیار خوب است."
+  ],
+  [
+   "getraenke",
+   "trinken",
+   "",
+   "to drink",
+   "نوشیدن",
+   "Was trinkst du gerne?",
+   "What do you like to drink?",
+   "چه چیزی نوشیدن را خوش داری؟"
+  ],
+  [
+   "getraenke",
+   "das Getränk",
+   "-e",
+   "drink",
+   "نوشیدنی",
+   "Tee ist mein Lieblingsgetränk.",
+   "Tea is my favourite drink.",
+   "چای نوشیدنی دلخواه من است."
+  ],
+  [
+   "getraenke",
+   "der Orangensaft",
+   "¨-e",
+   "orange juice",
+   "آب مالته",
+   "Zum Frühstück trinke ich Orangensaft.",
+   "For breakfast I drink orange juice.",
+   "برای صبحانه آب مالته می‌نوشم."
+  ],
+  [
+   "getraenke",
+   "das Wasser",
+   "Sg.",
+   "water",
+   "آب",
+   "Trink bitte viel Wasser!",
+   "Please drink a lot of water!",
+   "لطفاً زیاد آب بنوش!"
+  ],
+  [
+   "getraenke",
+   "der Apfelsaft",
+   "¨-e",
+   "apple juice",
+   "آب سیب",
+   "Der Apfelsaft kostet zwei Euro.",
+   "The apple juice costs two euros.",
+   "آب سیب دو یورو قیمت دارد."
+  ],
+  [
+   "getraenke",
+   "der Wein",
+   "-e",
+   "wine",
+   "شراب",
+   "Der Wein ist sehr teuer.",
+   "The wine is very expensive.",
+   "شراب بسیار گران است."
+  ],
+  [
+   "getraenke",
+   "die Cola",
+   "-s",
+   "cola",
+   "کوکاکولا",
+   "Die Kinder trinken gerne Cola.",
+   "The children like drinking cola.",
+   "اطفال نوشیدن کوکاکولا را خوش دارند."
+  ],
+  [
+   "getraenke",
+   "die Milch",
+   "Sg.",
+   "milk",
+   "شیر",
+   "Ich trinke Kaffee mit Milch.",
+   "I drink coffee with milk.",
+   "من قهوه را با شیر می‌نوشم."
+  ],
+  [
+   "getraenke",
+   "der Milchkaffee",
+   "-s",
+   "milky coffee, café au lait",
+   "قهوهٔ شیردار",
+   "Ein Milchkaffee, bitte!",
+   "A milky coffee, please!",
+   "یک قهوهٔ شیردار، لطفاً!"
+  ],
+  [
+   "lebensmittel",
+   "essen",
+   "du isst, er isst",
+   "to eat",
+   "خوردن",
+   "Isst du gerne Fisch?",
+   "Do you like eating fish?",
+   "ماهی خوردن را خوش داری؟"
+  ],
+  [
+   "lebensmittel",
+   "die Lebensmittel (Pl.)",
+   "Pl.",
+   "food, groceries",
+   "مواد خوراکی",
+   "Die Lebensmittel sind hier billig.",
+   "The groceries are cheap here.",
+   "مواد خوراکی این‌جا ارزان است."
+  ],
+  [
+   "lebensmittel",
+   "die Marmelade",
+   "-n",
+   "jam",
+   "مربا",
+   "Ich esse Brot mit Marmelade.",
+   "I eat bread with jam.",
+   "من نان را با مربا می‌خورم."
+  ],
+  [
+   "lebensmittel",
+   "das Milchprodukt",
+   "-e",
+   "dairy product",
+   "محصول لبنی",
+   "Käse und Joghurt sind Milchprodukte.",
+   "Cheese and yoghurt are dairy products.",
+   "پنیر و ماست محصولات لبنی هستند."
+  ],
+  [
+   "lebensmittel",
+   "der Käse",
+   "Sg.",
+   "cheese",
+   "پنیر",
+   "Hundert Gramm Käse, bitte.",
+   "A hundred grams of cheese, please.",
+   "صد گرام پنیر، لطفاً."
+  ],
+  [
+   "lebensmittel",
+   "der Joghurt",
+   "Sg.",
+   "yoghurt",
+   "ماست",
+   "Ich esse gerne Joghurt mit Obst.",
+   "I like eating yoghurt with fruit.",
+   "من ماست را با میوه خوش دارم."
+  ],
+  [
+   "lebensmittel",
+   "die Butter",
+   "Sg.",
+   "butter",
+   "مسکه",
+   "Brötchen mit Butter – das schmeckt mir!",
+   "Bread rolls with butter – I like that!",
+   "نان گرد با مسکه – این برایم مزه می‌دهد!"
+  ],
+  [
+   "lebensmittel",
+   "das Öl",
+   "Sg.",
+   "oil",
+   "روغن",
+   "Haben wir noch Öl?",
+   "Do we still have oil?",
+   "هنوز روغن داریم؟"
+  ],
+  [
+   "lebensmittel",
+   "der Reis",
+   "Sg.",
+   "rice",
+   "برنج",
+   "In Afghanistan essen wir oft Reis.",
+   "In Afghanistan we often eat rice.",
+   "در افغانستان ما اکثراً برنج می‌خوریم."
+  ],
+  [
+   "lebensmittel",
+   "das Fleisch",
+   "Sg.",
+   "meat",
+   "گوشت",
+   "Mein Bruder isst nie Fleisch.",
+   "My brother never eats meat.",
+   "برادرم هیچ‌وقت گوشت نمی‌خورد."
+  ],
+  [
+   "lebensmittel",
+   "der Fisch",
+   "-e",
+   "fish",
+   "ماهی",
+   "Wir essen manchmal Fisch mit Reis.",
+   "We sometimes eat fish with rice.",
+   "ما گاهی ماهی را با برنج می‌خوریم."
+  ],
+  [
+   "lebensmittel",
+   "das Hähnchen",
+   "-",
+   "chicken",
+   "مرغ",
+   "Das Hähnchen kostet sieben Euro.",
+   "The chicken costs seven euros.",
+   "مرغ هفت یورو قیمت دارد."
+  ],
+  [
+   "lebensmittel",
+   "der Hamburger",
+   "-",
+   "hamburger",
+   "همبرگر",
+   "Tom isst oft Hamburger.",
+   "Tom often eats hamburgers.",
+   "تام اکثراً همبرگر می‌خورد."
+  ],
+  [
+   "lebensmittel",
+   "das Brot",
+   "-e",
+   "bread",
+   "نان",
+   "Wir brauchen noch Brot.",
+   "We still need bread.",
+   "ما هنوز به نان ضرورت داریم."
+  ],
+  [
+   "lebensmittel",
+   "die Lasagne",
+   "-n",
+   "lasagne",
+   "لازانیا",
+   "Die Lasagne ist vegetarisch.",
+   "The lasagne is vegetarian.",
+   "این لازانیا بدون گوشت است."
+  ],
+  [
+   "lebensmittel",
+   "das Croissant",
+   "-s",
+   "croissant",
+   "کروسان",
+   "Manchmal esse ich ein Croissant.",
+   "Sometimes I eat a croissant.",
+   "گاهی یک کروسان می‌خورم."
+  ],
+  [
+   "lebensmittel",
+   "das Brötchen",
+   "-",
+   "bread roll",
+   "نان گرد کوچک",
+   "Sechs Brötchen, bitte.",
+   "Six bread rolls, please.",
+   "شش نان گرد کوچک، لطفاً."
+  ],
+  [
+   "lebensmittel",
+   "der Toast",
+   "-s",
+   "toast",
+   "توست",
+   "Ich esse Toast mit Honig.",
+   "I eat toast with honey.",
+   "من توست را با عسل می‌خورم."
+  ],
+  [
+   "lebensmittel",
+   "der Honig",
+   "Sg.",
+   "honey",
+   "عسل",
+   "Der Honig ist sehr gut.",
+   "The honey is very good.",
+   "عسل بسیار خوب است."
+  ],
+  [
+   "lebensmittel",
+   "das Ei",
+   "-er",
+   "egg",
+   "تخم",
+   "Zum Frühstück esse ich zwei Eier.",
+   "For breakfast I eat two eggs.",
+   "برای صبحانه دو تخم می‌خورم."
+  ],
+  [
+   "lebensmittel",
+   "die Wurst",
+   "¨-e",
+   "sausage",
+   "سوسیج",
+   "Wurst ist typisch deutsch.",
+   "Sausage is typically German.",
+   "سوسیج مخصوص آلمان است."
+  ],
+  [
+   "lebensmittel",
+   "der Schinken",
+   "Sg.",
+   "ham",
+   "گوشت ران دودی",
+   "Isst du gerne Schinken?",
+   "Do you like eating ham?",
+   "گوشت ران دودی را خوش داری؟"
+  ],
+  [
+   "einkaufen",
+   "einkaufen",
+   "",
+   "to do the shopping",
+   "سودا کردن",
+   "Wer kauft heute ein?",
+   "Who is doing the shopping today?",
+   "امروز کی سودا می‌کند؟"
+  ],
+  [
+   "einkaufen",
+   "einkaufen gehen",
+   "",
+   "to go shopping",
+   "به سودا رفتن",
+   "Ich gehe jetzt einkaufen.",
+   "I'm going shopping now.",
+   "من حالا به سودا می‌روم."
+  ],
+  [
+   "einkaufen",
+   "kaufen",
+   "",
+   "to buy",
+   "خریدن",
+   "Kauf bitte zwei Kilo Kartoffeln!",
+   "Please buy two kilos of potatoes!",
+   "لطفاً دو کیلو کچالو بخر!"
+  ],
+  [
+   "einkaufen",
+   "brauchen",
+   "",
+   "to need",
+   "ضرورت داشتن",
+   "Wir brauchen Milch und Eier.",
+   "We need milk and eggs.",
+   "ما به شیر و تخم ضرورت داریم."
+  ],
+  [
+   "einkaufen",
+   "der Preis",
+   "-e",
+   "price",
+   "قیمت",
+   "Die Preise sind hier gut.",
+   "The prices are good here.",
+   "قیمت‌ها این‌جا خوب است."
+  ],
+  [
+   "einkaufen",
+   "der Cent",
+   "-s",
+   "cent",
+   "سنت",
+   "Die Banane kostet neunzig Cent.",
+   "The banana costs ninety cents.",
+   "کیله نود سنت قیمت دارد."
+  ],
+  [
+   "einkaufen",
+   "der Euro",
+   "-s",
+   "euro",
+   "یورو",
+   "Das Brot kostet drei Euro.",
+   "The bread costs three euros.",
+   "نان سه یورو قیمت دارد."
+  ],
+  [
+   "einkaufen",
+   "billig",
+   "",
+   "cheap",
+   "ارزان",
+   "Ein Euro? Das ist billig!",
+   "One euro? That's cheap!",
+   "یک یورو؟ این ارزان است!"
+  ],
+  [
+   "einkaufen",
+   "teuer",
+   "",
+   "expensive",
+   "گران",
+   "Zehn Euro? Das ist aber teuer!",
+   "Ten euros? That's really expensive!",
+   "ده یورو؟ این بسیار گران است!"
+  ],
+  [
+   "einkaufen",
+   "kosten",
+   "",
+   "to cost",
+   "قیمت داشتن",
+   "Die Tomaten kosten drei Euro.",
+   "The tomatoes cost three euros.",
+   "بادنجان رومی سه یورو قیمت دارد."
+  ],
+  [
+   "einkaufen",
+   "Was kostet / kosten …?",
+   "",
+   "What does … cost? / What do … cost?",
+   "… چند است؟",
+   "Was kostet der Käse? – Zwei Euro.",
+   "What does the cheese cost? – Two euros.",
+   "پنیر چند است؟ – دو یورو."
+  ],
+  [
+   "einkaufen",
+   "Wie viel kostet / kosten …?",
+   "",
+   "How much is … / are …?",
+   "… چقدر قیمت دارد؟",
+   "Wie viel kosten die Eier?",
+   "How much are the eggs?",
+   "تخم‌ها چقدر قیمت دارند؟"
+  ],
+  [
+   "menge",
+   "das Kilo",
+   "Sg.",
+   "kilo",
+   "کیلو",
+   "Ein Kilo Äpfel, bitte.",
+   "A kilo of apples, please.",
+   "یک کیلو سیب، لطفاً."
+  ],
+  [
+   "menge",
+   "das Gramm",
+   "Sg.",
+   "gram",
+   "گرام",
+   "Ich möchte hundert Gramm Schinken.",
+   "I'd like a hundred grams of ham.",
+   "من صد گرام گوشت ران دودی می‌خواهم."
+  ],
+  [
+   "menge",
+   "die Flasche",
+   "-n",
+   "bottle",
+   "بوتل",
+   "Zwei Flaschen Wasser, bitte.",
+   "Two bottles of water, please.",
+   "دو بوتل آب، لطفاً."
+  ],
+  [
+   "menge",
+   "das Stück",
+   "-e",
+   "piece",
+   "دانه",
+   "Eier? Ja, sechs Stück, bitte.",
+   "Eggs? Yes, six, please.",
+   "تخم؟ بلی، شش دانه، لطفاً."
+  ],
+  [
+   "menge",
+   "der Liter",
+   "-",
+   "litre",
+   "لیتر",
+   "Ein Liter Milch kostet neunzig Cent.",
+   "A litre of milk costs ninety cents.",
+   "یک لیتر شیر نود سنت قیمت دارد."
+  ],
+  [
+   "menge",
+   "viel",
+   "",
+   "a lot, much",
+   "زیاد",
+   "Trinken Sie viel Wasser!",
+   "Drink a lot of water!",
+   "زیاد آب بنوشید!"
+  ],
+  [
+   "menge",
+   "wenig",
+   "",
+   "little, not much",
+   "کم",
+   "Ich esse wenig Fleisch.",
+   "I eat little meat.",
+   "من کم گوشت می‌خورم."
+  ],
+  [
+   "essengehen",
+   "essen gehen",
+   "",
+   "to eat out",
+   "بیرون غذا خوردن",
+   "Heute gehen wir essen.",
+   "Today we're eating out.",
+   "امروز ما برای غذا خوردن بیرون می‌رویم."
+  ],
+  [
+   "essengehen",
+   "das Restaurant",
+   "-s",
+   "restaurant",
+   "رستورانت",
+   "Das Restaurant ist klein, aber gut.",
+   "The restaurant is small but good.",
+   "رستورانت کوچک است، اما خوب است."
+  ],
+  [
+   "essengehen",
+   "Noch einmal, bitte.",
+   "",
+   "Once more, please.",
+   "یک بار دیگر، لطفاً.",
+   "Wie bitte? Noch einmal, bitte.",
+   "Pardon? Once more, please.",
+   "ببخشید؟ یک بار دیگر، لطفاً."
+  ],
+  [
+   "essengehen",
+   "der Koch",
+   "¨-e",
+   "cook, chef",
+   "آشپز",
+   "Der Koch kommt aus Italien.",
+   "The chef comes from Italy.",
+   "آشپز از ایتالیا است."
+  ],
+  [
+   "essengehen",
+   "die Köchin",
+   "-nen",
+   "female cook, chef",
+   "آشپز زن",
+   "Die Köchin kocht vegetarisch.",
+   "The cook cooks vegetarian food.",
+   "آشپز زن غذای بدون گوشت می‌پزد."
+  ],
+  [
+   "essengehen",
+   "der Grill",
+   "Sg.",
+   "grill, barbecue",
+   "منقل",
+   "Der Grill ist heiß.",
+   "The grill is hot.",
+   "منقل داغ است."
+  ],
+  [
+   "essengehen",
+   "das Essen",
+   "Sg.",
+   "food; meal",
+   "غذا",
+   "Das Essen ist super!",
+   "The food is great!",
+   "غذا عالی است!"
+  ],
+  [
+   "essengehen",
+   "der Gast",
+   "¨-e",
+   "guest",
+   "مهمان",
+   "Heute kommen acht Gäste.",
+   "Eight guests are coming today.",
+   "امروز هشت مهمان می‌آیند."
+  ],
+  [
+   "essengehen",
+   "Das schmeckt mir.",
+   "",
+   "I like (the taste of) that.",
+   "این برایم مزه می‌دهد.",
+   "Hm, Lasagne! Das schmeckt mir.",
+   "Mmm, lasagne! I like that.",
+   "هم، لازانیا! این برایم مزه می‌دهد."
+  ],
+  [
+   "essengehen",
+   "das Lieblingsessen",
+   "Sg.",
+   "favourite food",
+   "غذای دلخواه",
+   "Mein Lieblingsessen ist Kabuli Palau.",
+   "My favourite food is Kabuli Palau.",
+   "غذای دلخواه من قابلی پلو است."
+  ],
+  [
+   "essengehen",
+   "Was ist dein Lieblingsessen?",
+   "",
+   "What is your favourite food?",
+   "غذای دلخواه تو چیست؟",
+   "Was ist dein Lieblingsessen, Farid?",
+   "What is your favourite food, Farid?",
+   "فرید، غذای دلخواه تو چیست؟"
+  ],
+  [
+   "weitere",
+   "der Familienvater",
+   "¨",
+   "father of a family",
+   "پدر فامیل",
+   "Ahmad ist Familienvater und kocht gerne.",
+   "Ahmad is a family man and likes cooking.",
+   "احمد پدر فامیل است و آشپزی را خوش دارد."
+  ],
+  [
+   "weitere",
+   "der Student",
+   "-en",
+   "student",
+   "محصل",
+   "Der Student isst oft Pizza.",
+   "The student often eats pizza.",
+   "محصل اکثراً پیتزا می‌خورد."
+  ],
+  [
+   "weitere",
+   "die Studentin",
+   "-nen",
+   "female student",
+   "محصل دختر",
+   "Mina ist Studentin und isst vegetarisch.",
+   "Mina is a student and eats vegetarian.",
+   "مینا محصل است و غذای بدون گوشت می‌خورد."
+  ],
+  [
+   "weitere",
+   "richtig",
+   "",
+   "right, correct",
+   "درست",
+   "Ist das richtig? – Ja, richtig!",
+   "Is that right? – Yes, right!",
+   "این درست است؟ – بلی، درست!"
+  ],
+  [
+   "deutsch",
+   "Wie heißt das auf Deutsch?",
+   "",
+   "What's that called in German?",
+   "این به آلمانی چه نام دارد؟",
+   "Wie heißt das auf Deutsch? – Das ist eine Möhre.",
+   "What's that in German? – That's a carrot.",
+   "این به آلمانی چه نام دارد؟ – این یک زردک است."
+  ],
+  [
+   "deutsch",
+   "Und wie schreibt man das?",
+   "",
+   "And how do you spell that?",
+   "و این را چطور می‌نویسند؟",
+   "Und wie schreibt man das? – M-Ö-H-R-E.",
+   "And how do you spell that? – M-Ö-H-R-E.",
+   "و این را چطور می‌نویسند؟ – M-Ö-H-R-E."
+  ],
+  [
+   "deutsch",
+   "schreiben",
+   "",
+   "to write",
+   "نوشتن",
+   "Schreiben Sie bitte die Wörter.",
+   "Please write the words.",
+   "لطفاً کلمه‌ها را بنویسید."
+  ],
+  [
+   "deutsch",
+   "der Deutschlehrer",
+   "-",
+   "German teacher",
+   "معلم آلمانی",
+   "Mein Deutschlehrer kommt aus Berlin.",
+   "My German teacher comes from Berlin.",
+   "معلم آلمانی من از برلین است."
+  ],
+  [
+   "deutsch",
+   "die Deutschlehrerin",
+   "-nen",
+   "female German teacher",
+   "معلم زن آلمانی",
+   "Frau Klein ist Deutschlehrerin.",
+   "Ms Klein is a German teacher.",
+   "خانم کلاین معلم آلمانی است."
+  ],
+  [
+   "weitere",
+   "nur",
+   "",
+   "only",
+   "فقط",
+   "Ich trinke nur Wasser.",
+   "I only drink water.",
+   "من فقط آب می‌نوشم."
+  ],
+  [
+   "weitere",
+   "sehr",
+   "",
+   "very",
+   "بسیار",
+   "Die Lasagne ist sehr gut.",
+   "The lasagne is very good.",
+   "لازانیا بسیار خوب است."
+  ],
+  [
+   "weitere",
+   "für",
+   "",
+   "for",
+   "برای",
+   "Ich koche für meine Familie.",
+   "I cook for my family.",
+   "من برای فامیلم آشپزی می‌کنم."
+  ],
+  [
+   "weitere",
+   "das Leben",
+   "-",
+   "life",
+   "زندگی",
+   "Das Leben in Berlin ist schön.",
+   "Life in Berlin is nice.",
+   "زندگی در برلین مقبول است."
+  ],
+  [
+   "weitere",
+   "haben",
+   "du hast, er hat",
+   "to have",
+   "داشتن",
+   "Hast du Hunger? – Ja, sehr!",
+   "Are you hungry? – Yes, very!",
+   "گرسنه هستی؟ – بلی، بسیار!"
+  ],
+  [
+   "weitere",
+   "kochen",
+   "",
+   "to cook",
+   "آشپزی کردن، پختن",
+   "Mein Vater kocht sehr gut.",
+   "My father cooks very well.",
+   "پدرم بسیار خوب آشپزی می‌کند."
+  ],
+  [
+   "weitere",
+   "vegetarisch",
+   "",
+   "vegetarian",
+   "بدون گوشت",
+   "Wir essen montags vegetarisch.",
+   "On Mondays we eat vegetarian.",
+   "ما روزهای دوشنبه غذای بدون گوشت می‌خوریم."
+  ],
+  [
+   "weitere",
+   "der Tourist",
+   "-en",
+   "tourist",
+   "سیاح",
+   "Viele Touristen essen hier.",
+   "Many tourists eat here.",
+   "سیاحان زیادی این‌جا غذا می‌خورند."
+  ],
+  [
+   "weitere",
+   "die Touristin",
+   "-nen",
+   "female tourist",
+   "سیاح زن",
+   "Die Touristin kommt aus Japan.",
+   "The tourist comes from Japan.",
+   "سیاح زن از جاپان است."
+  ],
+  [
+   "weitere",
+   "als",
+   "",
+   "as (a job or role)",
+   "به حیث",
+   "Er arbeitet als Koch.",
+   "He works as a cook.",
+   "او به حیث آشپز کار می‌کند."
+  ],
+  [
+   "weitere",
+   "der Berliner",
+   "-",
+   "Berliner (man from Berlin)",
+   "مرد برلینی",
+   "Der Berliner isst gerne Currywurst.",
+   "The Berliner likes eating currywurst.",
+   "مرد برلینی کری‌وورست را خوش دارد."
+  ],
+  [
+   "weitere",
+   "die Berlinerin",
+   "-nen",
+   "Berliner (woman from Berlin)",
+   "زن برلینی",
+   "Lena ist Berlinerin.",
+   "Lena is from Berlin.",
+   "لینا برلینی است."
+  ],
+  [
+   "weitere",
+   "die Adresse",
+   "-n",
+   "address",
+   "آدرس",
+   "Wie ist die Adresse, bitte?",
+   "What is the address, please?",
+   "آدرس چیست، لطفاً؟"
+  ],
+  [
+   "weitere",
+   "die Webseite",
+   "-n",
+   "website",
+   "ویب‌سایت",
+   "Die Webseite ist sehr gut.",
+   "The website is very good.",
+   "ویب‌سایت بسیار خوب است."
+  ],
+  [
+   "weitere",
+   "das Tier",
+   "-e",
+   "animal",
+   "حیوان",
+   "Ich liebe Tiere.",
+   "I love animals.",
+   "من حیوانات را دوست دارم."
+  ],
+  [
+   "weitere",
+   "der Vegetarier",
+   "-",
+   "vegetarian",
+   "گیاه‌خوار",
+   "Bist du Vegetarier? – Ja.",
+   "Are you a vegetarian? – Yes.",
+   "تو گیاه‌خوار هستی؟ – بلی."
+  ],
+  [
+   "weitere",
+   "die Vegetarierin",
+   "-nen",
+   "female vegetarian",
+   "گیاه‌خوار زن",
+   "Meine Schwester ist Vegetarierin.",
+   "My sister is a vegetarian.",
+   "خواهرم گیاه‌خوار است."
+  ],
+  [
+   "weitere",
+   "gut",
+   "",
+   "good",
+   "خوب",
+   "Der Kaffee ist gut.",
+   "The coffee is good.",
+   "قهوه خوب است."
+  ],
+  [
+   "weitere",
+   "wir",
+   "",
+   "we",
+   "ما",
+   "Wir sind Vegetarier.",
+   "We are vegetarians.",
+   "ما گیاه‌خوار هستیم."
+  ],
+  [
+   "weitere",
+   "ihr",
+   "",
+   "you (plural, informal)",
+   "شما، جمع غیر رسمی",
+   "Was esst ihr gerne?",
+   "What do you (all) like eating?",
+   "شما چه چیزی خوردن را خوش دارید؟"
+  ],
+  [
+   "weitere",
+   "gesund",
+   "",
+   "healthy",
+   "صحی، صحتمند",
+   "Obst und Gemüse sind gesund.",
+   "Fruit and vegetables are healthy.",
+   "میوه و سبزی صحی است."
+  ],
+  [
+   "haeufig",
+   "nie",
+   "",
+   "never",
+   "هیچ‌وقت",
+   "Ich trinke nie Kaffee.",
+   "I never drink coffee.",
+   "من هیچ‌وقت قهوه نمی‌نوشم."
+  ],
+  [
+   "haeufig",
+   "manchmal",
+   "",
+   "sometimes",
+   "گاهی",
+   "Manchmal essen wir Pizza.",
+   "Sometimes we eat pizza.",
+   "گاهی ما پیتزا می‌خوریم."
+  ],
+  [
+   "haeufig",
+   "oft",
+   "",
+   "often",
+   "اکثراً",
+   "Ich esse oft Reis mit Gemüse.",
+   "I often eat rice with vegetables.",
+   "من اکثراً برنج با سبزی می‌خورم."
+  ],
+  [
+   "haeufig",
+   "immer",
+   "",
+   "always",
+   "همیشه",
+   "Zum Frühstück trinkt Ali immer Tee.",
+   "For breakfast Ali always drinks tea.",
+   "علی برای صبحانه همیشه چای می‌نوشد."
+  ],
+  [
+   "weitere",
+   "aber",
+   "",
+   "but",
+   "اما",
+   "Ich esse Fisch, aber kein Fleisch.",
+   "I eat fish, but no meat.",
+   "من ماهی می‌خورم، اما گوشت نمی‌خورم."
+  ],
+  [
+   "weitere",
+   "mit",
+   "",
+   "with",
+   "با",
+   "Ich esse Reis mit Hähnchen.",
+   "I eat rice with chicken.",
+   "من برنج را با مرغ می‌خورم."
+  ],
+  [
+   "weitere",
+   "frühstücken",
+   "",
+   "to have breakfast",
+   "صبحانه خوردن",
+   "Sonntags frühstücken wir zusammen.",
+   "On Sundays we have breakfast together.",
+   "روزهای یکشنبه ما با هم صبحانه می‌خوریم."
+  ],
+  [
+   "weitere",
+   "das Frühstück",
+   "Sg.",
+   "breakfast",
+   "صبحانه",
+   "Das Frühstück ist fertig!",
+   "Breakfast is ready!",
+   "صبحانه آماده است!"
+  ],
+  [
+   "weitere",
+   "zum Frühstück",
+   "",
+   "for breakfast",
+   "برای صبحانه",
+   "Was isst du zum Frühstück?",
+   "What do you eat for breakfast?",
+   "برای صبحانه چه می‌خوری؟"
+  ],
+  [
+   "weitere",
+   "sagen",
+   "",
+   "to say",
+   "گفتن",
+   "Was sagst du? Ist das teuer?",
+   "What do you say? Is that expensive?",
+   "چه می‌گویی؟ این گران است؟"
+  ],
+  [
+   "weitere",
+   "hören",
+   "",
+   "to hear, to listen",
+   "شنیدن",
+   "Hörst du gerne Musik?",
+   "Do you like listening to music?",
+   "موسیقی شنیدن را خوش داری؟"
+  ],
+  [
+   "weitere",
+   "typisch",
+   "",
+   "typical(ly)",
+   "مخصوص، معمول",
+   "Brötchen sind typisch deutsch.",
+   "Bread rolls are typically German.",
+   "نان گرد کوچک مخصوص آلمان است."
+  ],
+  [
+   "farben",
+   "die Farbe",
+   "-n",
+   "colour",
+   "رنگ",
+   "Welche Farbe hat die Banane?",
+   "What colour is the banana?",
+   "کیله چه رنگ دارد؟"
+  ],
+  [
+   "farben",
+   "die Lieblingsfarbe",
+   "-n",
+   "favourite colour",
+   "رنگ دلخواه",
+   "Meine Lieblingsfarbe ist Blau.",
+   "My favourite colour is blue.",
+   "رنگ دلخواه من آبی است."
+  ],
+  [
+   "farben",
+   "der Regenbogen",
+   "¨",
+   "rainbow",
+   "رنگین‌کمان",
+   "Der Regenbogen hat viele Farben.",
+   "The rainbow has many colours.",
+   "رنگین‌کمان رنگ‌های زیادی دارد."
+  ],
+  [
+   "farben",
+   "rot",
+   "",
+   "red",
+   "سرخ",
+   "Tomaten sind rot.",
+   "Tomatoes are red.",
+   "بادنجان رومی سرخ است."
+  ],
+  [
+   "farben",
+   "braun",
+   "",
+   "brown",
+   "نسواری",
+   "Das Brot ist braun.",
+   "The bread is brown.",
+   "نان نسواری است."
+  ],
+  [
+   "farben",
+   "gelb",
+   "",
+   "yellow",
+   "زرد",
+   "Die Banane ist gelb.",
+   "The banana is yellow.",
+   "کیله زرد است."
+  ],
+  [
+   "farben",
+   "orange",
+   "",
+   "orange (colour)",
+   "نارنجی",
+   "Orangensaft ist orange.",
+   "Orange juice is orange.",
+   "آب مالته نارنجی است."
+  ],
+  [
+   "farben",
+   "blau",
+   "",
+   "blue",
+   "آبی",
+   "Meine Tasse ist blau.",
+   "My cup is blue.",
+   "پیالهٔ من آبی است."
+  ],
+  [
+   "farben",
+   "schwarz",
+   "",
+   "black",
+   "سیاه",
+   "Der Kaffee ist schwarz.",
+   "The coffee is black.",
+   "قهوه سیاه است."
+  ],
+  [
+   "farben",
+   "weiß",
+   "",
+   "white",
+   "سفید",
+   "Milch ist weiß.",
+   "Milk is white.",
+   "شیر سفید است."
+  ],
+  [
+   "farben",
+   "grün",
+   "",
+   "green",
+   "سبز",
+   "Der Salat ist grün.",
+   "The lettuce is green.",
+   "سلاته سبز است."
+  ],
+  [
+   "farben",
+   "lila",
+   "",
+   "purple",
+   "بنفش",
+   "Lila ist meine Lieblingsfarbe.",
+   "Purple is my favourite colour.",
+   "بنفش رنگ دلخواه من است."
+  ]
+ ],
+ "families": [
+  {
+   "c": "Obst und Gemüse",
+   "w": [
+    "die Banane",
+    "der Apfel",
+    "die Orange",
+    "die Zitrone",
+    "die Kartoffel",
+    "die Möhre",
+    "die Tomate"
+   ]
   },
-  "dict": [
-    "Ich trinke zum Frühstück immer Tee.",
-    "Wir brauchen Milch, Eier und Brot.",
-    "Kauf bitte ein Kilo Kartoffeln!",
-    "Mein Lieblingsessen ist Reis mit Hähnchen.",
-    "Isst du gerne Fisch oder Fleisch?",
-    "Obst und Gemüse sind sehr gesund."
-  ],
-  "writing": {
-    "task": "Sie kochen heute Ihr Lieblingsessen. Schreiben Sie Ihrer Mitbewohnerin / Ihrem Mitbewohner eine Nachricht (30–50 Wörter): Was kochen Sie? Was haben Sie? Was brauchen Sie? Bitten Sie: Kauf bitte …!",
-    "en": "You are cooking your favourite food today. Write a message to your flatmate (30–50 words): What are you cooking? What do you have? What do you need? Ask: Kauf bitte …!",
-    "fa": "شما امروز غذای دلخواه خود را می‌پزید. برای هم‌خانهٔ خود یک پیام بنویسید، 30 تا 50 کلمه: چه می‌پزید؟ چه چیزهایی دارید؟ به چه چیزی ضرورت دارید؟ خواهش کنید: Kauf bitte …!",
-    "min": 30, "max": 50,
-    "model": "Hallo Jana, heute koche ich mein Lieblingsessen: Kabuli Palau! Wir haben Reis und Öl. Aber wir brauchen Möhren, Rosinen und Fleisch. Gehst du einkaufen? Kauf bitte ein Kilo Möhren und zwei Kilo Fleisch. Und kauf bitte auch Joghurt. Danke! Bis später, Farid",
-    "checks": [
-      ["A greeting (Hallo / Hi / Liebe …)", "\\b(hallo|hi|liebe|lieber)\\b"],
-      ["Your favourite food (Lieblingsessen)", "lieblingsessen"],
-      ["What you need (brauche / brauchen)", "\\bbrauch(e|en|st|t)\\b"],
-      ["A request in the imperative (Kauf / Geh … bitte)", "\\b(kauf|geh|hol|bring)\\b"],
-      ["A quantity (Kilo, Liter, Gramm, Flasche, Stück)", "\\b(kilo|liter|gramm|flaschen?|stück)\\b"],
-      ["A closing (Danke / Bis später / Tschüss)", "\\b(danke|bis später|bis bald|bis dann|tschüss)\\b"]
-    ]
+  {
+   "c": "Getränke",
+   "w": [
+    "das Wasser",
+    "der Tee",
+    "der Kaffee",
+    "die Milch",
+    "der Orangensaft",
+    "der Apfelsaft"
+   ]
   },
-  "speaking": [
-    {"task": "Was essen und trinken Sie gerne? Was nie? Erzählen Sie über Ihr Frühstück und Ihr Lieblingsessen.",
-     "en": "What do you like eating and drinking? What never? Talk about your breakfast and your favourite food.",
-     "fa": "چه چیزهایی خوردن و نوشیدن را خوش دارید؟ چه چیزی را هیچ‌وقت نمی‌خورید؟ دربارهٔ صبحانه و غذای دلخواه خود گپ بزنید.",
-     "redemittel": ["Zum Frühstück trinke ich …", "Ich esse gerne / oft / manchmal …", "… esse ich nie.", "Mein Lieblingsessen ist …", "Das schmeckt mir!"],
-     "model": "Zum Frühstück trinke ich immer Tee. Ich esse gerne Brot mit Käse und manchmal ein Ei. Fleisch esse ich oft, aber Fisch esse ich nie. Mein Lieblingsessen ist Kabuli Palau. Das schmeckt mir!"},
-    {"task": "Ihre Freundin möchte gesund essen. Geben Sie ihr Tipps in der du-Form.",
-     "en": "Your friend wants to eat healthily. Give her tips in the du-form.",
-     "fa": "دوست شما می‌خواهد صحی غذا بخورد. با شکل امر du به او نصیحت کنید.",
-     "redemittel": ["Iss viel …!", "Iss wenig …!", "Trink viel …!", "Mach …!", "Koch oft …!"],
-     "model": "Iss viel Obst und Gemüse! Trink viel Wasser oder Tee, aber wenig Cola. Iss wenig Fleisch und manchmal Fisch. Mach viel Sport! Und koch oft vegetarisch. Das ist gesund und billig."}
-  ],
-  "contrast": [
-    {"de": "Oft trinke ich Tee.", "en": "I often drink tea.", "fa": "من اکثراً چای می‌نوشم.",
-     "note": "German: the verb must stay in position 2. If oft comes first, the subject ich moves behind the verb (Oft trinke ich …). In Dari the verb is always at the end and the word order of the rest is free; English keeps subject + verb together.",
-     "noteFa": "در آلمانی فعل باید در جای دوم بماند. اگر oft اول بیاید، فاعل ich بعد از فعل می‌رود: Oft trinke ich Tee. در دری فعل همیشه در آخر جمله است و جای کلمه‌های دیگر آزاد است."},
-    {"de": "Ich esse gerne Äpfel.", "en": "I like eating apples.", "fa": "من سیب خوردن را خوش دارم.",
-     "note": "German says 'I eat gladly apples': gerne after the verb means 'like doing'. For things in general there is no article (Nullartikel) – like in Dari («سیب را خوش دارم»). German often uses the plural here (Äpfel), Dari usually the singular.",
-     "noteFa": "آلمانی می‌گوید «من با خوشی سیب‌ها می‌خورم»: gerne بعد از فعل یعنی خوش داشتن یک کار. برای چیزها به طور عمومی حرف تعریف نمی‌آید، مثل دری. آلمانی این‌جا اکثراً جمع می‌گوید: Äpfel، اما دری مفرد: سیب."}
-  ],
-  "reading": [
-    {"id": "R1", "type": "Blog", "title": "Frühstück bei uns",
-     "text": "Hallo, ich bin Nadia. Ich komme aus Kabul und wohne jetzt in Hamburg. Ich bin Studentin.\n\nIn Afghanistan essen wir zum Frühstück oft Brot, Käse und Eier. Wir trinken immer Tee, grün oder schwarz. Hier in Deutschland frühstücke ich manchmal typisch deutsch: Brötchen mit Butter und Marmelade. Das schmeckt mir! Aber Wurst und Schinken esse ich nie.\n\nMein Mitbewohner Paul ist Vegetarier. Er isst morgens Müsli mit Joghurt und Obst. Paul trinkt nie Tee, nur Kaffee mit viel Milch.\n\nSonntags frühstücken wir zusammen. Ich koche Eier, Paul macht Obstsalat. Das ist mein Lieblingsfrühstück! Und was esst ihr gerne zum Frühstück?",
-     "gloss": [
-       ["Mitbewohner", "flatmate", "هم‌خانه"],
-       ["morgens", "in the morning(s)", "صبح‌ها"],
-       ["Müsli", "muesli", "مُوسلی، غلهٔ صبحانه"],
-       ["Sonntags", "on Sundays", "روزهای یکشنبه"],
-       ["zusammen", "together", "با هم"],
-       ["Obstsalat", "fruit salad", "سلاتهٔ میوه"],
-       ["Lieblingsfrühstück", "favourite breakfast", "صبحانهٔ دلخواه"]
-     ],
-     "tasks": [
-       {"kind": "tf", "items": [
-         ["Nadia kommt aus Kabul.", true],
-         ["Nadia isst gerne Wurst und Schinken.", false],
-         ["Paul isst kein Fleisch.", true],
-         ["Paul trinkt gerne Tee.", false],
-         ["Sonntags frühstücken Nadia und Paul zusammen.", true]
-       ]},
-       {"kind": "mc", "items": [
-         ["Was trinkt man in Afghanistan zum Frühstück?", ["Kaffee mit Milch", "Tee", "Orangensaft"], 1],
-         ["Was isst Paul morgens?", ["Müsli mit Joghurt und Obst", "Brötchen mit Wurst", "Eier und Käse"], 0],
-         ["Was macht Paul sonntags?", ["Er kocht Eier.", "Er kauft Brötchen.", "Er macht Obstsalat."], 2]
-       ]},
-       {"kind": "find", "items": [
-         ["Wo wohnt Nadia jetzt?", "Hamburg/in Hamburg"],
-         ["Was ist Nadia von Beruf?", "Studentin"]
-       ]}
-     ]},
-    {"id": "R2", "type": "Anzeige", "title": "Essen und Trinken in der Stadt",
-     "text": "Supermarkt Frischmarkt – super Preise! Bananen: ein Kilo nur 1,29 €. Apfelsaft: ein Liter 0,99 €. Käse aus Holland: 100 Gramm 1,49 €.\n\nCafé Morgenrot: Frühstück für zwei Personen! Kaffee oder Tee, Brötchen, Eier, Käse und Obst. Nur 14,90 €. Montags bis freitags.\n\nRestaurant Kabul: Kabuli Palau, Mantu und Bolani – typisch afghanisch! Viele Gerichte sind vegetarisch. Kommen Sie und probieren Sie!\n\nKoch oder Köchin gesucht! Kochen Sie gerne? Sprechen Sie Deutsch und Italienisch? Restaurant Bella Italia, Telefon 0176 553210.",
-     "gloss": [
-       ["Preise", "prices", "قیمت‌ها"],
-       ["Personen", "people, persons", "نفر، اشخاص"],
-       ["Gerichte", "dishes", "غذاها"],
-       ["probieren", "try, taste", "امتحان کنید، بچشید"],
-       ["gesucht", "wanted", "ضرورت است"],
-       ["Montags bis freitags", "Mondays to Fridays", "دوشنبه تا جمعه"]
-     ],
-     "tasks": [
-       {"kind": "tf", "items": [
-         ["Ein Kilo Bananen kostet 1,29 €.", true],
-         ["Ein Liter Apfelsaft kostet 1,29 €.", false],
-         ["Das Frühstück im Café Morgenrot ist für eine Person.", false],
-         ["Im Restaurant Kabul sind viele Gerichte vegetarisch.", true]
-       ]},
-       {"kind": "mc", "items": [
-         ["Was ist typisch afghanisch?", ["Lasagne", "Bolani", "Käse aus Holland"], 1],
-         ["Wann hat das Café Morgenrot Frühstück?", ["montags bis freitags", "nur sonntags", "immer"], 0]
-       ]},
-       {"kind": "find", "items": [
-         ["Was kosten 100 Gramm Käse?", "1,49 €/1,49/1,49 Euro"],
-         ["Welche Sprachen braucht der Koch für Bella Italia?", "Deutsch und Italienisch/Italienisch und Deutsch"]
-       ]}
-     ]}
-  ],
-  "dialog": {
-    "title": "Auf dem Markt",
-    "scene": "Sie sind auf dem Markt. Sie möchten Obst und Gemüse kaufen. Die Verkäuferin spricht mit Ihnen.",
-    "sceneEn": "You are at the market. You want to buy fruit and vegetables. The saleswoman talks to you.",
-    "sceneFa": "شما در بازار هستید. می‌خواهید میوه و سبزی بخرید. فروشنده با شما گپ می‌زند.",
-    "turns": [
-      {"p": "Guten Tag! Was möchten Sie?", "voice": "T",
-       "task": "Greet her and ask for one kilo of tomatoes.",
-       "taskFa": "سلام کنید و یک کیلو بادنجان رومی بخواهید.",
-       "model": "Guten Tag! Ein Kilo Tomaten, bitte.",
-       "need": [["Greeting", "hallo|guten (tag|morgen|abend)"], ["Tomatoes", "tomate"]]},
-      {"p": "Gern. Noch etwas?", "voice": "T",
-       "task": "Ask what the apples cost.",
-       "taskFa": "بپرسید سیب‌ها چند است.",
-       "model": "Ja. Was kosten die Äpfel?",
-       "need": [["Ask the price (Was / Wie viel kostet …?)", "(was|wie viel) kost"], ["Apples", "äpfel|apfel|aepfel"]]},
-      {"p": "Ein Kilo Äpfel kostet drei Euro neunzig.", "voice": "T",
-       "task": "Say that is expensive and ask if she has bananas.",
-       "taskFa": "بگویید این گران است و بپرسید آیا کیله دارد.",
-       "model": "Das ist aber teuer! Haben Sie Bananen?",
-       "need": [["Say it is expensive (teuer)", "teuer"], ["Ask for bananas", "banane"]]},
-      {"p": "Ja, die Bananen sind heute sehr billig. Ein Kilo nur neunundneunzig Cent.", "voice": "T",
-       "task": "Ask for two kilos of bananas and a bottle of apple juice.",
-       "taskFa": "دو کیلو کیله و یک بوتل آب سیب بخواهید.",
-       "model": "Super! Zwei Kilo Bananen und eine Flasche Apfelsaft, bitte.",
-       "need": [["Two kilos", "(zwei|2) kilo"], ["A bottle of apple juice", "flasche"]]},
-      {"p": "Das macht zusammen sechs Euro siebzig.", "voice": "T",
-       "task": "You didn't understand the price. Ask her to say it again.",
-       "taskFa": "قیمت را نفهمیدید. خواهش کنید دوباره بگوید.",
-       "model": "Wie bitte? Noch einmal, bitte.",
-       "need": [["Ask for repetition", "noch einmal|wie bitte"]]},
-      {"p": "Sechs Euro siebzig.", "voice": "T",
-       "task": "Pay, say thank you and goodbye.",
-       "taskFa": "پول را بدهید، تشکر کنید و خداحافظی کنید.",
-       "model": "Hier, bitte. Danke und auf Wiedersehen!",
-       "need": [["Thank you", "danke"], ["Goodbye", "wiedersehen|tschüss"]]}
-    ]
+  {
+   "c": "Frühstück",
+   "w": [
+    "das Brötchen",
+    "die Butter",
+    "die Marmelade",
+    "der Honig",
+    "der Käse",
+    "das Ei",
+    "der Joghurt"
+   ]
+  },
+  {
+   "c": "Lieblings-",
+   "w": [
+    "das Lieblingsessen",
+    "die Lieblingsfarbe",
+    "das Lieblingsgetränk",
+    "das Lieblingsfrühstück",
+    "das Lieblingsobst"
+   ]
+  },
+  {
+   "c": "Mengen",
+   "w": [
+    "das Kilo",
+    "das Gramm",
+    "der Liter",
+    "die Flasche",
+    "das Stück"
+   ]
+  },
+  {
+   "c": "Frauen: -in",
+   "w": [
+    "die Köchin",
+    "die Studentin",
+    "die Touristin",
+    "die Berlinerin",
+    "die Vegetarierin",
+    "die Deutschlehrerin"
+   ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "tag": "praesens",
+   "title": "Verben: sein, haben, essen, brauchen, kosten",
+   "en": "sein and haben are irregular – learn them by heart. essen changes its vowel e → i with du and er/es/sie: du isst, er isst (the s of the stem merges with -st, so du isst, not du issst). brauchen is regular. kosten has only two forms: es kostet (one thing) and sie kosten (several things).",
+   "fa": "فعل‌های sein و haben بی‌قاعده هستند و باید حفظ شوند. در فعل essen برای du و er یا sie حرف e به i تبدیل می‌شود: du isst، er isst. فعل brauchen باقاعده است. فعل kosten فقط دو شکل دارد: es kostet برای یک چیز و sie kosten برای چند چیز. در دری هم فعل با فاعل تغییر می‌کند: می‌خورم، می‌خوری، می‌خورد.",
+   "table": {
+    "head": [
+     "",
+     "sein",
+     "haben",
+     "essen",
+     "brauchen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "bin",
+      "habe",
+      "esse",
+      "brauche"
+     ],
+     [
+      "du",
+      "bist",
+      "hast",
+      "isst",
+      "brauchst"
+     ],
+     [
+      "er / es / sie",
+      "ist",
+      "hat",
+      "isst",
+      "braucht"
+     ],
+     [
+      "wir",
+      "sind",
+      "haben",
+      "essen",
+      "brauchen"
+     ],
+     [
+      "ihr",
+      "seid",
+      "habt",
+      "esst",
+      "braucht"
+     ],
+     [
+      "sie / Sie",
+      "sind",
+      "haben",
+      "essen",
+      "brauchen"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *bin* Vegetarierin.",
+     "I am a vegetarian.",
+     "من گیاه‌خوار هستم."
+    ],
+    [
+     "*Hast* du noch Brot?",
+     "Do you still have bread?",
+     "هنوز نان داری؟"
+    ],
+    [
+     "Mein Vater *isst* gerne Fisch.",
+     "My father likes eating fish.",
+     "پدرم ماهی خوردن را خوش دارد."
+    ],
+    [
+     "Wir *brauchen* Milch und Butter.",
+     "We need milk and butter.",
+     "ما به شیر و مسکه ضرورت داریم."
+    ],
+    [
+     "Die Äpfel *kosten* zwei Euro.",
+     "The apples cost two euros.",
+     "سیب‌ها دو یورو قیمت دارند."
+    ]
+   ],
+   "tip": "essen: e → i only for du and er/es/sie – the 'singular you and he/she' forms. ich esse, but du isst!",
+   "tipFa": "در essen حرف e فقط برای du و er یا sie به i تبدیل می‌شود. ich esse، اما du isst!"
+  },
+  {
+   "id": "g2",
+   "tag": "imperativ",
+   "title": "Imperativ (du / Sie)",
+   "en": "Use the imperative for tips, requests and instructions. du-form: take the du-form, drop du and the ending -st: du kaufst → Kauf! du isst → Iss! (essen and sprechen keep the e → i change). Sie-form: the verb comes first, then Sie: Kaufen Sie! Add bitte to be polite.",
+   "fa": "امر برای نصیحت، خواهش و رهنمایی است. شکل du: از شکل du کلمهٔ du و پسوند st را حذف کنید: du kaufst می‌شود Kauf، و du isst می‌شود Iss. در essen و sprechen تغییر e به i باقی می‌ماند. شکل Sie: اول فعل و بعد Sie می‌آید: Kaufen Sie. برای مؤدب بودن bitte اضافه کنید. در دری هم امر کوتاه است: بخر، بخورید.",
+   "table": {
+    "head": [
+     "Infinitiv",
+     "du",
+     "Sie"
+    ],
+    "rows": [
+     [
+      "kaufen",
+      "Kauf bitte!",
+      "Kaufen Sie bitte!"
+     ],
+     [
+      "trinken",
+      "Trink!",
+      "Trinken Sie!"
+     ],
+     [
+      "essen",
+      "Iss!",
+      "Essen Sie!"
+     ],
+     [
+      "sprechen",
+      "Sprich!",
+      "Sprechen Sie!"
+     ],
+     [
+      "kommen",
+      "Komm!",
+      "Kommen Sie!"
+     ],
+     [
+      "hören",
+      "Hör!",
+      "Hören Sie!"
+     ],
+     [
+      "machen",
+      "Mach!",
+      "Machen Sie!"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "*Kauf* bitte ein Kilo Tomaten!",
+     "Please buy a kilo of tomatoes!",
+     "لطفاً یک کیلو بادنجان رومی بخر!"
+    ],
+    [
+     "*Iss* viel Obst und Gemüse!",
+     "Eat lots of fruit and vegetables!",
+     "زیاد میوه و سبزی بخور!"
+    ],
+    [
+     "*Trinken* Sie viel Wasser!",
+     "Drink a lot of water!",
+     "زیاد آب بنوشید!"
+    ],
+    [
+     "*Machen* Sie Sport!",
+     "Do sport!",
+     "ورزش کنید!"
+    ],
+    [
+     "*Komm*, das Essen ist fertig!",
+     "Come, the food is ready!",
+     "بیا، غذا آماده است!"
+    ]
+   ],
+   "tip": "du-form trick: du kaufst → kauf(st) → Kauf! Just cut off du and -st.",
+   "tipFa": "ترفند شکل du: از du kaufst کلمهٔ du و st را قطع کنید، می‌ماند Kauf!"
+  },
+  {
+   "id": "g3",
+   "tag": "artikel",
+   "title": "Nomen: Singular und Plural · Nullartikel",
+   "en": "The plural article is always die. The ending varies, so learn every noun with its plural: -(e)n, umlaut (¨), no ending (-), -s, -e / ¨-e, -er / ¨-er. When you talk about food in general (what you like, eat, buy), use no article: Ich esse gerne Käse. Ich trinke Tee. Kauf bitte Äpfel!",
+   "fa": "حرف تعریف جمع همیشه die است. پسوند جمع فرق می‌کند، پس هر اسم را با جمعش یاد بگیرید: n یا en، علامت ¨، بدون پسوند، s، e، er. وقتی به طور عمومی دربارهٔ خوراک گپ می‌زنید، حرف تعریف نمی‌آید: Ich esse gerne Käse. در دری هم می‌گوییم «پنیر را خوش دارم» بدون حرف تعریف.",
+   "table": {
+    "head": [
+     "Endung",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "-(e)n",
+      "die Tomate",
+      "die Tomaten"
+     ],
+     [
+      "¨",
+      "der Apfel",
+      "die Äpfel"
+     ],
+     [
+      "-",
+      "das Brötchen",
+      "die Brötchen"
+     ],
+     [
+      "-s",
+      "das Croissant",
+      "die Croissants"
+     ],
+     [
+      "-e / ¨-e",
+      "der Fisch / die Wurst",
+      "die Fische / die Würste"
+     ],
+     [
+      "-er / ¨-er",
+      "das Ei / der Mann",
+      "die Eier / die Männer"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *esse* gerne Käse.",
+     "I like eating cheese.",
+     "من پنیر خوردن را خوش دارم."
+    ],
+    [
+     "Wir *brauchen* sechs Eier.",
+     "We need six eggs.",
+     "ما به شش تخم ضرورت داریم."
+    ],
+    [
+     "Die Äpfel *sind* billig.",
+     "The apples are cheap.",
+     "سیب‌ها ارزان هستند."
+    ],
+    [
+     "*Trinkst* du gerne Tee?",
+     "Do you like drinking tea?",
+     "چای نوشیدن را خوش داری؟"
+    ]
+   ],
+   "tip": "Words with -chen (das Brötchen, das Hähnchen) are always das and have no plural ending.",
+   "tipFa": "کلمه‌هایی که با chen تمام می‌شوند، مثل das Brötchen و das Hähnchen، همیشه das هستند و در جمع پسوند نمی‌گیرند."
+  },
+  {
+   "id": "g4",
+   "tag": "verbpos",
+   "title": "Verbposition: Aussage, W-Frage, Ja-/Nein-Frage",
+   "en": "In a statement and in a W-question the conjugated verb is always in position 2. If a word like oft, manchmal or gerne comes first, the subject moves behind the verb: Ich trinke oft Tee. → Oft trinke ich Tee. In a yes/no question the verb comes first: Trinkst du gerne Tee?",
+   "fa": "در جملهٔ خبری و در سؤال با کلمهٔ سؤالی فعل صرف‌شده همیشه در جای دوم است. اگر کلمه‌ای مثل oft، manchmal یا gerne اول بیاید، فاعل بعد از فعل می‌رود: Oft trinke ich Tee. در سؤال بلی یا نی فعل اول می‌آید: Trinkst du gerne Tee? در دری فعل در آخر جمله است.",
+   "table": {
+    "head": [
+     "Position 1",
+     "Position 2",
+     "Rest"
+    ],
+    "rows": [
+     [
+      "Ich",
+      "trinke",
+      "oft Tee."
+     ],
+     [
+      "Oft",
+      "trinke",
+      "ich Tee."
+     ],
+     [
+      "Was",
+      "trinkst",
+      "du gerne?"
+     ],
+     [
+      "Wie viel",
+      "kostet",
+      "der Käse?"
+     ],
+     [
+      "Trinkst",
+      "du",
+      "gerne Tee? (Ja/Nein-Frage)"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Manchmal *esse* ich ein Croissant.",
+     "Sometimes I eat a croissant.",
+     "گاهی من یک کروسان می‌خورم."
+    ],
+    [
+     "Zum Frühstück *trinkt* Ali immer Tee.",
+     "For breakfast Ali always drinks tea.",
+     "علی برای صبحانه همیشه چای می‌نوشد."
+    ],
+    [
+     "Was *isst* du gerne?",
+     "What do you like eating?",
+     "تو چه چیزی خوردن را خوش داری؟"
+    ],
+    [
+     "*Isst* du gerne Fisch? – Ja, sehr.",
+     "Do you like eating fish? – Yes, very much.",
+     "ماهی خوردن را خوش داری؟ – بلی، بسیار."
+    ]
+   ],
+   "tip": "The verb is the 'second child': in statements and W-questions it always stands in place 2 – only in yes/no questions does it jump to place 1.",
+   "tipFa": "فعل همیشه نفر دوم است: در جملهٔ خبری و سؤال با کلمهٔ سؤالی در جای دوم. فقط در سؤال بلی یا نی به جای اول می‌رود."
+  }
+ ],
+ "redemittel": [
+  {
+   "t": "Nachfragen im Deutschkurs",
+   "items": [
+    "Wie heißt das auf Deutsch?",
+    "Und wie schreibt man das?",
+    "Wie bitte?",
+    "Noch einmal, bitte.",
+    "Danke! – Bitte."
+   ]
+  },
+  {
+   "t": "Über Essen und Trinken sprechen",
+   "items": [
+    "Was isst / trinkst du gerne?",
+    "Ich esse gerne … / Ich trinke oft …",
+    "Ich esse nie Fleisch. Ich bin Vegetarier(in).",
+    "Was ist dein Lieblingsessen?",
+    "Das schmeckt mir!",
+    "Was isst du zum Frühstück?"
+   ]
+  },
+  {
+   "t": "Einkaufen und Preise",
+   "items": [
+    "Was kostet / kosten …?",
+    "Wie viel kostet / kosten …?",
+    "Ein Kilo / Ein Liter / Eine Flasche …, bitte.",
+    "Das ist billig. / Das ist aber teuer!",
+    "Wir brauchen … / Wir haben noch …"
+   ]
+  },
+  {
+   "t": "Tipps geben",
+   "items": [
+    "Iss viel Obst!",
+    "Trink viel Wasser!",
+    "Essen Sie wenig Fleisch!",
+    "Machen Sie Sport!",
+    "Kauf bitte …!"
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "ub": "Starten wir! 1 · A 2 · A 5 · B 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Obst, Gemüse, Getränk oder Milchprodukt?",
+   "h": "Was ist das? Wählen Sie.",
+   "en": "What is it? Choose the right group.",
+   "fa": "این چیست؟ گروه درست را انتخاب کنید.",
+   "rule": "Obst: Banane, Apfel, Orange, Zitrone · Gemüse: Kartoffel, Möhre, Tomate, Salat · Getränke: Wasser, Saft, Wein, Cola · Milchprodukte: Milch, Käse, Joghurt, Butter.",
+   "ruleFa": "میوه: Banane، Apfel، Orange، Zitrone. سبزی: Kartoffel، Möhre، Tomate، Salat. نوشیدنی: Wasser، Saft، Wein، Cola. محصولات لبنی: Milch، Käse، Joghurt، Butter.",
+   "type": "choice",
+   "lines": true,
+   "text": "die Banane – [Obst*|Gemüse|Getränk]\ndie Möhre – [Obst|Gemüse*|Milchprodukt]\nder Apfelsaft – [Getränk*|Obst|Gemüse]\nder Joghurt – [Getränk|Gemüse|Milchprodukt*]\ndie Kartoffel – [Gemüse*|Obst|Getränk]\ndie Zitrone – [Milchprodukt|Obst*|Gemüse]\nder Käse – [Milchprodukt*|Getränk|Obst]\nder Wein – [Gemüse|Milchprodukt|Getränk*]"
+  },
+  {
+   "id": "e2",
+   "ub": "A 3 · A 4",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "der, die oder das?",
+   "h": "Welcher Artikel passt? Wählen Sie.",
+   "en": "Which article is correct? Choose.",
+   "fa": "کدام حرف تعریف درست است؟ انتخاب کنید.",
+   "rule": "Learn every noun with its article. Help: -chen is always das (das Hähnchen, das Brötchen); many nouns with -e are die (die Banane, die Möhre).",
+   "ruleFa": "هر اسم را با حرف تعریفش یاد بگیرید. کمک: کلمه‌های با chen همیشه das هستند، مثل das Hähnchen. بسیاری از اسم‌های با e در آخر die هستند، مثل die Banane.",
+   "type": "choice",
+   "lines": true,
+   "text": "[der*|die|das] Apfel\n[der|die*|das] Milch\n[der|die|das*] Ei\n[der*|die|das] Käse\n[der|die*|das] Butter\n[der|die|das*] Brot\n[der*|die|das] Fisch\n[der|die*|das] Wurst\n[der|die|das*] Hähnchen\n[der*|die|das] Salat"
+  },
+  {
+   "id": "e3",
+   "ub": "A 6 · A 7",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Wie heißt das auf Deutsch?",
+   "h": "Ordnen Sie den Dialog.",
+   "en": "Put the dialogue in the right order.",
+   "fa": "گفتگو را به ترتیب درست بچینید.",
+   "rule": "Ask for a word: Wie heißt das auf Deutsch? Ask for the spelling: Und wie schreibt man das? If you don't understand: Noch einmal, bitte.",
+   "ruleFa": "برای پرسیدن یک کلمه: Wie heißt das auf Deutsch? برای پرسیدن املا: Und wie schreibt man das? اگر نفهمیدید: Noch einmal, bitte.",
+   "type": "order",
+   "items": [
+    "Wie heißt das auf Deutsch?",
+    "Das ist eine Möhre.",
+    "Noch einmal, bitte.",
+    "Eine Möhre.",
+    "Und wie schreibt man das?",
+    "M-Ö-H-R-E.",
+    "Danke!"
+   ]
+  },
+  {
+   "id": "e4",
+   "ub": "A 11 · A 12",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Ein Apfel – zwei Äpfel",
+   "h": "Ergänzen Sie den Plural.",
+   "en": "Fill in the plural form.",
+   "fa": "شکل جمع را بنویسید.",
+   "rule": "Plural endings: -(e)n (Tomaten, Kartoffeln), ¨ (Äpfel), - (Brötchen), -s (Croissants), -e / ¨-e (Fische, Würste, Gäste), -er (Eier).",
+   "ruleFa": "پسوندهای جمع: n یا en مثل Tomaten، علامت ¨ مثل Äpfel، بدون پسوند مثل Brötchen، s مثل Croissants، e یا ¨e مثل Fische و Würste، er مثل Eier.",
+   "type": "gap",
+   "lines": true,
+   "text": "ein Apfel – zwei {Äpfel}\neine Tomate – drei {Tomaten}\nein Ei – sechs {Eier}\nein Brötchen – vier {Brötchen}\nein Croissant – zwei {Croissants}\nein Fisch – zwei {Fische}\neine Wurst – drei {Würste}\nein Gast – acht {Gäste}"
+  },
+  {
+   "id": "e5",
+   "ub": "B 3b · B 7 · B 8",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "essen und sein",
+   "h": "Ergänzen Sie essen oder sein in der richtigen Form.",
+   "en": "Fill in essen or sein in the correct form (cue in brackets).",
+   "fa": "فعل essen یا sein را به شکل درست بنویسید. فعل در قوس داده شده است.",
+   "rule": "essen: ich esse, du isst, er/sie isst, wir essen, ihr esst, sie essen. sein: ich bin, du bist, er ist, wir sind, ihr seid, sie sind.",
+   "ruleFa": "صرف essen: ich esse، du isst، er isst، wir essen، ihr esst، sie essen. صرف sein: ich bin، du bist، er ist، wir sind، ihr seid، sie sind.",
+   "type": "gap",
+   "lines": true,
+   "text": "{Isst} du gerne Fisch? (essen)\nIch {esse} nie Fleisch. (essen)\nIch {bin} Vegetarierin. (sein)\nMein Vater {isst} oft Hähnchen. (essen)\n{Seid} ihr Vegetarier? (sein)\nNein, wir {essen} gerne Fleisch. (essen)\nWas {esst} ihr zum Frühstück? (essen)\nFisch {ist} gut und gesund. (sein)"
+  },
+  {
+   "id": "e6",
+   "ub": "B 2a · B 2b · D 5b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wie viel?",
+   "h": "Welche Menge passt? Wählen Sie.",
+   "en": "Which quantity fits? Choose.",
+   "fa": "کدام مقدار مناسب است؟ انتخاب کنید.",
+   "rule": "Liter for liquids (Milch, Saft), Kilo and Gramm for things you weigh (Kartoffeln, Käse), Flasche for bottles (Wein, Wasser), Stück for things you count (Eier). After a number, Kilo, Gramm and Liter stay in the singular.",
+   "ruleFa": "Liter برای مایعات مثل شیر و آب میوه؛ Kilo و Gramm برای چیزهایی که وزن می‌شوند مثل کچالو و پنیر؛ Flasche برای بوتل مثل شراب و آب؛ Stück برای چیزهایی که شمرده می‌شوند مثل تخم. بعد از عدد، Kilo و Gramm و Liter مفرد می‌مانند.",
+   "type": "choice",
+   "lines": true,
+   "text": "Ein [Liter*|Kilo|Stück] Milch, bitte.\nZwei [Kilo*|Liter|Flaschen] Kartoffeln, bitte.\nHundert [Gramm*|Liter|Flaschen] Käse, bitte.\nEine [Flasche*|Kilo|Stück] Wein, bitte.\nEier? Sechs [Stück*|Liter|Gramm], bitte.\nZwei [Flaschen*|Flasche|Kilos] Wasser, bitte.\nEin [Kilo*|Liter|Flasche] Äpfel, bitte."
+  },
+  {
+   "id": "e7",
+   "ub": "B 11 · B 12",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Was brauchen wir? Was haben wir?",
+   "h": "Ergänzen Sie brauchen oder haben in der richtigen Form.",
+   "en": "Complete the dialogue with brauchen or haben in the correct form.",
+   "fa": "گفتگو را با شکل درست brauchen یا haben تکمیل کنید.",
+   "rule": "brauchen is regular: ich brauche, du brauchst, er braucht, wir brauchen, ihr braucht. haben is irregular: du hast, er hat (no b!), ihr habt.",
+   "ruleFa": "brauchen باقاعده است: ich brauche، du brauchst، er braucht، wir brauchen، ihr braucht. haben بی‌قاعده است: du hast و er hat بدون حرف b، و ihr habt.",
+   "type": "gap",
+   "lines": true,
+   "text": "Leila, ich gehe einkaufen. Was {brauchen} wir? (brauchen)\nWir {haben} noch Reis. (haben)\nAber wir {brauchen} Öl und Butter. (brauchen)\n{Hast} du Milch? (haben)\nNein. Und Omid {braucht} Joghurt. (brauchen)\nTom und Lisa, {braucht} ihr auch etwas? (brauchen)\nJa, Tom {hat} Hunger. Wir möchten Brötchen. (haben)"
+  },
+  {
+   "id": "e8",
+   "ub": "B 13 · D 9",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Farben",
+   "h": "Welche Farbe passt? Ordnen Sie zu. Eine Farbe passt nicht.",
+   "en": "Which colour fits? Match. One colour is extra.",
+   "fa": "کدام رنگ مناسب است؟ وصل کنید. یک رنگ اضافه است.",
+   "rule": "Colours after sein have no ending: Die Banane ist gelb. Tomaten sind rot.",
+   "ruleFa": "رنگ بعد از sein پسوند نمی‌گیرد: Die Banane ist gelb. Tomaten sind rot.",
+   "type": "match",
+   "pairs": [
+    [
+     "Tomaten sind …",
+     "rot"
+    ],
+    [
+     "Bananen sind …",
+     "gelb"
+    ],
+    [
+     "Salat ist …",
+     "grün"
+    ],
+    [
+     "Milch ist …",
+     "weiß"
+    ],
+    [
+     "Möhren sind …",
+     "orange"
+    ],
+    [
+     "Brot ist …",
+     "braun"
+    ],
+    [
+     "Der Himmel ist …",
+     "blau"
+    ]
+   ],
+   "extra": [
+    "lila"
+   ]
+  },
+  {
+   "id": "e9",
+   "ub": "C 5 · C 8 · C 9 · C 11a",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Das Verb auf Position 2",
+   "h": "Bilden Sie Sätze. Beginnen Sie mit dem Wort vor den Punkten.",
+   "en": "Build sentences. Start with the word before the dots. The verb is in position 2; in a yes/no question it comes first.",
+   "fa": "جمله بسازید. با کلمهٔ پیش از نقطه‌ها شروع کنید. فعل در جای دوم است؛ در سؤال بلی یا نی فعل اول می‌آید.",
+   "rule": "Position 2 = verb. If oft, manchmal, gerne or zum Frühstück comes first, the subject goes after the verb: Oft trinke ich Tee. Yes/no question: verb first.",
+   "ruleFa": "جای دوم مخصوص فعل است. اگر oft، manchmal، gerne یا zum Frühstück اول بیاید، فاعل بعد از فعل می‌آید: Oft trinke ich Tee. در سؤال بلی یا نی فعل اول است.",
+   "type": "build",
+   "items": [
+    [
+     "Oft … (ich / trinke / Tee)",
+     "Oft trinke ich Tee"
+    ],
+    [
+     "Manchmal … (wir / essen / Fisch)",
+     "Manchmal essen wir Fisch"
+    ],
+    [
+     "Gerne … (isst / Mina / Joghurt mit Obst)",
+     "Gerne isst Mina Joghurt mit Obst"
+    ],
+    [
+     "Zum Frühstück … (trinkt / Ali / Tee / immer)",
+     "Zum Frühstück trinkt Ali immer Tee"
+    ],
+    [
+     "Was … ? (isst / du / gerne)",
+     "Was isst du gerne"
+    ],
+    [
+     "Ja/Nein-Frage: (trinkst / du / Kaffee / gerne)",
+     "Trinkst du gerne Kaffee"
+    ]
+   ]
+  },
+  {
+   "id": "e10",
+   "ub": "B 6 · D 3 · D 4",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Was? Wie viel? Wo? Woher?",
+   "h": "Was ist richtig? Wählen Sie.",
+   "en": "Choose the correct question word or verb form.",
+   "fa": "کلمهٔ سؤالی یا شکل فعل درست را انتخاب کنید.",
+   "rule": "Prices: Was / Wie viel kostet + one thing? – kosten + several things. Wo? = place, Woher? = origin, Wie? = name. Yes/no question: verb first, no question word.",
+   "ruleFa": "برای قیمت: Was یا Wie viel kostet برای یک چیز و kosten برای چند چیز. Wo برای جا، Woher برای اصلیت، Wie برای نام. در سؤال بلی یا نی فعل اول می‌آید و کلمهٔ سؤالی ندارد.",
+   "type": "choice",
+   "lines": true,
+   "text": "[Wie viel*|Wo|Wer] kosten die Eier? – Zwei Euro.\nWas [kosten*|kostet] die Tomaten?\nWas [kostet*|kosten] der Wein?\n[Wo*|Was|Wie viel] wohnst du? – In Köln.\n[Was*|Wer|Wo] trinkst du gerne? – Tee.\n[Woher*|Wie viel|Was] kommst du? – Aus Afghanistan.\n[Wie*|Wo|Woher] heißt das auf Deutsch? – Das ist ein Ei.\n[Isst*|Was isst] du gerne Fisch? – Ja, sehr."
+  },
+  {
+   "id": "e11",
+   "ub": "D 6 · D 8 · D 12a",
+   "sec": "Grammatik",
+   "tag": "imperativ",
+   "t": "Tipps in der du-Form",
+   "h": "Ergänzen Sie den Imperativ in der du-Form.",
+   "en": "Fill in the du-form imperative of the verb in brackets.",
+   "fa": "شکل امر با du را برای فعل داخل قوس بنویسید.",
+   "rule": "du-form imperative = du-form without du and without -st: du kaufst → Kauf! essen and sprechen keep e → i: Iss! Sprich!",
+   "ruleFa": "امر با du یعنی شکل du بدون du و بدون st: du kaufst می‌شود Kauf. در essen و sprechen حرف i می‌ماند: Iss، Sprich.",
+   "type": "gap",
+   "lines": true,
+   "text": "{Kauf} bitte ein Kilo Äpfel! (kaufen)\n{Trink} viel Wasser! Das ist gesund. (trinken)\n{Iss} viel Obst und Gemüse! (essen)\n{Sprich} bitte Deutsch! (sprechen)\n{Komm}, das Essen ist fertig! (kommen)\n{Hör} mal, das ist super! (hören)\n{Mach} viel Sport! (machen)\n{Geh} bitte einkaufen! (gehen)"
+  },
+  {
+   "id": "e12",
+   "ub": "D 11b · D 12a",
+   "sec": "Grammatik",
+   "tag": "imperativ",
+   "t": "Tipps in der Sie-Form",
+   "h": "Schreiben Sie Tipps in der Sie-Form.",
+   "en": "Write tips in the Sie-form: verb first, then Sie.",
+   "fa": "نصیحت‌ها را با شکل Sie بنویسید: اول فعل، بعد Sie.",
+   "rule": "Sie-form imperative: infinitive + Sie + rest: Essen Sie viel Obst! bitte comes after Sie.",
+   "ruleFa": "امر با Sie: مصدر، بعد Sie و بعد بقیهٔ جمله: Essen Sie viel Obst! کلمهٔ bitte بعد از Sie می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "essen / viel Obst",
+     "Essen Sie viel Obst"
+    ],
+    [
+     "trinken / viel Wasser",
+     "Trinken Sie viel Wasser"
+    ],
+    [
+     "kaufen / Gemüse",
+     "Kaufen Sie Gemüse"
+    ],
+    [
+     "machen / Sport",
+     "Machen Sie Sport"
+    ],
+    [
+     "kochen / vegetarisch",
+     "Kochen Sie vegetarisch"
+    ],
+    [
+     "sprechen / bitte / Deutsch",
+     "Sprechen Sie bitte Deutsch"
+    ]
+   ]
+  },
+  {
+   "id": "e13",
+   "ub": "A 9 · C 4",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "exam": "A1",
+   "t": "Kurze Texte: Essen und Trinken",
+   "h": "Lesen Sie die Texte. Welche Überschrift passt? Eine Überschrift passt nicht.",
+   "en": "Read the short texts. Which headline fits? One headline is extra.",
+   "fa": "متن‌های کوتاه را بخوانید. کدام عنوان مناسب است؟ یک عنوان اضافه است.",
+   "rule": "Look for key words: nie Fleisch → Vegetarier; Kaffee + Brötchen + Euro → Frühstück im Café; Milch + Joghurt + Cent → Milchprodukte billig.",
+   "ruleFa": "به کلمه‌های کلیدی توجه کنید: nie Fleisch یعنی گیاه‌خوار؛ Kaffee و Brötchen و قیمت یعنی صبحانه در کافه؛ Milch و Joghurt و Cent یعنی محصولات لبنی ارزان.",
+   "type": "match",
+   "long": true,
+   "pairs": [
+    [
+     "Hallo, ich bin Jonas. Ich esse nie Fleisch und nie Fisch. Ich liebe Gemüse, Reis und Käse.",
+     "Ich bin Vegetarier."
+    ],
+    [
+     "Café Sonne: Kaffee oder Tee, zwei Brötchen, Butter, Marmelade und ein Ei. Alles nur 6,50 Euro!",
+     "Frühstück im Café"
+    ],
+    [
+     "Heute im Supermarkt: Ein Liter Milch kostet nur 79 Cent. Joghurt: zwei Stück 1 Euro.",
+     "Milchprodukte billig"
+    ],
+    [
+     "Hallo Freunde! Ich koche heute für acht Gäste: Lasagne, Salat und Obst. Kommt ihr auch?",
+     "Essen bei Freunden"
+    ],
+    [
+     "Maria trinkt immer Wasser oder Tee. Cola und Wein trinkt sie nie.",
+     "Nur Wasser und Tee"
+    ]
+   ],
+   "extra": [
+    "Fleisch ist gesund"
+   ]
+  },
+  {
+   "id": "e14",
+   "ub": "C 11b · D 5c",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Was passt?",
+   "h": "Welche Antwort passt? Wählen Sie.",
+   "en": "Which reply fits? Choose.",
+   "fa": "کدام جواب مناسب است؟ انتخاب کنید.",
+   "rule": "Useful reactions: Noch einmal, bitte. (repeat) · Das ist aber teuer! / Das ist billig! (prices) · Das schmeckt mir! (taste) · Ja, gerne! (accept).",
+   "ruleFa": "واکنش‌های مفید: Noch einmal, bitte برای تکرار؛ Das ist aber teuer یا Das ist billig برای قیمت؛ Das schmeckt mir برای مزه؛ Ja, gerne برای قبول کردن.",
+   "type": "choice",
+   "lines": true,
+   "text": "Wie heißt das auf Deutsch? – [Das ist eine Zitrone.*|Das schmeckt mir.|Ich bin Vegetarier.]\nZ-I-T-R-O-N-E. – [Noch einmal, bitte.*|Wie viel kostet das?|Ich trinke nie Tee.]\nDer Wein kostet 45 Euro. – [Das ist aber teuer!*|Das ist billig!|Das ist gesund!]\nEin Kilo Bananen kostet 99 Cent. – [Das ist billig!*|Das ist aber teuer!|Ich bin Studentin.]\nWas ist dein Lieblingsessen? – [Pizza!*|Rot.|Zwei Euro.]\nMöchtest du Lasagne? – [Ja, gerne! Das schmeckt mir.*|Ja, das ist richtig.|Nein, ich bin Köchin.]\nBist du Vegetarier? – [Ja, ich esse nie Fleisch.*|Ja, ich esse oft Fleisch.|Nein, Tee mit Zitrone.]"
+  }
+ ],
+ "listen": [
+  {
+   "id": "L1",
+   "title": "Auf dem Markt",
+   "sub": "Dialogue · buying fruit and vegetables",
+   "lines": [
+    [
+     "T",
+     "Guten Tag! Was möchten Sie?"
+    ],
+    [
+     "C",
+     "Guten Tag. Ein Kilo Tomaten, bitte. Was kosten die Tomaten?"
+    ],
+    [
+     "T",
+     "Ein Kilo kostet zwei Euro achtzig."
+    ],
+    [
+     "C",
+     "Gut. Und was kosten die Kartoffeln?"
+    ],
+    [
+     "T",
+     "Die Kartoffeln sind heute sehr billig. Ein Kilo nur neunzig Cent."
+    ],
+    [
+     "C",
+     "Super! Dann zwei Kilo Kartoffeln, bitte. Und Äpfel?"
+    ],
+    [
+     "T",
+     "Die Äpfel sind auch sehr gut."
+    ],
+    [
+     "C",
+     "Hm, nein danke. Äpfel haben wir noch. Aber sechs Eier, bitte."
+    ],
+    [
+     "T",
+     "Gern. Das macht zusammen sechs Euro fünfzig."
+    ],
+    [
+     "C",
+     "Bitte schön. Danke und auf Wiedersehen!"
+    ]
+   ],
+   "q": [
+    [
+     "Was kostet ein Kilo Tomaten?",
+     [
+      "90 Cent",
+      "2,80 Euro",
+      "6,50 Euro"
+     ],
+     1
+    ],
+    [
+     "Wie viel Kilo Kartoffeln kauft der Mann?",
+     [
+      "ein Kilo",
+      "zwei Kilo",
+      "sechs Kilo"
+     ],
+     1
+    ],
+    [
+     "Warum kauft der Mann keine Äpfel?",
+     [
+      "Die Äpfel sind teuer.",
+      "Er isst nie Obst.",
+      "Er hat noch Äpfel."
+     ],
+     2
+    ],
+    [
+     "Was kostet alles zusammen?",
+     [
+      "6,50 Euro",
+      "2,80 Euro",
+      "9,90 Euro"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "Umfrage: Was essen Sie zum Frühstück?",
+   "sub": "Street survey · 3 speakers · exam style",
+   "lines": [
+    [
+     "T",
+     "Ich heiße Hana und bin Studentin. Zum Frühstück trinke ich nur Milchkaffee. Ich esse nie etwas. Keine Zeit!"
+    ],
+    [
+     "J",
+     "Mein Name ist Josef, ich komme aus Wien. Ich bin Familienvater. Wir frühstücken immer zusammen: Brötchen, Butter, Honig und Eier. Die Kinder trinken Kakao."
+    ],
+    [
+     "C",
+     "Ich bin Omid und komme aus Afghanistan. Zum Frühstück esse ich gerne Brot mit Käse. Und ich trinke immer Tee, sehr viel Tee!"
+    ]
+   ],
+   "statements": [
+    "Ich trinke zum Frühstück nur Kaffee.",
+    "Ich esse oft Müsli mit Obst.",
+    "Meine Familie frühstückt zusammen.",
+    "Ich frühstücke im Restaurant.",
+    "Ich esse Brot mit Käse und trinke Tee.",
+    "Ich trinke nie Tee."
+   ],
+   "key": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "Sprachnachricht: Kauf bitte …!",
+   "sub": "Voice message · a shopping list",
+   "lines": [
+    [
+     "T",
+     "Hallo Tarek, hier ist Lena. Gehst du heute einkaufen? Wir brauchen Milch, Butter und Brot."
+    ],
+    [
+     "T",
+     "Kauf bitte auch zwei Kilo Kartoffeln und sechs Eier. Wir haben noch Reis, aber wir haben kein Öl. Kauf bitte eine Flasche Öl."
+    ],
+    [
+     "T",
+     "Heute Abend kochen wir für Sara und Max. Sie sind Vegetarier. Also bitte kein Fleisch und keine Wurst! Danke und bis später!"
+    ]
+   ],
+   "q": [
+    [
+     "Was haben Lena und Tarek noch?",
+     [
+      "Öl",
+      "Reis",
+      "Butter"
+     ],
+     1
+    ],
+    [
+     "Wie viele Eier kauft Tarek?",
+     [
+      "zwei",
+      "zehn",
+      "sechs"
+     ],
+     2
+    ],
+    [
+     "Wer kommt heute Abend zum Essen?",
+     [
+      "Sara und Max",
+      "Lenas Eltern",
+      "Tareks Bruder"
+     ],
+     0
+    ],
+    [
+     "Warum kauft Tarek kein Fleisch?",
+     [
+      "Fleisch ist teuer.",
+      "Sara und Max sind Vegetarier.",
+      "Lena isst nie Fleisch."
+     ],
+     1
+    ]
+   ]
+  }
+ ],
+ "pron": {
+  "title": "Aussprache: Vokale a und o – lang oder kurz?",
+  "en": "The vowels a and o can be long or short. Long: Abend, Name, Brot, Obst. Short: Apfel, Wasser, kommen, toll. Often a vowel before two consonants (ss, ff, ll, pf) is short. Also note: -ig at the end of a word sounds like ich (wenig, billig, Honig). Listen: is the a or o long or short?",
+  "fa": "حرف‌های a و o می‌توانند کشیده یا کوتاه باشند. کشیده: Abend، Name، Brot، Obst. کوتاه: Apfel، Wasser، kommen، toll. اکثراً حرف صدادار پیش از دو حرف بی‌صدا، مثل ss و ff و ll و pf، کوتاه است. همچنین ig در آخر کلمه مثل ich تلفظ می‌شود: wenig، billig، Honig. گوش کنید: a یا o کشیده است یا کوتاه؟",
+  "opts": [
+   "lang",
+   "kurz"
+  ],
+  "items": [
+   [
+    "Abend",
+    "lang"
+   ],
+   [
+    "Name",
+    "lang"
+   ],
+   [
+    "Tag",
+    "lang"
+   ],
+   [
+    "Brot",
+    "lang"
+   ],
+   [
+    "Obst",
+    "lang"
+   ],
+   [
+    "Polen",
+    "lang"
+   ],
+   [
+    "Apfel",
+    "kurz"
+   ],
+   [
+    "Wasser",
+    "kurz"
+   ],
+   [
+    "Flasche",
+    "kurz"
+   ],
+   [
+    "kommen",
+    "kurz"
+   ],
+   [
+    "toll",
+    "kurz"
+   ],
+   [
+    "Kartoffel",
+    "kurz"
+   ]
+  ]
+ },
+ "dict": [
+  "Ich trinke zum Frühstück immer Tee.",
+  "Wir brauchen Milch, Eier und Brot.",
+  "Kauf bitte ein Kilo Kartoffeln!",
+  "Mein Lieblingsessen ist Reis mit Hähnchen.",
+  "Isst du gerne Fisch oder Fleisch?",
+  "Obst und Gemüse sind sehr gesund."
+ ],
+ "writing": {
+  "task": "Sie kochen heute Ihr Lieblingsessen. Schreiben Sie Ihrer Mitbewohnerin / Ihrem Mitbewohner eine Nachricht (30–50 Wörter): Was kochen Sie? Was haben Sie? Was brauchen Sie? Bitten Sie: Kauf bitte …!",
+  "en": "You are cooking your favourite food today. Write a message to your flatmate (30–50 words): What are you cooking? What do you have? What do you need? Ask: Kauf bitte …!",
+  "fa": "شما امروز غذای دلخواه خود را می‌پزید. برای هم‌خانهٔ خود یک پیام بنویسید، 30 تا 50 کلمه: چه می‌پزید؟ چه چیزهایی دارید؟ به چه چیزی ضرورت دارید؟ خواهش کنید: Kauf bitte …!",
+  "min": 30,
+  "max": 50,
+  "model": "Hallo Jana, heute koche ich mein Lieblingsessen: Kabuli Palau! Wir haben Reis und Öl. Aber wir brauchen Möhren, Rosinen und Fleisch. Gehst du einkaufen? Kauf bitte ein Kilo Möhren und zwei Kilo Fleisch. Und kauf bitte auch Joghurt. Danke! Bis später, Farid",
+  "checks": [
+   [
+    "A greeting (Hallo / Hi / Liebe …)",
+    "\\b(hallo|hi|liebe|lieber)\\b"
+   ],
+   [
+    "Your favourite food (Lieblingsessen)",
+    "lieblingsessen"
+   ],
+   [
+    "What you need (brauche / brauchen)",
+    "\\bbrauch(e|en|st|t)\\b"
+   ],
+   [
+    "A request in the imperative (Kauf / Geh … bitte)",
+    "\\b(kauf|geh|hol|bring)\\b"
+   ],
+   [
+    "A quantity (Kilo, Liter, Gramm, Flasche, Stück)",
+    "\\b(kilo|liter|gramm|flaschen?|stück)\\b"
+   ],
+   [
+    "A closing (Danke / Bis später / Tschüss)",
+    "\\b(danke|bis später|bis bald|bis dann|tschüss)\\b"
+   ]
+  ]
+ },
+ "speaking": [
+  {
+   "task": "Was essen und trinken Sie gerne? Was nie? Erzählen Sie über Ihr Frühstück und Ihr Lieblingsessen.",
+   "en": "What do you like eating and drinking? What never? Talk about your breakfast and your favourite food.",
+   "fa": "چه چیزهایی خوردن و نوشیدن را خوش دارید؟ چه چیزی را هیچ‌وقت نمی‌خورید؟ دربارهٔ صبحانه و غذای دلخواه خود گپ بزنید.",
+   "redemittel": [
+    "Zum Frühstück trinke ich …",
+    "Ich esse gerne / oft / manchmal …",
+    "… esse ich nie.",
+    "Mein Lieblingsessen ist …",
+    "Das schmeckt mir!"
+   ],
+   "model": "Zum Frühstück trinke ich immer Tee. Ich esse gerne Brot mit Käse und manchmal ein Ei. Fleisch esse ich oft, aber Fisch esse ich nie. Mein Lieblingsessen ist Kabuli Palau. Das schmeckt mir!"
+  },
+  {
+   "task": "Ihre Freundin möchte gesund essen. Geben Sie ihr Tipps in der du-Form.",
+   "en": "Your friend wants to eat healthily. Give her tips in the du-form.",
+   "fa": "دوست شما می‌خواهد صحی غذا بخورد. با شکل امر du به او نصیحت کنید.",
+   "redemittel": [
+    "Iss viel …!",
+    "Iss wenig …!",
+    "Trink viel …!",
+    "Mach …!",
+    "Koch oft …!"
+   ],
+   "model": "Iss viel Obst und Gemüse! Trink viel Wasser oder Tee, aber wenig Cola. Iss wenig Fleisch und manchmal Fisch. Mach viel Sport! Und koch oft vegetarisch. Das ist gesund und billig."
+  }
+ ],
+ "contrast": [
+  {
+   "de": "Oft trinke ich Tee.",
+   "en": "I often drink tea.",
+   "fa": "من اکثراً چای می‌نوشم.",
+   "note": "German: the verb must stay in position 2. If oft comes first, the subject ich moves behind the verb (Oft trinke ich …). In Dari the verb is always at the end and the word order of the rest is free; English keeps subject + verb together.",
+   "noteFa": "در آلمانی فعل باید در جای دوم بماند. اگر oft اول بیاید، فاعل ich بعد از فعل می‌رود: Oft trinke ich Tee. در دری فعل همیشه در آخر جمله است و جای کلمه‌های دیگر آزاد است."
+  },
+  {
+   "de": "Ich esse gerne Äpfel.",
+   "en": "I like eating apples.",
+   "fa": "من سیب خوردن را خوش دارم.",
+   "note": "German says 'I eat gladly apples': gerne after the verb means 'like doing'. For things in general there is no article (Nullartikel) – like in Dari («سیب را خوش دارم»). German often uses the plural here (Äpfel), Dari usually the singular.",
+   "noteFa": "آلمانی می‌گوید «من با خوشی سیب‌ها می‌خورم»: gerne بعد از فعل یعنی خوش داشتن یک کار. برای چیزها به طور عمومی حرف تعریف نمی‌آید، مثل دری. آلمانی این‌جا اکثراً جمع می‌گوید: Äpfel، اما دری مفرد: سیب."
+  }
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Blog",
+   "title": "Frühstück bei uns",
+   "text": "Hallo, ich bin Nadia. Ich komme aus Kabul und wohne jetzt in Hamburg. Ich bin Studentin.\n\nIn Afghanistan essen wir zum Frühstück oft Brot, Käse und Eier. Wir trinken immer Tee, grün oder schwarz. Hier in Deutschland frühstücke ich manchmal typisch deutsch: Brötchen mit Butter und Marmelade. Das schmeckt mir! Aber Wurst und Schinken esse ich nie.\n\nMein Mitbewohner Paul ist Vegetarier. Er isst morgens Müsli mit Joghurt und Obst. Paul trinkt nie Tee, nur Kaffee mit viel Milch.\n\nSonntags frühstücken wir zusammen. Ich koche Eier, Paul macht Obstsalat. Das ist mein Lieblingsfrühstück! Und was esst ihr gerne zum Frühstück?",
+   "gloss": [
+    [
+     "Mitbewohner",
+     "flatmate",
+     "هم‌خانه"
+    ],
+    [
+     "morgens",
+     "in the morning(s)",
+     "صبح‌ها"
+    ],
+    [
+     "Müsli",
+     "muesli",
+     "مُوسلی، غلهٔ صبحانه"
+    ],
+    [
+     "Sonntags",
+     "on Sundays",
+     "روزهای یکشنبه"
+    ],
+    [
+     "zusammen",
+     "together",
+     "با هم"
+    ],
+    [
+     "Obstsalat",
+     "fruit salad",
+     "سلاتهٔ میوه"
+    ],
+    [
+     "Lieblingsfrühstück",
+     "favourite breakfast",
+     "صبحانهٔ دلخواه"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Nadia kommt aus Kabul.",
+       true
+      ],
+      [
+       "Nadia isst gerne Wurst und Schinken.",
+       false
+      ],
+      [
+       "Paul isst kein Fleisch.",
+       true
+      ],
+      [
+       "Paul trinkt gerne Tee.",
+       false
+      ],
+      [
+       "Sonntags frühstücken Nadia und Paul zusammen.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was trinkt man in Afghanistan zum Frühstück?",
+       [
+        "Kaffee mit Milch",
+        "Tee",
+        "Orangensaft"
+       ],
+       1
+      ],
+      [
+       "Was isst Paul morgens?",
+       [
+        "Müsli mit Joghurt und Obst",
+        "Brötchen mit Wurst",
+        "Eier und Käse"
+       ],
+       0
+      ],
+      [
+       "Was macht Paul sonntags?",
+       [
+        "Er kocht Eier.",
+        "Er kauft Brötchen.",
+        "Er macht Obstsalat."
+       ],
+       2
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wo wohnt Nadia jetzt?",
+       "Hamburg/in Hamburg"
+      ],
+      [
+       "Was ist Nadia von Beruf?",
+       "Studentin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Anzeige",
+   "title": "Essen und Trinken in der Stadt",
+   "text": "Supermarkt Frischmarkt – super Preise! Bananen: ein Kilo nur 1,29 €. Apfelsaft: ein Liter 0,99 €. Käse aus Holland: 100 Gramm 1,49 €.\n\nCafé Morgenrot: Frühstück für zwei Personen! Kaffee oder Tee, Brötchen, Eier, Käse und Obst. Nur 14,90 €. Montags bis freitags.\n\nRestaurant Kabul: Kabuli Palau, Mantu und Bolani – typisch afghanisch! Viele Gerichte sind vegetarisch. Kommen Sie und probieren Sie!\n\nKoch oder Köchin gesucht! Kochen Sie gerne? Sprechen Sie Deutsch und Italienisch? Restaurant Bella Italia, Telefon 0176 553210.",
+   "gloss": [
+    [
+     "Preise",
+     "prices",
+     "قیمت‌ها"
+    ],
+    [
+     "Personen",
+     "people, persons",
+     "نفر، اشخاص"
+    ],
+    [
+     "Gerichte",
+     "dishes",
+     "غذاها"
+    ],
+    [
+     "probieren",
+     "try, taste",
+     "امتحان کنید، بچشید"
+    ],
+    [
+     "gesucht",
+     "wanted",
+     "ضرورت است"
+    ],
+    [
+     "Montags bis freitags",
+     "Mondays to Fridays",
+     "دوشنبه تا جمعه"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Ein Kilo Bananen kostet 1,29 €.",
+       true
+      ],
+      [
+       "Ein Liter Apfelsaft kostet 1,29 €.",
+       false
+      ],
+      [
+       "Das Frühstück im Café Morgenrot ist für eine Person.",
+       false
+      ],
+      [
+       "Im Restaurant Kabul sind viele Gerichte vegetarisch.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was ist typisch afghanisch?",
+       [
+        "Lasagne",
+        "Bolani",
+        "Käse aus Holland"
+       ],
+       1
+      ],
+      [
+       "Wann hat das Café Morgenrot Frühstück?",
+       [
+        "montags bis freitags",
+        "nur sonntags",
+        "immer"
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Was kosten 100 Gramm Käse?",
+       "1,49 €/1,49/1,49 Euro"
+      ],
+      [
+       "Welche Sprachen braucht der Koch für Bella Italia?",
+       "Deutsch und Italienisch/Italienisch und Deutsch"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Auf dem Markt",
+  "scene": "Sie sind auf dem Markt. Sie möchten Obst und Gemüse kaufen. Die Verkäuferin spricht mit Ihnen.",
+  "sceneEn": "You are at the market. You want to buy fruit and vegetables. The saleswoman talks to you.",
+  "sceneFa": "شما در بازار هستید. می‌خواهید میوه و سبزی بخرید. فروشنده با شما گپ می‌زند.",
+  "turns": [
+   {
+    "p": "Guten Tag! Was möchten Sie?",
+    "voice": "T",
+    "task": "Greet her and ask for one kilo of tomatoes.",
+    "taskFa": "سلام کنید و یک کیلو بادنجان رومی بخواهید.",
+    "model": "Guten Tag! Ein Kilo Tomaten, bitte.",
+    "need": [
+     [
+      "Greeting",
+      "hallo|guten (tag|morgen|abend)"
+     ],
+     [
+      "Tomatoes",
+      "tomate"
+     ]
+    ]
+   },
+   {
+    "p": "Gern. Noch etwas?",
+    "voice": "T",
+    "task": "Ask what the apples cost.",
+    "taskFa": "بپرسید سیب‌ها چند است.",
+    "model": "Ja. Was kosten die Äpfel?",
+    "need": [
+     [
+      "Ask the price (Was / Wie viel kostet …?)",
+      "(was|wie viel) kost"
+     ],
+     [
+      "Apples",
+      "äpfel|apfel|aepfel"
+     ]
+    ]
+   },
+   {
+    "p": "Ein Kilo Äpfel kostet drei Euro neunzig.",
+    "voice": "T",
+    "task": "Say that is expensive and ask if she has bananas.",
+    "taskFa": "بگویید این گران است و بپرسید آیا کیله دارد.",
+    "model": "Das ist aber teuer! Haben Sie Bananen?",
+    "need": [
+     [
+      "Say it is expensive (teuer)",
+      "teuer"
+     ],
+     [
+      "Ask for bananas",
+      "banane"
+     ]
+    ]
+   },
+   {
+    "p": "Ja, die Bananen sind heute sehr billig. Ein Kilo nur neunundneunzig Cent.",
+    "voice": "T",
+    "task": "Ask for two kilos of bananas and a bottle of apple juice.",
+    "taskFa": "دو کیلو کیله و یک بوتل آب سیب بخواهید.",
+    "model": "Super! Zwei Kilo Bananen und eine Flasche Apfelsaft, bitte.",
+    "need": [
+     [
+      "Two kilos",
+      "(zwei|2) kilo"
+     ],
+     [
+      "A bottle of apple juice",
+      "flasche"
+     ]
+    ]
+   },
+   {
+    "p": "Das macht zusammen sechs Euro siebzig.",
+    "voice": "T",
+    "task": "You didn't understand the price. Ask her to say it again.",
+    "taskFa": "قیمت را نفهمیدید. خواهش کنید دوباره بگوید.",
+    "model": "Wie bitte? Noch einmal, bitte.",
+    "need": [
+     [
+      "Ask for repetition",
+      "noch einmal|wie bitte"
+     ]
+    ]
+   },
+   {
+    "p": "Sechs Euro siebzig.",
+    "voice": "T",
+    "task": "Pay, say thank you and goodbye.",
+    "taskFa": "پول را بدهید، تشکر کنید و خداحافظی کنید.",
+    "model": "Hier, bitte. Danke und auf Wiedersehen!",
+    "need": [
+     [
+      "Thank you",
+      "danke"
+     ],
+     [
+      "Goodbye",
+      "wiedersehen|tschüss"
+     ]
+    ]
+   }
+  ]
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Obst und Gemüse"
+  ],
+  [
+   "B",
+   "Tiere essen?"
+  ],
+  [
+   "C",
+   "Toast-Show!"
+  ],
+  [
+   "D",
+   "Farben essen"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1",
+   "ub": "Starten wir! 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Essen-Rätsel",
+   "h": "Was ist das? Schreiben Sie das Wort.",
+   "en": "What is it? Write the word.",
+   "fa": "این چیست؟ کلمه را بنویسید.",
+   "rule": "Food words are nouns: they start with a capital letter.",
+   "ruleFa": "کلمه‌های خوراکی اسم هستند و با حرف کلان شروع می‌شوند.",
+   "type": "gap",
+   "text": "🍔 → {Hamburger}\n☕ → {Kaffee}\n🍌 → {Banane}\n🥗 → {Salat}\n🍕 → {Pizza}\n🧃 → {Saft}\n🥕 → {Möhre}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2",
+   "ub": "Starten wir! 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter suchen",
+   "h": "Finden Sie acht Wörter zu Essen und Trinken. Schreiben Sie sie der Reihe nach.",
+   "en": "Find eight food and drink words in the chain. Write them in order.",
+   "fa": "هشت کلمه دربارهٔ خوردن و نوشیدن را پیدا کنید و به ترتیب بنویسید.",
+   "rule": "Look for words you know: Tee, Milch, Reis, Brot, Wasser, Käse …",
+   "ruleFa": "دنبال کلمه‌هایی بگردید که می‌شناسید: Tee، Milch، Reis، Brot، Wasser، Käse …",
+   "type": "gap",
+   "text": "XKTEEPOMILCHWZREISQBROTLUWASSERNKÄSEHFISCHVSAFTD\n1 {Tee} 2 {Milch} 3 {Reis} 4 {Brot} 5 {Wasser} 6 {Käse} 7 {Fisch} 8 {Saft}"
+  },
+  {
+   "id": "ab-A1",
+   "ub": "A 1",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Was essen die Leute?",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the dialogue in the right order.",
+   "fa": "گفتگو را به ترتیب درست بچینید.",
+   "rule": "Question → answer: Was essen die Leute? – Platz eins …",
+   "ruleFa": "سوال و بعد جواب: Was essen die Leute؟ – Platz eins …",
+   "type": "order",
+   "items": [
+    "Sag mal, was essen die Leute in Deutschland gern?",
+    "Schau, hier im Internet: die Top 3 beim Obst.",
+    "Und?",
+    "Platz eins der Apfel, zwei die Banane, drei die Erdbeere.",
+    "Und beim Gemüse?",
+    "Die Tomate, dann die Gurke und die Möhre.",
+    "Aha, interessant!"
+   ]
+  },
+  {
+   "id": "ab-A2",
+   "ub": "A 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Obst oder Gemüse?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Obst: der Apfel, die Banane, die Orange. Gemüse: die Kartoffel, die Tomate, die Möhre, die Gurke.",
+   "ruleFa": "میوه: der Apfel، die Banane، die Orange. سبزی: die Kartoffel، die Tomate، die Möhre، die Gurke.",
+   "type": "choice",
+   "text": "🍎 der Apfel: [Obst*|Gemüse]\n🥔 die Kartoffel: [Gemüse*|Obst]\n🍊 die Orange: [Obst*|Gemüse]\n🥕 die Möhre: [Gemüse*|Obst]\n🍌 die Banane: [Obst*|Gemüse]\n🍅 die Tomate: [Gemüse*|Obst]\n🥒 die Gurke: [Gemüse*|Obst]",
+   "lines": true
+  },
+  {
+   "id": "ab-A3",
+   "ub": "A 3",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Was passt nicht?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Groups: drinks, fruit, vegetables, milk products, meat and fish.",
+   "ruleFa": "گروه‌ها: نوشیدنی، میوه، سبزی، لبنیات، گوشت و ماهی.",
+   "type": "choice",
+   "text": "[der Tee|der Kaffee|das Wasser|der Apfel*]\n[die Banane|die Orange|der Apfel|die Butter*]\n[der Reis|die Kartoffel|das Brot|die Milch*]\n[die Möhre|die Tomate|der Salat|das Öl*]\n[der Fisch|das Fleisch|das Hähnchen|der Joghurt*]\n[der Joghurt|die Milch|der Käse|der Fisch*]",
+   "lines": true
+  },
+  {
+   "id": "ab-A4",
+   "ub": "A 4",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "der, das oder die?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "der Käse, der Reis, der Fisch, der Apfel · das Öl, das Brot, das Fleisch, das Ei · die Milch, die Banane, die Kartoffel.",
+   "ruleFa": "der Käse، der Reis، der Fisch، der Apfel · das Öl، das Brot، das Fleisch، das Ei · die Milch، die Banane، die Kartoffel.",
+   "type": "choice",
+   "text": "[der*|das|die] Käse\n[das*|der|die] Brot\n[die*|der|das] Milch\n[der*|das|die] Reis\n[das*|der|die] Fleisch\n[die*|der|das] Kartoffel\n[das*|der|die] Öl\n[der*|das|die] Fisch\n[das*|der|die] Ei\n[der*|das|die] Joghurt",
+   "lines": true
+  },
+  {
+   "id": "ab-A5",
+   "ub": "A 5",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Oberbegriffe",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Obst, Gemüse, Getränke (drinks), Milchprodukte (milk products), Fleisch und Fisch.",
+   "ruleFa": "Obst میوه، Gemüse سبزی، Getränke نوشیدنی‌ها، Milchprodukte لبنیات، Fleisch und Fisch گوشت و ماهی.",
+   "type": "match",
+   "pairs": [
+    [
+     "Saft, Wasser, Tee",
+     "Getränke"
+    ],
+    [
+     "Käse, Milch, Joghurt",
+     "Milchprodukte"
+    ],
+    [
+     "Apfel, Orange, Banane",
+     "Obst"
+    ],
+    [
+     "Gurke, Kartoffel, Tomate",
+     "Gemüse"
+    ],
+    [
+     "Hähnchen, Lamm, Lachs",
+     "Fleisch und Fisch"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A6",
+   "ub": "A 6",
+   "sec": "Sprechen",
+   "tag": "praesens",
+   "t": "Wie heißt das auf Deutsch?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Wie heißt das auf Deutsch? – Das ist … Wie schreibt man das? (man = one / people: verb with -t)",
+   "ruleFa": "Wie heißt das auf Deutsch یعنی این به آلمانی چه نام دارد؟ Wie schreibt man das یعنی این چطور نوشته می‌شود؟ با man فعل با t می‌آید.",
+   "type": "gap",
+   "text": "◆ Wie {heißt} das auf Deutsch? (heißen)\n○ Das {ist} eine Gurke. (sein)\n◆ Und wie {schreibt} man das? (schreiben)\n○ G-U-R-K-E.",
+   "lines": true
+  },
+  {
+   "id": "ab-A7",
+   "ub": "A 7",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Ein Dialog wie in 6",
+   "h": "Schreiben Sie einen Dialog wie in A 6, mit einem anderen Wort (z. B. Zwiebel, Kirsche).",
+   "en": "Write a dialogue like A 6 with another word (e.g. Zwiebel, Kirsche).",
+   "fa": "یک گفتگو مثل A 6 با یک کلمهٔ دیگر بنویسید، مثلاً Zwiebel یا Kirsche.",
+   "rule": "Wie heißt das auf Deutsch? – Das ist … – Wie schreibt man das? – Z-W-I-…",
+   "ruleFa": "Wie heißt das auf Deutsch؟ – Das ist … – Wie schreibt man das؟ – و بعد حروف را با خط فاصله بنویسید.",
+   "type": "write",
+   "model": "Wie heißt das auf Deutsch? Das ist eine Zwiebel. Und wie schreibt man das? Z-W-I-E-B-E-L.",
+   "min": 10,
+   "max": 40,
+   "checks": [
+    [
+     "Wie heißt das auf Deutsch?",
+     "wie hei(ß|ss)t das auf deutsch"
+    ],
+    [
+     "Das ist …",
+     "\\bdas ist\\s+\\S+"
+    ],
+    [
+     "Wie schreibt man das?",
+     "wie schreibt man das"
+    ],
+    [
+     "Buchstaben mit -",
+     "[A-Za-zÄÖÜäöü](\\s*-\\s*[A-Za-zÄÖÜäöüß]){2,}"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A8",
+   "ub": "A 8",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Berufe und Wörter",
+   "h": "Ordnen Sie die Buchstaben. Schreiben Sie mit Artikel.",
+   "en": "Put the letters in order. Write with the article.",
+   "fa": "حروف را مرتب کنید و با حرف تعریف بنویسید.",
+   "rule": "der Koch (male cook), die Köchin (female cook), das Leben (life), die Lehrerin (female teacher).",
+   "ruleFa": "der Koch آشپز مرد، die Köchin آشپز زن، das Leben زندگی، die Lehrerin معلم زن.",
+   "type": "gap",
+   "text": "👩‍🍳 n i h c ö K → die {Köchin}\n🌱 n e b e L → das {Leben}\n👩‍🏫 n i r e r h e L → die {Lehrerin}",
+   "lines": true
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Lesen: Das geheime Restaurant",
+   "h": "Lesen Sie den Text und ordnen Sie zu. – Nadia ist 34 und Köchin. Jeden Freitag kocht sie für Freunde und Gäste in ihrer Wohnung in Hamburg. Ihr „Restaurant“ heißt Safran. Es ist klein: nur zwölf Plätze. Die Adresse finden die Gäste im Internet. Das Essen ist afghanisch und sehr lecker. Alle lieben das Safran!",
+   "en": "Read the text about Nadia's secret restaurant and match the sentence parts.",
+   "fa": "متن دربارهٔ رستورانت پنهانی Nadia را بخوانید و قسمت‌های جمله را وصل کنید.",
+   "rule": "Find the key words in the text: Köchin, Freunde, Safran, klein, Internet, afghanisch.",
+   "ruleFa": "کلمه‌های مهم را در متن پیدا کنید: Köchin، Freunde، Safran، klein، Internet، afghanisch.",
+   "type": "match",
+   "pairs": [
+    [
+     "Nadia ist 34",
+     "und Köchin."
+    ],
+    [
+     "Sie kocht für",
+     "Freunde und Gäste."
+    ],
+    [
+     "Das Restaurant heißt",
+     "Safran."
+    ],
+    [
+     "Das Safran ist",
+     "klein: nur zwölf Plätze."
+    ],
+    [
+     "Die Adresse finden die Gäste",
+     "im Internet."
+    ],
+    [
+     "Das Essen ist",
+     "afghanisch und sehr lecker."
+    ]
+   ]
+  },
+  {
+   "id": "ab-A10",
+   "ub": "A 10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Deutsch und Englisch",
+   "h": "Was passt zusammen? Vergleichen Sie auch mit Ihrer Sprache.",
+   "en": "Match German and English. Compare with your own language too.",
+   "fa": "آلمانی و انگلیسی را وصل کنید. با زبان خود هم مقایسه کنید.",
+   "rule": "Many words look similar: das Restaurant – restaurant, der Tourist – tourist.",
+   "ruleFa": "بسیاری از کلمه‌ها شبیه هستند: das Restaurant، der Tourist.",
+   "type": "match",
+   "pairs": [
+    [
+     "die Adresse",
+     "address"
+    ],
+    [
+     "das Restaurant",
+     "restaurant"
+    ],
+    [
+     "der Kollege",
+     "colleague"
+    ],
+    [
+     "der Freund",
+     "friend"
+    ],
+    [
+     "der Tourist",
+     "tourist"
+    ],
+    [
+     "das Hobby",
+     "hobby"
+    ],
+    [
+     "der Gast",
+     "guest"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A11a",
+   "ub": "A 11a",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Singular und Plural",
+   "h": "Schreiben Sie den Plural mit Artikel.",
+   "en": "Write the plural with the article.",
+   "fa": "جمع را با حرف تعریف بنویسید.",
+   "rule": "The plural article is always die. Learn every noun with its plural: der Apfel – die Äpfel.",
+   "ruleFa": "حرف تعریف جمع همیشه die است. هر اسم را با جمعش یاد بگیرید: der Apfel، die Äpfel.",
+   "type": "gap",
+   "text": "die Gurke → {die Gurken}\nder Apfel → {die Äpfel}\ndie Kartoffel → {die Kartoffeln}\ndas Ei → {die Eier}\ndas Hähnchen → {die Hähnchen}\nder Joghurt → {die Joghurts}\ndie Zwiebel → {die Zwiebeln}",
+   "lines": true
+  },
+  {
+   "id": "ab-A11b",
+   "ub": "A 11b",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Artikel und Plural",
+   "h": "Ergänzen Sie den Artikel und den Plural.",
+   "en": "Fill in the article and the plural.",
+   "fa": "حرف تعریف و جمع را بنویسید.",
+   "rule": "der Mann – die Männer, die Frau – die Frauen, das Kind – die Kinder, der Hund – die Hunde, das Handy – die Handys, die Stadt – die Städte.",
+   "ruleFa": "der Mann جمعش Männer، die Frau جمعش Frauen، das Kind جمعش Kinder، der Hund جمعش Hunde، das Handy جمعش Handys، die Stadt جمعش Städte.",
+   "type": "gap",
+   "text": "{der} Mann → die {Männer}\n{die} Frau → die {Frauen}\n{das} Kind → die {Kinder}\n{der} Hund → die {Hunde}\n{das} Handy → die {Handys}\n{die} Stadt → die {Städte}",
+   "lines": true
+  },
+  {
+   "id": "ab-A12a",
+   "ub": "A 12a",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Plural-Gruppen",
+   "h": "Welche Plural-Endung hat das Wort? Wählen Sie.",
+   "en": "Which plural ending does the word have? Choose.",
+   "fa": "جمع این کلمه با کدام پسوند ساخته می‌شود؟ انتخاب کنید.",
+   "rule": "-(e)n: Gurken · ¨: Äpfel · – (no change): Hähnchen · -s: Handys · -e/¨e: Hunde, Städte · -er/¨er: Eier, Männer.",
+   "ruleFa": "انواع جمع: en یا n مثل Gurken، فقط امله مثل Äpfel، بدون تغییر مثل Hähnchen، s مثل Handys، e مثل Hunde، er مثل Eier و Männer.",
+   "type": "choice",
+   "text": "die Tomaten: [-(e)n*|-s|-er]\ndie Äpfel: [¨*|-s|-(e)n]\ndie Mädchen: [– (gleich)*|-s|-er]\ndie Autos: [-s*|-(e)n|-e]\ndie Hunde: [-e*|-er|-s]\ndie Kinder: [-er*|-e|-(e)n]\ndie Bananen: [-(e)n*|-e|¨]\ndie Laptops: [-s*|-er|-e]",
+   "lines": true
+  },
+  {
+   "id": "ab-A12b",
+   "ub": "A 12b",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Noch mehr Plurale",
+   "h": "Ergänzen Sie den Plural. Benutzen Sie ein Wörterbuch.",
+   "en": "Write the plural. Use a dictionary.",
+   "fa": "جمع را بنویسید. از قاموس استفاده کنید.",
+   "rule": "Dictionaries show the plural like this: Tisch <-e> → die Tische.",
+   "ruleFa": "قاموس جمع را این طور نشان می‌دهد: Tisch با علامت e یعنی die Tische.",
+   "type": "gap",
+   "text": "der Tisch <-e> → die {Tische}\ndie Lampe <-n> → die {Lampen}\ndas Buch <¨-er> → die {Bücher}\ndas Foto <-s> → die {Fotos}\nder Lehrer <-> → die {Lehrer}",
+   "lines": true
+  },
+  {
+   "id": "ab-A13a",
+   "ub": "A 13a",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Lange und kurze Vokale",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "a and o can be long (Abend, Brot) or short (Apfel, Kartoffel). Before a double consonant they are usually short.",
+   "ruleFa": "حروف a و o می‌توانند دراز باشند مثل Abend و Brot، یا کوتاه مثل Apfel و Kartoffel. پیش از دو حرف بی‌صدا اکثراً کوتاه هستند.",
+   "type": "repeat",
+   "items": [
+    "Brot",
+    "Tomate",
+    "Obst",
+    "Kartoffel",
+    "kommen",
+    "Abend",
+    "Name",
+    "Apfel",
+    "Wasser",
+    "Danke"
+   ]
+  },
+  {
+   "id": "ab-A13b",
+   "ub": "A 13b",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "lang oder kurz?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Long: Abend, Name, Brot, Tomate. Short: Apfel, Wasser, kommen, toll.",
+   "ruleFa": "دراز: Abend، Name، Brot، Tomate. کوتاه: Apfel، Wasser، kommen، toll.",
+   "type": "choice",
+   "text": "Tag: [lang*|kurz]\nWasser: [kurz*|lang]\nBrot: [lang*|kurz]\nkommen: [kurz*|lang]\nName: [lang*|kurz]\ntoll: [kurz*|lang]\nPolen: [lang*|kurz]\nDanke: [kurz*|lang]",
+   "lines": true,
+   "say": [
+    [
+     "C",
+     "Tag"
+    ],
+    [
+     "C",
+     "Wasser"
+    ],
+    [
+     "C",
+     "Brot"
+    ],
+    [
+     "C",
+     "kommen"
+    ],
+    [
+     "C",
+     "Name"
+    ],
+    [
+     "C",
+     "toll"
+    ],
+    [
+     "C",
+     "Polen"
+    ],
+    [
+     "C",
+     "Danke"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B1",
+   "ub": "B 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was gehört zusammen?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Getränke: Saft, Tee. Gemüse: Gurken, Zwiebeln. Obst: Äpfel, Bananen. Milchprodukte: Käse, Joghurt.",
+   "ruleFa": "نوشیدنی: Saft، Tee. سبزی: Gurken، Zwiebeln. میوه: Äpfel، Bananen. لبنیات: Käse، Joghurt.",
+   "type": "choice",
+   "text": "Saft: [Getränke*|Obst|Gemüse|Milchprodukte]\nZwiebeln: [Gemüse*|Obst|Getränke|Milchprodukte]\nBananen: [Obst*|Gemüse|Getränke|Milchprodukte]\nKäse: [Milchprodukte*|Obst|Getränke|Gemüse]\nTee: [Getränke*|Milchprodukte|Gemüse|Obst]\nGurken: [Gemüse*|Getränke|Obst|Milchprodukte]\nJoghurt: [Milchprodukte*|Gemüse|Obst|Getränke]\nÄpfel: [Obst*|Gemüse|Milchprodukte|Getränke]",
+   "lines": true
+  },
+  {
+   "id": "ab-B2a",
+   "ub": "B 2a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Mengen und Packungen",
+   "h": "Ordnen Sie die Buchstaben und schreiben Sie das Wort.",
+   "en": "Put the letters in order and write the word.",
+   "fa": "حروف را مرتب کنید و کلمه را بنویسید.",
+   "rule": "die Flasche (bottle), das Gramm (g), der Liter (l), das Kilo (kg).",
+   "ruleFa": "die Flasche بوتل، das Gramm گرام، der Liter لیتر، das Kilo کیلو.",
+   "type": "gap",
+   "text": "🍾 s c h e l a F → {Flasche}\n⚖️ 500 g: m m a r G → {Gramm}\n🥛 1 l: r e t i L → {Liter}\n🏋️ 2 kg: o l i K → {Kilo}",
+   "lines": true
+  },
+  {
+   "id": "ab-B2b",
+   "ub": "B 2b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wie viel?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "ein Liter Milch / Saft · eine Flasche Wasser / Öl · ein Kilo Äpfel / Kartoffeln · hundert Gramm Käse · sechs Eier.",
+   "ruleFa": "ein Liter برای مایعات، eine Flasche یعنی یک بوتل، ein Kilo برای میوه و سبزی، hundert Gramm برای پنیر، sechs Eier یعنی شش تخم.",
+   "type": "choice",
+   "text": "ein Liter [Milch*|Eier|Käse]\neine Flasche [Öl*|Äpfel|Brot]\nein Kilo [Kartoffeln*|Wasser|Saft]\nhundert Gramm [Käse*|Wasser|Milch]\nsechs [Eier*|Milch|Reis]\nein Liter [Orangensaft*|Bananen|Fleisch]",
+   "lines": true
+  },
+  {
+   "id": "ab-B2c",
+   "ub": "B 2c",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Die Einkaufsliste",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "einkaufen = to go shopping. Amounts: ein Kilo, ein Liter, eine Flasche, hundert Gramm.",
+   "ruleFa": "einkaufen یعنی خرید کردن. مقدارها: ein Kilo، ein Liter، eine Flasche، hundert Gramm.",
+   "type": "gap",
+   "text": "Omid: Sara, ich gehe {einkaufen}. Was brauchen wir?\nSara: Wir brauchen Reis. Ein {Kilo}, bitte.\nOmid: Und Milch?\nSara: Ja, ein {Liter} Milch und eine {Flasche} Wasser.\nOmid: Haben wir Käse?\nSara: Nein. Zweihundert {Gramm} Käse, bitte.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B3a",
+   "ub": "B 3a",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Was isst und trinkt Mina gern?",
+   "h": "Mina mag: Reis und Hähnchen, Tee, Joghurt, Apfelsaft. Schreiben Sie: Mina isst gerne … Sie trinkt gerne …",
+   "en": "Mina likes rice and chicken, tea, yoghurt, apple juice. Write: Mina isst gerne … Sie trinkt gerne …",
+   "fa": "Mina برنج و مرغ، چای، ماست و آب سیب دوست دارد. بنویسید: Mina isst gerne … Sie trinkt gerne …",
+   "rule": "essen: sie isst. trinken: sie trinkt. gerne = with pleasure, after the verb.",
+   "ruleFa": "essen با sie می‌شود isst. trinken با sie می‌شود trinkt. gerne بعد از فعل می‌آید.",
+   "type": "write",
+   "model": "Mina isst gerne Reis und Hähnchen. Sie isst auch gerne Joghurt. Sie trinkt gerne Tee und Apfelsaft.",
+   "min": 10,
+   "max": 50,
+   "checks": [
+    [
+     "… isst gerne …",
+     "\\bisst gerne\\s+\\S+"
+    ],
+    [
+     "… trinkt gerne …",
+     "\\btrinkt gerne\\s+\\S+"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B3b",
+   "ub": "B 3b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "essen: isst oder esse?",
+   "h": "Ergänzen Sie essen in der richtigen Form.",
+   "en": "Fill in the correct form of essen.",
+   "fa": "شکل درست فعل essen را بنویسید.",
+   "rule": "essen: ich esse, du isst, er/sie isst (e → i!).",
+   "ruleFa": "essen: ich esse، du isst، er و sie isst. حرف e به i تبدیل می‌شود.",
+   "type": "gap",
+   "text": "◆ {Isst} du gerne Reis? ○ Ja, sehr.\n◆ Ich {esse} gerne Fisch. Und du? ○ Ich auch.\n◆ {Isst} Lena denn Fleisch? ○ Nein, nie.\n◆ {Isst} Farid gerne Obst? ○ Ja, er liebt Äpfel.",
+   "lines": true
+  },
+  {
+   "id": "ab-B4a",
+   "ub": "B 4a",
+   "sec": "Wortschatz",
+   "tag": "praesens",
+   "t": "Geheimschrift",
+   "h": "Schreiben Sie richtig. 4 = a, 1 = i, 3 = e, 5 = u, 0 = o",
+   "en": "Write correctly. 4 = a, 1 = i, 3 = e, 5 = u, 0 = o",
+   "fa": "درست بنویسید. 4 یعنی a، 1 یعنی i، 3 یعنی e، 5 یعنی u، 0 یعنی o.",
+   "rule": "Was isst du gerne? – Was trinkst du gerne? A question starts with a capital letter.",
+   "ruleFa": "Was isst du gerne؟ و Was trinkst du gerne؟",
+   "type": "gap",
+   "text": "W4s 1sst d5 g3rn3? → {Was isst du gerne?}\nR31s 5nd F1sch. → {Reis und Fisch.}\n5nd w4s tr1nkst d5 g3rn3? → {Und was trinkst du gerne?}\nS4ft. → {Saft.}",
+   "lines": true
+  },
+  {
+   "id": "ab-B4b",
+   "ub": "B 4b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Ein Dialog wie in 4a",
+   "h": "Schreiben Sie einen Dialog wie in 4a mit anderen Wörtern.",
+   "en": "Write a dialogue like 4a with other words.",
+   "fa": "یک گفتگو مثل 4a با کلمه‌های دیگر بنویسید.",
+   "rule": "Was isst du gerne? – … Und was trinkst du gerne? – …",
+   "ruleFa": "Was isst du gerne؟ – … Und was trinkst du gerne؟ – …",
+   "type": "write",
+   "model": "Was isst du gerne? Pizza und Salat. Und was trinkst du gerne? Wasser.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "Was isst du gerne?",
+     "was isst du gerne"
+    ],
+    [
+     "Was trinkst du gerne?",
+     "was trinkst du gerne"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B5",
+   "ub": "B 5",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Und Sie?",
+   "h": "Was essen und trinken Sie gerne? Schreiben Sie.",
+   "en": "What do you like to eat and drink? Write.",
+   "fa": "شما چه چیزی را با علاقه می‌خورید و می‌نوشید؟ بنویسید.",
+   "rule": "Ich esse gerne … Ich trinke gerne …",
+   "ruleFa": "Ich esse gerne … Ich trinke gerne …",
+   "type": "write",
+   "model": "Ich esse gerne Reis, Hähnchen und Salat. Ich trinke gerne grünen Tee.",
+   "min": 6,
+   "max": 40,
+   "checks": [
+    [
+     "Ich esse gerne …",
+     "\\bich esse gerne\\s+\\S+"
+    ],
+    [
+     "Ich trinke gerne …",
+     "\\bich trinke gerne\\s+\\S+"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B6",
+   "ub": "B 6",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Und du? Und er?",
+   "h": "Schreiben Sie die Frage.",
+   "en": "Write the question.",
+   "fa": "سوال را بنویسید.",
+   "rule": "Yes/no question: verb first. du isst, er/sie isst.",
+   "ruleFa": "سوال بلی و نخیر با فعل شروع می‌شود. du isst، er و sie isst.",
+   "type": "build",
+   "items": [
+    [
+     "Ich esse gerne Reis. → du?",
+     "Isst du gerne Reis"
+    ],
+    [
+     "Sie isst gerne Salat. → er?",
+     "Isst er gerne Salat"
+    ],
+    [
+     "Er isst gerne Joghurt. → sie?",
+     "Isst sie gerne Joghurt"
+    ],
+    [
+     "Ich trinke gerne Tee. → du?",
+     "Trinkst du gerne Tee"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B7",
+   "ub": "B 7",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Wer isst was?",
+   "h": "Ergänzen Sie essen in der richtigen Form und das Wort (Buchstaben ordnen).",
+   "en": "Fill in essen and unscramble the word.",
+   "fa": "شکل درست essen را بنویسید و کلمه را از حروف درهم بسازید.",
+   "rule": "er/sie isst, sie (plural) essen. Vegetarier = eats no meat.",
+   "ruleFa": "er و sie: isst. برای جمع: essen. Vegetarier یعنی کسی که گوشت نمی‌خورد.",
+   "type": "gap",
+   "text": "Das ist Sara. Sie {isst} gerne {Reis} (sReI).\nDas ist Omid. Er {isst} gerne {Obst} (sObt).\nDas sind Lena und Jonas. Sie {essen} gerne {Pizza} (zPiaz).\nMeine Schwester ist {Vegetarierin} (getVearieinr). Sie {isst} kein {Fleisch} (lFeisch).",
+   "lines": true
+  },
+  {
+   "id": "ab-B8a",
+   "ub": "B 8a",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "essen und sein",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "essen: esse, isst, isst, essen, esst, essen · sein: bin, bist, ist, sind, seid, sind.",
+   "ruleFa": "essen: esse، isst، isst، essen، esst، essen · sein: bin، bist، ist، sind، seid، sind.",
+   "type": "gap",
+   "text": "ich: {esse} · bin\ndu: isst · {bist}\ner/es/sie: {isst} · {ist}\nwir: essen · sind\nihr: esst · {seid}\nsie/Sie: essen · sind",
+   "lines": true
+  },
+  {
+   "id": "ab-B8b",
+   "ub": "B 8b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "e oder i?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "essen and sprechen: e → i with du and er/sie (du isst, er spricht). ich and wir keep e.",
+   "ruleFa": "در essen و sprechen با du و er و sie حرف e به i تبدیل می‌شود. با ich و wir همان e می‌ماند.",
+   "type": "choice",
+   "text": "ich [e*|i]sse\ndu [i*|e]sst\ndu spr[i*|e]chst\nsie spr[i*|e]cht\nich spr[e*|i]che\ner [i*|e]sst\nwir [e*|i]ssen",
+   "lines": true
+  },
+  {
+   "id": "ab-B8c",
+   "ub": "B 8c",
+   "sec": "Lesen",
+   "tag": "praesens",
+   "t": "Tiere essen?",
+   "h": "Lesen Sie die Kommentare und ergänzen Sie essen und sein.",
+   "en": "Read the comments and fill in essen and sein.",
+   "fa": "نظرها را بخوانید و شکل درست essen و sein را بنویسید.",
+   "rule": "ihr esst, ihr seid · wir essen, wir sind · ich esse, ich bin.",
+   "ruleFa": "ihr esst و ihr seid · wir essen و wir sind · ich esse و ich bin.",
+   "type": "gap",
+   "text": "FORUM: Esst ihr Fleisch? {Seid} ihr Vegetarier?\nMina: Ich {esse} nie Fleisch. Ich {bin} Vegetarierin.\nOmid: Mein Bruder {isst} Fleisch, ich nicht. Aber wir {essen} alle gerne Reis.\nLena: Fleisch {ist} lecker. Wir {essen} oft Hähnchen.",
+   "lines": true
+  },
+  {
+   "id": "ab-B9a",
+   "ub": "B 9a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "immer, oft, manchmal, nie",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "immer = 100% · oft = often · manchmal = sometimes · nie = never (0%).",
+   "ruleFa": "immer یعنی همیشه، oft یعنی اکثراً، manchmal یعنی گاهی، nie یعنی هرگز.",
+   "type": "choice",
+   "text": "Montag bis Freitag ✔✔✔✔✔: [immer*|oft|manchmal|nie]\n✔ ✘ ✔ ✔ ✔: [oft*|immer|manchmal|nie]\n✘ ✘ ✔ ✘ ✔: [manchmal*|oft|immer|nie]\n✘ ✘ ✘ ✘ ✘: [nie*|manchmal|oft|immer]",
+   "lines": true
+  },
+  {
+   "id": "ab-B9b",
+   "ub": "B 9b",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Wie oft?",
+   "h": "Schreiben Sie Sätze: Ich esse … (immer, oft, manchmal, nie).",
+   "en": "Write sentences: Ich esse … (immer, oft, manchmal, nie).",
+   "fa": "جمله بنویسید: Ich esse … با immer، oft، manchmal یا nie.",
+   "rule": "The frequency word comes after the verb: Ich esse oft Obst.",
+   "ruleFa": "کلمهٔ تکرار بعد از فعل می‌آید: Ich esse oft Obst.",
+   "type": "build",
+   "items": [
+    [
+     "Reis? 100%",
+     "Ich esse immer Reis"
+    ],
+    [
+     "Fisch? 0%",
+     "Ich esse nie Fisch"
+    ],
+    [
+     "Obst? 75%",
+     "Ich esse oft Obst"
+    ],
+    [
+     "Pizza? 30%",
+     "Ich esse manchmal Pizza"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B10",
+   "ub": "B 10",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Satzbau: Position 2",
+   "h": "Sortieren Sie die Wörter.",
+   "en": "Put the words in the right order.",
+   "fa": "کلمه‌ها را به ترتیب درست بچینید.",
+   "rule": "The verb is always in position 2. Position 1 can be ich, aber ich, und ich, sie …",
+   "ruleFa": "فعل همیشه در جای دوم است. در جای اول ich، Aber ich، Und ich یا sie می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "nie / Ich / Fisch / esse",
+     "Ich esse nie Fisch"
+    ],
+    [
+     "esse / Aber ich / Reis / oft",
+     "Aber ich esse oft Reis"
+    ],
+    [
+     "manchmal / Und ich / Saft / trinke",
+     "Und ich trinke manchmal Saft"
+    ],
+    [
+     "Sie / oft / isst / Salat",
+     "Sie isst oft Salat"
+    ],
+    [
+     "Tee / Und sie / gerne / trinkt",
+     "Und sie trinkt gerne Tee"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B11",
+   "ub": "B 11",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "brauchen und haben",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "brauchen: regular. haben: du hast, er/sie hat (no b!).",
+   "ruleFa": "brauchen باقاعده است. haben: du hast، er و sie hat، بدون b.",
+   "type": "gap",
+   "text": "ich: brauche · habe\ndu: {brauchst} · hast\ner/es/sie: {braucht} · {hat}\nwir: {brauchen} · {haben}\nihr: {braucht} · habt\nsie/Sie: {brauchen} · {haben}",
+   "lines": true
+  },
+  {
+   "id": "ab-B12",
+   "ub": "B 12",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Wir kochen heute",
+   "h": "Ergänzen Sie die Verben in der richtigen Form.",
+   "en": "Fill in the verbs in the correct form.",
+   "fa": "فعل‌ها را به شکل درست بنویسید.",
+   "rule": "wir -en, ihr -t, ich -e, du -st. haben: wir haben, ihr habt.",
+   "ruleFa": "wir با en، ihr با t، ich با e، du با st. haben: wir haben، ihr habt.",
+   "type": "gap",
+   "text": "Sara: Mina und ich {kochen} heute. {Kommst} du? (kochen, kommen)\nOmid: Ja, klar! Und was {kocht} ihr? (kochen)\nSara: Reis mit Gemüse, und wir {machen} Salat. (machen)\nOmid: Ich {gehe} jetzt einkaufen. Was {braucht} ihr? (gehen, brauchen)\nSara: Wir {haben} Tomaten, aber wir {brauchen} Gurken. (haben, brauchen)",
+   "lines": true
+  },
+  {
+   "id": "ab-B13",
+   "ub": "B 13",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Farben",
+   "h": "Welche Farbe ist das? Ordnen Sie zu. Vergleichen Sie auch mit Ihrer Sprache.",
+   "en": "Which colour is it? Match. Compare with your own language too.",
+   "fa": "این کدام رنگ است؟ وصل کنید. با زبان خود هم مقایسه کنید.",
+   "rule": "rot, gelb, grün, blau, weiß, schwarz, braun, orange, lila.",
+   "ruleFa": "rot سرخ، gelb زرد، grün سبز، blau آبی، weiß سفید، schwarz سیاه، braun قهوه‌ای، orange نارنجی، lila بنفش.",
+   "type": "match",
+   "pairs": [
+    [
+     "🍅 rot",
+     "red"
+    ],
+    [
+     "🍋 gelb",
+     "yellow"
+    ],
+    [
+     "🥒 grün",
+     "green"
+    ],
+    [
+     "🫐 blau",
+     "blue"
+    ],
+    [
+     "🥛 weiß",
+     "white"
+    ],
+    [
+     "☕ braun",
+     "brown"
+    ],
+    [
+     "🍊 orange",
+     "orange"
+    ],
+    [
+     "🍇 lila",
+     "purple"
+    ],
+    [
+     "⚫ schwarz",
+     "black"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B14",
+   "ub": "B 14",
+   "sec": "Lesen",
+   "tag": "praesens",
+   "t": "Ein Interview mit einer Köchin",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "du machst, du bist · Farben sind (plural) · sie machen · ich esse, ich liebe · Obst und Gemüse machen.",
+   "ruleFa": "du machst و du bist · برای جمع sind و machen · ich esse و ich liebe.",
+   "type": "choice",
+   "text": "Reporter: Hallo, Nadia! Du [machst*|macht] eine tolle Koch-Show!\nReporter: Du [bist*|ist] Köchin und hast ein Restaurant in Hamburg.\nReporter: Farben im Essen [sind*|ist] wichtig, oder?\nNadia: Ja! Farben [machen*|macht] glücklich.\nNadia: Ich [esse*|essen] gerne Salat und viel Gemüse.\nNadia: Und ich [liebe*|lieben] Obstsalat. Obst und Gemüse [machen*|macht] gesund!",
+   "lines": true
+  },
+  {
+   "id": "ab-B15",
+   "ub": "B 15",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Akzent und Melodie",
+   "h": "Hören und wiederholen Sie. Achten Sie auf den Akzent.",
+   "en": "Listen and repeat. Pay attention to the stress.",
+   "fa": "گوش کنید و تکرار کنید. به تکیه دقت کنید.",
+   "rule": "The new or important word is stressed: Wie GEHT's? – Was BRAUCHen wir? – TOmaten.",
+   "ruleFa": "کلمهٔ نو یا مهم تکیه دارد: Wie geht's، Was brauchen wir، Tomaten.",
+   "type": "repeat",
+   "items": [
+    "Wie geht's? – Es geht. Und dir?",
+    "Was brauchen wir? – Wir brauchen Reis.",
+    "Brauchen wir Milch? – Nein, danke.",
+    "Ich trinke gerne Tee. Und du? – Tee? Nie!"
+   ]
+  },
+  {
+   "id": "ab-B16",
+   "ub": "B 16",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Meine Lieblingssachen",
+   "h": "Schreiben Sie: Mein Lieblingsessen ist … Mein Lieblingsgetränk ist … Meine Lieblingsfarbe ist …",
+   "en": "Write about your favourite food, drink and colour.",
+   "fa": "دربارهٔ غذا، نوشیدنی و رنگ دلخواه خود بنویسید.",
+   "rule": "Lieblings- + noun = favourite: das Lieblingsessen, das Lieblingsgetränk, die Lieblingsfarbe (meine!).",
+   "ruleFa": "کلمهٔ Lieblings یعنی دلخواه: das Lieblingsessen غذای دلخواه، die Lieblingsfarbe رنگ دلخواه. برای die می‌گوییم meine.",
+   "type": "write",
+   "model": "Mein Lieblingsessen ist Kabuli Palau. Mein Lieblingsgetränk ist Tee. Mein Lieblingsobst ist Melone. Meine Lieblingsfarbe ist Blau.",
+   "min": 10,
+   "max": 50,
+   "checks": [
+    [
+     "Mein Lieblingsessen ist …",
+     "\\bmein lieblingsessen ist\\s+\\S+"
+    ],
+    [
+     "Mein Lieblingsgetränk ist …",
+     "\\bmein lieblingsgetr(ä|ae|a)nk ist\\s+\\S+"
+    ],
+    [
+     "Meine Lieblingsfarbe ist …",
+     "\\bmeine lieblingsfarbe ist\\s+\\S+"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C1",
+   "ub": "C 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Frühstückswörter",
+   "h": "Finden Sie sechs Frühstückswörter. Schreiben Sie sie der Reihe nach.",
+   "en": "Find six breakfast words in the chain. Write them in order.",
+   "fa": "شش کلمهٔ صبحانه را پیدا کنید و به ترتیب بنویسید.",
+   "rule": "das Frühstück = breakfast: Brot, Butter, Honig, Ei, Käse, Tee …",
+   "ruleFa": "das Frühstück یعنی صبحانه: Brot، Butter، Honig، Ei، Käse، Tee …",
+   "type": "gap",
+   "text": "PLBROTKXHONIGWQBUTTERZTEEMNKÄSEVJMARMELADE\n1 {Brot} 2 {Honig} 3 {Butter} 4 {Tee} 5 {Käse} 6 {Marmelade}"
+  },
+  {
+   "id": "ab-C2",
+   "ub": "C 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Zum Frühstück",
+   "h": "Ergänzen Sie die Buchstaben.",
+   "en": "Fill in the missing letters.",
+   "fa": "حرف‌های جاافتاده را بنویسید.",
+   "rule": "das Brötchen (bread roll), die Marmelade (jam), der Honig, die Wurst, der Schinken, der Orangensaft.",
+   "ruleFa": "das Brötchen نان گرد، die Marmelade مربا، der Honig عسل، die Wurst سوسیس، der Orangensaft آب مالته.",
+   "type": "gap",
+   "text": "Br{ö}tch{e}n · M{a}rm{e}l{a}de · H{o}n{i}g · W{u}rst\nB{u}tt{e}r · {O}r{a}ng{e}ns{a}ft · M{ü}sl{i}",
+   "lines": true
+  },
+  {
+   "id": "ab-C3a",
+   "ub": "C 3a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Deutsch und Englisch",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match German and English.",
+   "fa": "آلمانی و انگلیسی را وصل کنید.",
+   "rule": "Many breakfast words are international: Toast, Müsli, Marmelade.",
+   "ruleFa": "بسیاری از کلمه‌های صبحانه بین‌المللی هستند: Toast، Müsli، Marmelade.",
+   "type": "match",
+   "pairs": [
+    [
+     "der Toast",
+     "toast"
+    ],
+    [
+     "die Marmelade",
+     "jam"
+    ],
+    [
+     "der Honig",
+     "honey"
+    ],
+    [
+     "der Tee",
+     "tea"
+    ],
+    [
+     "das Müsli",
+     "muesli"
+    ],
+    [
+     "der Käse",
+     "cheese"
+    ],
+    [
+     "der Kaffee",
+     "coffee"
+    ],
+    [
+     "das Ei",
+     "egg"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C3b",
+   "ub": "C 3b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Mein Lieblingsfrühstück",
+   "h": "Was ist Ihr Lieblingsfrühstück? Schreiben Sie.",
+   "en": "What is your favourite breakfast? Write.",
+   "fa": "صبحانهٔ دلخواه شما چیست؟ بنویسید.",
+   "rule": "Mein Lieblingsfrühstück ist … / Zum Frühstück esse ich … und trinke …",
+   "ruleFa": "Mein Lieblingsfrühstück ist … یا Zum Frühstück esse ich … und trinke …",
+   "type": "write",
+   "model": "Mein Lieblingsfrühstück ist Brot mit Käse, ein Ei und grüner Tee.",
+   "min": 5,
+   "max": 40,
+   "checks": [
+    [
+     "Mein Lieblingsfrühstück … / Zum Frühstück …",
+     "(lieblingsfr(ü|ue|u)hst(ü|ue|u)ck|zum fr(ü|ue|u)hst(ü|ue|u)ck)"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C4",
+   "ub": "C 4",
+   "sec": "Lesen",
+   "tag": "verbpos",
+   "t": "Wer frühstückt was?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "After a time word (Manchmal, Oft) the verb comes next: Manchmal esse ich …",
+   "ruleFa": "بعد از کلمه‌ای مثل Manchmal یا Oft فعل فوراً می‌آید: Manchmal esse ich …",
+   "type": "match",
+   "pairs": [
+    [
+     "Omid: Ich trinke gerne grünen Tee.",
+     "Manchmal esse ich auch ein Ei."
+    ],
+    [
+     "Sara: Ich trinke immer Kaffee.",
+     "Und ich esse ein Brötchen mit Honig."
+    ],
+    [
+     "Jonas: Ich esse oft Müsli mit Joghurt.",
+     "Oft trinke ich nur Wasser."
+    ],
+    [
+     "Lena: Ich frühstücke nie.",
+     "Ich trinke nur einen Kaffee."
+    ]
+   ]
+  },
+  {
+   "id": "ab-C5",
+   "ub": "C 5",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "nie, oft oder gerne?",
+   "h": "Schreiben Sie die Sätze mit nie (–), oft (+) oder gerne (🙂).",
+   "en": "Write the sentences with nie (–), oft (+) or gerne (🙂).",
+   "fa": "جمله‌ها را با nie برای منفی، oft برای مثبت یا gerne برای 🙂 بنویسید.",
+   "rule": "nie / oft / gerne come right after the verb: Mein Vater trinkt gerne Tee.",
+   "ruleFa": "nie، oft و gerne فوراً بعد از فعل می‌آیند.",
+   "type": "build",
+   "items": [
+    [
+     "Mein Vater trinkt Tee. (🙂)",
+     "Mein Vater trinkt gerne Tee"
+    ],
+    [
+     "Meine Eltern essen Brot. (+)",
+     "Meine Eltern essen oft Brot"
+    ],
+    [
+     "Sara isst Eier. (–)",
+     "Sara isst nie Eier"
+    ],
+    [
+     "Ich trinke Milch. (🙂)",
+     "Ich trinke gerne Milch"
+    ],
+    [
+     "Omid isst Müsli. (+)",
+     "Omid isst oft Müsli"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C6",
+   "ub": "C 6",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Die Frühstücks-Show",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "immer, oft, manchmal, gerne. At the start of a sentence: capital letter (Manchmal).",
+   "ruleFa": "immer، oft، manchmal و gerne. در اول جمله با حرف کلان: Manchmal.",
+   "type": "gap",
+   "text": "Moderatorin: Farid, was frühstückst du?\nFarid: Ich trinke {immer} Tee, jeden Tag. {Manchmal} esse ich ein Ei.\nModeratorin: Und du, Aylin?\nAylin: Ich esse {oft} Müsli, vier- oder fünfmal pro Woche. Und ich trinke {gerne} Kaffee. Das schmeckt mir!",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C7",
+   "ub": "C 7",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "… mit …",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "mit = with: Tee mit Zucker, Brot mit Butter, Reis mit Gemüse.",
+   "ruleFa": "mit یعنی با: Tee mit Zucker، Brot mit Butter، Reis mit Gemüse.",
+   "type": "choice",
+   "text": "Tee mit [Zucker*|Fisch|Reis]\nReis mit [Gemüse*|Kaffee|Marmelade]\nBrot mit [Butter*|Wasser|Tee]\nEier mit [Brot*|Saft|Milch]\nMüsli mit [Joghurt*|Fleisch|Käse]\nKartoffeln mit [Fleisch*|Honig|Tee]",
+   "lines": true
+  },
+  {
+   "id": "ab-C8",
+   "ub": "C 8",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Wer? Wie oft?",
+   "h": "Welches Wort ist das Subjekt (wer)? Wählen Sie.",
+   "en": "Which word is the subject (who)? Choose.",
+   "fa": "فاعل جمله کدام است، یعنی چه کسی؟ انتخاب کنید.",
+   "rule": "The subject is who does it: wir, ich, sie, meine Freundin. It can be before or after the verb.",
+   "ruleFa": "فاعل کسی است که کار را انجام می‌دهد: wir، ich، sie. می‌تواند پیش یا بعد از فعل بیاید.",
+   "type": "choice",
+   "text": "Oft essen wir Brötchen. → [wir*|oft|Brötchen]\nManchmal trinke ich nur Tee. → [ich*|manchmal|Tee]\nMeine Freundin isst gerne Eier. → [Meine Freundin*|gerne|Eier]\nGerne trinkt sie Saft. → [sie*|gerne|Saft]",
+   "lines": true
+  },
+  {
+   "id": "ab-C9",
+   "ub": "C 9",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Das Zeitwort vorne",
+   "h": "Schreiben Sie den Satz neu. Beginnen Sie mit dem Wort in Klammern.",
+   "en": "Rewrite the sentence. Start with the word in brackets.",
+   "fa": "جمله را دوباره بنویسید و با کلمهٔ داخل قوس شروع کنید.",
+   "rule": "Position 1: Oft / Manchmal / Gerne → position 2: verb → then the subject: Oft essen wir …",
+   "ruleFa": "در جای اول Oft، Manchmal یا Gerne، در جای دوم فعل و بعد فاعل: Oft essen wir …",
+   "type": "build",
+   "items": [
+    [
+     "Wir essen oft Brot mit Käse. (Oft)",
+     "Oft essen wir Brot mit Käse"
+    ],
+    [
+     "Ich trinke manchmal nur Tee. (Manchmal)",
+     "Manchmal trinke ich nur Tee"
+    ],
+    [
+     "Sie isst gerne Eier. (Gerne)",
+     "Gerne isst sie Eier"
+    ],
+    [
+     "Er trinkt immer Kaffee. (Immer)",
+     "Immer trinkt er Kaffee"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C10",
+   "ub": "C 10",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "zum, mit, und, oder",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "zum Frühstück = for breakfast. mit = with. und = and. oder = or.",
+   "ruleFa": "zum Frühstück یعنی برای صبحانه. mit یعنی با، und یعنی و، oder یعنی یا.",
+   "type": "gap",
+   "text": "Mina: Wir essen gerne {zum} Frühstück Brot {mit} Butter und Honig.\nOmid: Ich esse oft ein Ei {und} trinke Tee.\nMina: Manchmal esse ich nur einen Apfel {oder} eine Banane.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C11a",
+   "ub": "C 11a",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Saras Frühstück",
+   "h": "Schreiben Sie den Satz neu. Beginnen Sie mit dem Wort in Klammern.",
+   "en": "Rewrite the sentence starting with the word in brackets.",
+   "fa": "جمله را دوباره بنویسید و با کلمهٔ داخل قوس شروع کنید.",
+   "rule": "The verb stays in position 2: Gerne trinke ich …",
+   "ruleFa": "فعل در جای دوم می‌ماند: Gerne trinke ich …",
+   "type": "build",
+   "items": [
+    [
+     "Ich trinke gerne Kaffee. (Gerne)",
+     "Gerne trinke ich Kaffee"
+    ],
+    [
+     "Ich esse oft ein Brötchen. (Oft)",
+     "Oft esse ich ein Brötchen"
+    ],
+    [
+     "Ich esse manchmal Joghurt mit Obst. (Manchmal)",
+     "Manchmal esse ich Joghurt mit Obst"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C11b",
+   "ub": "C 11b",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Das schmeckt mir!",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Was isst du …? asks back. Das schmeckt mir! = I like the taste.",
+   "ruleFa": "Was isst du برای پرسیدن است. Das schmeckt mir یعنی خوشم می‌آید، مزه‌دار است.",
+   "type": "gap",
+   "text": "◆ Ich trinke oft Tee zum Frühstück. {Und du}?\n○ Kaffee mit Milch.\n◆ Und {was isst du}?\n○ Manchmal esse ich Brot mit Honig. Hm, {das schmeckt mir}!",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C12a",
+   "ub": "C 12a",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "essen in allen Formen",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "ich esse, du isst, er/sie isst, wir essen, ihr esst, sie essen.",
+   "ruleFa": "ich esse، du isst، er و sie isst، wir essen، ihr esst، sie essen.",
+   "type": "gap",
+   "text": "◆ Seid ihr Vegetarier? ○ Nein, wir {essen} gerne Fleisch.\n◆ Was {isst} du zum Frühstück? ○ Ich {esse} gerne Obst.\n◆ {Isst} er gerne Eier? ○ Ja, zum Frühstück.\n◆ Was {esst} ihr zum Frühstück? ○ Wir {essen} gerne Brot mit Käse.\n◆ Sind Omid und Mina Vegetarier? ○ Nein, sie {essen} manchmal auch Fleisch.",
+   "lines": true
+  },
+  {
+   "id": "ab-C12b",
+   "ub": "C 12b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Mein Frühstück",
+   "h": "Was essen und trinken Sie oft und gerne zum Frühstück? Was nie? Schreiben Sie.",
+   "en": "What do you often and gladly eat and drink for breakfast? What never? Write.",
+   "fa": "برای صبحانه اکثراً و با علاقه چه می‌خورید و می‌نوشید؟ چه چیزی را هرگز؟ بنویسید.",
+   "rule": "Ich esse gerne … Ich trinke oft … Ich esse nie …",
+   "ruleFa": "Ich esse gerne … Ich trinke oft … Ich esse nie …",
+   "type": "write",
+   "model": "Zum Frühstück esse ich gerne Brot mit Käse. Ich trinke oft Tee. Ich esse nie Wurst.",
+   "min": 8,
+   "max": 50,
+   "checks": [
+    [
+     "… gerne …",
+     "\\bgerne\\b"
+    ],
+    [
+     "… oft …",
+     "\\boft\\b"
+    ],
+    [
+     "… nie …",
+     "\\bnie\\b"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C13",
+   "ub": "C 13",
+   "sec": "Hören",
+   "tag": "schreiben",
+   "t": "Diktat: Frühstück",
+   "h": "Hören Sie und schreiben Sie die Sätze.",
+   "en": "Listen and write the sentences.",
+   "fa": "گوش کنید و جمله‌ها را بنویسید.",
+   "rule": "Nouns start with a capital letter: Frühstück, Brot, Honig, Tee.",
+   "ruleFa": "اسم‌ها با حرف کلان شروع می‌شوند: Frühstück، Brot، Honig، Tee.",
+   "type": "dict",
+   "items": [
+    "Zum Frühstück esse ich gerne Brot.",
+    "Oft esse ich auch ein Ei.",
+    "Ich trinke immer Tee mit Zucker.",
+    "Kaffee trinke ich nie."
+   ]
+  },
+  {
+   "id": "ab-D1",
+   "ub": "D 1",
+   "sec": "Wortschatz",
+   "tag": "zahlen",
+   "t": "Zahlen schreiben",
+   "h": "Schreiben Sie die Zahlen als Wort.",
+   "en": "Write the numbers as words.",
+   "fa": "عددها را با حروف بنویسید.",
+   "rule": "21–99: ones + und + tens: 46 = sechsundvierzig. Careful: 16 sechzehn, 17 siebzehn, 60 sechzig, 70 siebzig.",
+   "ruleFa": "از ۲۱ تا ۹۹ اول یکان، بعد und و بعد دهگان. دقت کنید: sechzehn، siebzehn، sechzig، siebzig.",
+   "type": "gap",
+   "text": "24 → {vierundzwanzig}\n38 → {achtunddreißig}\n46 → {sechsundvierzig}\n59 → {neunundfünfzig}\n63 → {dreiundsechzig}\n71 → {einundsiebzig}\n85 → {fünfundachtzig}\n16 → {sechzehn}",
+   "lines": true
+  },
+  {
+   "id": "ab-D2",
+   "ub": "D 2",
+   "sec": "Hören",
+   "tag": "zahlen",
+   "t": "Hören: Preise",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Prices: 3,50 € = drei Euro fünfzig. 13 (dreizehn) and 30 (dreißig) sound similar!",
+   "ruleFa": "قیمت: 3,50 € خوانده می‌شود drei Euro fünfzig. دقت کنید: dreizehn و dreißig شبیه هستند.",
+   "type": "choice",
+   "text": "1 [13,50 €*|30,50 €]\n2 [4,80 €*|8,40 €]\n3 [60,15 €*|16,50 €]\n4 [19,99 €*|90,99 €]\n5 [27,30 €*|72,30 €]\n6 [149 €*|194 €]",
+   "lines": true,
+   "say": [
+    [
+     "C",
+     "dreizehn Euro fünfzig"
+    ],
+    [
+     "T",
+     "vier Euro achtzig"
+    ],
+    [
+     "C",
+     "sechzig Euro fünfzehn"
+    ],
+    [
+     "T",
+     "neunzehn Euro neunundneunzig"
+    ],
+    [
+     "C",
+     "siebenundzwanzig Euro dreißig"
+    ],
+    [
+     "T",
+     "hundertneunundvierzig Euro"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D3",
+   "ub": "D 3",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Welches Fragewort?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Was kostet …? / Wie viel kostet …? (price) · Wo (place) · Woher (origin) · Wie (name) · Was (thing).",
+   "ruleFa": "برای قیمت: Was kostet یا Wie viel kostet. Wo برای جای، Woher برای اصل، Wie برای نام، Was برای چیز.",
+   "type": "choice",
+   "text": "[Was*|Wo] kostet der Reis?\n[Wo*|Wie viel] wohnst du?\n[Was*|Wie] isst du gerne?\n[Woher*|Wie viel] kommt Aylin?\n[Wie viel*|Wer] kostet das Brot?\n[Wie*|Wie viel] heißt sie?",
+   "lines": true
+  },
+  {
+   "id": "ab-D4",
+   "ub": "D 4",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Was kostet? Was kosten?",
+   "h": "Schreiben Sie die Frage zur Antwort.",
+   "en": "Write the question for the answer.",
+   "fa": "برای جواب، سوال بنویسید.",
+   "rule": "Singular: Was kostet der Reis? Plural: Was kosten die Äpfel?",
+   "ruleFa": "برای مفرد Was kostet و برای جمع Was kosten.",
+   "type": "build",
+   "items": [
+    [
+     "? – Der Reis? 2,49 € das Kilo.",
+     "Was kostet der Reis"
+    ],
+    [
+     "? – Die Äpfel kosten 2,99 € das Kilo.",
+     "Was kosten die Äpfel"
+    ],
+    [
+     "? – Das Brot kostet 3,20 €.",
+     "Was kostet das Brot"
+    ],
+    [
+     "? – Die Eier? Sechs Stück 2,10 €.",
+     "Was kosten die Eier"
+    ],
+    [
+     "? – Die Milch kostet 1,15 €.",
+     "Was kostet die Milch"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D5a",
+   "ub": "D 5a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Die Einkaufsliste korrigieren",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Liter → drinks · Kilo → fruit, vegetables, rice · Gramm → cheese, meat · Flasche → water, oil · Stück → eggs, bread rolls.",
+   "ruleFa": "لیتر برای مایعات، کیلو برای میوه و سبزی و برنج، گرام برای پنیر و گوشت، بوتل برای آب و روغن، Stück برای تخم و نان.",
+   "type": "choice",
+   "text": "1 [Kilo*|Liter] Reis\n2 [Liter*|Kilo] Milch\n200 [Gramm*|Flaschen] Käse\n2 [Flaschen*|Gramm] Wasser\n6 [Stück*|Liter] Eier\n1 [Kilo*|Flasche] Zwiebeln",
+   "lines": true
+  },
+  {
+   "id": "ab-D5b",
+   "ub": "D 5b",
+   "sec": "Sprechen",
+   "tag": "wortschatz",
+   "t": "Im Laden",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Ein Liter / Kilo, eine Flasche, zwei Flaschen, sechs Stück, hundert Gramm.",
+   "ruleFa": "Ein Liter و Kilo، eine Flasche، zwei Flaschen، sechs Stück و hundert Gramm.",
+   "type": "gap",
+   "text": "◆ Ein {Liter} Milch, bitte.\n○ Gerne. Und Eier?\n◆ Ja, zehn {Stück}, bitte. Und zweihundert {Gramm} Käse.\n○ Möchten Sie auch Obst?\n◆ Ja, ein {Kilo} Bananen, bitte. Und eine {Flasche} Öl und zwei {Flaschen} Wasser.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-D5c",
+   "ub": "D 5c",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "billig oder teuer?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "billig = cheap. teuer = expensive. Das ist aber teuer! / Das ist billig!",
+   "ruleFa": "billig یعنی ارزان، teuer یعنی گران.",
+   "type": "choice",
+   "text": "Ein Brötchen kostet 15 Euro. Das ist aber [teuer*|billig]!\nEin Handy kostet 30 Euro. Das ist [billig*|teuer]!\nEin Tee im Café kostet 12 Euro. Das ist aber [teuer*|billig]!\nEin Kilo Äpfel kostet 1 Euro. Das ist [billig*|teuer]!",
+   "lines": true
+  },
+  {
+   "id": "ab-D6",
+   "ub": "D 6",
+   "sec": "Grammatik",
+   "tag": "imperativ",
+   "t": "Imperativ: du-Form",
+   "h": "Schreiben Sie den Imperativ in der du-Form.",
+   "en": "Write the imperative in the du form.",
+   "fa": "امر را به شکل du بنویسید.",
+   "rule": "du kaufst → Kauf! (no -st, no du). essen → Iss! sprechen → Sprich! (e → i).",
+   "ruleFa": "از du kaufst می‌شود Kauf، بدون st و بدون du. essen می‌شود Iss و sprechen می‌شود Sprich.",
+   "type": "build",
+   "items": [
+    [
+     "bitte Reis kaufen",
+     "Kauf bitte Reis"
+    ],
+    [
+     "bitte Tee trinken",
+     "Trink bitte Tee"
+    ],
+    [
+     "bitte Obst essen",
+     "Iss bitte Obst"
+    ],
+    [
+     "bitte langsam sprechen",
+     "Sprich bitte langsam"
+    ],
+    [
+     "bitte Sport machen",
+     "Mach bitte Sport"
+    ],
+    [
+     "bitte schnell kommen",
+     "Komm bitte schnell"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D7",
+   "ub": "D 7",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Einkaufen gehen",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "du gehst · wir brauchen · Imperative: Kauf bitte …!",
+   "ruleFa": "du gehst · wir brauchen · امر: Kauf bitte …",
+   "type": "gap",
+   "text": "◆ Du, Omid, {gehst} du einkaufen?\n○ Ja. Was {brauchen} wir noch?\n◆ Wir {brauchen} Reis, Zwiebeln und Joghurt. Und {kauf} bitte auch Brot!",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-D8",
+   "ub": "D 8",
+   "sec": "Grammatik",
+   "tag": "imperativ",
+   "t": "Tipps für Freunde",
+   "h": "Schreiben Sie den Imperativ in der du-Form.",
+   "en": "Write the imperative in the du form.",
+   "fa": "امر را به شکل du بنویسید.",
+   "rule": "Imperative du: verb stem + ! (Mach! Trink! Kauf!) · essen → Iss!",
+   "ruleFa": "امر با du: ریشهٔ فعل، مثل Mach، Trink، Kauf. essen می‌شود Iss.",
+   "type": "gap",
+   "text": "(trinken) {Trink} viel Wasser! Das ist gesund.\n(essen) {Iss} Obst! Das ist lecker.\n(machen) {Mach} Yoga! Das ist super.\n(kaufen) {Kauf} Äpfel! Die sind billig.\n(kommen) {Komm} heute zu mir!",
+   "lines": true
+  },
+  {
+   "id": "ab-D9",
+   "ub": "D 9",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Farben und Essen",
+   "h": "Welche Farbe hat das? Wählen Sie.",
+   "en": "What colour is it? Choose.",
+   "fa": "این چه رنگی دارد؟ انتخاب کنید.",
+   "rule": "Many foods have typical colours: die Tomate ist rot, die Gurke ist grün …",
+   "ruleFa": "بسیاری از خوراکی‌ها رنگ مشخص دارند: Tomate سرخ و Gurke سبز است.",
+   "type": "choice",
+   "text": "die Tomate: [rot*|blau]\ndie Banane: [gelb*|schwarz]\ndie Gurke: [grün*|weiß]\ndie Milch: [weiß*|rot]\ndie Möhre: [orange*|lila]\ndie Aubergine: [lila*|gelb]\nder Kaffee: [braun*|grün]",
+   "lines": true
+  },
+  {
+   "id": "ab-D10",
+   "ub": "D 10",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Hören: Jonas' Blog",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Listen for the key words: gesund, Gemüse, Tee, Wasser.",
+   "ruleFa": "به کلمه‌های مهم گوش کنید: gesund، Gemüse، Tee، Wasser.",
+   "type": "choice",
+   "text": "Mein Tipp: Sport machen und [gesund*|viel] essen.\nEssen Sie viel [Gemüse*|Fleisch]!\nKochen Sie [Tee*|Kaffee]!\nUnd trinken Sie viel [Wasser*|Cola]!",
+   "lines": true,
+   "say": [
+    [
+     "T",
+     "Hallo, ich bin Jonas. Mein Tipp: Machen Sie Sport und essen Sie gesund! Essen Sie viel Gemüse, nicht so viel Fleisch. Kochen Sie Tee, nicht Kaffee. Und trinken Sie viel Wasser!"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D11a",
+   "ub": "D 11a",
+   "sec": "Grammatik",
+   "tag": "imperativ",
+   "t": "Wo ist der Imperativ?",
+   "h": "Ist das ein Imperativ (ein Tipp, eine Bitte)? Wählen Sie.",
+   "en": "Is it an imperative (a tip or a request)? Choose.",
+   "fa": "آیا این جمله امر است، یعنی یک توصیه یا خواهش؟ انتخاب کنید.",
+   "rule": "Imperative: the verb is first and there is no question mark: Kaufen Sie …! Trink …! (Sie-Form: verb + Sie).",
+   "ruleFa": "در جملهٔ امر فعل اول می‌آید و علامت سوال ندارد: Kaufen Sie …! یا Trink …!",
+   "type": "choice",
+   "text": "Kaufen Sie Obst! [Imperativ*|kein Imperativ]\nSie kaufen Obst. [kein Imperativ*|Imperativ]\nTrink die Milch, bitte! [Imperativ*|kein Imperativ]\nTrinkst du Milch? [kein Imperativ*|Imperativ]\nIss bitte dein Brot! [Imperativ*|kein Imperativ]\nEssen Sie gerne Reis? [kein Imperativ*|Imperativ]",
+   "lines": true
+  },
+  {
+   "id": "ab-D11b",
+   "ub": "D 11b",
+   "sec": "Grammatik",
+   "tag": "imperativ",
+   "t": "Tipps in der Sie-Form",
+   "h": "Schreiben Sie den Imperativ in der Sie-Form.",
+   "en": "Write the imperative in the Sie form.",
+   "fa": "امر را به شکل Sie بنویسید.",
+   "rule": "Sie-Form: verb (-en) + Sie: Essen Sie …! Trinken Sie …!",
+   "ruleFa": "شکل Sie: فعل با en و بعد Sie: Essen Sie، Trinken Sie.",
+   "type": "gap",
+   "text": "(essen) {Essen Sie} viel Obst! Das ist gesund.\n(trinken) {Trinken Sie} grünen Tee! Das ist gut.\n(kaufen) {Kaufen Sie} Bananen! Die sind billig.\n(gehen) {Gehen Sie} zu Fuß! Das macht fit.\n(machen) {Machen Sie} oft Sport!",
+   "lines": true
+  },
+  {
+   "id": "ab-D12a",
+   "ub": "D 12a",
+   "sec": "Grammatik",
+   "tag": "imperativ",
+   "t": "du oder Sie?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "du: Kauf! Trink! Geh! Sprich! Iss! · Sie: Kaufen Sie! Trinken Sie! Gehen Sie! Sprechen Sie! Essen Sie!",
+   "ruleFa": "با du: Kauf، Trink، Geh، Sprich، Iss. با Sie: Kaufen Sie، Trinken Sie، Gehen Sie، Sprechen Sie، Essen Sie.",
+   "type": "gap",
+   "text": "kaufen: {Kauf} bitte! · {Kaufen} Sie bitte!\ntrinken: {Trink} bitte! · {Trinken} Sie bitte!\ngehen: {Geh} bitte! · {Gehen} Sie bitte!\nsprechen: {Sprich} bitte! · {Sprechen} Sie bitte!\nessen: {Iss} bitte! · {Essen} Sie bitte!\nschreiben: {Schreib} bitte! · {Schreiben} Sie bitte!",
+   "lines": true
+  },
+  {
+   "id": "ab-D12b",
+   "ub": "D 12b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Drei Tipps",
+   "h": "Schreiben Sie drei Tipps für Ihre Partnerin / Ihren Partner im Deutschkurs (du-Form).",
+   "en": "Write three tips for your partner in the German course (du form).",
+   "fa": "سه توصیه برای هم‌صنفی خود در کورس آلمانی بنویسید، به شکل du.",
+   "rule": "Imperative du: Trink …! Iss …! Mach …! Lern …!",
+   "ruleFa": "امر با du: Trink، Iss، Mach، Lern.",
+   "type": "write",
+   "model": "Trink viel Wasser! Iss jeden Tag Obst! Lern jeden Tag zehn Wörter!",
+   "min": 6,
+   "max": 40,
+   "checks": [
+    [
+     "drei Sätze mit !",
+     "!.*!.*!"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D13",
+   "ub": "D 13",
+   "sec": "Lesen",
+   "tag": "possessiv",
+   "t": "Lieblingsdinge",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "sein Lieblings… = his favourite (Omid). ihr Lieblings… = her favourite (Sara).",
+   "ruleFa": "sein Lieblings یعنی دلخواه او برای مرد، ihr Lieblings برای زن.",
+   "type": "match",
+   "pairs": [
+    [
+     "Omid: Sein Lieblingsessen?",
+     "Kabuli Palau."
+    ],
+    [
+     "Sara: Ihr Lieblingsgetränk?",
+     "Mangosaft."
+    ],
+    [
+     "Omid: Sein Lieblingsobst?",
+     "Melone."
+    ],
+    [
+     "Sara: Ihre Lieblingsfarbe?",
+     "Grün."
+    ],
+    [
+     "Omid: Sein Lieblingsfrühstück?",
+     "Brot und grüner Tee."
+    ]
+   ]
+  },
+  {
+   "id": "ab-D14",
+   "ub": "D 14",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "-ig am Ende",
+   "h": "Hören und wiederholen Sie. -ig am Ende klingt wie ich.",
+   "en": "Listen and repeat. -ig at the end sounds like ich.",
+   "fa": "گوش کنید و تکرار کنید. ig در آخر کلمه مثل ich خوانده می‌شود.",
+   "rule": "-ig at the end of a word is spoken like ich: billig, Honig, zwanzig.",
+   "ruleFa": "ig در آخر کلمه مثل ich خوانده می‌شود: billig، Honig، zwanzig.",
+   "type": "repeat",
+   "items": [
+    "wenig",
+    "billig",
+    "richtig",
+    "Honig",
+    "zwanzig",
+    "vierzig",
+    "dreiundfünfzig"
+   ]
+  }
+ ]
 }
