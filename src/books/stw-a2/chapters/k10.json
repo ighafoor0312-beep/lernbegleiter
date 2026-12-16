@@ -1,0 +1,2406 @@
+{
+ "n": 10,
+ "title": "So macht es Spaß!",
+ "titleEn": "That's how it's fun!",
+ "titleFa": "این‌طور مزه دارد!",
+ "kb": [
+  107,
+  118
+ ],
+ "ub": [
+  147,
+  164
+ ],
+ "lws": [
+  163,
+  164
+ ],
+ "gx": 116,
+ "topics": [
+  "Wortschatz: Orientierung im Einkaufszentrum | Material und Form | Aufgaben im Haushalt | Komplimente",
+  "Grammatik: Verb: lassen | Verben mit Dativ- und Akkusativergänzung: Stellung der Objekte | Genitiv | Adjektivdeklination nach definitem Artikel im Nominativ, Akkusativ und Dativ | modale Präposition: aus | Präposition: über + Akkusativ",
+  "Aussprache: Satzakzent in höflichen Sätzen | Wortakzent | -ng am Wortende",
+  "A Sympathisch und höflich · B Komplimente machen · C Partnersuche · D Schenken",
+  "Xtra Lesen: Smalltalk"
+ ],
+ "cando": [
+  [
+   "Ich kann mich im Einkaufszentrum orientieren und fragen, wo etwas ist.",
+   "Starten wir! 1–2",
+   "Starten wir! 1–2"
+  ],
+  [
+   "Ich kann Dinge beschreiben: Form, Farbe und Material (aus Holz, aus Glas …).",
+   "A 1–4",
+   "A 1–4"
+  ],
+  [
+   "Ich kann höflich bestellen und sagen, was höflich oder unhöflich ist.",
+   "A 5–7",
+   "A 5–8"
+  ],
+  [
+   "Ich kann als Verkäuferin / Verkäufer höflich auf Kundenfragen antworten.",
+   "A 8–13",
+   "A 9–13"
+  ],
+  [
+   "Ich kann Komplimente machen und auf Komplimente reagieren.",
+   "B 1–7",
+   "B 1–8"
+  ],
+  [
+   "Ich kann sagen, welche Kleidung mir gefällt (der blaue Anzug, die schwarze Jacke).",
+   "B 8–12",
+   "B 9–12"
+  ],
+  [
+   "Ich kann sagen, was ich selbst mache und was ich machen lasse.",
+   "C 1–6",
+   "C 1–6"
+  ],
+  [
+   "Ich kann ein Profil für eine Dating-Webseite verstehen und schreiben und bei einem Date über mich erzählen.",
+   "C 7–13",
+   "C 7–12"
+  ],
+  [
+   "Ich kann sagen, wem ich was schenke (Ich schenke es ihr.).",
+   "D 1–8",
+   "D 1–8"
+  ],
+  [
+   "Ich kann in einem Kundenforum schreiben, ob ich mit einem Produkt zufrieden bin.",
+   "D 9–13",
+   "D 9–12"
+  ]
+ ],
+ "cats": [
+  [
+   "einkauf",
+   "im Einkaufszentrum",
+   "In the shopping centre",
+   "در مرکز خرید"
+  ],
+  [
+   "dinge",
+   "Dinge beschreiben",
+   "Describing things",
+   "توصیف کردن چیزها"
+  ],
+  [
+   "kunden",
+   "mit Kunden sprechen",
+   "Talking to customers",
+   "صحبت کردن با مشتریان"
+  ],
+  [
+   "partner",
+   "Partnersuche",
+   "Looking for a partner",
+   "جستجوی شریک زندگی"
+  ],
+  [
+   "haus",
+   "über die Hausarbeit sprechen",
+   "Talking about housework",
+   "صحبت دربارهٔ کار خانه"
+  ],
+  [
+   "meinung",
+   "seine Meinung sagen",
+   "Giving your opinion",
+   "نظر خود را گفتن"
+  ],
+  [
+   "smalltalk",
+   "Smalltalk",
+   "Small talk",
+   "گپ و گفت کوتاه"
+  ],
+  [
+   "weitere",
+   "weitere Wörter",
+   "More words",
+   "کلمه‌های دیگر"
+  ]
+ ],
+ "vocab": [
+  [
+   "einkauf",
+   "das Einkaufszentrum",
+   "-zentren",
+   "shopping centre, mall",
+   "مرکز خرید، مارکیت",
+   "Am Samstag gehen wir zusammen ins Einkaufszentrum.",
+   "On Saturday we are going to the shopping centre together.",
+   "روز شنبه با هم به مرکز خرید می‌رویم."
+  ],
+  [
+   "einkauf",
+   "das Untergeschoss",
+   "-e",
+   "basement (floor)",
+   "طبقهٔ زیرزمینی",
+   "Die Lebensmittel finden Sie im Untergeschoss.",
+   "You will find the food in the basement.",
+   "مواد خوراکی را در طبقهٔ زیرزمینی پیدا می‌کنید."
+  ],
+  [
+   "einkauf",
+   "der Eingang",
+   "¨-e",
+   "entrance",
+   "دروازهٔ ورودی",
+   "Wir treffen uns um drei Uhr am Eingang.",
+   "We are meeting at the entrance at three o'clock.",
+   "ساعت سه نزد دروازهٔ ورودی یکدیگر را می‌بینیم."
+  ],
+  [
+   "einkauf",
+   "der Ausgang",
+   "¨-e",
+   "exit",
+   "دروازهٔ خروجی",
+   "Der Ausgang ist links neben der Information.",
+   "The exit is on the left next to the information desk.",
+   "دروازهٔ خروجی طرف چپ، پهلوی معلومات است."
+  ],
+  [
+   "einkauf",
+   "das Schild",
+   "-er",
+   "sign",
+   "لوحه",
+   "Auf dem Schild steht: Toiletten im Untergeschoss.",
+   "The sign says: toilets in the basement.",
+   "روی لوحه نوشته است: تشناب‌ها در طبقهٔ زیرزمینی."
+  ],
+  [
+   "einkauf",
+   "die Toilette",
+   "-n",
+   "toilet",
+   "تشناب",
+   "Entschuldigung, wo sind hier bitte die Toiletten?",
+   "Excuse me, where are the toilets here, please?",
+   "ببخشید، تشناب‌ها این‌جا کجا هستند؟"
+  ],
+  [
+   "einkauf",
+   "die Tiefgarage",
+   "-n",
+   "underground car park",
+   "پارکینگ زیرزمینی",
+   "Wir parken das Auto in der Tiefgarage.",
+   "We park the car in the underground car park.",
+   "موتر را در پارکینگ زیرزمینی می‌مانیم."
+  ],
+  [
+   "einkauf",
+   "die Herrenmode",
+   "Sg.",
+   "men's fashion, menswear",
+   "کالای مردانه",
+   "Die Herrenmode ist im Erdgeschoss.",
+   "Menswear is on the ground floor.",
+   "کالای مردانه در منزل همکف است."
+  ],
+  [
+   "einkauf",
+   "die Damenmode",
+   "Sg.",
+   "women's fashion, ladieswear",
+   "کالای زنانه",
+   "Ich suche eine Bluse. Wo ist die Damenmode?",
+   "I am looking for a blouse. Where is ladieswear?",
+   "دنبال یک بلوز هستم. کالای زنانه کجاست؟"
+  ],
+  [
+   "einkauf",
+   "die Kindermode",
+   "Sg.",
+   "children's fashion",
+   "کالای اطفال",
+   "In der Kindermode gibt es heute warme Jacken.",
+   "There are warm jackets in the children's department today.",
+   "امروز در بخش کالای اطفال جاکت‌های گرم است."
+  ],
+  [
+   "einkauf",
+   "das Reisebüro",
+   "-s",
+   "travel agency",
+   "دفتر سیاحتی",
+   "Im Reisebüro buchen wir unseren Urlaub.",
+   "We book our holiday at the travel agency.",
+   "رخصتی خود را در دفتر سیاحتی بُک می‌کنیم."
+  ],
+  [
+   "einkauf",
+   "der EC-Automat",
+   "-en",
+   "cash machine, ATM",
+   "دستگاه پول، دستگاه خودپرداز",
+   "Ich brauche Geld. Gibt es hier einen EC-Automaten?",
+   "I need money. Is there a cash machine here?",
+   "پول کار دارم. این‌جا دستگاه پول است؟"
+  ],
+  [
+   "einkauf",
+   "die Joggingschuhe (Pl.)",
+   "Pl.",
+   "running shoes",
+   "بوت دویدن",
+   "Meine Joggingschuhe sind alt, ich brauche neue.",
+   "My running shoes are old, I need new ones.",
+   "بوت‌های دویدن من کهنه شده‌اند، نو کار دارم."
+  ],
+  [
+   "einkauf",
+   "das Handtuch",
+   "¨-er",
+   "towel",
+   "تولیه، دستمال حمام",
+   "Wir brauchen zwei neue Handtücher für das Bad.",
+   "We need two new towels for the bathroom.",
+   "برای تشناب دو تولیهٔ نو کار داریم."
+  ],
+  [
+   "einkauf",
+   "die Lederjacke",
+   "-n",
+   "leather jacket",
+   "جاکت چرمی",
+   "Die schwarze Lederjacke ist leider sehr teuer.",
+   "Unfortunately the black leather jacket is very expensive.",
+   "متأسفانه جاکت چرمی سیاه بسیار قیمت است."
+  ],
+  [
+   "einkauf",
+   "die Verkaufstrainerin",
+   "-nen",
+   "sales trainer (female)",
+   "مربی فروشندگی",
+   "Die Verkaufstrainerin zeigt uns, wie man höflich ist.",
+   "The sales trainer shows us how to be polite.",
+   "مربی فروشندگی به ما نشان می‌دهد که چطور مؤدب باشیم."
+  ],
+  [
+   "dinge",
+   "das Ding",
+   "-e",
+   "thing",
+   "چیز",
+   "Wie heißt dieses Ding auf Deutsch?",
+   "What is this thing called in German?",
+   "این چیز به آلمانی چه نام دارد؟"
+  ],
+  [
+   "dinge",
+   "beschreiben",
+   "beschrieb, hat beschrieben",
+   "to describe",
+   "توصیف کردن، تشریح کردن",
+   "Können Sie die Tasche bitte genau beschreiben?",
+   "Can you describe the bag exactly, please?",
+   "لطفاً می‌توانید بکس را دقیق توصیف کنید؟"
+  ],
+  [
+   "dinge",
+   "eckig",
+   "",
+   "square, angular",
+   "چهارگوش، زاویه‌دار",
+   "Der Tisch in unserer Küche ist eckig.",
+   "The table in our kitchen is square.",
+   "میز آشپزخانهٔ ما چهارگوش است."
+  ],
+  [
+   "dinge",
+   "rund",
+   "",
+   "round",
+   "گرد",
+   "Der Ball ist rund und aus Plastik.",
+   "The ball is round and made of plastic.",
+   "توپ گرد است و از پلاستیک ساخته شده."
+  ],
+  [
+   "dinge",
+   "elegant",
+   "",
+   "elegant, stylish",
+   "شیک، زیبا",
+   "Dein neuer Mantel ist wirklich elegant!",
+   "Your new coat is really elegant!",
+   "بالاپوش نوی تو واقعاً شیک است!"
+  ],
+  [
+   "dinge",
+   "das Material",
+   "-ien",
+   "material",
+   "جنس، مواد",
+   "Aus welchem Material ist die Tasche?",
+   "What material is the bag made of?",
+   "این بکس از چه جنس است؟"
+  ],
+  [
+   "dinge",
+   "aus",
+   "",
+   "(made) of",
+   "از",
+   "Der Stuhl ist aus Holz.",
+   "The chair is made of wood.",
+   "چوکی از چوب ساخته شده است."
+  ],
+  [
+   "dinge",
+   "das Glas",
+   "Sg.",
+   "glass (material)",
+   "شیشه",
+   "Die Flasche ist aus Glas.",
+   "The bottle is made of glass.",
+   "بوتل از شیشه است."
+  ],
+  [
+   "dinge",
+   "das Holz",
+   "Sg.",
+   "wood",
+   "چوب",
+   "Unser Küchenschrank ist aus Holz.",
+   "Our kitchen cupboard is made of wood.",
+   "الماری آشپزخانهٔ ما از چوب است."
+  ],
+  [
+   "dinge",
+   "die Wolle",
+   "Sg.",
+   "wool",
+   "پشم",
+   "Der Pullover ist aus Wolle und sehr warm.",
+   "The pullover is made of wool and very warm.",
+   "جمپر از پشم است و بسیار گرم است."
+  ],
+  [
+   "dinge",
+   "die Qualität",
+   "Sg.",
+   "quality",
+   "کیفیت",
+   "Die Qualität der Schuhe ist sehr gut.",
+   "The quality of the shoes is very good.",
+   "کیفیت بوت‌ها بسیار خوب است."
+  ],
+  [
+   "kunden",
+   "vorne",
+   "",
+   "at the front",
+   "در پیش، در جلو",
+   "Die Mäntel finden Sie hier vorne.",
+   "You will find the coats here at the front.",
+   "بالاپوش‌ها را این‌جا در پیش پیدا می‌کنید."
+  ],
+  [
+   "kunden",
+   "nichts mehr",
+   "",
+   "nothing more, no more",
+   "دیگر هیچ چیز",
+   "In dem Laden kaufe ich nichts mehr.",
+   "I won't buy anything in that shop any more.",
+   "از آن دکان دیگر هیچ چیز نمی‌خرم."
+  ],
+  [
+   "kunden",
+   "Dürfen wir es für Sie bestellen?",
+   "",
+   "May we order it for you?",
+   "اجازه است آن را برای شما فرمایش بدهیم؟",
+   "Das Hemd ist nicht da. Dürfen wir es für Sie bestellen?",
+   "The shirt isn't here. May we order it for you?",
+   "پیراهن موجود نیست. اجازه است آن را برای شما فرمایش بدهیم؟"
+  ],
+  [
+   "kunden",
+   "die Bestellung",
+   "-en",
+   "order",
+   "فرمایش",
+   "Ihre Bestellung ist am Freitag da.",
+   "Your order will be here on Friday.",
+   "فرمایش شما روز جمعه می‌رسد."
+  ],
+  [
+   "kunden",
+   "ändern",
+   "",
+   "to change, to alter",
+   "تغییر دادن",
+   "Können Sie die Hose ändern? Sie ist zu lang.",
+   "Can you alter the trousers? They are too long.",
+   "می‌توانید پتلون را تغییر بدهید؟ بسیار دراز است."
+  ],
+  [
+   "kunden",
+   "im Moment",
+   "",
+   "at the moment",
+   "فعلاً، در این لحظه",
+   "Im Moment haben wir die Schuhe nur in Schwarz.",
+   "At the moment we only have the shoes in black.",
+   "فعلاً بوت‌ها را فقط به رنگ سیاه داریم."
+  ],
+  [
+   "kunden",
+   "Im Moment leider nicht.",
+   "",
+   "Unfortunately not at the moment.",
+   "متأسفانه فعلاً نه.",
+   "Haben Sie den Anzug in Blau? – Im Moment leider nicht.",
+   "Do you have the suit in blue? – Unfortunately not at the moment.",
+   "این دریشی را به رنگ آبی دارید؟ – متأسفانه فعلاً نه."
+  ],
+  [
+   "kunden",
+   "bitten",
+   "bat, hat gebeten",
+   "to ask, to request",
+   "خواهش کردن",
+   "Ich bitte die Verkäuferin um Hilfe.",
+   "I ask the shop assistant for help.",
+   "از فروشنده کمک خواهش می‌کنم."
+  ],
+  [
+   "kunden",
+   "Darf ich Sie bitten?",
+   "",
+   "This way, please. / May I ask you (to come)?",
+   "لطفاً بفرمایید.",
+   "Der Tisch am Fenster ist frei. Darf ich Sie bitten?",
+   "The table by the window is free. This way, please.",
+   "میز پهلوی کلکین خالی است. لطفاً بفرمایید."
+  ],
+  [
+   "kunden",
+   "Ja, sehr gerne.",
+   "",
+   "Yes, with pleasure.",
+   "بلی، با کمال میل.",
+   "Können Sie mir bitte helfen? – Ja, sehr gerne.",
+   "Can you help me, please? – Yes, with pleasure.",
+   "لطفاً می‌توانید کمکم کنید؟ – بلی، با کمال میل."
+  ],
+  [
+   "kunden",
+   "Aber ja.",
+   "",
+   "But of course.",
+   "البته، بلی.",
+   "Haben Sie die Jacke auch in Größe 40? – Aber ja.",
+   "Do you have the jacket in size 40 too? – Of course.",
+   "این جاکت را به سایز 40 هم دارید؟ – البته."
+  ],
+  [
+   "kunden",
+   "Danke schön.",
+   "",
+   "Thank you very much.",
+   "بسیار تشکر.",
+   "Danke schön für Ihre Hilfe!",
+   "Thank you very much for your help!",
+   "از کمک شما بسیار تشکر!"
+  ],
+  [
+   "kunden",
+   "Vielen Dank.",
+   "",
+   "Many thanks.",
+   "تشکر زیاد.",
+   "Vielen Dank für das schöne Kompliment!",
+   "Many thanks for the nice compliment!",
+   "تشکر زیاد از تعریف قشنگ شما!"
+  ],
+  [
+   "partner",
+   "die Partnersuche",
+   "-n",
+   "looking for a partner",
+   "جستجوی شریک زندگی",
+   "Viele Singles machen die Partnersuche im Internet.",
+   "Many singles look for a partner on the internet.",
+   "بسیاری از مجردها شریک زندگی را در انترنت جستجو می‌کنند."
+  ],
+  [
+   "partner",
+   "das Kompliment",
+   "-e",
+   "compliment",
+   "تعریف، ستایش",
+   "Danke für das Kompliment!",
+   "Thanks for the compliment!",
+   "از تعریف شما تشکر!"
+  ],
+  [
+   "partner",
+   "Komplimente machen (über + Akkusativ)",
+   "",
+   "to pay compliments (about)",
+   "تعریف کردن از چیزی",
+   "Er macht oft Komplimente über meine Kleidung.",
+   "He often pays compliments about my clothes.",
+   "او اکثراً از کالای من تعریف می‌کند."
+  ],
+  [
+   "partner",
+   "Komplimente bekommen (über + Akkusativ)",
+   "",
+   "to get compliments (about)",
+   "تعریف شنیدن دربارهٔ چیزی",
+   "Ich bekomme gerne Komplimente über meine Arbeit.",
+   "I like getting compliments about my work.",
+   "خوش دارم دربارهٔ کارم تعریف بشنوم."
+  ],
+  [
+   "partner",
+   "der Flirt-Kurs",
+   "-e",
+   "flirting course",
+   "کورس آشنایی و دلبری",
+   "Paula leitet abends einen Flirt-Kurs für Singles.",
+   "In the evenings Paula runs a flirting course for singles.",
+   "پاولا شام‌ها یک کورس آشنایی و دلبری برای مجردها رهبری می‌کند."
+  ],
+  [
+   "partner",
+   "der Single",
+   "-s",
+   "single (person)",
+   "مجرد",
+   "Mein Bruder ist Single und sucht eine Partnerin.",
+   "My brother is single and is looking for a partner.",
+   "برادرم مجرد است و دنبال یک شریک زندگی است."
+  ],
+  [
+   "partner",
+   "emotional",
+   "",
+   "emotional",
+   "احساسی، عاطفی",
+   "Die emotionale Nähe ist für sie sehr wichtig.",
+   "Emotional closeness is very important for her.",
+   "نزدیکی عاطفی برای او بسیار مهم است."
+  ],
+  [
+   "partner",
+   "die Nähe",
+   "Sg.",
+   "closeness, nearness",
+   "نزدیکی",
+   "Kinder brauchen viel Nähe zu ihren Eltern.",
+   "Children need a lot of closeness to their parents.",
+   "اطفال به نزدیکی زیاد با پدر و مادر خود ضرورت دارند."
+  ],
+  [
+   "partner",
+   "der Humor",
+   "Sg.",
+   "humour",
+   "شوخ‌طبعی",
+   "Ich mag deinen Humor, du bist so lustig!",
+   "I like your humour, you are so funny!",
+   "شوخ‌طبعی تو را دوست دارم، تو بسیار خنده‌دار هستی!"
+  ],
+  [
+   "partner",
+   "das Date",
+   "-s",
+   "date (romantic meeting)",
+   "قرار ملاقات",
+   "Heute Abend hat Alexis ein Date mit Stefanie.",
+   "Tonight Alexis has a date with Stefanie.",
+   "امشب الکسیس با ستفانی قرار ملاقات دارد."
+  ],
+  [
+   "partner",
+   "die Dating-Webseite",
+   "-n",
+   "dating website",
+   "ویب‌سایت آشنایی",
+   "Auf der Dating-Webseite gibt es viele Profile.",
+   "There are many profiles on the dating website.",
+   "در ویب‌سایت آشنایی پروفایل‌های زیادی است."
+  ],
+  [
+   "partner",
+   "das Profil",
+   "-e",
+   "profile",
+   "پروفایل، معرفی‌نامه",
+   "Ihr Profil ist kurz, aber sehr interessant.",
+   "Her profile is short but very interesting.",
+   "پروفایل او کوتاه است، اما بسیار جالب است."
+  ],
+  [
+   "partner",
+   "die Dame",
+   "-n",
+   "lady",
+   "خانم",
+   "Die Dame dort sucht einen warmen Mantel.",
+   "The lady over there is looking for a warm coat.",
+   "آن خانم دنبال یک بالاپوش گرم است."
+  ],
+  [
+   "partner",
+   "der Experte",
+   "-n",
+   "expert",
+   "متخصص، کارشناس",
+   "Der Experte liest die Profile und gibt Punkte.",
+   "The expert reads the profiles and gives points.",
+   "متخصص پروفایل‌ها را می‌خواند و نمره می‌دهد."
+  ],
+  [
+   "partner",
+   "die Freizeitaktivität",
+   "-en",
+   "leisure activity",
+   "فعالیت وقت آزاد",
+   "Wandern ist meine liebste Freizeitaktivität.",
+   "Hiking is my favourite leisure activity.",
+   "پیاده‌گردی فعالیت دلخواه من در وقت آزاد است."
+  ],
+  [
+   "partner",
+   "die Rose",
+   "-n",
+   "rose",
+   "گل گلاب",
+   "Er schenkt ihr eine rote Rose.",
+   "He gives her a red rose.",
+   "او به آن خانم یک گل گلاب سرخ هدیه می‌دهد."
+  ],
+  [
+   "haus",
+   "lassen",
+   "lässt, ließ, hat gelassen",
+   "to leave; to let, to have (something done)",
+   "گذاشتن؛ اجازه دادن",
+   "Wir lassen das Auto heute in der Garage.",
+   "We are leaving the car in the garage today.",
+   "امروز موتر را در گاراج می‌گذاریم."
+  ],
+  [
+   "haus",
+   "ich lasse ... (+ Infinitiv)",
+   "",
+   "I have ... done (by someone else)",
+   "می‌دهم که دیگری ... کند",
+   "Ich lasse meine Uhr reparieren.",
+   "I am having my watch repaired.",
+   "ساعتم را می‌دهم که ترمیم کنند."
+  ],
+  [
+   "haus",
+   "das Bett machen",
+   "macht das Bett, hat das Bett gemacht",
+   "to make the bed",
+   "بستر را هموار کردن",
+   "Jeden Morgen mache ich zuerst das Bett.",
+   "Every morning I make the bed first.",
+   "هر صبح اول بستر را هموار می‌کنم."
+  ],
+  [
+   "haus",
+   "selbst",
+   "",
+   "myself, yourself, … (by oneself)",
+   "خود، خودم",
+   "Putzt du die Fenster selbst?",
+   "Do you clean the windows yourself?",
+   "کلکین‌ها را خودت پاک می‌کنی؟"
+  ],
+  [
+   "haus",
+   "putzen",
+   "",
+   "to clean",
+   "پاک کردن، صفا کردن",
+   "Am Samstag putzen wir die ganze Wohnung.",
+   "On Saturday we clean the whole flat.",
+   "روز شنبه تمام آپارتمان را صفا می‌کنیم."
+  ],
+  [
+   "haus",
+   "trocknen",
+   "",
+   "to dry",
+   "خشک کردن، خشک شدن",
+   "Die Handtücher trocknen auf dem Balkon.",
+   "The towels are drying on the balcony.",
+   "تولیه‌ها روی بالکن خشک می‌شوند."
+  ],
+  [
+   "haus",
+   "reparieren",
+   "",
+   "to repair",
+   "ترمیم کردن",
+   "Mein Vater repariert sein Fahrrad immer selbst.",
+   "My father always repairs his bike himself.",
+   "پدرم بایسکل خود را همیشه خودش ترمیم می‌کند."
+  ],
+  [
+   "haus",
+   "das Kochbuch",
+   "¨-er",
+   "cookbook",
+   "کتاب آشپزی",
+   "In meinem Kochbuch gibt es viele afghanische Rezepte.",
+   "There are many Afghan recipes in my cookbook.",
+   "در کتاب آشپزی من دستورهای زیاد غذای افغانی است."
+  ],
+  [
+   "meinung",
+   "die Meinung",
+   "-en",
+   "opinion",
+   "نظر",
+   "Was ist deine Meinung zu dem Film?",
+   "What is your opinion of the film?",
+   "نظر تو دربارهٔ این فلم چیست؟"
+  ],
+  [
+   "meinung",
+   "eine Meinung haben",
+   "",
+   "to have an opinion",
+   "نظر داشتن",
+   "Zu diesem Thema habe ich eine klare Meinung.",
+   "I have a clear opinion on this topic.",
+   "دربارهٔ این موضوع یک نظر روشن دارم."
+  ],
+  [
+   "meinung",
+   "überhaupt nicht",
+   "",
+   "not at all",
+   "اصلاً نه",
+   "Mit dem neuen Handy bin ich überhaupt nicht zufrieden.",
+   "I am not at all happy with the new mobile phone.",
+   "از موبایل نو اصلاً راضی نیستم."
+  ],
+  [
+   "meinung",
+   "die offene Frage",
+   "die offenen Fragen",
+   "open question",
+   "سؤال باز",
+   "Eine offene Frage beginnt oft mit wie, was oder warum.",
+   "An open question often starts with how, what or why.",
+   "یک سؤال باز اکثراً با چطور، چه یا چرا شروع می‌شود."
+  ],
+  [
+   "meinung",
+   "eine Frage stellen",
+   "",
+   "to ask a question",
+   "سؤال کردن",
+   "Darf ich Ihnen eine Frage stellen?",
+   "May I ask you a question?",
+   "اجازه است از شما یک سؤال بپرسم؟"
+  ],
+  [
+   "smalltalk",
+   "der Smalltalk",
+   "Sg.",
+   "small talk",
+   "گپ کوتاه، گپ‌زنی",
+   "Auf der Party machen wir ein bisschen Smalltalk.",
+   "At the party we make a bit of small talk.",
+   "در مهمانی کمی گپ‌زنی می‌کنیم."
+  ],
+  [
+   "smalltalk",
+   "beenden",
+   "",
+   "to end, to finish",
+   "تمام کردن، ختم کردن",
+   "Wie kann ich ein Gespräch höflich beenden?",
+   "How can I end a conversation politely?",
+   "چطور می‌توانم یک گفتگو را مؤدبانه ختم کنم؟"
+  ],
+  [
+   "smalltalk",
+   "vorstellen",
+   "stellt vor, hat vorgestellt",
+   "to introduce",
+   "معرفی کردن",
+   "Darf ich dir meine Kollegin Lena vorstellen?",
+   "May I introduce my colleague Lena to you?",
+   "اجازه است همکارم لینا را به تو معرفی کنم؟"
+  ],
+  [
+   "smalltalk",
+   "erzählen",
+   "",
+   "to tell",
+   "قصه کردن، تعریف کردن",
+   "Erzähl mal, wie war dein Urlaub?",
+   "Tell me, how was your holiday?",
+   "قصه کن، رخصتی‌ات چطور بود؟"
+  ],
+  [
+   "smalltalk",
+   "privat",
+   "",
+   "private, personal",
+   "شخصی، خصوصی",
+   "Das ist privat, darüber spreche ich nicht.",
+   "That is private, I don't talk about it.",
+   "این شخصی است، دربارهٔ آن صحبت نمی‌کنم."
+  ],
+  [
+   "weitere",
+   "leiten",
+   "",
+   "to lead, to run (a course)",
+   "رهبری کردن، اداره کردن",
+   "Frau Berger leitet am Abend einen Deutschkurs.",
+   "Ms Berger runs a German course in the evening.",
+   "خانم برگر شام یک کورس آلمانی را رهبری می‌کند."
+  ],
+  [
+   "weitere",
+   "raus",
+   "",
+   "out",
+   "بیرون",
+   "Am Wochenende fahre ich gerne raus aus der Stadt.",
+   "At the weekend I like to drive out of town.",
+   "آخر هفته خوش دارم از شهر بیرون بروم."
+  ],
+  [
+   "weitere",
+   "rein",
+   "",
+   "in",
+   "داخل",
+   "Es ist kalt draußen. Komm doch rein!",
+   "It's cold outside. Come in!",
+   "بیرون سرد است. بیا داخل!"
+  ],
+  [
+   "weitere",
+   "unterwegs",
+   "",
+   "on the way, out and about",
+   "در راه، در سفر",
+   "Mit dem Tablet kann ich auch unterwegs arbeiten.",
+   "With the tablet I can also work on the go.",
+   "با تبلت در راه هم می‌توانم کار کنم."
+  ],
+  [
+   "weitere",
+   "der Punkt",
+   "-e",
+   "point; full stop",
+   "نمره، امتیاز؛ نقطه",
+   "Der Experte gibt dem Profil sieben Punkte.",
+   "The expert gives the profile seven points.",
+   "متخصص به این پروفایل هفت نمره می‌دهد."
+  ],
+  [
+   "weitere",
+   "der Satz",
+   "¨-e",
+   "sentence",
+   "جمله",
+   "Der erste Satz im Profil ist sehr wichtig.",
+   "The first sentence in the profile is very important.",
+   "جملهٔ اول در پروفایل بسیار مهم است."
+  ],
+  [
+   "weitere",
+   "die Uni",
+   "-s",
+   "university (informal)",
+   "پوهنتون",
+   "Meine Schwester studiert an der Uni in Köln.",
+   "My sister studies at the university in Cologne.",
+   "خواهرم در پوهنتون کلن تحصیل می‌کند."
+  ]
+ ],
+ "families": [
+  {
+   "c": "die Mode",
+   "w": [
+    "die Herrenmode",
+    "die Damenmode",
+    "die Kindermode",
+    "die Wintermode",
+    "die Herbstmode"
+   ]
+  },
+  {
+   "c": "das Einkaufszentrum",
+   "w": [
+    "der Eingang",
+    "der Ausgang",
+    "das Untergeschoss",
+    "das Erdgeschoss",
+    "die Tiefgarage",
+    "der EC-Automat"
+   ]
+  },
+  {
+   "c": "Aus welchem Material?",
+   "w": [
+    "aus Holz",
+    "aus Glas",
+    "aus Wolle",
+    "aus Plastik",
+    "aus Papier",
+    "aus Leder"
+   ]
+  },
+  {
+   "c": "die Schuhe",
+   "w": [
+    "die Joggingschuhe (Pl.)",
+    "die Sportschuhe (Pl.)",
+    "die Herrenschuhe (Pl.)",
+    "die Skischuhe (Pl.)",
+    "die Lederschuhe (Pl.)"
+   ]
+  },
+  {
+   "c": "das Kompliment",
+   "w": [
+    "Komplimente machen",
+    "Komplimente bekommen",
+    "der Humor",
+    "das Aussehen",
+    "der Charakter",
+    "die Kleidung"
+   ]
+  },
+  {
+   "c": "die Hausarbeit",
+   "w": [
+    "putzen",
+    "waschen",
+    "trocknen",
+    "das Bett machen",
+    "reparieren",
+    "kochen"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "tag": "kasus",
+   "title": "Genitiv: die Farbe des Anzugs",
+   "en": "The genitive answers the question 'whose / of what?'. The genitive noun comes AFTER the other noun: die Farbe des Anzugs (the colour of the suit). Masculine and neuter: des + noun + -s (one-syllable nouns often -es: des Hauses). Feminine and plural: der (no ending on the noun).",
+   "fa": "حالت Genitiv به سؤال «از کی؟ یا از چه؟» جواب می‌دهد. اسم Genitiv بعد از اسم دیگر می‌آید: die Farbe des Anzugs یعنی «رنگِ دریشی». مذکر و خنثی: des و اسم با -s، اسم‌های یک‌هجایی اکثراً -es می‌گیرند: des Hauses. مؤنث و جمع: der و اسم بدون پسوند. این مثل اضافه در دری است: رنگِ دریشی، کیفیتِ پشم.",
+   "table": {
+    "head": [
+     "",
+     "Nominativ",
+     "Genitiv",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "maskulin",
+      "der Anzug",
+      "des Anzugs",
+      "die Farbe des Anzugs"
+     ],
+     [
+      "neutral",
+      "das T-Shirt",
+      "des T-Shirts",
+      "die Farbe des T-Shirts"
+     ],
+     [
+      "feminin",
+      "die Wolle",
+      "der Wolle",
+      "die Qualität der Wolle"
+     ],
+     [
+      "Plural",
+      "die Schuhe",
+      "der Schuhe",
+      "die Qualität der Schuhe"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Die Farbe des Anzugs *gefällt* mir sehr gut.",
+     "I like the colour of the suit very much.",
+     "رنگِ این دریشی را بسیار خوش دارم."
+    ],
+    [
+     "Die Qualität der Wolle *ist* wirklich gut.",
+     "The quality of the wool is really good.",
+     "کیفیتِ این پشم واقعاً خوب است."
+    ],
+    [
+     "Wer *ist* der Mitarbeiter des Monats?",
+     "Who is the employee of the month?",
+     "کارمندِ این ماه کیست؟"
+    ],
+    [
+     "Die Größe des Hauses *ist* super.",
+     "The size of the house is great.",
+     "اندازهٔ خانه عالی است."
+    ]
+   ],
+   "tip": "Think of the Dari ezafe: «رنگِ دریشی» = die Farbe des Anzugs. The order is the same – only German changes the article to des/der.",
+   "tipFa": "به اضافه در دری فکر کنید: «رنگِ دریشی» همان die Farbe des Anzugs است. ترتیب یکی است، فقط در آلمانی حرف تعریف به des یا der تغییر می‌کند."
+  },
+  {
+   "id": "g2",
+   "tag": "adjektiv",
+   "title": "Adjektive nach dem bestimmten Artikel (der, das, die)",
+   "en": "After der/das/die the adjective before a noun gets -e or -en. It gets -e in the nominative singular (der blaue Anzug, das neue Hemd, die schwarze Jacke) and in the accusative neuter and feminine (das neue Hemd, die schwarze Jacke). Everywhere else it gets -en: den blauen Anzug, dem neuen Hemd, der schwarzen Jacke, all plural forms. zufrieden mit + dative: mit dem neuen Golf.",
+   "fa": "بعد از der، das و die صفتی که پیش از اسم می‌آید پسوند -e یا -en می‌گیرد. در Nominativ مفرد -e می‌گیرد: der blaue Anzug، das neue Hemd، die schwarze Jacke. در Akkusativ خنثی و مؤنث هم -e است. در باقی جاها همیشه -en است: den blauen Anzug، dem neuen Hemd، der schwarzen Jacke و تمام جمع‌ها. در دری صفت بعد از اسم می‌آید و تغییر نمی‌کند: «دریشی آبی». در آلمانی صفت پیش از اسم است و پسوند می‌گیرد.",
+   "table": {
+    "head": [
+     "",
+     "Nominativ",
+     "Akkusativ",
+     "Dativ"
+    ],
+    "rows": [
+     [
+      "maskulin",
+      "der blaue Anzug",
+      "den blauen Anzug",
+      "dem blauen Anzug"
+     ],
+     [
+      "neutral",
+      "das neue Hemd",
+      "das neue Hemd",
+      "dem neuen Hemd"
+     ],
+     [
+      "feminin",
+      "die schwarze Jacke",
+      "die schwarze Jacke",
+      "der schwarzen Jacke"
+     ],
+     [
+      "Plural",
+      "die neuen Schuhe",
+      "die neuen Schuhe",
+      "den neuen Schuhen"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Der blaue Anzug *gefällt* mir.",
+     "I like the blue suit.",
+     "دریشی آبی را خوش دارم."
+    ],
+    [
+     "Ich *nehme* den schwarzen Mantel.",
+     "I'll take the black coat.",
+     "بالاپوش سیاه را می‌گیرم."
+    ],
+    [
+     "*Bist* du mit dem neuen Tablet zufrieden?",
+     "Are you happy with the new tablet?",
+     "از تبلت نو راضی هستی؟"
+    ],
+    [
+     "Die italienischen Schuhe *sind* schmutzig.",
+     "The Italian shoes are dirty.",
+     "بوت‌های ایتالیایی چرک هستند."
+    ],
+    [
+     "Er *spricht* mit der sympathischen Kundin.",
+     "He is talking to the nice customer.",
+     "او با مشتری مهربان صحبت می‌کند."
+    ]
+   ],
+   "tip": "Only five places get -e: der/das/die in the nominative singular plus das/die in the accusative. All other forms: -en.",
+   "tipFa": "فقط پنج جا -e می‌گیرد: der، das و die در Nominativ مفرد و das و die در Akkusativ. باقی همه -en."
+  },
+  {
+   "id": "g3",
+   "tag": "other",
+   "title": "Das Verb lassen: etwas machen lassen",
+   "en": "lassen + infinitive means that somebody else does the work for you: Ich lasse meine Uhr reparieren (a watchmaker repairs it). lassen is in position 2, the infinitive goes to the end, like with modal verbs. Irregular: du lässt, er/sie lässt.",
+   "fa": "lassen همراه با مصدر یعنی کار را شخص دیگری برای شما انجام می‌دهد: Ich lasse meine Uhr reparieren یعنی «ساعتم را می‌دهم که ترمیم کنند». lassen در جای دوم است و مصدر در آخر جمله می‌آید، مثل فعل‌های وجهی. در صیغهٔ du و er حرف a به ä تبدیل می‌شود: du lässt، er lässt. در دری می‌گوییم «موترم را ترمیم می‌کنانم».",
+   "table": {
+    "head": [
+     "",
+     "lassen",
+     "",
+     "lassen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "lasse",
+      "wir",
+      "lassen"
+     ],
+     [
+      "du",
+      "lässt",
+      "ihr",
+      "lasst"
+     ],
+     [
+      "er/es/sie",
+      "lässt",
+      "sie/Sie",
+      "lassen"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *lasse* meine Uhr *reparieren*.",
+     "I am having my watch repaired.",
+     "ساعتم را می‌دهم که ترمیم کنند."
+    ],
+    [
+     "Herr Braun *lässt* die Fenster *putzen*.",
+     "Mr Braun has the windows cleaned.",
+     "آقای براون کلکین‌ها را می‌دهد که پاک کنند."
+    ],
+    [
+     "*Lässt* du dein Auto *waschen*?",
+     "Do you have your car washed?",
+     "موترت را می‌دهی که بشویند؟"
+    ],
+    [
+     "Der Laptop ist kaputt. Wir *lassen* ihn *reparieren*.",
+     "The laptop is broken. We are having it repaired.",
+     "لپ‌تاپ خراب است. می‌دهیم که ترمیمش کنند."
+    ]
+   ],
+   "tip": "Ich putze selbst = I do it. Ich lasse putzen = someone else does it. lassen works like a modal verb: infinitive at the end.",
+   "tipFa": "Ich putze selbst یعنی خودم پاک می‌کنم. Ich lasse putzen یعنی کس دیگری پاک می‌کند. lassen مثل فعل وجهی کار می‌کند و مصدر در آخر است."
+  },
+  {
+   "id": "g4",
+   "tag": "pronomen",
+   "title": "Verben mit Dativ und Akkusativ: Wem? Was?",
+   "en": "Verbs like schenken, geben, kaufen, empfehlen, zeigen, erklären, schicken, erzählen have two objects: a person in the dative (Wem?) and a thing in the accusative (Was?). Two nouns: dative before accusative. A pronoun comes before a noun. Two pronouns: accusative before dative (Ich schenke es ihr).",
+   "fa": "فعل‌هایی مثل schenken، geben، kaufen، empfehlen، zeigen، erklären، schicken و erzählen دو مفعول دارند: شخص در Dativ با سؤال Wem؟ یعنی «به کی؟» و چیز در Akkusativ با سؤال Was؟ یعنی «چه چیز؟». اگر هر دو اسم باشند: اول Dativ، بعد Akkusativ. ضمیر همیشه پیش از اسم می‌آید. اگر هر دو ضمیر باشند: اول Akkusativ، بعد Dativ.",
+   "table": {
+    "head": [
+     "Objekte",
+     "Reihenfolge",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "Nomen + Nomen",
+      "Dativ → Akkusativ",
+      "Ich schenke meinem Vater den Laptop."
+     ],
+     [
+      "Pronomen + Nomen",
+      "Pronomen → Nomen",
+      "Ich schenke ihm den Laptop."
+     ],
+     [
+      "Nomen + Pronomen",
+      "Pronomen → Nomen",
+      "Ich schenke ihn meinem Vater."
+     ],
+     [
+      "Pronomen + Pronomen",
+      "Akkusativ → Dativ",
+      "Ich schenke ihn ihm."
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *schenke* meiner Freundin das Tablet.",
+     "I am giving my girlfriend the tablet.",
+     "به دوستم تبلت هدیه می‌دهم."
+    ],
+    [
+     "Ich *schenke* ihr das Tablet.",
+     "I am giving her the tablet.",
+     "به او تبلت هدیه می‌دهم."
+    ],
+    [
+     "Ich *schenke* es ihr.",
+     "I am giving it to her.",
+     "آن را به او هدیه می‌دهم."
+    ],
+    [
+     "Die Verkäuferin *empfiehlt* mir das Parfüm.",
+     "The shop assistant recommends the perfume to me.",
+     "فروشنده این عطر را به من پیشنهاد می‌کند."
+    ],
+    [
+     "Kannst du es mir *erklären*?",
+     "Can you explain it to me?",
+     "می‌توانی آن را برایم توضیح بدهی؟"
+    ]
+   ],
+   "tip": "Short before long: pronouns are short, so they come first. Two pronouns: 'es ihr', 'ihn ihm' – the thing first.",
+   "tipFa": "کوتاه پیش از دراز: ضمیرها کوتاه هستند و اول می‌آیند. اگر هر دو ضمیر باشند، اول چیز می‌آید: es ihr، ihn ihm."
+  },
+  {
+   "id": "g5",
+   "tag": "praeposition",
+   "title": "aus (Material) und über + Akkusativ (Thema)",
+   "en": "aus + material says what something is made of: Der Stuhl ist aus Holz. (no article). über + topic always takes the accusative: ein Kompliment über meinen Humor, ein Buch über das Leben, ein Artikel über die Stadt.",
+   "fa": "aus همراه با نام مواد می‌گوید که چیزی از چه ساخته شده: Der Stuhl ist aus Holz یعنی «چوکی از چوب است»، بدون حرف تعریف. über وقتی موضوع را نشان می‌دهد همیشه با Akkusativ می‌آید: über meinen Humor، über das Leben، über die Stadt. در دری می‌گوییم «دربارهٔ».",
+   "table": {
+    "head": [
+     "",
+     "über + Akkusativ"
+    ],
+    "rows": [
+     [
+      "maskulin",
+      "über meinen / den Freund"
+     ],
+     [
+      "neutral",
+      "über mein / das Leben"
+     ],
+     [
+      "feminin",
+      "über meine / die Stadt"
+     ],
+     [
+      "Plural",
+      "über meine / die Kinder"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Der Tisch *ist* aus Holz und die Flasche aus Glas.",
+     "The table is made of wood and the bottle of glass.",
+     "میز از چوب است و بوتل از شیشه."
+    ],
+    [
+     "Er *macht* ein Kompliment über meinen Humor.",
+     "He pays a compliment about my humour.",
+     "او از شوخ‌طبعی من تعریف می‌کند."
+    ],
+    [
+     "Ich *lese* einen Artikel über die Stadt.",
+     "I am reading an article about the city.",
+     "یک مقاله دربارهٔ شهر می‌خوانم."
+    ],
+    [
+     "Sie *schreibt* ein Buch über ihr Leben.",
+     "She is writing a book about her life.",
+     "او یک کتاب دربارهٔ زندگی خود می‌نویسد."
+    ]
+   ],
+   "tip": "aus + material: no article (aus Holz). über + topic: always accusative (über den Film, never über dem Film).",
+   "tipFa": "aus با مواد بدون حرف تعریف است: aus Holz. über برای موضوع همیشه Akkusativ است: über den Film."
+  }
+ ],
+ "redemittel": [
+  {
+   "t": "Im Einkaufszentrum fragen",
+   "items": [
+    "Entschuldigung, ich suche …",
+    "Wo finde ich hier …?",
+    "Gehen Sie bitte in den ersten Stock / ins Untergeschoss.",
+    "Die Toiletten sind im Untergeschoss."
+   ]
+  },
+  {
+   "t": "Höflich mit Kunden sprechen",
+   "items": [
+    "Darf ich Sie bitten?",
+    "Aber ja. Hier vorne.",
+    "Ja, sehr gerne.",
+    "Im Moment leider nicht.",
+    "Dürfen wir es für Sie bestellen?",
+    "Bis nächsten Dienstag. Ist das in Ordnung?"
+   ]
+  },
+  {
+   "t": "Komplimente machen und reagieren",
+   "items": [
+    "Du siehst toll aus!",
+    "Das Kleid steht dir richtig gut!",
+    "Ich mag deinen Humor.",
+    "Das hast du richtig gut gemacht.",
+    "Danke. / Danke schön. / Vielen Dank.",
+    "Wirklich? Das freut mich."
+   ]
+  },
+  {
+   "t": "Zufrieden oder nicht?",
+   "items": [
+    "Bist du mit dem neuen … zufrieden?",
+    "Ja, sehr. / Ja, ich bin sehr zufrieden. / Super!",
+    "Na ja, es geht.",
+    "Nein, leider nicht. / Nein, überhaupt nicht."
+   ]
+  },
+  {
+   "t": "Smalltalk",
+   "items": [
+    "Und wie war's im Urlaub?",
+    "Was hat dir am besten gefallen?",
+    "Ach so! / Interessant! / Echt?",
+    "Darf ich dir … vorstellen?",
+    "Danke für das interessante Gespräch."
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "ub": "Starten wir! 1a · 2b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Im Einkaufszentrum",
+   "h": "Was ist das? Ordnen Sie zu.",
+   "en": "What is it? Match each description to the word.",
+   "fa": "این چیست؟ هر توضیح را به کلمهٔ مناسب وصل کنید.",
+   "rule": "Places in a shopping centre: der Eingang / der Ausgang, das Untergeschoss (below the ground floor), die Tiefgarage (car park under the building), der EC-Automat (cash), das Reisebüro, die Herrenmode / Damenmode / Kindermode.",
+   "ruleFa": "جاهای مرکز خرید: der Eingang یعنی دروازهٔ ورودی، der Ausgang یعنی دروازهٔ خروجی، das Untergeschoss یعنی طبقهٔ زیرزمینی، die Tiefgarage یعنی پارکینگ زیرزمینی، der EC-Automat یعنی ماشین پول.",
+   "type": "match",
+   "pairs": [
+    [
+     "Hier bekommen Sie mit Ihrer Karte Geld.",
+     "der EC-Automat"
+    ],
+    [
+     "Hier parken die Autos, unter dem Gebäude.",
+     "die Tiefgarage"
+    ],
+    [
+     "Hier bucht man eine Reise nach Spanien.",
+     "das Reisebüro"
+    ],
+    [
+     "Hier geht man in das Einkaufszentrum hinein.",
+     "der Eingang"
+    ],
+    [
+     "Hier geht man wieder raus.",
+     "der Ausgang"
+    ],
+    [
+     "Hier kauft man Hemden, Anzüge und Krawatten.",
+     "die Herrenmode"
+    ],
+    [
+     "Dieser Stock ist unter dem Erdgeschoss.",
+     "das Untergeschoss"
+    ],
+    [
+     "Hier kann man sich die Hände waschen.",
+     "die Toilette"
+    ]
+   ],
+   "extra": [
+    "die Kindermode"
+   ]
+  },
+  {
+   "id": "e2",
+   "ub": "A 2 · A 3 · A 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Form und Material",
+   "h": "Wie ist das? Aus welchem Material ist das? Wählen Sie.",
+   "en": "What shape is it? What is it made of? Choose the right word.",
+   "fa": "شکل آن چطور است؟ از چه جنس است؟ کلمهٔ درست را انتخاب کنید.",
+   "rule": "Shape: rund (round), eckig (with corners). Material with aus + no article: aus Holz, aus Glas, aus Wolle, aus Papier, aus Plastik, aus Leder.",
+   "ruleFa": "شکل: rund یعنی گرد، eckig یعنی چهارگوش. جنس با aus و بدون حرف تعریف: aus Holz، aus Glas، aus Wolle، aus Papier، aus Plastik، aus Leder.",
+   "type": "choice",
+   "lines": true,
+   "text": "Der Ball ist [rund*|eckig] und aus Plastik.\nEin Buch ist eckig und aus [Papier*|Glas].\nDer Pullover ist schön warm. Er ist aus [Wolle*|Holz].\nFür Wasser und Saft: Die Flasche ist aus [Glas*|Wolle].\nDer Baum im Wald ist groß, grün und aus [Holz*|Plastik].\nDer Tisch hat vier Ecken. Er ist [eckig*|rund].\nDie Jacke ist aus [Leder*|Papier]. Das ist eine Lederjacke.\nDein Mantel ist wirklich schön und [elegant*|eckig]!"
+  },
+  {
+   "id": "e3",
+   "ub": "A 9 · A 10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Höflich im Geschäft",
+   "h": "Ergänzen Sie die höflichen Antworten.",
+   "en": "Complete the polite answers of the shop assistant (word box).",
+   "fa": "جواب‌های مؤدبانهٔ فروشنده را از کادر کلمات کامل کنید.",
+   "rule": "Polite yes: Aber ja. / Ja, sehr gerne. Polite no: Im Moment leider nicht. Polite offer: Dürfen wir es für Sie bestellen? / Darf ich Sie bitten? Check: Ist das in Ordnung?",
+   "ruleFa": "بلی مؤدبانه: Aber ja یا Ja, sehr gerne. نه مؤدبانه: Im Moment leider nicht. پیشنهاد مؤدبانه: Dürfen wir es für Sie bestellen یا Darf ich Sie bitten. پرسیدن: Ist das in Ordnung.",
+   "type": "gap",
+   "bank": true,
+   "lines": true,
+   "text": "Haben Sie den Mantel auch in Größe 38? – {Aber ja}. Hier vorne.\nDie Kabine ist frei. {Darf ich Sie bitten}?\nHaben Sie die Joggingschuhe in Rot? – {Im Moment leider nicht}. Aber nächste Woche.\nDas Hemd ist leider nicht da. {Dürfen wir es für Sie bestellen}?\nKönnen Sie die Hose bitte {ändern}? Sie ist zu lang.\nKönnen Sie mir bitte helfen? – Ja, sehr {gerne}.\nDie Hose ist am Dienstag fertig. Ist das in {Ordnung}?\nDie Verkäuferin war so unfreundlich. Dort kaufe ich {nichts mehr}."
+  },
+  {
+   "id": "e4",
+   "ub": "A 5a · A 10",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Höflich oder unhöflich?",
+   "h": "Was ist höflich? Wählen Sie die höfliche Antwort.",
+   "en": "Which answer is polite? Choose it.",
+   "fa": "کدام جواب مؤدبانه است؟ آن را انتخاب کنید.",
+   "rule": "Polite German uses bitte, a greeting, Ich hätte gerne …, and a full sentence. Short answers without bitte (Einen Kaffee! / Nein. Haben wir nicht.) sound rude.",
+   "ruleFa": "در آلمانی مؤدبانه از bitte، سلام، Ich hätte gerne و جملهٔ کامل استفاده می‌کنند. جواب‌های کوتاه بدون bitte بی‌ادبانه شنیده می‌شوند.",
+   "type": "choice",
+   "lines": true,
+   "text": "Sie möchten im Café einen Tee: [Tee mit Zitrone!|Ich hätte gerne einen Tee mit Zitrone, bitte.*]\nEin Kunde sucht ein Hemd in Blau. Sie haben es nicht: [Nein. Haben wir nicht.|Im Moment leider nicht. Dürfen wir es für Sie bestellen?*]\nEine Kundin fragt: „Haben Sie die Schuhe eine Nummer kleiner?“ [Aber ja. Hier vorne. Darf ich Sie bitten?*|Da hinten. Suchen Sie selbst.]\nEin Kunde fragt: „Können Sie den Anzug bis Freitag ändern?“ [Ja, sehr gerne.*|Ja, ja, schon gut.]\nSie bestellen im Restaurant: [Einen Kaffee!|Guten Tag. Einen Kaffee, bitte.*]\nEine Kundin fragt: „Ist der Mantel aus Wolle?“ [Ja, Wolle.|Ja, natürlich. Er ist ganz aus Wolle und sehr warm.*]"
+  },
+  {
+   "id": "e5",
+   "ub": "A 11 · A 12",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Genitiv: die Farbe des Anzugs",
+   "h": "Ergänzen Sie den Genitiv.",
+   "en": "Complete with the genitive of the word in brackets.",
+   "fa": "کلمهٔ داخل قوس را در حالت Genitiv بنویسید.",
+   "rule": "Genitive: masculine/neuter → des + noun + -s (one syllable or -s/-z ending: -es, des Hauses); feminine/plural → der + noun without ending.",
+   "ruleFa": "Genitiv: مذکر و خنثی با des و اسم با -s، و اسم یک‌هجایی یا اسمی که به s یا z ختم می‌شود -es می‌گیرد: des Hauses. مؤنث و جمع با der و اسم بدون پسوند.",
+   "type": "gap",
+   "lines": true,
+   "text": "Die Farbe {des Anzugs/des Anzuges} gefällt mir nicht. (der Anzug)\nDie Qualität {der Wolle} ist sehr gut. (die Wolle)\nDie Größe {des Hauses} ist super. (das Haus)\nWer ist der Mitarbeiter {des Monats/des Monates}? (der Monat)\nDie Farbe {der Schuhe} finde ich toll. (die Schuhe)\nWo ist der Eingang {des Einkaufszentrums}? (das Einkaufszentrum)\nDie Qualität {des Essens} in der Kantine ist gut. (das Essen)\nHast du die Telefonnummer {der Ärztin}? (die Ärztin)"
+  },
+  {
+   "id": "e6",
+   "ub": "B 3 · B 4 · B 8",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "aus und über",
+   "h": "Wählen Sie die richtige Form.",
+   "en": "Choose the correct form.",
+   "fa": "شکل درست را انتخاب کنید.",
+   "rule": "über + topic → always accusative: über meinen Humor (m), über mein Aussehen / das Leben (n), über meine Arbeit (f), über meine Kinder (pl). aus + material without article: aus Papier, aus Leder.",
+   "ruleFa": "über برای موضوع همیشه Akkusativ است: مذکر meinen، خنثی mein یا das، مؤنث meine، جمع meine. aus با نام جنس بدون حرف تعریف است: aus Papier، aus Leder.",
+   "type": "choice",
+   "lines": true,
+   "text": "Er macht oft Komplimente über [meinen*|meinem|mein] Humor.\nIch bekomme gerne Komplimente über [meine*|meiner] Arbeit.\nSie schreibt ein Buch über [das*|dem] Leben in Kabul.\nWir sprechen gerne über [unsere*|unseren] Kinder.\nDie Tüte ist [aus*|über] Papier.\nDer Tisch ist aus Holz und passt gut [in*|aus] mein Wohnzimmer.\nDie Jacke ist aus [Leder*|dem Leder].\nIch lese einen Artikel über [den*|dem] Flirt-Kurs."
+  },
+  {
+   "id": "e7",
+   "ub": "B 2 · B 7b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Partnersuche",
+   "h": "Was passt? Ordnen Sie zu.",
+   "en": "Which word fits? Match.",
+   "fa": "کدام کلمه مناسب است؟ وصل کنید.",
+   "rule": "Words for dating: der Single (not married), das Kompliment, der Flirt-Kurs, das Date, das Profil (on a dating website), der Humor, der Experte, die Rose.",
+   "ruleFa": "کلمه‌های جستجوی شریک زندگی: der Single یعنی مجرد، das Kompliment یعنی تعریف، das Date یعنی قرار ملاقات، das Profil یعنی پروفایل، der Humor یعنی شوخ‌طبعی.",
+   "type": "match",
+   "pairs": [
+    [
+     "Er ist nicht verheiratet und lebt allein.",
+     "der Single"
+    ],
+    [
+     "Das sagt man, wenn man etwas an einer Person gut findet.",
+     "das Kompliment"
+    ],
+    [
+     "Hier lernt man, wie man flirtet.",
+     "der Flirt-Kurs"
+    ],
+    [
+     "Ein Abend zu zweit: Kino, Essen und vielleicht Liebe.",
+     "das Date"
+    ],
+    [
+     "Hier beschreibt man sich auf einer Dating-Webseite.",
+     "das Profil"
+    ],
+    [
+     "Er macht gute Witze und alle lachen.",
+     "der Humor"
+    ],
+    [
+     "Er weiß sehr viel über ein Thema.",
+     "der Experte"
+    ],
+    [
+     "Eine Blume, oft rot. Man schenkt sie zum Valentinstag.",
+     "die Rose"
+    ]
+   ],
+   "extra": [
+    "die Nähe"
+   ]
+  },
+  {
+   "id": "e8",
+   "ub": "B 10 · B 11 · B 12",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Der blaue Anzug – Nominativ",
+   "h": "Ergänzen Sie das Adjektiv mit der richtigen Endung.",
+   "en": "Complete with the adjective in brackets and the correct ending (nominative).",
+   "fa": "صفت داخل قوس را با پسوند درست بنویسید. حالت Nominativ.",
+   "rule": "Nominative after der/das/die: singular → -e (der blaue Anzug, das neue Hemd, die schwarze Jacke); plural → -en (die neuen Schuhe).",
+   "ruleFa": "Nominativ بعد از der، das و die: مفرد با -e، مثل der blaue Anzug. جمع با -en، مثل die neuen Schuhe.",
+   "type": "gap",
+   "lines": true,
+   "text": "Der {blaue} Anzug steht dir gut. (blau)\nDas {neue} Hemd ist in der Waschmaschine. (neu)\nDie {schwarze} Lederjacke ist cool. (schwarz)\nDie {italienischen} Schuhe sind leider schmutzig. (italienisch)\nDer {lange} Mantel ist sehr elegant. (lang)\nDie {weiße} Bluse gefällt mir. (weiß)\nDie {roten} Rosen sind für dich. (rot)\nDas {kleine} Tablet ist toll für unterwegs. (klein)"
+  },
+  {
+   "id": "e9",
+   "ub": "C 3 · C 5 · C 6a",
+   "sec": "Grammatik",
+   "tag": "other",
+   "t": "Etwas machen lassen",
+   "h": "Schreiben Sie Sätze mit lassen.",
+   "en": "Build sentences with lassen + infinitive.",
+   "fa": "با lassen و مصدر جمله بسازید.",
+   "rule": "lassen is the conjugated verb in position 2 (ich lasse, du lässt, er lässt, wir lassen, ihr lasst); the infinitive goes to the end. In a yes/no question lassen comes first.",
+   "ruleFa": "lassen فعل صرف‌شده است و در جای دوم می‌آید: ich lasse، du lässt، er lässt، wir lassen، ihr lasst. مصدر در آخر جمله است. در سؤال بلی و نه، lassen اول می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Peter / die Fenster / putzen (lassen)",
+     "Peter lässt die Fenster putzen"
+    ],
+    [
+     "Ich / meine Uhr / reparieren (lassen)",
+     "Ich lasse meine Uhr reparieren"
+    ],
+    [
+     "du / die Hemden / waschen? (lassen – Frage)",
+     "Lässt du die Hemden waschen"
+    ],
+    [
+     "Wir / das Auto / waschen (lassen)",
+     "Wir lassen das Auto waschen"
+    ],
+    [
+     "Der Computer ist kaputt. Ich / ihn / reparieren (lassen)",
+     "Ich lasse ihn reparieren"
+    ],
+    [
+     "Ihr / das Essen / kochen (lassen)",
+     "Ihr lasst das Essen kochen"
+    ]
+   ]
+  },
+  {
+   "id": "e10",
+   "ub": "C 10 · C 11",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Ich suche den richtigen Mann – Akkusativ",
+   "h": "Wählen Sie die richtige Endung.",
+   "en": "Choose the correct adjective ending (accusative).",
+   "fa": "پسوند درست صفت را انتخاب کنید. حالت Akkusativ.",
+   "rule": "Accusative after the definite article: masculine den + -en (den richtigen Mann), neuter das + -e (das große Glück), feminine die + -e (die große Liebe), plural die + -en (die neuen Filme).",
+   "ruleFa": "Akkusativ بعد از حرف تعریف معین: مذکر den با -en، خنثی das با -e، مؤنث die با -e، جمع die با -en.",
+   "type": "choice",
+   "lines": true,
+   "text": "Ich suche den [richtigen*|richtige] Mann fürs Leben.\nSie sucht die [große*|großen] Liebe.\nEr sucht das [große*|großen] Glück.\nIch nehme den [schwarzen*|schwarze] Mantel.\nWir mögen die [neuen*|neue] Filme aus Frankreich.\nDanke für den [guten*|gute] Kaffee!\nDanke für das [schöne*|schönen] Geschenk!\nSie kauft die [weiße*|weißen] Bluse."
+  },
+  {
+   "id": "e11",
+   "ub": "C 12 · C 12c",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "exam": "A2",
+   "long": true,
+   "t": "Profile auf einer Dating-Webseite",
+   "h": "Lesen Sie die Profile. Welche Überschrift passt? Eine Überschrift passt nicht.",
+   "en": "Read the profiles. Which headline fits? One headline does not fit.",
+   "fa": "پروفایل‌ها را بخوانید. کدام عنوان مناسب است؟ یک عنوان مناسب نیست.",
+   "rule": "Look for the key information in each text: hobby (Bergen, Kochbücher, Tennis), job/life (immer unterwegs) or character (ruhig, keine Partys). The extra headline (money) appears in no text.",
+   "ruleFa": "در هر متن معلومات اصلی را پیدا کنید: سرگرمی، کار و زندگی، یا خصلت. عنوان اضافی دربارهٔ پول در هیچ متن نیست.",
+   "type": "match",
+   "pairs": [
+    [
+     "Ich bin 34 und arbeite in einer Bank. Am Wochenende fahre ich gerne raus aus der Stadt und wandere in den Bergen. Kommst du mit in die Natur?",
+     "Am liebsten in den Bergen"
+    ],
+    [
+     "Ich koche sehr gerne und habe mehr als 50 Kochbücher. Am Freitag koche ich oft für Freunde. Suchst du einen Mann mit Humor und einem vollen Kühlschrank?",
+     "Essen macht glücklich"
+    ],
+    [
+     "Ich bin Ärztin und immer unterwegs: mal in Berlin, mal in Wien. Ich habe wenig Zeit, aber ein großes Herz. Ich suche einen ruhigen Partner.",
+     "Immer auf Reisen"
+    ],
+    [
+     "Ich lese jeden Abend ein Buch und gehe oft ins Theater. Laute Partys mag ich überhaupt nicht. Ich wünsche mir schöne, ruhige Abende zu zweit.",
+     "Lieber Bücher als Partys"
+    ],
+    [
+     "Ich bin 28, Single und spiele dreimal pro Woche Tennis. Im Winter fahre ich Ski. Bist du auch sportlich? Dann schreib mir!",
+     "Fit und aktiv"
+    ]
+   ],
+   "extra": [
+    "Geld ist mir sehr wichtig"
+   ]
+  },
+  {
+   "id": "e12",
+   "ub": "D 3 · D 5 · D 7",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Wem schenke ich was?",
+   "h": "Bilden Sie Sätze. Achten Sie auf die Reihenfolge der Objekte.",
+   "en": "Build sentences. Pay attention to the order of the objects.",
+   "fa": "جمله بسازید. به ترتیب مفعول‌ها توجه کنید.",
+   "rule": "Two nouns: dative (person) before accusative (thing). Pronoun + noun: pronoun first. Two pronouns: accusative before dative (es ihr, ihn ihm).",
+   "ruleFa": "دو اسم: اول Dativ یعنی شخص، بعد Akkusativ یعنی چیز. ضمیر و اسم: اول ضمیر. دو ضمیر: اول Akkusativ، بعد Dativ، مثل es ihr و ihn ihm.",
+   "type": "build",
+   "items": [
+    [
+     "Ich schenke … (das Parfüm / meiner Mutter)",
+     "Ich schenke meiner Mutter das Parfüm"
+    ],
+    [
+     "Ich schenke … (das Parfüm / ihr)",
+     "Ich schenke ihr das Parfüm"
+    ],
+    [
+     "Ich schenke … (ihr / es)",
+     "Ich schenke es ihr"
+    ],
+    [
+     "Er gibt … (den Laptop / seinem Sohn)",
+     "Er gibt seinem Sohn den Laptop"
+    ],
+    [
+     "Er gibt … (ihm / ihn)",
+     "Er gibt ihn ihm"
+    ],
+    [
+     "Lena empfiehlt … (den Film / uns)",
+     "Lena empfiehlt uns den Film"
+    ]
+   ]
+  },
+  {
+   "id": "e13",
+   "ub": "D 10 · D 11 · D 12",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Zufrieden mit dem neuen Golf – Dativ",
+   "h": "Wählen Sie die richtige Endung.",
+   "en": "Choose the correct adjective ending (dative).",
+   "fa": "پسوند درست صفت را انتخاب کنید. حالت Dativ.",
+   "rule": "In the dative the adjective after dem/der/den always ends in -en: mit dem neuen Golf, mit der intelligenten Küche, mit den alten Stiefeln.",
+   "ruleFa": "در Dativ صفت بعد از dem، der و den همیشه -en می‌گیرد: mit dem neuen Golf، mit der intelligenten Küche، mit den alten Stiefeln.",
+   "type": "choice",
+   "lines": true,
+   "text": "Bist du mit dem [neuen*|neue] Auto zufrieden?\nIch bin mit der [intelligenten*|intelligente] Küche nicht zufrieden.\nMit den [alten*|alte] Stiefeln kann ich nicht gut laufen.\nEr spricht gern mit der [netten*|nette] Verkäuferin.\nSie fährt immer noch mit dem [alten*|alte] Fahrrad.\nMit dem [kleinen*|kleine] Tablet kann ich überall arbeiten.\nDie Wohnung mit dem [großen*|große] Bad gefällt mir.\nWir gehen heute mit den [neuen*|neue] Kollegen essen."
+  },
+  {
+   "id": "e14",
+   "ub": "LWS · S. 164",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Smalltalk auf einer Party",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the small-talk dialogue in the right order.",
+   "fa": "این گفتگوی کوتاه را به ترتیب درست بچینید.",
+   "rule": "Small talk: start with an easy topic (Urlaub), ask open questions (Was hat dir am besten gefallen?), show you are listening (Echt? Interessant!), introduce someone (Darf ich dir … vorstellen?), end politely.",
+   "ruleFa": "گپ کوتاه: با یک موضوع ساده شروع کنید، سؤال باز بپرسید، نشان بدهید که گوش می‌دهید، کسی را معرفی کنید و گفتگو را مؤدبانه ختم کنید.",
+   "type": "order",
+   "items": [
+    "Hallo Jan! Schön, dich zu sehen. Und wie war's im Urlaub?",
+    "Super! Wir waren zwei Wochen in Italien.",
+    "Echt? Was hat dir am besten gefallen?",
+    "Rom! Die Stadt ist wunderschön, und das Essen war fantastisch.",
+    "Interessant! Ach, darf ich dir Lena vorstellen? Sie ist meine neue Kollegin.",
+    "Hallo Lena, freut mich!",
+    "Danke für das nette Gespräch. Bis später!"
+   ]
+  }
+ ],
+ "listen": [
+  {
+   "id": "L1",
+   "title": "An der Information",
+   "sub": "Dialogue · asking the way in a shopping centre",
+   "lines": [
+    [
+     "T",
+     "Guten Tag! Kann ich Ihnen helfen?"
+    ],
+    [
+     "C",
+     "Ja, gerne. Ich suche Joggingschuhe. Wo finde ich die?"
+    ],
+    [
+     "T",
+     "Sportschuhe gibt es im ersten Stock, neben den Handys."
+    ],
+    [
+     "C",
+     "Danke. Und wo ist hier ein EC-Automat? Ich brauche noch Geld."
+    ],
+    [
+     "T",
+     "Der EC-Automat ist im zweiten Stock, direkt neben dem Reisebüro."
+    ],
+    [
+     "C",
+     "Prima. Meine Frau sucht noch ein Geschenk für ihre Mutter, vielleicht ein Parfüm."
+    ],
+    [
+     "T",
+     "Parfüm finden Sie hier im Erdgeschoss, gleich links neben dem Eingang."
+    ],
+    [
+     "C",
+     "Ach, und wo sind die Toiletten, bitte?"
+    ],
+    [
+     "T",
+     "Die sind im Untergeschoss, neben der Tiefgarage."
+    ],
+    [
+     "C",
+     "Vielen Dank!"
+    ],
+    [
+     "T",
+     "Gern geschehen. Einen schönen Tag noch!"
+    ]
+   ],
+   "q": [
+    [
+     "Wo findet der Kunde Joggingschuhe?",
+     [
+      "im Erdgeschoss",
+      "im ersten Stock",
+      "im Untergeschoss"
+     ],
+     1
+    ],
+    [
+     "Wo ist der EC-Automat?",
+     [
+      "neben dem Reisebüro",
+      "neben der Information",
+      "neben der Tiefgarage"
+     ],
+     0
+    ],
+    [
+     "Was gibt es im Erdgeschoss?",
+     [
+      "Handtücher",
+      "Parfüm",
+      "Bücher"
+     ],
+     1
+    ],
+    [
+     "Wo sind die Toiletten?",
+     [
+      "im zweiten Stock",
+      "im Untergeschoss",
+      "beim Ausgang"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "Komplimente machen glücklich",
+   "sub": "Radio interview · a flirting course for singles",
+   "lines": [
+    [
+     "I",
+     "Frau Weber, Sie leiten einen Flirt-Kurs für Singles. Was lernen die Leute bei Ihnen?"
+    ],
+    [
+     "T",
+     "Sie lernen zum Beispiel, wie man Komplimente macht. Komplimente machen glücklich!"
+    ],
+    [
+     "I",
+     "Welche Komplimente bekommen Frauen gerne?"
+    ],
+    [
+     "T",
+     "Viele Frauen bekommen gerne Komplimente über ihre Kleidung oder ihren Charakter. Zum Beispiel: Die blaue Bluse steht dir richtig gut."
+    ],
+    [
+     "I",
+     "Und die Männer?"
+    ],
+    [
+     "T",
+     "Männer hören gerne Komplimente über ihre Arbeit. Zum Beispiel: Das hast du richtig gut gemacht."
+    ],
+    [
+     "I",
+     "Und was ist beim ersten Date wichtig?"
+    ],
+    [
+     "T",
+     "Hören Sie gut zu und stellen Sie offene Fragen. Und erzählen Sie nicht nur von sich selbst."
+    ],
+    [
+     "I",
+     "Vielen Dank für das Gespräch, Frau Weber!"
+    ]
+   ],
+   "q": [
+    [
+     "Was macht Frau Weber?",
+     [
+      "Sie leitet einen Flirt-Kurs.",
+      "Sie arbeitet in einem Reisebüro.",
+      "Sie ist Verkäuferin."
+     ],
+     0
+    ],
+    [
+     "Worüber bekommen viele Frauen gerne Komplimente?",
+     [
+      "über ihr Auto",
+      "über ihre Kleidung",
+      "über ihr Essen"
+     ],
+     1
+    ],
+    [
+     "Worüber hören Männer gerne Komplimente?",
+     [
+      "über ihre Arbeit",
+      "über ihre Haare",
+      "über ihr Parfüm"
+     ],
+     0
+    ],
+    [
+     "Was soll man beim ersten Date machen?",
+     [
+      "viel über sich erzählen",
+      "offene Fragen stellen",
+      "über Geld sprechen"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "Umfrage: Bist du zufrieden?",
+   "sub": "Street survey · 3 speakers · exam style",
+   "lines": [
+    [
+     "J",
+     "Ich heiße Markus. Vor zwei Monaten habe ich einen neuen Laptop gekauft. Er ist leicht und schnell, und ich kann überall arbeiten, auch im Zug. Ich bin sehr zufrieden."
+    ],
+    [
+     "T",
+     "Mein Name ist Sabine. Ich habe neue Joggingschuhe gekauft. Aber mit den neuen Schuhen bin ich überhaupt nicht zufrieden. Nach zwei Wochen waren sie schon kaputt."
+    ],
+    [
+     "C",
+     "Ich bin Ahmad. Wir haben eine neue Waschmaschine. Na ja, es geht. Sie wäscht gut und die Qualität ist okay, aber sie ist sehr laut, besonders in der Nacht. Das finde ich nicht so toll."
+    ]
+   ],
+   "statements": [
+    "Ich kann mit dem neuen Gerät auch unterwegs arbeiten.",
+    "Ich möchte mein Geld zurück.",
+    "Die Qualität der Schuhe ist schlecht.",
+    "Ich habe ein neues Handy gekauft.",
+    "Das Gerät funktioniert gut, aber es ist zu laut.",
+    "Ich lasse die Wäsche in der Reinigung waschen."
+   ],
+   "key": [
+    0,
+    2,
+    4
+   ]
+  }
+ ],
+ "pron": {
+  "title": "Aussprache: Wortakzent bei internationalen Wörtern",
+  "en": "Many international words in German are stressed late in the word, often on the last syllable (Qualität, Parfüm, Material). German compounds are stressed on the first part (Einkaufszentrum). Listen: which syllable is stressed?",
+  "fa": "بسیاری از کلمه‌های بین‌المللی در آلمانی تأکید را در آخر کلمه دارند، اکثراً روی هجای آخر: Qualität، Parfüm، Material. کلمه‌های مرکب آلمانی تأکید را روی بخش اول دارند: Einkaufszentrum. گوش کنید: تأکید روی کدام هجا است؟",
+  "opts": [
+   "1. Silbe",
+   "2. Silbe",
+   "3. Silbe",
+   "4. Silbe"
+  ],
+  "items": [
+   [
+    "Kompliment",
+    "3. Silbe"
+   ],
+   [
+    "emotional",
+    "4. Silbe"
+   ],
+   [
+    "Humor",
+    "2. Silbe"
+   ],
+   [
+    "Qualität",
+    "3. Silbe"
+   ],
+   [
+    "Material",
+    "4. Silbe"
+   ],
+   [
+    "Parfüm",
+    "2. Silbe"
+   ],
+   [
+    "Projekt",
+    "2. Silbe"
+   ],
+   [
+    "elegant",
+    "3. Silbe"
+   ],
+   [
+    "Aktivität",
+    "4. Silbe"
+   ],
+   [
+    "Bestellung",
+    "2. Silbe"
+   ],
+   [
+    "Einkaufszentrum",
+    "1. Silbe"
+   ],
+   [
+    "Experte",
+    "2. Silbe"
+   ]
+  ]
+ },
+ "dict": [
+  "Die Toiletten sind im Untergeschoss neben der Tiefgarage.",
+  "Die Farbe des Anzugs gefällt mir sehr gut.",
+  "Ich lasse mein Fahrrad in der Werkstatt reparieren.",
+  "Der schwarze Mantel ist aus Wolle und sehr elegant.",
+  "Ich schenke meiner Schwester das neue Kochbuch.",
+  "Bist du mit dem neuen Handy zufrieden?"
+ ],
+ "writing": {
+  "task": "Sie haben in den letzten Monaten etwas gekauft. Schreiben Sie einen Text für das Kundenforum „Bist du zufrieden mit …?“ (40–70 Wörter): Was haben Sie gekauft? Wann und wo? Wie ist es (Form, Material, Qualität)? Sind Sie zufrieden? Warum (nicht)? Benutzen Sie Adjektive nach dem bestimmten Artikel (mit dem neuen …, die kleine …).",
+  "en": "You bought something in the last few months. Write a post for the customer forum 'Are you happy with …?' (40–70 words): What did you buy? When and where? What is it like (shape, material, quality)? Are you happy with it? Why (not)? Use adjectives after the definite article (mit dem neuen …, die kleine …).",
+  "fa": "شما در چند ماه گذشته چیزی خریده‌اید. برای انجمن مشتریان «آیا از … راضی هستی؟» یک متن بنویسید، 40 تا 70 کلمه: چه خریدید؟ کی و کجا؟ چطور است: شکل، جنس، کیفیت؟ راضی هستید؟ چرا یا چرا نه؟ از صفت بعد از حرف تعریف معین استفاده کنید: mit dem neuen، die kleine.",
+  "min": 40,
+  "max": 70,
+  "model": "Bist du zufrieden mit der neuen Kaffeemaschine von Brio? Ja, sehr! Ich habe sie vor drei Wochen im Einkaufszentrum gekauft. Sie ist klein, rund und aus Glas. Der Kaffee ist wirklich lecker, und die Maschine ist ganz leise. Nur die Farbe der Maschine finde ich nicht so schön. Aber ich empfehle sie gerne, denn die Qualität ist super. Samira, Hamburg",
+  "checks": [
+   [
+    "Say if you are happy (zufrieden)",
+    "zufrieden"
+   ],
+   [
+    "Adjective after a definite article (mit dem neuen …)",
+    "\\b(dem|der|den|die|das)\\s+\\w+(e|en)\\s+\\w+"
+   ],
+   [
+    "When you bought it (Perfekt)",
+    "\\b(habe|hat|haben)\\b[^.]*\\bge\\w+(t|en)\\b"
+   ],
+   [
+    "A reason with weil or denn",
+    "\\b(weil|denn)\\b"
+   ],
+   [
+    "Describe it: material or quality",
+    "\\b(aus\\s+\\w+|Qualität)"
+   ]
+  ]
+ },
+ "speaking": [
+  {
+   "task": "Machen Sie einer Freundin oder einem Kollegen drei Komplimente: über die Kleidung, den Charakter und die Arbeit. Die Person reagiert.",
+   "en": "Pay a friend or colleague three compliments: about their clothes, their character and their work. The person reacts.",
+   "fa": "به یک دوست یا همکار سه تعریف بگویید: دربارهٔ کالا، خصلت و کار او. آن شخص جواب می‌دهد.",
+   "redemittel": [
+    "Du siehst toll aus.",
+    "Die / Der / Das … steht dir richtig gut.",
+    "Ich mag deinen Humor.",
+    "Das hast du richtig gut gemacht.",
+    "Danke schön. / Vielen Dank.",
+    "Wirklich? Das freut mich."
+   ],
+   "model": "Hallo Mina! Du siehst heute toll aus. Die blaue Bluse steht dir richtig gut. Und ich mag deinen Humor, mit dir ist es immer lustig. Deine Präsentation gestern hast du richtig gut gemacht, alle waren begeistert. – Wirklich? Danke schön, das freut mich sehr!"
+  },
+  {
+   "task": "Erzählen Sie: Was machen Sie zu Hause selbst? Und was lassen Sie machen?",
+   "en": "Tell us: What do you do yourself at home? And what do you have done by others?",
+   "fa": "قصه کنید: در خانه چه کارهایی را خودتان می‌کنید؟ و چه کارهایی را به دیگران می‌سپارید؟",
+   "redemittel": [
+    "Ich mache … selbst.",
+    "Ich putze / koche / repariere …",
+    "Ich lasse … reparieren / waschen / putzen.",
+    "Das macht mein Mann / meine Frau.",
+    "Am Wochenende …"
+   ],
+   "model": "Zu Hause mache ich viel selbst. Ich putze die Wohnung, ich koche und ich mache jeden Morgen das Bett. Mein Fahrrad repariere ich auch selbst. Aber mein Auto lasse ich in der Werkstatt reparieren, und meine Hemden lasse ich in der Reinigung waschen. Die Fenster putzt mein Mann."
+  }
+ ],
+ "contrast": [
+  {
+   "de": "Die Farbe des Anzugs gefällt mir.",
+   "en": "I like the colour of the suit.",
+   "fa": "رنگِ دریشی را خوش دارم.",
+   "note": "The genitive works like the Dari ezafe: «رنگِ دریشی» = die Farbe des Anzugs, same order. But German changes the article (der Anzug → des Anzugs) and adds -s. Also, with gefallen the thing is the subject: 'the colour pleases me'.",
+   "noteFa": "Genitiv مثل اضافه در دری است: «رنگِ دریشی» همان die Farbe des Anzugs است و ترتیب یکی است. اما در آلمانی حرف تعریف تغییر می‌کند و اسم -s می‌گیرد. با فعل gefallen، چیز فاعل جمله است: «رنگ به من خوش می‌آید»."
+  },
+  {
+   "de": "Ich schenke es ihr.",
+   "en": "I give it to her (as a present).",
+   "fa": "آن را به او هدیه می‌دهم.",
+   "note": "Dari marks the thing with «را» and the person with «به», and the verb comes at the end. German has the verb in position 2 and no extra small words: the pronoun form shows the case (es = accusative, ihr = dative). With two pronouns the thing (accusative) comes first.",
+   "noteFa": "در دری چیز با «را» و شخص با «به» نشان داده می‌شود و فعل در آخر جمله است. در آلمانی فعل در جای دوم است و کلمهٔ اضافی نیست؛ شکل ضمیر حالت را نشان می‌دهد: es یعنی Akkusativ و ihr یعنی Dativ. اگر هر دو ضمیر باشند، اول چیز می‌آید."
+  }
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Forum",
+   "title": "Kundenforum: Bist du zufrieden mit …?",
+   "text": "Lisa: Ich möchte eine neue Kaffeemaschine kaufen. Mit welchen Geräten seid ihr zufrieden? Und mit welchen nicht?\n\nOmid, Frankfurt: Ich bin sehr zufrieden mit dem neuen Staubsauger von Clean. Er ist klein und leise, und die Qualität ist super. Ich habe ihn vor einem Jahr gekauft und er funktioniert immer noch sehr gut.\n\nKatrin, Leipzig: Na ja, es geht. Ich habe die runde Lampe aus Glas von Lumo gekauft. Sie ist sehr elegant, aber nach drei Monaten war sie schon kaputt. Jetzt lasse ich sie reparieren.\n\nTom, Graz: Mit der intelligenten Waschmaschine von WaschPro bin ich überhaupt nicht zufrieden! Sie ist teuer und laut, und das Programm auf dem Handy funktioniert nie.\n\nMaria, Bern: Eine Kaffeemaschine? Ich empfehle dir die kleine Maschine von Brio. Ich habe sie meiner Mutter geschenkt und sie ist total glücklich. Der Kaffee ist sehr lecker!",
+   "gloss": [
+    [
+     "Geräten",
+     "devices, appliances",
+     "دستگاه‌ها"
+    ],
+    [
+     "Staubsauger",
+     "vacuum cleaner",
+     "جاروی برقی"
+    ],
+    [
+     "leise",
+     "quiet",
+     "آرام، بی‌صدا"
+    ],
+    [
+     "funktioniert",
+     "works",
+     "کار می‌کند"
+    ],
+    [
+     "elegant",
+     "elegant, stylish",
+     "شیک"
+    ],
+    [
+     "kaputt",
+     "broken",
+     "خراب"
+    ],
+    [
+     "intelligenten",
+     "smart",
+     "هوشمند"
+    ],
+    [
+     "empfehle",
+     "recommend",
+     "پیشنهاد می‌کنم"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Omid ist mit seinem Staubsauger zufrieden.",
+       true
+      ],
+      [
+       "Katrins Lampe ist aus Holz.",
+       false
+      ],
+      [
+       "Katrin lässt die Lampe reparieren.",
+       true
+      ],
+      [
+       "Tom findet die Waschmaschine billig.",
+       false
+      ],
+      [
+       "Maria hat die Kaffeemaschine ihrer Mutter geschenkt.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was möchte Lisa kaufen?",
+       [
+        "eine Lampe",
+        "eine Kaffeemaschine",
+        "eine Waschmaschine"
+       ],
+       1
+      ],
+      [
+       "Was ist das Problem mit Toms Waschmaschine?",
+       [
+        "Sie ist zu klein.",
+        "Sie ist teuer und laut.",
+        "Sie ist aus Plastik."
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wann hat Omid den Staubsauger gekauft?",
+       "vor einem Jahr"
+      ],
+      [
+       "Wo wohnt Tom?",
+       "Graz/in Graz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Artikel",
+   "title": "Selbst machen oder machen lassen?",
+   "text": "Viele Menschen in Deutschland haben wenig Zeit. Sie arbeiten viel und sind oft unterwegs. Deshalb machen sie nicht mehr alles selbst. Eine Umfrage zeigt: 40 Prozent lassen ihre Hemden in der Reinigung waschen. Viele lassen auch die Fenster von einer Firma putzen.\n\nKarin Schulz ist 45 und Managerin. „Ich lasse fast alles machen“, sagt sie. „Eine Frau putzt meine Wohnung, und das Essen bestelle ich oft. Ich habe einfach keine Zeit.“\n\nIhr Nachbar, Herr Yilmaz, sieht das anders. Er ist 67 und macht alles selbst: Er repariert sein Fahrrad, kocht jeden Tag und putzt die Fenster. „Selbst ist der Mann!“, lacht er. „Meine Frau liest gerne Kochbücher, aber ich koche.“\n\nUnd was sagen die Experten? Selbst machen ist billiger. Aber machen lassen spart Zeit, und Zeit ist für viele Menschen genauso wichtig wie Geld.",
+   "gloss": [
+    [
+     "Umfrage",
+     "survey",
+     "نظرسنجی"
+    ],
+    [
+     "Prozent",
+     "per cent",
+     "فیصد"
+    ],
+    [
+     "Reinigung",
+     "dry cleaner's",
+     "لباس‌شویی"
+    ],
+    [
+     "Firma",
+     "company",
+     "شرکت"
+    ],
+    [
+     "bestelle",
+     "order",
+     "فرمایش می‌دهم"
+    ],
+    [
+     "anders",
+     "differently",
+     "طور دیگر"
+    ],
+    [
+     "billiger",
+     "cheaper",
+     "ارزان‌تر"
+    ],
+    [
+     "spart",
+     "saves",
+     "صرفه‌جویی می‌کند"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Viele Menschen in Deutschland haben wenig Zeit.",
+       true
+      ],
+      [
+       "40 Prozent waschen ihre Hemden selbst.",
+       false
+      ],
+      [
+       "Karin Schulz putzt ihre Wohnung selbst.",
+       false
+      ],
+      [
+       "Herr Yilmaz repariert sein Fahrrad selbst.",
+       true
+      ],
+      [
+       "Bei Familie Yilmaz kocht die Frau.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Warum lässt Karin Schulz fast alles machen?",
+       [
+        "Sie hat keine Zeit.",
+        "Sie kann nicht kochen.",
+        "Sie ist krank."
+       ],
+       0
+      ],
+      [
+       "Was sagen die Experten?",
+       [
+        "Machen lassen ist billiger.",
+        "Selbst machen ist billiger.",
+        "Selbst machen spart Zeit."
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie alt ist Herr Yilmaz?",
+       "67/67 Jahre"
+      ],
+      [
+       "Was ist Karin Schulz von Beruf?",
+       "Managerin"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Im Kaufhaus: Kundenfragen höflich beantworten",
+  "scene": "Sie arbeiten in einem Kaufhaus in der Herrenmode. Ein Kunde hat viele Fragen. Antworten Sie immer höflich.",
+  "sceneEn": "You work in the menswear department of a department store. A customer has a lot of questions. Always answer politely.",
+  "sceneFa": "شما در بخش کالای مردانهٔ یک فروشگاه بزرگ کار می‌کنید. یک مشتری سؤال‌های زیادی دارد. همیشه مؤدبانه جواب بدهید.",
+  "turns": [
+   {
+    "p": "Guten Tag! Entschuldigung, haben Sie diesen Anzug auch eine Nummer kleiner?",
+    "voice": "C",
+    "task": "Say politely yes, that all sizes are here at the front, and ask him to come along.",
+    "taskFa": "مؤدبانه بلی بگویید، بگویید که همه سایزها این‌جا در پیش است و او را دعوت کنید که بیاید.",
+    "model": "Aber ja. Hier vorne haben wir alle Größen. Darf ich Sie bitten?",
+    "need": [
+     [
+      "a polite yes",
+      "aber ja|ja,? (sehr )?gerne|natürlich|selbstverständlich"
+     ],
+     [
+      "here at the front",
+      "vorne"
+     ]
+    ]
+   },
+   {
+    "p": "Danke. Ist der Anzug aus Wolle?",
+    "voice": "C",
+    "task": "Say yes, it is made of wool, and the quality is very good.",
+    "taskFa": "بگویید بلی، از پشم است و کیفیت آن بسیار خوب است.",
+    "model": "Ja, der Anzug ist aus Wolle. Die Qualität ist sehr gut.",
+    "need": [
+     [
+      "made of wool",
+      "aus\\s+(100 prozent |hundert prozent )?wolle"
+     ],
+     [
+      "quality",
+      "qualität"
+     ]
+    ]
+   },
+   {
+    "p": "Schön. Und haben Sie dieses Hemd hier auch in Blau?",
+    "voice": "C",
+    "task": "Say politely: unfortunately not at the moment. Offer to order it for him.",
+    "taskFa": "مؤدبانه بگویید: متأسفانه فعلاً نه. پیشنهاد کنید که آن را برایش فرمایش بدهید.",
+    "model": "Im Moment leider nicht. Dürfen wir es für Sie bestellen?",
+    "need": [
+     [
+      "not at the moment / unfortunately",
+      "leider"
+     ],
+     [
+      "offer to order",
+      "bestellen"
+     ]
+    ]
+   },
+   {
+    "p": "Ja, gerne. Und können Sie die Hose ein bisschen kürzer machen?",
+    "voice": "C",
+    "task": "Say yes, with pleasure. It will be ready by next Tuesday – ask if that is OK.",
+    "taskFa": "بگویید بلی، با کمال میل. تا سه‌شنبهٔ آینده آماده است. بپرسید که آیا این خوب است.",
+    "model": "Ja, sehr gerne. Bis nächsten Dienstag. Ist das in Ordnung?",
+    "need": [
+     [
+      "yes, with pleasure",
+      "gerne|aber ja|natürlich"
+     ],
+     [
+      "Tuesday",
+      "dienstag"
+     ],
+     [
+      "ask if it is OK",
+      "in ordnung|okay|ok\\b|passt das"
+     ]
+    ]
+   },
+   {
+    "p": "Ja, das passt. Vielen Dank, Sie sind wirklich sehr freundlich!",
+    "voice": "C",
+    "task": "Thank him for the compliment and say goodbye politely.",
+    "taskFa": "از تعریف او تشکر کنید و مؤدبانه خداحافظی کنید.",
+    "model": "Danke schön! Auf Wiedersehen und einen schönen Tag noch!",
+    "need": [
+     [
+      "thanks",
+      "dank"
+     ],
+     [
+      "goodbye",
+      "wiedersehen|schönen tag|tschüss"
+     ]
+    ]
+   }
+  ]
+ }
+}

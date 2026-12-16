@@ -1,0 +1,2432 @@
+{
+ "n": 6,
+ "title": "Blick nach vorn",
+ "titleEn": "Looking ahead",
+ "titleFa": "نگاه به آینده",
+ "kb": [
+  64,
+  73
+ ],
+ "ub": [
+  66,
+  77
+ ],
+ "topics": [
+  "Wortschatz: Zukunftsprognosen | Vorsätze | Erwartungen",
+  "Grammatik: Futur I | n-Deklination | Relativsätze im Dativ und mit Präposition",
+  "Aussprache: Vokallänge vor ss/ß",
+  "Strategie: Deutsch lernen mit Musik und Liedern",
+  "Landeskunde: Das Lied „Kaum erwarten“",
+  "Film: Wettersatelliten – ein Blick in die Zukunft"
+ ],
+ "cando": [
+  [
+   "Ich kann über Pläne und Vorsätze schreiben und sprechen.",
+   "3a, e",
+   "3f, 4b"
+  ],
+  [
+   "Ich kann jemanden oder etwas genauer beschreiben.",
+   "8a–c",
+   "8a–e"
+  ],
+  [
+   "Ich kann über Lieder und Musik sprechen.",
+   "9d–e, 10",
+   "10"
+  ],
+  [
+   "Ich kann Aussagen über die Zukunft verstehen.",
+   "1a–b",
+   "2a"
+  ],
+  [
+   "Ich kann über Zukunftsvorstellungen sprechen und schreiben.",
+   "1c, 2, 7c–d, 8d",
+   "1c, 2b, 7b"
+  ],
+  [
+   "Ich kann Aussagen über Pläne und Vorsätze verstehen.",
+   "3b–c",
+   "3a–e, 5b–c"
+  ],
+  [
+   "Ich kann Ratschläge verstehen.",
+   "4b–c",
+   "4a"
+  ],
+  [
+   "Ich kann einen längeren Zeitungstext verstehen.",
+   "7b–d",
+   "7a–b"
+  ],
+  [
+   "Ich kann eine Stadtführung verstehen.",
+   "–",
+   "7e"
+  ],
+  [
+   "Ich kann über Städte sprechen.",
+   "–",
+   "7c–d, 8a"
+  ],
+  [
+   "Ich kann über Erwartungen sprechen.",
+   "9a",
+   "–"
+  ],
+  [
+   "Ich kann ein Lied verstehen.",
+   "9b–c",
+   "–"
+  ]
+ ],
+ "cats": [
+  [
+   "prog",
+   "Zukunftsprognosen",
+   "Predictions for the future",
+   "پیش‌بینی‌های آینده"
+  ],
+  [
+   "orte",
+   "Orte in der Stadt",
+   "Places in the city",
+   "جاهای شهر"
+  ],
+  [
+   "wohnen",
+   "Wohnen",
+   "Living",
+   "سکونت"
+  ],
+  [
+   "leben",
+   "Leben in der Stadt",
+   "Life in the city",
+   "زندگی در شهر"
+  ],
+  [
+   "berufe",
+   "Berufe und Positionen",
+   "Jobs and positions",
+   "کارها و موقعیت‌ها"
+  ],
+  [
+   "vorsatz",
+   "Gute Vorsätze",
+   "Good resolutions",
+   "تصمیم‌های خوب"
+  ],
+  [
+   "musik",
+   "Musik und Instrumente",
+   "Music and instruments",
+   "موسیقی و ساز"
+  ],
+  [
+   "andere",
+   "Andere wichtige Wörter und Wendungen",
+   "Other important words and phrases",
+   "واژه‌ها و عبارت‌های مهم دیگر"
+  ]
+ ],
+ "vocab": [
+  [
+   "prog",
+   "werden",
+   "wird, wurde, ist geworden",
+   "to become, will (future)",
+   "شدن، (فعل کمکی آینده)",
+   "In zwanzig Jahren werden die Städte viel grüner sein.",
+   "In twenty years the cities will be much greener.",
+   "بیست سال دیگر شهرها بسیار سبزتر خواهند بود."
+  ],
+  [
+   "prog",
+   "ausgehen (von + D.)",
+   "geht aus, ging aus, ist ausgegangen",
+   "to assume (that), to start from",
+   "فرض کردن، ناشی شدن از",
+   "Die Forscher gehen davon aus, dass es mehr Homeoffice gibt.",
+   "The researchers assume that there will be more working from home.",
+   "پژوهشگران فرض می‌کنند که کار در خانه بیشتر می‌شود."
+  ],
+  [
+   "prog",
+   "die Prognose",
+   "-n",
+   "forecast, prediction",
+   "پیش‌بینی",
+   "Die Prognose für das Jahr 2050 klingt spannend.",
+   "The forecast for the year 2050 sounds exciting.",
+   "پیش‌بینی برای سال ۲۰۵۰ هیجان‌انگیز معلوم می‌شود."
+  ],
+  [
+   "prog",
+   "lauten",
+   "",
+   "to read, to say (text, forecast)",
+   "چنین بودن، مضمون داشتن",
+   "Die Prognose lautet: Es wird wärmer.",
+   "The forecast is: it will get warmer.",
+   "پیش‌بینی چنین است: هوا گرم‌تر می‌شود."
+  ],
+  [
+   "prog",
+   "irgendwann",
+   "",
+   "some time, at some point",
+   "روزی، زمانی",
+   "Irgendwann werde ich einmal nach Japan reisen.",
+   "Some day I will travel to Japan.",
+   "روزی به جاپان سفر خواهم کرد."
+  ],
+  [
+   "prog",
+   "voraussichtlich",
+   "",
+   "probably, expected",
+   "احتمالاً، به‌طور مورد انتظار",
+   "Der Zug kommt voraussichtlich zehn Minuten später an.",
+   "The train will probably arrive ten minutes late.",
+   "ریل احتمالاً ده دقیقه دیرتر می‌رسد."
+  ],
+  [
+   "prog",
+   "eventuell",
+   "",
+   "possibly, perhaps",
+   "شاید، احتمالاً",
+   "Eventuell ziehen wir im nächsten Jahr um.",
+   "We may move house next year.",
+   "شاید سال آینده خانه تبدیل کنیم."
+  ],
+  [
+   "prog",
+   "möglicherweise",
+   "",
+   "possibly",
+   "ممکن است، شاید",
+   "Möglicherweise gibt es bald fliegende Taxis.",
+   "There may soon be flying taxis.",
+   "شاید به زودی تکسی‌های پرنده وجود داشته باشد."
+  ],
+  [
+   "prog",
+   "längst",
+   "",
+   "long ago, for a long time already",
+   "مدت‌ها پیش، از مدت‌ها قبل",
+   "Das Problem ist längst bekannt.",
+   "The problem has been known for a long time.",
+   "این مشکل از مدت‌ها پیش شناخته شده است."
+  ],
+  [
+   "prog",
+   "der Fortschritt",
+   "-e",
+   "progress",
+   "پیشرفت",
+   "Der Fortschritt in der Medizin hilft vielen Menschen.",
+   "Progress in medicine helps many people.",
+   "پیشرفت در طبابت به بسیاری از مردم کمک می‌کند."
+  ],
+  [
+   "prog",
+   "das Labor",
+   "-e",
+   "laboratory",
+   "لابراتوار",
+   "Im Labor entwickeln Forscher neue Medikamente.",
+   "In the laboratory researchers develop new medicines.",
+   "در لابراتوار پژوهشگران دواهای نو می‌سازند."
+  ],
+  [
+   "prog",
+   "der Planet",
+   "-en",
+   "planet",
+   "سیاره",
+   "Vielleicht leben wir eines Tages auf einem anderen Planeten.",
+   "Perhaps one day we will live on another planet.",
+   "شاید روزی در سیارهٔ دیگری زندگی کنیم."
+  ],
+  [
+   "prog",
+   "die Passagierin",
+   "-nen",
+   "passenger (female)",
+   "مسافر (خانم)",
+   "Die Passagierin wartet am Gate auf ihren Flug.",
+   "The passenger is waiting at the gate for her flight.",
+   "مسافر کنار دروازه منتظر پروازش است."
+  ],
+  [
+   "prog",
+   "der Chip",
+   "-s",
+   "chip",
+   "چیپ",
+   "In der Zukunft trägt vielleicht jeder einen Chip im Arm.",
+   "In the future everyone may carry a chip in their arm.",
+   "شاید در آینده هر کس یک چیپ در بازویش داشته باشد."
+  ],
+  [
+   "prog",
+   "die Haut",
+   "¨-e",
+   "skin",
+   "پوست",
+   "Die Sonne ist schlecht für die Haut.",
+   "The sun is bad for your skin.",
+   "آفتاب برای پوست بد است."
+  ],
+  [
+   "prog",
+   "der Anteil",
+   "-e",
+   "share, proportion",
+   "سهم، بخش",
+   "Der Anteil der älteren Menschen steigt.",
+   "The share of older people is rising.",
+   "سهم افراد سالخورده در حال افزایش است."
+  ],
+  [
+   "prog",
+   "das Fünftel",
+   "-",
+   "fifth",
+   "یک‌پنجم",
+   "Ein Fünftel der Bevölkerung wird über 65 Jahre alt sein.",
+   "A fifth of the population will be over 65.",
+   "یک‌پنجم نفوس بالای ۶۵ سال خواهد بود."
+  ],
+  [
+   "prog",
+   "wachsen",
+   "wächst, wuchs, ist gewachsen",
+   "to grow",
+   "رشد کردن",
+   "Die Stadt wird in den nächsten Jahren weiter wachsen.",
+   "The city will keep growing in the next few years.",
+   "شهر در سال‌های آینده همچنان رشد خواهد کرد."
+  ],
+  [
+   "orte",
+   "die Akademie",
+   "-n",
+   "academy",
+   "اکادمی",
+   "An der Akademie kann man Musik und Kunst studieren.",
+   "At the academy you can study music and art.",
+   "در اکادمی می‌شود موسیقی و هنر خواند."
+  ],
+  [
+   "orte",
+   "das Altenheim",
+   "-e",
+   "retirement home",
+   "خانهٔ سالمندان",
+   "Meine Oma lebt seit einem Jahr im Altenheim.",
+   "My grandma has lived in a retirement home for a year.",
+   "مادرکلانم یک سال است که در خانهٔ سالمندان زندگی می‌کند."
+  ],
+  [
+   "orte",
+   "das Fundbüro",
+   "-s",
+   "lost property office",
+   "دفتر اشیای گمشده",
+   "Meinen Schirm habe ich im Fundbüro wiedergefunden.",
+   "I found my umbrella again at the lost property office.",
+   "چترم را در دفتر اشیای گمشده دوباره پیدا کردم."
+  ],
+  [
+   "orte",
+   "die Fußgängerzone",
+   "-n",
+   "pedestrian zone",
+   "ساحهٔ پیاده‌رو",
+   "In der Fußgängerzone gibt es viele Cafés.",
+   "There are lots of cafés in the pedestrian zone.",
+   "در ساحهٔ پیاده‌رو کافه‌های زیاد است."
+  ],
+  [
+   "orte",
+   "das Hallenbad",
+   "¨-er",
+   "indoor swimming pool",
+   "حوض شنای سرپوشیده",
+   "Im Winter gehen wir jeden Sonntag ins Hallenbad.",
+   "In winter we go to the indoor pool every Sunday.",
+   "زمستان‌ها هر یکشنبه به حوض شنای سرپوشیده می‌رویم."
+  ],
+  [
+   "orte",
+   "die Kindertagesstätte",
+   "-n",
+   "day-care centre",
+   "کودکستان",
+   "Unsere Tochter geht seit dem Sommer in die Kindertagesstätte.",
+   "Our daughter has gone to the day-care centre since summer.",
+   "دخترمان از تابستان به کودکستان می‌رود."
+  ],
+  [
+   "orte",
+   "der Kiosk",
+   "-e",
+   "kiosk",
+   "کیوسک",
+   "Am Kiosk kaufe ich morgens meine Zeitung.",
+   "I buy my newspaper at the kiosk in the morning.",
+   "صبح‌ها جریده‌ام را از کیوسک می‌خرم."
+  ],
+  [
+   "orte",
+   "die Klinik",
+   "-en",
+   "clinic, hospital",
+   "کلینیک، شفاخانه",
+   "Die Klinik liegt direkt neben dem Park.",
+   "The clinic is right next to the park.",
+   "کلینیک درست کنار پارک است."
+  ],
+  [
+   "orte",
+   "der Tierpark",
+   "-s",
+   "zoo, animal park",
+   "باغ وحش",
+   "Am Sonntag besuchen wir mit den Kindern den Tierpark.",
+   "On Sunday we visit the zoo with the children.",
+   "یکشنبه با اطفال به باغ وحش می‌رویم."
+  ],
+  [
+   "orte",
+   "die Volkshochschule",
+   "-n",
+   "adult education centre",
+   "مرکز آموزش عمومی (بزرگسالان)",
+   "An der Volkshochschule habe ich einen Italienischkurs gemacht.",
+   "I took an Italian course at the adult education centre.",
+   "در مرکز آموزش بزرگسالان یک دورهٔ ایتالوی را گذراندم."
+  ],
+  [
+   "orte",
+   "der Zirkus",
+   "-se",
+   "circus",
+   "سیرک",
+   "Der Zirkus kommt nächste Woche in unsere Stadt.",
+   "The circus is coming to our town next week.",
+   "سیرک هفتهٔ آینده به شهر ما می‌آید."
+  ],
+  [
+   "wohnen",
+   "das Stadtviertel",
+   "-",
+   "district, neighbourhood",
+   "ناحیه، بخشی از شهر",
+   "In meinem Stadtviertel gibt es einen Wochenmarkt.",
+   "In my neighbourhood there is a weekly market.",
+   "در ناحیهٔ من یک بازار هفتگی است."
+  ],
+  [
+   "wohnen",
+   "die Wohnanlage",
+   "-n",
+   "housing complex",
+   "مجتمع مسکونی",
+   "Die Wohnanlage hat einen großen Garten für alle.",
+   "The housing complex has a big garden for everyone.",
+   "این مجتمع مسکونی یک باغ بزرگ برای همه دارد."
+  ],
+  [
+   "wohnen",
+   "der Wohnraum",
+   "¨-e",
+   "living space",
+   "جای زندگی، مسکن",
+   "In großen Städten fehlt bezahlbarer Wohnraum.",
+   "In big cities affordable housing is lacking.",
+   "در شهرهای بزرگ مسکن ارزان کم است."
+  ],
+  [
+   "wohnen",
+   "die Solarzelle",
+   "-n",
+   "solar cell",
+   "سلول آفتابی",
+   "Auf dem Dach des Hauses sind Solarzellen montiert.",
+   "Solar cells are installed on the roof of the house.",
+   "روی بام ساختمان سلول‌های آفتابی نصب شده است."
+  ],
+  [
+   "leben",
+   "anonym",
+   "",
+   "anonymous",
+   "ناشناس، گمنام",
+   "In einer Großstadt lebt man oft ziemlich anonym.",
+   "In a big city you often live quite anonymously.",
+   "در شهر بزرگ آدم اغلب نسبتاً گمنام زندگی می‌کند."
+  ],
+  [
+   "leben",
+   "lebenswert",
+   "",
+   "worth living in",
+   "ارزش زندگی کردن دارد، دلپذیر",
+   "Eine grüne Stadt ist für viele lebenswert.",
+   "A green city is worth living in for many people.",
+   "شهر سبز برای بسیاری جای خوب زندگی است."
+  ],
+  [
+   "leben",
+   "miteinander",
+   "",
+   "with each other, together",
+   "با یکدیگر، با هم",
+   "Die Nachbarn feiern gern miteinander.",
+   "The neighbours like celebrating together.",
+   "همسایه‌ها دوست دارند با هم جشن بگیرند."
+  ],
+  [
+   "leben",
+   "frisch",
+   "",
+   "fresh",
+   "تازه",
+   "Am Morgen ist die Luft im Park besonders frisch.",
+   "In the morning the air in the park is especially fresh.",
+   "صبح هوای پارک به‌ویژه تازه است."
+  ],
+  [
+   "leben",
+   "sich befinden",
+   "befindet sich, befand sich, hat sich befunden",
+   "to be located",
+   "قرار داشتن، واقع بودن",
+   "Das Rathaus befindet sich mitten in der Altstadt.",
+   "The town hall is located in the middle of the old town.",
+   "شاروالی درست وسط شهر کهنه قرار دارد."
+  ],
+  [
+   "leben",
+   "begegnen",
+   "begegnet, ist begegnet",
+   "to meet, to encounter",
+   "برخورد کردن، روبه‌رو شدن",
+   "Auf dem Weg zur Arbeit begegne ich oft meiner Nachbarin.",
+   "On the way to work I often run into my neighbour.",
+   "در راه کار اغلب با همسایه‌ام برمی‌خورم."
+  ],
+  [
+   "leben",
+   "die Bildung",
+   "Sg.",
+   "education",
+   "آموزش، تحصیل",
+   "Gute Bildung ist für die Zukunft der Kinder wichtig.",
+   "Good education is important for the children's future.",
+   "آموزش خوب برای آیندهٔ اطفال مهم است."
+  ],
+  [
+   "leben",
+   "der Dienstleistungsbereich",
+   "-e",
+   "service sector",
+   "بخش خدمات",
+   "Im Dienstleistungsbereich arbeiten heute die meisten Menschen.",
+   "Most people work in the service sector today.",
+   "امروز بیشتر مردم در بخش خدمات کار می‌کنند."
+  ],
+  [
+   "leben",
+   "heutig",
+   "",
+   "today's, present-day",
+   "امروزی، کنونی",
+   "Die heutigen Städte sind viel lauter als früher.",
+   "Today's cities are much louder than before.",
+   "شهرهای امروزی بسیار پرسروصداتر از گذشته‌اند."
+  ],
+  [
+   "leben",
+   "das Homeoffice",
+   "Sg.",
+   "working from home",
+   "کار از خانه",
+   "Dienstags arbeite ich im Homeoffice.",
+   "On Tuesdays I work from home.",
+   "روزهای سه‌شنبه در خانه کار می‌کنم."
+  ],
+  [
+   "leben",
+   "von … aus",
+   "",
+   "from … (place)",
+   "از … (مکان)",
+   "Von meinem Balkon aus sehe ich den ganzen Park.",
+   "From my balcony I can see the whole park.",
+   "از بالکنم تمام پارک را می‌بینم."
+  ],
+  [
+   "leben",
+   "die Lebensqualität",
+   "Sg.",
+   "quality of life",
+   "کیفیت زندگی",
+   "Weniger Lärm verbessert die Lebensqualität in der Stadt.",
+   "Less noise improves the quality of life in the city.",
+   "سر و صدای کمتر کیفیت زندگی در شهر را بهتر می‌کند."
+  ],
+  [
+   "leben",
+   "die Mobilität",
+   "Sg.",
+   "mobility",
+   "رفت‌وآمد",
+   "Die Mobilität der Zukunft ist elektrisch und leise.",
+   "The mobility of the future is electric and quiet.",
+   "رفت‌وآمد در آینده برقی و بی‌صدا است."
+  ],
+  [
+   "leben",
+   "die Verkehrssituation",
+   "-en",
+   "traffic situation",
+   "وضعیت ترافیک",
+   "Die Verkehrssituation am Morgen ist oft chaotisch.",
+   "The traffic situation in the morning is often chaotic.",
+   "وضعیت ترافیک صبح‌ها اغلب آشفته است."
+  ],
+  [
+   "berufe",
+   "der Bürgermeister",
+   "-",
+   "mayor",
+   "شاروال",
+   "Der Bürgermeister eröffnet morgen das neue Hallenbad.",
+   "The mayor opens the new indoor pool tomorrow.",
+   "شاروال فردا حوض شنای سرپوشیدهٔ نو را افتتاح می‌کند."
+  ],
+  [
+   "berufe",
+   "die Pädagogin",
+   "-nen",
+   "educator, teacher",
+   "مربی، آموزگار",
+   "Die Pädagogin spielt mit den Kindern im Garten.",
+   "The educator plays with the children in the garden.",
+   "مربی با اطفال در باغچه بازی می‌کند."
+  ],
+  [
+   "berufe",
+   "der Praktikant",
+   "-en",
+   "intern",
+   "کارآموز",
+   "Unser Praktikant hilft uns drei Monate im Büro.",
+   "Our intern helps us in the office for three months.",
+   "کارآموز ما سه ماه در دفتر به ما کمک می‌کند."
+  ],
+  [
+   "berufe",
+   "die Doktorandin",
+   "-nen",
+   "doctoral student (female)",
+   "محصل دکتورا (خانم)",
+   "Die Doktorandin forscht zum Thema Stadtentwicklung.",
+   "The doctoral student does research on urban development.",
+   "این محصل دکتورا دربارهٔ انکشاف شهری پژوهش می‌کند."
+  ],
+  [
+   "vorsatz",
+   "der Vorsatz",
+   "¨-e",
+   "resolution, intention",
+   "تصمیم، قصد (قول به خود)",
+   "Mein Vorsatz für das neue Jahr ist: mehr Sport.",
+   "My resolution for the new year is more exercise.",
+   "تصمیم من برای سال نو این است: ورزش بیشتر."
+  ],
+  [
+   "vorsatz",
+   "fassen",
+   "",
+   "to make (a resolution), to grasp",
+   "گرفتن (تصمیم)، گرفتن",
+   "Zu Silvester fasst fast jeder gute Vorsätze.",
+   "At New Year's Eve almost everyone makes good resolutions.",
+   "شب سال نو تقریباً همه تصمیم‌های خوب می‌گیرند."
+  ],
+  [
+   "vorsatz",
+   "sich vornehmen",
+   "nimmt sich vor, nahm sich vor, hat sich vorgenommen",
+   "to resolve, to plan to do",
+   "تصمیم گرفتن، در نظر داشتن",
+   "Ich habe mir vorgenommen, jeden Tag zu Fuß zu gehen.",
+   "I have resolved to walk every day.",
+   "تصمیم گرفته‌ام هر روز پیاده بروم."
+  ],
+  [
+   "vorsatz",
+   "realisieren",
+   "",
+   "to realise, to carry out",
+   "عملی کردن، تحقق بخشیدن",
+   "Wir wollen unseren Plan bis zum Sommer realisieren.",
+   "We want to carry out our plan by summer.",
+   "می‌خواهیم پلان‌مان را تا تابستان عملی کنیم."
+  ],
+  [
+   "vorsatz",
+   "gelingen",
+   "es gelingt, gelang, ist gelungen",
+   "to succeed, to work out",
+   "موفق شدن، از آب برآمدن",
+   "Der Kuchen ist mir diesmal richtig gut gelungen.",
+   "The cake turned out really well this time.",
+   "این بار کیک واقعاً خوب شد."
+  ],
+  [
+   "vorsatz",
+   "der Anlass",
+   "¨-e",
+   "occasion, reason",
+   "مناسبت، دلیل",
+   "Der Geburtstag ist ein guter Anlass für ein Fest.",
+   "The birthday is a good occasion for a party.",
+   "روز تولد مناسبت خوبی برای جشن است."
+  ],
+  [
+   "vorsatz",
+   "Silvester",
+   "",
+   "New Year's Eve",
+   "شب سال نو (۳۱ دسمبر)",
+   "An Silvester gehen wir zu Freunden.",
+   "On New Year's Eve we go to friends.",
+   "شب سال نو به خانهٔ دوستان می‌رویم."
+  ],
+  [
+   "vorsatz",
+   "die Ausrede",
+   "-n",
+   "excuse",
+   "بهانه",
+   "Für das Zuspätkommen hatte er wieder eine neue Ausrede.",
+   "He had a new excuse for being late again.",
+   "برای دیر آمدن باز یک بهانهٔ تازه داشت."
+  ],
+  [
+   "vorsatz",
+   "die Gewohnheit",
+   "-en",
+   "habit",
+   "عادت",
+   "Eine gute Gewohnheit ist der Spaziergang nach dem Essen.",
+   "A good habit is the walk after dinner.",
+   "یک عادت خوب قدم زدن بعد از غذا است."
+  ],
+  [
+   "vorsatz",
+   "die Wahrheit",
+   "-en",
+   "truth",
+   "حقیقت، راست",
+   "Ehrlich gesagt: Die Wahrheit ist, ich habe keine Lust.",
+   "To be honest: the truth is I don't feel like it.",
+   "راستش را بگویم: حقیقت این است که حوصله ندارم."
+  ],
+  [
+   "musik",
+   "der Song",
+   "-s",
+   "song",
+   "آهنگ، ترانه",
+   "Dieser Song läuft zurzeit im Radio rauf und runter.",
+   "This song is being played all the time on the radio right now.",
+   "این آهنگ این روزها مدام از راډیو پخش می‌شود."
+  ],
+  [
+   "musik",
+   "die Melodie",
+   "-n",
+   "melody",
+   "ملودی، آهنگ",
+   "Die Melodie geht mir den ganzen Tag nicht aus dem Kopf.",
+   "I can't get the melody out of my head all day.",
+   "این ملودی تمام روز از ذهنم بیرون نمی‌رود."
+  ],
+  [
+   "musik",
+   "der Rhythmus",
+   "Rhythmen",
+   "rhythm",
+   "ریتم",
+   "Bei dem Rhythmus muss man einfach tanzen.",
+   "With this rhythm you simply have to dance.",
+   "با این ریتم آدم ناچار می‌شود برقصد."
+  ],
+  [
+   "musik",
+   "das Musikinstrument",
+   "-e",
+   "musical instrument",
+   "ساز موسیقی",
+   "Welches Musikinstrument möchtest du lernen?",
+   "Which musical instrument would you like to learn?",
+   "دوست داری کدام ساز را یاد بگیری؟"
+  ],
+  [
+   "musik",
+   "der Bass",
+   "¨-e",
+   "bass",
+   "باس، ساز کنترباس",
+   "Der Bass in diesem Lied ist besonders tief.",
+   "The bass in this song is especially deep.",
+   "صدای باس در این آهنگ به‌ویژه بم است."
+  ],
+  [
+   "musik",
+   "die Flöte",
+   "-n",
+   "flute, recorder",
+   "فلوت، نی",
+   "Meine Tochter spielt seit zwei Jahren Flöte.",
+   "My daughter has played the flute for two years.",
+   "دخترم دو سال است که فلوت می‌نوازد."
+  ],
+  [
+   "musik",
+   "das Piano",
+   "-s",
+   "piano",
+   "پیانو",
+   "Im Wohnzimmer steht ein altes Piano.",
+   "There is an old piano in the living room.",
+   "در اتاق نشیمن یک پیانوی کهنه است."
+  ],
+  [
+   "musik",
+   "das Schlagzeug",
+   "-e",
+   "drums, drum kit",
+   "درامز",
+   "Mein Nachbar übt jeden Abend auf dem Schlagzeug.",
+   "My neighbour practises the drums every evening.",
+   "همسایه‌ام هر شب درامز تمرین می‌کند."
+  ],
+  [
+   "musik",
+   "die Violine",
+   "-n",
+   "violin",
+   "ویولن",
+   "Sie spielt Violine in einem kleinen Orchester.",
+   "She plays the violin in a small orchestra.",
+   "او در یک ارکستر کوچک ویولن می‌نوازد."
+  ],
+  [
+   "musik",
+   "die Auszeichnung",
+   "-en",
+   "award, distinction",
+   "جایزه، نشان افتخار",
+   "Die Band hat eine Auszeichnung für ihr erstes Album bekommen.",
+   "The band received an award for their first album.",
+   "گروه برای اولین آلبومش جایزه گرفت."
+  ],
+  [
+   "musik",
+   "der Preis",
+   "-e",
+   "prize, price",
+   "جایزه، قیمت",
+   "Für ihr Lied hat sie einen Preis gewonnen.",
+   "She won a prize for her song.",
+   "او برای آهنگش جایزه‌ای برد."
+  ],
+  [
+   "musik",
+   "bewerten",
+   "",
+   "to rate, to judge",
+   "ارزیابی کردن، نمره دادن",
+   "Die Zuschauer bewerten die Sänger mit Punkten.",
+   "The viewers rate the singers with points.",
+   "بیننده‌ها خواننده‌ها را با نمره ارزیابی می‌کنند."
+  ],
+  [
+   "musik",
+   "die Jury",
+   "-s",
+   "jury",
+   "هیئت داوران",
+   "Die Jury hat sich für die junge Sängerin entschieden.",
+   "The jury decided in favour of the young singer.",
+   "هیئت داوران به نفع خوانندهٔ جوان رأی داد."
+  ],
+  [
+   "musik",
+   "die Charts",
+   "Pl.",
+   "charts",
+   "جدول پرفروش‌ترین‌ها (چارت)",
+   "Das Lied steht seit drei Wochen auf Platz eins der Charts.",
+   "The song has been at number one in the charts for three weeks.",
+   "این آهنگ سه هفته است در رتبهٔ اول چارت است."
+  ],
+  [
+   "andere",
+   "der Affe",
+   "-n",
+   "monkey, ape",
+   "بوزینه",
+   "Im Tierpark sitzt ein Affe auf dem Baum.",
+   "At the zoo a monkey is sitting in the tree.",
+   "در باغ وحش بوزینه‌ای روی درخت نشسته است."
+  ],
+  [
+   "andere",
+   "der Elefant",
+   "-en",
+   "elephant",
+   "فیل",
+   "Der Elefant trinkt aus dem kleinen See.",
+   "The elephant drinks from the little lake.",
+   "فیل از حوض کوچک آب می‌نوشد."
+  ],
+  [
+   "andere",
+   "der Löwe",
+   "-n",
+   "lion",
+   "شیر (حیوان)",
+   "Der Löwe schläft fast den ganzen Tag.",
+   "The lion sleeps almost the whole day.",
+   "شیر تقریباً تمام روز می‌خوابد."
+  ],
+  [
+   "andere",
+   "sich aufhalten",
+   "hält sich auf, hielt sich auf, hat sich aufgehalten",
+   "to stay, to be (in a place)",
+   "ماندن، حضور داشتن",
+   "Tagsüber hält er sich meistens im Garten auf.",
+   "During the day he mostly stays in the garden.",
+   "روزها بیشتر در باغ می‌ماند."
+  ],
+  [
+   "andere",
+   "dahin",
+   "",
+   "there, to that place",
+   "به آنجا، به آن طرف",
+   "Ich war noch nie in Wien, aber ich will unbedingt dahin.",
+   "I have never been to Vienna but I really want to go there.",
+   "هرگز وین نبوده‌ام اما حتماً می‌خواهم به آنجا بروم."
+  ],
+  [
+   "andere",
+   "dauernd",
+   "",
+   "constantly",
+   "همیشه، پیوسته",
+   "Er hört dauernd dasselbe Lied.",
+   "He listens to the same song all the time.",
+   "او همیشه یک آهنگ را گوش می‌دهد."
+  ],
+  [
+   "andere",
+   "die Hürde",
+   "-n",
+   "hurdle, obstacle",
+   "مانع، سد",
+   "Die größte Hürde ist am Anfang die Motivation.",
+   "The biggest hurdle at the start is motivation.",
+   "بزرگ‌ترین مانع در ابتدا انگیزه است."
+  ],
+  [
+   "andere",
+   "in der Lage sein",
+   "",
+   "to be able to, to be in a position to",
+   "توانا بودن",
+   "Nach der Arbeit bin ich oft nicht mehr in der Lage, zu kochen.",
+   "After work I'm often no longer able to cook.",
+   "بعد از کار اغلب دیگر توان آشپزی را ندارم."
+  ],
+  [
+   "andere",
+   "der Leser",
+   "-",
+   "reader (male)",
+   "خواننده (مرد)",
+   "Die Leser der Zeitung dürfen ihre Meinung schreiben.",
+   "The readers of the newspaper may write their opinion.",
+   "خوانندگان جریده می‌توانند نظرشان را بنویسند."
+  ],
+  [
+   "andere",
+   "nachdenken",
+   "denkt nach, dachte nach, hat nachgedacht",
+   "to think about, to reflect",
+   "فکر کردن، تأمل کردن",
+   "Ich muss noch ein bisschen über den Vorschlag nachdenken.",
+   "I still have to think about the proposal a little.",
+   "باید هنوز کمی دربارهٔ این پیشنهاد فکر کنم."
+  ],
+  [
+   "andere",
+   "das Hauptproblem",
+   "-e",
+   "main problem",
+   "مشکل اصلی",
+   "Das Hauptproblem der Stadt ist der viele Verkehr.",
+   "The main problem of the city is the heavy traffic.",
+   "مشکل اصلی شهر ترافیک زیاد است."
+  ],
+  [
+   "andere",
+   "das Prinzip",
+   "-ien",
+   "principle",
+   "اصل، اصول",
+   "Mein Prinzip ist: Jeden Tag etwas Neues lernen.",
+   "My principle is: learn something new every day.",
+   "اصل من این است: هر روز چیز تازه‌ای یاد بگیرم."
+  ],
+  [
+   "andere",
+   "eine Rolle spielen",
+   "",
+   "to play a role, to matter",
+   "نقش داشتن، اهمیت داشتن",
+   "Beim Wohnen spielt die Lage eine große Rolle.",
+   "When it comes to housing, location plays a big role.",
+   "در مسکن موقعیت مکانی نقش بزرگی دارد."
+  ],
+  [
+   "andere",
+   "schweben",
+   "",
+   "to float, to hover",
+   "معلق بودن، شناور بودن",
+   "Die Drohne schwebt ruhig über dem Haus.",
+   "The drone hovers calmly above the house.",
+   "پهپاد آرام بالای خانه معلق است."
+  ],
+  [
+   "andere",
+   "selber",
+   "",
+   "myself/yourself etc. (colloquial)",
+   "خود، خودم (محاوره‌ای)",
+   "Das Brot backe ich lieber selber.",
+   "I prefer to bake the bread myself.",
+   "نان را ترجیح می‌دهم خودم بپزم."
+  ],
+  [
+   "andere",
+   "stapeln",
+   "",
+   "to pile up, to stack",
+   "روی هم چیدن",
+   "Wir stapeln die Zeitungen neben der Tür.",
+   "We stack the newspapers next to the door.",
+   "جریده‌ها را کنار در روی هم می‌چینیم."
+  ],
+  [
+   "andere",
+   "staubsaugen",
+   "staubsaugt, hat gestaubsaugt",
+   "to vacuum",
+   "جاروبرقی کشیدن",
+   "Am Samstag staubsauge ich die ganze Wohnung.",
+   "On Saturday I vacuum the whole flat.",
+   "روز شنبه تمام آپارتمان را جاروبرقی می‌کشم."
+  ],
+  [
+   "andere",
+   "der Stern",
+   "-e",
+   "star",
+   "ستاره",
+   "In klaren Nächten sieht man viele Sterne.",
+   "On clear nights you can see many stars.",
+   "در شب‌های صاف ستارهٔ زیاد دیده می‌شود."
+  ],
+  [
+   "andere",
+   "etwas Süßes",
+   "",
+   "something sweet",
+   "چیز شیرین",
+   "Auf dem Heimweg bringe ich dir etwas Süßes mit.",
+   "On the way home I'll bring you something sweet.",
+   "در راه خانه برایت چیز شیرینی می‌آورم."
+  ],
+  [
+   "andere",
+   "übernehmen",
+   "übernimmt, übernahm, hat übernommen",
+   "to take over",
+   "به عهده گرفتن، تحویل گرفتن",
+   "Ab nächstem Monat übernimmt mein Bruder die Firma.",
+   "From next month my brother takes over the company.",
+   "از ماه آینده برادرم شرکت را به عهده می‌گیرد."
+  ],
+  [
+   "andere",
+   "vergrößern",
+   "",
+   "to enlarge, to expand",
+   "بزرگ‌تر کردن، گسترش دادن",
+   "Die Stadt will den Park vergrößern.",
+   "The city wants to expand the park.",
+   "شاروالی می‌خواهد پارک را بزرگ‌تر کند."
+  ],
+  [
+   "andere",
+   "verständlich",
+   "",
+   "understandable",
+   "قابل فهم، قابل درک",
+   "Der Text ist kurz und gut verständlich.",
+   "The text is short and easy to understand.",
+   "متن کوتاه و کاملاً قابل فهم است."
+  ],
+  [
+   "andere",
+   "die Vorfreude",
+   "Sg.",
+   "anticipation, looking forward",
+   "ذوق پیش از وقوع",
+   "Die Vorfreude auf den Urlaub ist riesig.",
+   "The anticipation of the holiday is huge.",
+   "ذوق رفتن به رخصتی بسیار زیاد است."
+  ],
+  [
+   "andere",
+   "das Zitat",
+   "-e",
+   "quotation",
+   "نقل‌قول",
+   "Dieses Zitat steht auf der ersten Seite des Buches.",
+   "This quotation is on the first page of the book.",
+   "این نقل‌قول در صفحهٔ اول کتاب است."
+  ]
+ ],
+ "families": [
+  {
+   "c": "die Zukunft",
+   "w": [
+    "die Zukunft",
+    "zukünftig",
+    "die Zukunftsvorstellung",
+    "die Prognose",
+    "die Vorhersage",
+    "voraussichtlich"
+   ]
+  },
+  {
+   "c": "die Stadt",
+   "w": [
+    "die Stadt",
+    "das Stadtviertel",
+    "die Innenstadt",
+    "der Stadtplan",
+    "die Stadtführung",
+    "die Stadtentwicklung"
+   ]
+  },
+  {
+   "c": "vornehmen",
+   "w": [
+    "sich vornehmen",
+    "der Vorsatz",
+    "der Plan",
+    "realisieren",
+    "die Realisierung",
+    "gelingen"
+   ]
+  },
+  {
+   "c": "die Musik",
+   "w": [
+    "die Musik",
+    "das Musikinstrument",
+    "der Musiker",
+    "die Musikschule",
+    "musikalisch",
+    "die Musikrichtung"
+   ]
+  },
+  {
+   "c": "das Leben",
+   "w": [
+    "das Leben",
+    "lebenswert",
+    "die Lebensqualität",
+    "der Lebensabend",
+    "lebendig",
+    "das Lebensmittel"
+   ]
+  },
+  {
+   "c": "die Mobilität",
+   "w": [
+    "die Mobilität",
+    "mobil",
+    "der Verkehr",
+    "die Verkehrssituation",
+    "das Fahrzeug",
+    "der Fußgänger"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "tag": "futur",
+   "title": "Futur I",
+   "en": "The Futur I is formed with werden (conjugated, position 2) + infinitive at the end. It expresses plans, intentions, predictions and assumptions. In everyday speech the present tense with a time word (morgen, nächstes Jahr) or wollen/möchten/vorhaben is just as common.",
+   "fa": "Futur I با فعل werden ساخته می‌شود: werden صرف‌شده در جایگاه دوم می‌آید و مصدر در آخر جمله. این زمان برای پلان، قصد، پیش‌بینی و حدس به کار می‌رود. در گفتار روزمره اغلب از زمان حال با قید زمان استفاده می‌شود: morgen، nächstes Jahr. یا از wollen، möchten، vorhaben استفاده می‌شود. درست مثل دری گفتاری که «فردا می‌روم» می‌گوید و کمتر «خواهم رفت».",
+   "table": {
+    "head": [
+     "",
+     "werden",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "ich",
+      "werde",
+      "Ich werde mehr schlafen."
+     ],
+     [
+      "du",
+      "wirst",
+      "Du wirst gesünder leben."
+     ],
+     [
+      "er/sie/es",
+      "wird",
+      "Sie wird oft laufen gehen."
+     ],
+     [
+      "wir",
+      "werden",
+      "Wir werden ein Haus kaufen."
+     ],
+     [
+      "ihr",
+      "werdet",
+      "Ihr werdet viel lernen."
+     ],
+     [
+      "sie/Sie",
+      "werden",
+      "Sie werden umziehen."
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *werde* im neuen Jahr weniger Zeit am Handy *verbringen*.",
+     "In the new year I will spend less time on my phone.",
+     "در سال نو زمان کمتری را با موبایل می‌گذرانم."
+    ],
+    [
+     "Die Städte *werden* grüner *sein*.",
+     "The cities will be greener.",
+     "شهرها سبزتر خواهند بود."
+    ],
+    [
+     "*Wirst* du nächstes Jahr wieder in Wien *arbeiten*?",
+     "Will you work in Vienna again next year?",
+     "آیا سال آینده دوباره در وین کار خواهی کرد؟"
+    ],
+    [
+     "Morgen *rufe* ich meine Eltern *an*.",
+     "Tomorrow I will call my parents.",
+     "فردا به پدر و مادرم تیلفون می‌کنم."
+    ]
+   ],
+   "tip": "werden in position 2, the main verb as an infinitive at the very end: Ich werde … machen.",
+   "tipFa": "werden در جایگاه دوم، فعل اصلی به شکل مصدر در آخر جمله: Ich werde … machen."
+  },
+  {
+   "id": "g2",
+   "tag": "n-dekl",
+   "title": "n-Deklination",
+   "en": "Some masculine nouns take the ending -n or -en in every case except the nominative singular. This group contains nouns on -e (der Kollege), many people, jobs and animals (der Mensch, der Nachbar, der Löwe) and foreign words on -and, -ant, -at, -ent, -ist, -graf, -oge (der Student). Exceptions: der Herr -> den Herrn; der Name -> den Namen.",
+   "fa": "بعضی از اسم‌های مذکر در همهٔ حالت‌ها به‌جز نومیناتیو مفرد پسوند -n یا -en می‌گیرند. این گروه شامل اسم‌های مختوم به -e مثل der Kollege، بسیاری از اسم‌های اشخاص، شغل‌ها و حیوانات مثل der Mensch، der Nachbar، der Löwe و واژه‌های بین‌المللی مثل der Student است. استثنا: der Herr ← den Herrn و der Name ← den Namen.",
+   "table": {
+    "head": [
+     "Gruppe",
+     "Nominativ",
+     "Akkusativ / Dativ"
+    ],
+    "rows": [
+     [
+      "auf -e",
+      "der Kollege",
+      "den / dem Kollegen"
+     ],
+     [
+      "-ent, -ant, -ist …",
+      "der Student",
+      "den / dem Studenten"
+     ],
+     [
+      "Mensch, Nachbar, Bär …",
+      "der Nachbar",
+      "den / dem Nachbarn"
+     ],
+     [
+      "Ausnahme",
+      "der Herr",
+      "den / dem Herrn"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *kenne* den neuen Praktikanten noch nicht.",
+     "I don't know the new intern yet.",
+     "هنوز کارآموز نو را نمی‌شناسم."
+    ],
+    [
+     "Wir *helfen* dem Nachbarn beim Umzug.",
+     "We help the neighbour with the move.",
+     "ما در تبدیل کردن خانه به همسایه کمک می‌کنیم."
+    ],
+    [
+     "Der Zoo *hat* einen jungen Elefanten *bekommen*.",
+     "The zoo has got a young elephant.",
+     "باغ وحش یک فیل جوان گرفته است."
+    ],
+    [
+     "Sie *sprechen* mit dem Herrn am Kiosk.",
+     "They are talking to the gentleman at the kiosk.",
+     "آن‌ها با آقای کنار کیوسک صحبت می‌کنند."
+    ]
+   ],
+   "tip": "Masculine person or animal? Think: den Kollegen, dem Studenten, den Menschen.",
+   "tipFa": "اسم مذکر که شخص یا حیوان است؟ پسوند n بگیرد: den Kollegen، dem Studenten، den Menschen."
+  },
+  {
+   "id": "g3",
+   "tag": "relativ",
+   "title": "Relativsätze im Dativ und mit Präposition",
+   "en": "The relative pronoun has the same form as the definite article, except for dative plural (denen) and genitive. Its gender and number come from the noun it refers to, its case comes from the verb or the preposition in the relative clause. The preposition stands before the pronoun. The conjugated verb is at the end.",
+   "fa": "ضمیر موصولی شکلی مثل حرف تعریف معین دارد، به‌جز مفرد و جمع داتیو که denen است. جنسیت و تعداد آن از اسمی می‌آید که به آن اشاره می‌کند، و حالت دستوری آن از فعل یا حرف اضافهٔ داخل جملهٔ موصولی. حرف اضافه قبل از ضمیر می‌آید و فعل صرف‌شده در آخر جمله است. در دری همیشه «که» داریم، اما در آلمانی باید حالت درست را انتخاب کنید.",
+   "table": {
+    "head": [
+     "Fall",
+     "Relativpronomen",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "Dativ m./n.",
+      "dem",
+      "Der Nachbar, dem ich helfe, …"
+     ],
+     [
+      "Dativ f.",
+      "der",
+      "Die Kollegin, der ich schreibe, …"
+     ],
+     [
+      "Dativ Pl.",
+      "denen",
+      "Die Leute, denen ich begegne, …"
+     ],
+     [
+      "Präp. + Dativ",
+      "mit dem / mit der / mit denen",
+      "Die Frau, mit der ich arbeite, …"
+     ],
+     [
+      "Präp. + Akkusativ",
+      "auf den / auf die / auf das",
+      "Das Konzert, auf das ich mich freue, …"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Das ist der Nachbar, dem ich oft Brötchen *mitbringe*.",
+     "That is the neighbour to whom I often bring rolls.",
+     "این همان همسایه‌ای است که اغلب برایش نان می‌آورم."
+    ],
+    [
+     "Die Kollegin, mit der ich *arbeite*, *kommt* aus Wien.",
+     "The colleague I work with is from Vienna.",
+     "همکاری که با او کار می‌کنم اهل وین است."
+    ],
+    [
+     "Das Konzert, auf das ich mich so *freue*, *beginnt* um acht.",
+     "The concert I am looking forward to so much starts at eight.",
+     "کنسرتی که این‌قدر منتظرش هستم ساعت هشت شروع می‌شود."
+    ],
+    [
+     "Die Leute, denen wir *begegnet* *sind*, waren sehr nett.",
+     "The people whom we met were very nice.",
+     "مردمی که با آن‌ها برخورد کردیم بسیار مهربان بودند."
+    ]
+   ],
+   "tip": "Gender and number from the noun, case from the verb or preposition: das Konzert, auf das (freuen auf + Akk.).",
+   "tipFa": "جنسیت و تعداد از اسم، حالت دستوری از فعل یا حرف اضافه: das Konzert, auf das — فعل sich freuen auf با اکوزاتیو."
+  }
+ ],
+ "redemittel": [
+  {
+   "t": "Vermutungen äußern",
+   "items": [
+    "Es wird wahrscheinlich …",
+    "Ich kann mir vorstellen, dass …",
+    "Möglicherweise …"
+   ]
+  },
+  {
+   "t": "Veränderungen beschreiben",
+   "items": [
+    "Im Gegensatz zu heute wird …",
+    "Im Vergleich zu heute …",
+    "Anders als jetzt …"
+   ]
+  },
+  {
+   "t": "Wünsche ausdrücken",
+   "items": [
+    "Es wäre toll, wenn …",
+    "Ich würde mir wünschen, dass …",
+    "Es soll … geben."
+   ]
+  },
+  {
+   "t": "etwas bewerten",
+   "items": [
+    "Ich finde den Text / das Lied toll / sehr gut / lustig / romantisch.",
+    "Ich finde das Lied nicht schlecht / ganz okay.",
+    "Ich finde das Lied langweilig / nervig / kitschig.",
+    "Der Text ist leicht verständlich.",
+    "Mir gefällt das Lied insgesamt sehr gut, besonders die Stelle …"
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "ub": "1a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Zukunftswörter",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "واژه‌ها را از چوکات در جای خالی بنویسید.",
+   "rule": "Use the form that fits the sentence (singular/plural, case): auf einem anderen Planeten, unter der Haut.",
+   "ruleFa": "شکل مناسب جمله را بنویسید، مفرد یا جمع و حالت دستوری: auf einem anderen Planeten، unter der Haut.",
+   "type": "gap",
+   "bank": true,
+   "lines": true,
+   "text": "Die {Prognose} der Forscher lautet: Es wird wärmer.\nFleisch wird vielleicht bald im {Labor} hergestellt.\nStatt eines Schlüssels trägt man vielleicht einen {Chip} unter der {Haut}.\nVielleicht leben Menschen eines Tages auf einem anderen {Planeten}.\nEin {Fünftel} der Menschen wird über 65 sein; das sind 20 Prozent."
+  },
+  {
+   "id": "e2",
+   "ub": "1c",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Über die Zeit sprechen",
+   "h": "Welcher Ausdruck passt? Wählen Sie.",
+   "en": "Choose the expression that fits.",
+   "fa": "عبارت مناسب را انتخاب کنید.",
+   "rule": "Match the time word to the tense: future (übermorgen, bald, möglicherweise), past (früher, damals, vorgestern), present (im Moment).",
+   "ruleFa": "قید زمان را با زمان جمله هماهنگ کنید: آینده مثل übermorgen و bald، گذشته مثل früher، damals و vorgestern.",
+   "type": "choice",
+   "lines": true,
+   "text": "Das Konzert ist [übermorgen*|vorgestern|damals], also in zwei Tagen.\n[Früher*|Zukünftig|Bald] gab es in unserer Stadt keine Fußgängerzone.\nIch freue mich [auf*|über|an] die Reise im Sommer.\n[Möglicherweise*|Längst|Damals] gibt es in zehn Jahren kein Bargeld mehr.\nDieses Problem ist [längst*|bald|übermorgen] gelöst: Schon vor Jahren hat man es behoben."
+  },
+  {
+   "id": "e3",
+   "ub": "7d",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Orte in der Stadt",
+   "h": "Welcher Ort passt? Ordnen Sie zu.",
+   "en": "Which place fits? Match them.",
+   "fa": "کدام جا مناسب است؟ جفت کنید.",
+   "rule": "Describe a place by its function; learn the noun with its article and think of the typical activity.",
+   "ruleFa": "جا را با کارکردش یاد بگیرید و اسم را همراه artikel حفظ کنید.",
+   "type": "match",
+   "pairs": [
+    [
+     "Hier sieht man Clowns und Artisten.",
+     "der Zirkus"
+    ],
+    [
+     "Hier gibt man gefundene Sachen ab.",
+     "das Fundbüro"
+    ],
+    [
+     "Hier kann man auch bei schlechtem Wetter schwimmen.",
+     "das Hallenbad"
+    ],
+    [
+     "Hier betreuen Erzieherinnen kleine Kinder.",
+     "die Kindertagesstätte"
+    ],
+    [
+     "Hier kann man günstige Abendkurse besuchen.",
+     "die Volkshochschule"
+    ],
+    [
+     "Hier leben ältere Menschen, die Hilfe brauchen.",
+     "das Altenheim"
+    ],
+    [
+     "In dieser Zone dürfen keine Autos fahren.",
+     "die Fußgängerzone"
+    ]
+   ],
+   "extra": [
+    "der Kiosk",
+    "der Tierpark"
+   ]
+  },
+  {
+   "id": "e4",
+   "ub": "WB",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Nomen mit -heit und -keit",
+   "h": "Bilden Sie aus dem Adjektiv ein Nomen.",
+   "en": "Form a noun from the adjective in brackets.",
+   "fa": "از صفت داخل قوس اسم بسازید.",
+   "rule": "Adjective + -heit or -keit gives a feminine noun. After -ig, -lich, -bar and -sam always -keit (die Möglichkeit, die Aufmerksamkeit).",
+   "ruleFa": "صفت + heit یا keit اسم مؤنث می‌سازد: die. بعد از -ig، -lich، -bar و -sam همیشه keit می‌آید.",
+   "type": "gap",
+   "lines": true,
+   "text": "Für meine {Gesundheit} will ich mehr Sport machen. (gesund)\nIn dieser Stadt gibt es viele {Möglichkeiten}, etwas zu unternehmen. (möglich)\nDie {Schönheit} der Berge hat mich beeindruckt. (schön)\nIm Verkehr ist {Sicherheit} das Wichtigste. (sicher)\nWegen der {Freundlichkeit} der Nachbarn fühle ich mich wohl. (freundlich)\nDie {Wirklichkeit} sieht oft anders aus als der Plan. (wirklich)"
+  },
+  {
+   "id": "e5",
+   "ub": "7a · 7b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Stadt der Zukunft",
+   "h": "Ergänzen Sie den Text mit den Wörtern aus dem Kasten.",
+   "en": "Complete the text with the words from the box.",
+   "fa": "متن را با واژه‌های چوکات کامل کنید.",
+   "rule": "Compound nouns take the article of the last word: die Verkehrssituation, der Wohnraum, die Solarzelle.",
+   "ruleFa": "در اسم‌های مرکب artikel را آخرین جزء مشخص می‌کند: die Verkehrssituation، der Wohnraum، die Solarzelle.",
+   "type": "gap",
+   "bank": true,
+   "lines": true,
+   "text": "Die {Verkehrssituation} in der Innenstadt ist morgens oft schlecht, weil viele Autos unterwegs sind.\nFür junge Familien fehlt in großen Städten bezahlbarer {Wohnraum}.\nAuf den Dächern erzeugen {Solarzellen} Strom.\nMehr Grün und weniger Lärm verbessern die {Lebensqualität}.\nWer kein Auto hat, braucht Busse und Bahnen; das ist ein wichtiges Thema der {Mobilität}."
+  },
+  {
+   "id": "e6",
+   "ub": "3c",
+   "sec": "Grammatik",
+   "tag": "futur",
+   "t": "Gute Vorsätze",
+   "h": "Ergänzen Sie werden und das Verb im Infinitiv.",
+   "en": "Fill in the correct form of werden and the infinitive.",
+   "fa": "شکل درست werden و مصدر فعل را بنویسید.",
+   "rule": "Futur I = werden (position 2) + infinitive at the end: Ich werde … verbringen.",
+   "ruleFa": "Futur I = werden در جایگاه دوم + مصدر در آخر جمله.",
+   "type": "gap",
+   "lines": true,
+   "text": "Ich {werde} im neuen Jahr weniger Zeit am Handy {verbringen}. (werden / verbringen)\nWas {wirst} du in der Zukunft anders {machen}? (werden / machen)\nMia {wird} ab Januar jeden Tag eine halbe Stunde {laufen}. (werden / laufen)\nWir {werden} im Sommer ein kleines Haus {mieten}. (werden / mieten)\nIm Herbst {werdet} ihr uns sicher {besuchen}. (werden / besuchen)\nDie Kinder {werden} bald allein zur Schule {gehen}. (werden / gehen)"
+  },
+  {
+   "id": "e7",
+   "ub": "3d",
+   "sec": "Grammatik",
+   "tag": "futur",
+   "t": "Morgen … Futur I",
+   "h": "Bilden Sie Sätze im Futur I.",
+   "en": "Build sentences in the Futur I.",
+   "fa": "جمله‌ها را در Futur I بسازید.",
+   "rule": "After the time word at position 1 comes werden (position 2), then the subject, the rest and the infinitive at the end.",
+   "ruleFa": "بعد از قید زمان در جایگاه اول، werden در جایگاه دوم می‌آید، بعد فاعل، بقیه و مصدر در آخر.",
+   "type": "build",
+   "items": [
+    [
+     "Start „Morgen“: ich / früh aufstehen",
+     "Morgen werde ich früh aufstehen"
+    ],
+    [
+     "Start „Nächstes Jahr“: wir / ein Haus kaufen",
+     "Nächstes Jahr werden wir ein Haus kaufen"
+    ],
+    [
+     "Start „In Zukunft“: du / mehr Zeit haben",
+     "In Zukunft wirst du mehr Zeit haben"
+    ],
+    [
+     "Start „Bald“: die Stadt / grüner sein",
+     "Bald wird die Stadt grüner sein"
+    ],
+    [
+     "Start „Im Jahr 2050“: viele Menschen / im Homeoffice arbeiten",
+     "Im Jahr 2050 werden viele Menschen im Homeoffice arbeiten"
+    ]
+   ]
+  },
+  {
+   "id": "e8",
+   "ub": "5b · 5c",
+   "sec": "Grammatik",
+   "tag": "n-dekl",
+   "t": "Mit n oder ohne n?",
+   "h": "Welche Form ist richtig? Wählen Sie.",
+   "en": "Choose the correct form.",
+   "fa": "شکل درست را انتخاب کنید.",
+   "rule": "n-Deklination nouns end in -(e)n in the accusative, dative and genitive. Watch out: der Bürgermeister is not an n-noun!",
+   "ruleFa": "اسم‌های n-Deklination در اکوزاتیو، داتیو و ژنیتیو پسوند -n یا -en می‌گیرند. دقت: der Bürgermeister جزو آن‌ها نیست!",
+   "type": "choice",
+   "lines": true,
+   "text": "Ich habe den neuen [Praktikanten*|Praktikant|Praktikantes] schon gesehen.\nWir haben dem [Nachbarn*|Nachbar|Nachbars] Blumen mitgebracht.\nDer Zoo hat einen jungen [Elefanten*|Elefant|Elefantn] bekommen.\nKennst du den [Herrn*|Herr|Herren] dort am Kiosk?\nIch spreche oft mit dem [Studenten*|Student|Studente] aus Spanien.\nDie Zeitung hat den [Bürgermeister*|Bürgermeisters|Bürgermeistern] interviewt."
+  },
+  {
+   "id": "e9",
+   "ub": "5a",
+   "sec": "Grammatik",
+   "tag": "n-dekl",
+   "t": "Der Akkusativ",
+   "h": "Ordnen Sie dem Nominativ den Akkusativ zu.",
+   "en": "Match each nominative with its accusative form.",
+   "fa": "هر نومیناتیو را با شکل اکوزاتیوش جفت کنید.",
+   "rule": "Typical n-nouns get -n/-en in the accusative. Masculine nouns like der Lehrer or der Computer stay unchanged.",
+   "ruleFa": "اسم‌های n-Deklination در اکوزاتیو -n یا -en می‌گیرند. اما اسم‌هایی مثل der Lehrer بدون تغییرند.",
+   "type": "match",
+   "pairs": [
+    [
+     "der Kunde",
+     "den Kunden"
+    ],
+    [
+     "der Mensch",
+     "den Menschen"
+    ],
+    [
+     "der Name",
+     "den Namen"
+    ],
+    [
+     "der Löwe",
+     "den Löwen"
+    ],
+    [
+     "der Architekt",
+     "den Architekten"
+    ],
+    [
+     "der Doktorand",
+     "den Doktoranden"
+    ],
+    [
+     "der Lehrer",
+     "den Lehrer"
+    ]
+   ]
+  },
+  {
+   "id": "e10",
+   "ub": "8b",
+   "sec": "Grammatik",
+   "tag": "relativ",
+   "t": "Relativsätze im Dativ",
+   "h": "Welches Relativpronomen ist richtig? Wählen Sie.",
+   "en": "Choose the correct relative pronoun.",
+   "fa": "ضمیر موصولی درست را انتخاب کنید.",
+   "rule": "Dative relative pronouns: dem (m./n.), der (f.), denen (Pl.). The verb of the clause (helfen, schenken, gratulieren) requires the dative.",
+   "ruleFa": "ضمیرهای موصولی داتیو: dem برای مذکر و خنثی، der برای مؤنث، denen برای جمع. فعل‌هایی مثل helfen، schenken، gratulieren داتیو می‌خواهند.",
+   "type": "choice",
+   "lines": true,
+   "text": "Das ist der Nachbar, [dem*|der|denen] ich oft Brötchen mitbringe.\nFrau Roth ist die Kollegin, [der*|dem|denen] ich meine Idee zuerst erzählt habe.\nDie Kinder, [denen*|der|dem] wir Bücher geschenkt haben, haben sich sehr gefreut.\nDas Kind, [dem*|der|den] ich oft helfe, wohnt im zweiten Stock.\nWir haben zwei Freunde, [denen*|dem|der] wir jedes Jahr zum Geburtstag gratulieren."
+  },
+  {
+   "id": "e11",
+   "ub": "8d",
+   "sec": "Grammatik",
+   "tag": "relativ",
+   "t": "Präposition + Relativpronomen",
+   "h": "Ergänzen Sie die Relativsätze mit Präposition.",
+   "en": "Complete the relative clauses with preposition + relative pronoun.",
+   "fa": "جمله‌های موصولی را با حرف اضافه + ضمیر موصولی کامل کنید.",
+   "rule": "The preposition stands in front of the relative pronoun and decides the case: in dem (Dativ), auf das (Akkusativ), mit der (Dativ).",
+   "ruleFa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت دستوری را تعیین می‌کند: in dem با داتیو، auf das با اکوزاتیو، mit der با داتیو.",
+   "type": "gap",
+   "bank": true,
+   "lines": true,
+   "text": "Der Park, {in dem} ich jeden Morgen jogge, ist sehr groß.\nDas ist die Freundin, {mit der} ich nach Wien fahre.\nWo ist das Konzert, {auf das} du dich so freust?\nDas sind die Nachbarn, {von denen} ich dir erzählt habe.\nDer Chef, {für den} ich arbeite, ist sehr nett.\nDie Ideen, {über die} wir gestern gesprochen haben, gefallen mir."
+  },
+  {
+   "id": "e12",
+   "ub": "8e",
+   "sec": "Grammatik",
+   "tag": "relativ",
+   "t": "Meine Stadt beschreiben",
+   "h": "Bilden Sie Relativsätze.",
+   "en": "Build sentences with a relative clause.",
+   "fa": "جمله‌های موصولی بسازید.",
+   "rule": "Main clause + comma + preposition + pronoun + subject … + verb at the end.",
+   "ruleFa": "جملهٔ اصلی + ویرگول + حرف اضافه + ضمیر + فاعل … + فعل در آخر.",
+   "type": "build",
+   "items": [
+    [
+     "Das ist die Freundin. (Ich freue mich auf sie.)",
+     "Das ist die Freundin auf die ich mich freue"
+    ],
+    [
+     "Dort steht der Mann. (Ich habe mit ihm gesprochen.)",
+     "Dort steht der Mann mit dem ich gesprochen habe"
+    ],
+    [
+     "Wir haben ein Café. (Wir treffen uns oft in ihm.)",
+     "Wir haben ein Café in dem wir uns oft treffen"
+    ],
+    [
+     "Das ist der Chip. (Man bezahlt mit ihm.)",
+     "Das ist der Chip mit dem man bezahlt"
+    ],
+    [
+     "Ich kenne eine Frau. (Ich arbeite bei ihr.)",
+     "Ich kenne eine Frau bei der ich arbeite"
+    ]
+   ]
+  },
+  {
+   "id": "e13",
+   "ub": "2a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "exam": "B1",
+   "t": "Unsere Zukunft",
+   "h": "Welche Überschrift passt zu welchem Text? Zwei Überschriften bleiben übrig.",
+   "en": "Match each text to a headline. Two headlines are left over.",
+   "fa": "برای هر متن سرنام مناسب را انتخاب کنید. دو سرنام اضافه است.",
+   "rule": "Find the topic sentence of each text and ignore details; one headline often looks right at first glance but only fits part of a text.",
+   "ruleFa": "جملهٔ اصلی هر متن را پیدا کنید و جزئیات را نادیده بگیرید؛ گاهی سرنامی در نگاه اول درست معلوم می‌شود ولی فقط بخشی از متن را می‌پوشاند.",
+   "type": "match",
+   "long": true,
+   "pairs": [
+    [
+     "Ich glaube, dass wir in zwanzig Jahren kaum noch selbst Auto fahren. Die Autos werden uns abholen und bringen, und wir können unterwegs lesen oder schlafen.",
+     "Autos ohne Fahrer"
+    ],
+    [
+     "In meinem Beruf wird sich viel ändern. Roboter werden in Krankenhäusern einfache Arbeiten machen, aber Ärzte und Pfleger wird man weiter brauchen, weil Menschen Nähe wollen.",
+     "Roboter helfen im Krankenhaus"
+    ],
+    [
+     "Die Städte werden grüner sein, vermute ich. Auf vielen Dächern werden Gärten wachsen, und im Zentrum wird es kaum noch Parkplätze geben.",
+     "Mehr Grün statt Parkplätze"
+    ],
+    [
+     "Lernen wird sich verändern: Kinder werden mit Tablets arbeiten und online mit Schulen in anderen Ländern sprechen. Ich finde das spannend, hoffe aber, dass es weiter echte Lehrer gibt.",
+     "Schule der Zukunft"
+    ]
+   ],
+   "extra": [
+    "Fliegende Taxis über der Stadt",
+    "Bargeld wird abgeschafft"
+   ]
+  },
+  {
+   "id": "e14",
+   "ub": "3f · 4b",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Vorsätze besprechen",
+   "h": "Ordnen Sie das Gespräch über gute Vorsätze.",
+   "en": "Put the conversation about resolutions in the correct order.",
+   "fa": "گفتگو دربارهٔ تصمیم‌های خوب را مرتب کنید.",
+   "rule": "Question -> answer -> doubt -> idea -> agreement -> plan. Futur I and wollen show intentions.",
+   "ruleFa": "سوال ← جواب ← تردید ← پیشنهاد ← موافقت ← پلان. Futur I و wollen قصد را نشان می‌دهند.",
+   "type": "order",
+   "items": [
+    "Hast du dir für das neue Jahr etwas vorgenommen?",
+    "Ja, ich werde endlich mehr Sport machen.",
+    "Das hast du dir letztes Jahr auch vorgenommen. Wie willst du es diesmal schaffen?",
+    "Ich werde mich mit einer Freundin verabreden, damit ich nicht aufgebe.",
+    "Gute Idee! Dann werde ich mitkommen. Wann fangen wir an?",
+    "Gleich nächste Woche, am Montag um sechs Uhr."
+   ]
+  }
+ ],
+ "listen": [
+  {
+   "id": "L1",
+   "title": "Gute Vorsätze für das neue Jahr",
+   "sub": "Dialogue · New Year's Eve",
+   "lines": [
+    [
+     "T",
+     "Hast du dir für das neue Jahr schon etwas vorgenommen?"
+    ],
+    [
+     "C",
+     "Ja, ich werde endlich mehr Sport machen. Ab Januar gehe ich dreimal pro Woche ins Hallenbad."
+    ],
+    [
+     "T",
+     "Das habe ich letztes Jahr auch gesagt, und im Februar war alles vorbei."
+    ],
+    [
+     "C",
+     "Dann brauchst du eine Verabredung, die dich motiviert. Ich werde mit meinem Kollegen schwimmen, dem ich versprochen habe, nicht abzusagen."
+    ],
+    [
+     "T",
+     "Gute Idee. Ich suche mir auch einen Partner. Mein Nachbar, mit dem ich oft spreche, joggt sehr gern."
+    ],
+    [
+     "C",
+     "Siehst du? Ihr werdet euch gegenseitig helfen."
+    ],
+    [
+     "T",
+     "Und was ist dein zweiter Vorsatz?"
+    ],
+    [
+     "C",
+     "Ich werde weniger Zeit am Handy verbringen. Das wird bestimmt am schwersten."
+    ]
+   ],
+   "q": [
+    [
+     "Wie oft will der Mann Sport machen?",
+     [
+      "Einmal pro Woche",
+      "Dreimal pro Woche",
+      "Jeden Tag"
+     ],
+     1
+    ],
+    [
+     "Wohin geht er?",
+     [
+      "Ins Fitnessstudio",
+      "Ins Hallenbad",
+      "In den Park"
+     ],
+     1
+    ],
+    [
+     "Mit wem will er schwimmen?",
+     [
+      "Mit seinem Kollegen",
+      "Mit seiner Schwester",
+      "Allein"
+     ],
+     0
+    ],
+    [
+     "Was wird am schwersten?",
+     [
+      "Früh aufstehen",
+      "Weniger Zeit am Handy",
+      "Mehr Sport"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "Stadtführung im neuen Viertel",
+   "sub": "Announcement · guided tour",
+   "lines": [
+    [
+     "J",
+     "Herzlich willkommen im neuen Stadtviertel am Fluss! Hier, wo früher alte Lagerhäuser standen, leben heute rund zweitausend Menschen."
+    ],
+    [
+     "J",
+     "Das Gebäude links ist das Hallenbad, das im Frühjahr eröffnet wurde. Gleich daneben sehen Sie die Kindertagesstätte, in die über hundert Kinder gehen."
+    ],
+    [
+     "J",
+     "Auf den Dächern liegen Solarzellen, mit denen das ganze Viertel Strom erzeugt. Autos dürfen hier nur langsam fahren, deshalb ist es sehr ruhig."
+    ],
+    [
+     "J",
+     "Am Ende des Rundgangs gibt es Kaffee im Kiosk am Park."
+    ]
+   ],
+   "q": [
+    [
+     "Was stand früher im Viertel?",
+     [
+      "Lagerhäuser",
+      "Schulen",
+      "Hotels"
+     ],
+     0
+    ],
+    [
+     "Wie viele Menschen leben dort heute?",
+     [
+      "Etwa tausend",
+      "Etwa zweitausend",
+      "Etwa zehntausend"
+     ],
+     1
+    ],
+    [
+     "Wozu dienen die Solarzellen?",
+     [
+      "Sie erzeugen Strom",
+      "Sie wärmen das Wasser",
+      "Sie sind nur Dekoration"
+     ],
+     0
+    ],
+    [
+     "Wo gibt es am Ende Kaffee?",
+     [
+      "Im Hallenbad",
+      "Im Kiosk am Park",
+      "In der Kindertagesstätte"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "Umfrage: Wie sieht die Zukunft aus?",
+   "sub": "Radio survey · 3 speakers · exam style",
+   "lines": [
+    [
+     "T",
+     "Ich glaube, dass die meisten Menschen in Zukunft von zu Hause aus arbeiten werden. Dann braucht man weniger Büros, und es gibt weniger Verkehr in der Stadt."
+    ],
+    [
+     "J",
+     "Ich wünsche mir eine Stadt mit viel Grün. Auf den Dächern werden Solarzellen Strom liefern, und die Autos werden leise und elektrisch fahren."
+    ],
+    [
+     "I",
+     "Nächstes Jahr werde ich endlich Piano lernen. Ich habe mir fest vorgenommen, jeden Tag zu üben, denn Musik hilft mir, mich zu entspannen."
+    ]
+   ],
+   "statements": [
+    "Ich denke, dass viele Menschen in Zukunft zu Hause arbeiten.",
+    "Ich glaube, dass es bald keine Autos mehr gibt.",
+    "Ich wünsche mir mehr Grün und saubere Energie in der Stadt.",
+    "Ich möchte ein Instrument lernen, um mich besser zu entspannen.",
+    "Ich werde nächstes Jahr in eine andere Stadt ziehen.",
+    "Ich glaube, dass wir bald auf anderen Planeten leben."
+   ],
+   "key": [
+    0,
+    2,
+    3
+   ]
+  }
+ ],
+ "pron": {
+  "title": "Aussprache: Vokallänge vor ss/ß",
+  "en": "Before ß the vowel is usually long (Fuß, Straße); before ss it is short (Fluss, Wasser). Listen: is the vowel before ss/ß long or short?",
+  "fa": "قبل از ß معمولاً مصوت بلند است: Fuß، Straße. قبل از ss کوتاه است: Fluss، Wasser. گوش کنید: مصوت قبل از ss یا ß بلند است یا کوتاه؟",
+  "opts": [
+   "lang",
+   "kurz"
+  ],
+  "items": [
+   [
+    "Fuß",
+    "lang"
+   ],
+   [
+    "Fluss",
+    "kurz"
+   ],
+   [
+    "Straße",
+    "lang"
+   ],
+   [
+    "Wasser",
+    "kurz"
+   ],
+   [
+    "Spaß",
+    "lang"
+   ],
+   [
+    "Pass",
+    "kurz"
+   ],
+   [
+    "Größe",
+    "lang"
+   ],
+   [
+    "müssen",
+    "kurz"
+   ],
+   [
+    "Grüße",
+    "lang"
+   ],
+   [
+    "Kuss",
+    "kurz"
+   ],
+   [
+    "Schlüssel",
+    "kurz"
+   ],
+   [
+    "Süßes",
+    "lang"
+   ]
+  ]
+ },
+ "dict": [
+  "Im nächsten Jahr werde ich mehr Zeit mit meiner Familie verbringen.",
+  "Mein Nachbar, dem ich oft helfe, arbeitet als Journalist.",
+  "Der Praktikant, mit dem ich gesprochen habe, kommt aus Spanien.",
+  "In zwanzig Jahren werden wir wahrscheinlich viel häufiger im Homeoffice arbeiten.",
+  "Das Konzert, auf das ich mich freue, findet im Tierpark statt.",
+  "Der Bürgermeister hat den neuen Kollegen und den Studenten begrüßt."
+ ],
+ "writing": {
+  "task": "Sie haben im Radio eine Sendung über „Gute Vorsätze“ gehört. Schreiben Sie einen Beitrag für das Online-Gästebuch (ca. 80 Wörter): Was haben Sie sich vorgenommen? Warum? Wer hilft Ihnen dabei?",
+  "en": "You heard a radio programme about „good resolutions“. Write a post for the online guestbook (about 80 words): what have you resolved to do, why, and who will help you?",
+  "fa": "شما در راډیو برنامه‌ای دربارهٔ «تصمیم‌های خوب» شنیده‌اید. برای دفتر مهمان آنلاین نوشته‌ای بنویسید، حدود ۸۰ کلمه: چه تصمیمی گرفته‌اید؟ چرا؟ چه کسی به شما کمک می‌کند؟",
+  "min": 60,
+  "max": 100,
+  "model": "Ich habe mir für das neue Jahr viel vorgenommen. Ich werde jeden Morgen eine halbe Stunde joggen, weil ich fitter werden will. Außerdem werde ich meinem Nachbarn öfter helfen, denn er ist schon alt. Mein Kollege, mit dem ich oft Mittagspause mache, will auch mehr Sport treiben. Vielleicht werden wir zusammen laufen. Das ist ein Vorsatz, den ich bestimmt schaffe, weil ich nicht allein bin. Im Sommer werde ich dann hoffentlich viel gesünder sein.",
+  "checks": [
+   [
+    "Futur I with werden",
+    "\\b(werde|wirst|wird|werden|werdet)\\b"
+   ],
+   [
+    "A relative clause",
+    ",\\s*(mit dem|den|dem|der|die|das|denen)\\s+\\w+"
+   ],
+   [
+    "An n-declension noun",
+    "\\b(Nachbarn|Kollegen|Studenten|Menschen|Herrn|Praktikanten)\\b"
+   ],
+   [
+    "The word Vorsatz / vornehmen",
+    "vorgenommen|Vorsatz|vornehmen"
+   ],
+   [
+    "A reason with weil/denn",
+    "\\bweil\\b|\\bdenn\\b"
+   ]
+  ]
+ },
+ "speaking": [
+  {
+   "task": "Sprechen Sie über die Zukunft: Wie werden wir im Jahr 2050 leben, wohnen und arbeiten? Nennen Sie zwei Vermutungen.",
+   "en": "Talk about the future: how will we live, housing and work in 2050? Give two predictions.",
+   "fa": "دربارهٔ آینده صحبت کنید: در سال ۲۰۵۰ چگونه زندگی، سکونت و کار خواهیم کرد؟ دو پیش‌بینی بگویید.",
+   "redemittel": [
+    "Es wird wahrscheinlich …",
+    "Ich kann mir vorstellen, dass …",
+    "Im Vergleich zu heute …",
+    "Es wäre toll, wenn …"
+   ],
+   "model": "Ich kann mir vorstellen, dass wir im Jahr 2050 viel mehr von zu Hause aus arbeiten werden. Im Vergleich zu heute wird es weniger Autos in den Städten geben, weil Busse und Bahnen besser sein werden. Möglicherweise werden auch viele Menschen in kleinen Wohnungen mit Solarzellen auf dem Dach leben. Es wäre toll, wenn die Städte dann grüner und leiser wären."
+  },
+  {
+   "task": "Stellen Sie ein Lied vor, das Sie gern hören. Beschreiben Sie Musik und Text und sagen Sie, warum es Ihnen gefällt.",
+   "en": "Present a song you like. Describe the music and the lyrics and say why you like it.",
+   "fa": "آهنگی را که دوست دارید معرفی کنید. موسیقی و متن را توصیف کنید و بگویید چرا آن را دوست دارید.",
+   "redemittel": [
+    "Ich finde das Lied toll / ganz okay / kitschig.",
+    "Mir gefällt das Lied besonders wegen …",
+    "Die Melodie ist …",
+    "Der Text ist leicht verständlich."
+   ],
+   "model": "Mein Lieblingslied ist ein ruhiges Lied mit Klavier und Gitarre. Ich finde die Melodie wunderschön, besonders die Stelle im Refrain. Der Text ist leicht verständlich und handelt von einem Freund, mit dem man alles teilen kann. Mir gefällt das Lied insgesamt sehr gut, weil es mich nach einem langen Tag beruhigt."
+  }
+ ],
+ "contrast": [
+  {
+   "de": "Nächstes Jahr werde ich mehr Sport machen.",
+   "en": "Next year I will do more sport.",
+   "fa": "سال آینده بیشتر ورزش خواهم کرد.",
+   "note": "The Futur I needs werden in position 2 and the infinitive at the very end. In everyday German (and Persian) the present tense with a time word is just as common: „Nächstes Jahr mache ich mehr Sport.“ Persian future with خواهد is mostly written language.",
+   "noteFa": "Futur I به werden در جایگاه دوم و مصدر در آخر جمله ضرورت دارد. در آلمانی و دری گفتاری اغلب زمان حال + قید زمان به کار می‌رود: «Nächstes Jahr mache ich mehr Sport» = «سال آینده بیشتر ورزش می‌کنم». آیندهٔ دری با «خواهد» بیشتر نوشتاری است."
+  },
+  {
+   "de": "Das ist die Frau, mit der ich arbeite.",
+   "en": "That is the woman with whom I work.",
+   "fa": "این همان خانمی است که با او کار می‌کنم.",
+   "note": "In German the preposition moves in front of the relative pronoun (mit der), and its case follows from the preposition. Persian uses the invariable „که“ and repeats the person with a pronoun after the preposition („با او“).",
+   "noteFa": "در آلمانی حرف اضافه قبل از ضمیر موصولی می‌آید، مثل mit der، و حالت دستوری ضمیر از حرف اضافه تعیین می‌شود. در دری «که» ثابت است و بعد از حرف اضافه ضمیر شخصی تکرار می‌شود: «با او»."
+  }
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Artikel",
+   "title": "So werden wir in zwanzig Jahren leben",
+   "text": "Forscher gehen davon aus, dass sich unser Alltag in den nächsten zwanzig Jahren stark verändern wird. Die Prognose lautet: Die Städte werden grüner, und der Verkehr wird ruhiger sein. Viele Menschen werden mit Bahn, Fahrrad oder selbstfahrenden Elektrobussen unterwegs sein, denn die Fußgängerzonen wachsen, und Autos werden aus den Stadtvierteln verschwinden.\n\nAuch die Arbeit verändert sich. Das Homeoffice wird für viele selbstverständlich sein: Ein Fünftel aller Beschäftigten wird möglicherweise von zu Hause aus arbeiten. Die Lebensqualität soll dadurch steigen, weil man weniger Zeit im Stau verbringt. Ein Nachteil könnte allerdings sein, dass die Kollegen sich seltener begegnen.\n\nIm Gesundheitsbereich helfen neue Chips und kleine Geräte auf der Haut, die ständig den Puls messen. Der Arzt, dem ein Patient sein Messgerät schickt, erkennt eine Krankheit viel früher. Und die Solarzellen auf den Dächern, von denen heute noch wenige zu sehen sind, werden bald fast jedes Haus mit Strom versorgen.\n\nEin Professor erklärt: „Niemand weiß genau, was passieren wird. Voraussichtlich werden wir aber nicht weniger, sondern anders arbeiten und leben.“ Spannend bleibt es auf jeden Fall.",
+   "gloss": [
+    [
+     "Prognose",
+     "forecast",
+     "پیش‌بینی"
+    ],
+    [
+     "Fußgängerzonen",
+     "pedestrian zones",
+     "مناطق پیاده‌رو"
+    ],
+    [
+     "Stadtvierteln",
+     "city districts",
+     "ناحیه‌های شهر"
+    ],
+    [
+     "Homeoffice",
+     "working from home",
+     "کار در خانه"
+    ],
+    [
+     "Fünftel",
+     "one fifth",
+     "یک پنجم"
+    ],
+    [
+     "möglicherweise",
+     "possibly",
+     "شاید، احتمالاً"
+    ],
+    [
+     "Lebensqualität",
+     "quality of life",
+     "کیفیت زندگی"
+    ],
+    [
+     "begegnen",
+     "to meet",
+     "برخورد کردن، دیدن"
+    ],
+    [
+     "Solarzellen",
+     "solar cells",
+     "سلول‌های آفتابی"
+    ],
+    [
+     "Voraussichtlich",
+     "probably",
+     "احتمالاً"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Die Forscher glauben, dass die Städte grüner werden.",
+       true
+      ],
+      [
+       "Die Fußgängerzonen werden kleiner.",
+       false
+      ],
+      [
+       "Ein Fünftel der Beschäftigten wird vielleicht im Homeoffice arbeiten.",
+       true
+      ],
+      [
+       "Ein möglicher Nachteil des Homeoffice ist, dass man sich seltener trifft.",
+       true
+      ],
+      [
+       "Der Professor weiß ganz genau, was passieren wird.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Womit werden viele Menschen unterwegs sein?",
+       [
+        "Mit Bahn, Fahrrad oder Elektrobussen",
+        "Nur mit dem Auto",
+        "Nur zu Fuß"
+       ],
+       0
+      ],
+      [
+       "Warum soll die Lebensqualität steigen?",
+       [
+        "Man hat weniger Stau.",
+        "Die Arbeit wird länger.",
+        "Es gibt weniger Strom."
+       ],
+       0
+      ],
+      [
+       "Was sollen die Chips auf der Haut tun?",
+       [
+        "Musik spielen",
+        "Den Puls messen",
+        "Das Wetter vorhersagen"
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie viele Jahre betrifft die Prognose im Text?",
+       "20/zwanzig"
+      ],
+      [
+       "Was werden Solarzellen auf den Dächern liefern?",
+       "Strom"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Blog",
+   "title": "Meine Vorsätze für das neue Jahr",
+   "text": "Silvester ist für mich immer ein guter Anlass, über das Leben nachzudenken. Dieses Jahr habe ich mir drei Dinge vorgenommen. Erstens werde ich weniger Zeit am Handy verbringen. Zweitens werde ich jede Woche zweimal laufen gehen, denn ich möchte fitter werden. Drittens werde ich endlich Spanisch lernen.\n\nIch weiß, dass viele Vorsätze nach drei Wochen vergessen sind. Meine Freundin Sara, der ich davon erzählt habe, sagt immer: „Die Ausrede ist schnell gefunden, die Gewohnheit dauert länger.“ Sie hat recht. Deshalb habe ich einen Plan gemacht und hänge ihn an die Wand.\n\nDer Kurs, für den ich mich angemeldet habe, beginnt schon im Januar in der Volkshochschule. Das Laufen mache ich mit meinem Nachbarn, mit dem ich mich jeden Dienstag und Samstag um sieben Uhr treffe. So wird es mir bestimmt gelingen, nicht aufzugeben.\n\nAm Ende des Jahres schreibe ich hier, was ich realisiert habe und was nicht. Habt ihr auch Vorsätze? Schreibt sie mir in die Kommentare! Vielleicht kann ich euch mit meinem Plan helfen, und wir motivieren uns gegenseitig.",
+   "gloss": [
+    [
+     "Silvester",
+     "New Year's Eve",
+     "شب سال نو، شب اول جدی"
+    ],
+    [
+     "Anlass",
+     "occasion",
+     "مناسبت"
+    ],
+    [
+     "nachzudenken",
+     "to think about",
+     "فکر کردن"
+    ],
+    [
+     "vorgenommen",
+     "resolved, decided",
+     "تصمیم گرفته"
+    ],
+    [
+     "Vorsätze",
+     "resolutions",
+     "تصمیم‌ها برای سال نو"
+    ],
+    [
+     "Ausrede",
+     "excuse",
+     "بهانه"
+    ],
+    [
+     "Gewohnheit",
+     "habit",
+     "عادت"
+    ],
+    [
+     "Volkshochschule",
+     "adult education centre",
+     "مرکز آموزش بزرگسالان"
+    ],
+    [
+     "gelingen",
+     "to succeed",
+     "موفق شدن"
+    ],
+    [
+     "realisiert",
+     "realised, achieved",
+     "عملی کرده"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Die Autorin hat sich drei Vorsätze vorgenommen.",
+       true
+      ],
+      [
+       "Sie will mehr Zeit am Handy verbringen.",
+       false
+      ],
+      [
+       "Sie wird jede Woche zweimal laufen gehen.",
+       true
+      ],
+      [
+       "Der Sprachkurs beginnt im Sommer.",
+       false
+      ],
+      [
+       "Sie läuft zusammen mit ihrem Nachbarn.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was sagt Sara?",
+       [
+        "Vorsätze sind unwichtig.",
+        "Eine Ausrede ist schnell da, eine Gewohnheit braucht Zeit.",
+        "Man soll nie laufen."
+       ],
+       1
+      ],
+      [
+       "Wo findet der Kurs statt?",
+       [
+        "In der Volkshochschule",
+        "Im Hallenbad",
+        "Im Altenheim"
+       ],
+       0
+      ],
+      [
+       "Was möchte die Autorin am Ende des Jahres tun?",
+       [
+        "Einen Preis gewinnen",
+        "Umziehen",
+        "Berichten, was sie geschafft hat"
+       ],
+       2
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Welche Sprache will die Autorin lernen?",
+       "Spanisch"
+      ],
+      [
+       "Um wie viel Uhr trifft sie ihren Nachbarn?",
+       "7/sieben/7 Uhr/sieben Uhr"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Gute Vorsätze zu Silvester",
+  "scene": "Du feierst Silvester mit einer Freundin. Ihr sprecht über eure Pläne und Vorsätze für das neue Jahr.",
+  "sceneEn": "You are celebrating New Year's Eve with a friend. You talk about your plans and resolutions for the new year.",
+  "sceneFa": "تو شب سال نو را با یک دوست جشن می‌گیری. دربارهٔ پلان‌ها و تصمیم‌هایتان برای سال نو صحبت می‌کنید.",
+  "turns": [
+   {
+    "p": "Hallo! Frohes neues Jahr bald! Hast du dir etwas für das neue Jahr vorgenommen?",
+    "voice": "T",
+    "task": "Say that you will do more sport next year (use werden).",
+    "taskFa": "بگو سال آینده بیشتر ورزش خواهی کرد (با werden).",
+    "model": "Ja, ich werde im neuen Jahr mehr Sport machen.",
+    "need": [
+     [
+      "werden",
+      "werde"
+     ],
+     [
+      "sport / exercise",
+      "sport|laufen|joggen|fitness|schwimmen|bewegung|training"
+     ]
+    ]
+   },
+   {
+    "p": "Das ist ein guter Vorsatz. Aber schaffst du das wirklich? Viele geben nach ein paar Wochen auf.",
+    "voice": "C",
+    "task": "Say that you will run with a friend twice a week.",
+    "taskFa": "بگو با یک دوست هفته‌ای دوبار می‌دوی.",
+    "model": "Ja, ich werde zweimal pro Woche mit einer Freundin laufen gehen.",
+    "need": [
+     [
+      "twice / a week",
+      "zweimal|2 ?mal|zwei ?mal|woche|wöchentlich"
+     ],
+     [
+      "with a friend",
+      "mit|freund|zusammen"
+     ]
+    ]
+   },
+   {
+    "p": "Das klingt gut. Und was meinst du: Wie wird die Welt in zwanzig Jahren aussehen?",
+    "voice": "T",
+    "task": "Give a prediction: the cities will be greener.",
+    "taskFa": "یک پیش‌بینی بده: شهرها سبزتر خواهند بود.",
+    "model": "Ich glaube, die Städte werden viel grüner sein.",
+    "need": [
+     [
+      "cities / world",
+      "städte|stadt|welt|menschen|leben"
+     ],
+     [
+      "future werden",
+      "werden|wird|wirst"
+     ]
+    ]
+   },
+   {
+    "p": "Wirklich? Ich denke, wir werden dann auch mehr von zu Hause aus arbeiten. Arbeitest du gern im Homeoffice?",
+    "voice": "C",
+    "task": "Say it depends: you like it, but you also miss your colleagues.",
+    "taskFa": "بگو بستگی دارد: خوشت می‌آید، اما همکارانت را هم یاد می‌کنی.",
+    "model": "Ich arbeite gern zu Hause, aber ich vermisse meine Kollegen.",
+    "need": [
+     [
+      "like it",
+      "gern|gut|mag|schön|toll|praktisch"
+     ],
+     [
+      "but / colleagues",
+      "aber|allerdings|kollege|kolleg|vermisse|fehlen"
+     ]
+    ]
+   },
+   {
+    "p": "Das verstehe ich. So, gleich ist es zwölf! Auf ein tolles Jahr!",
+    "voice": "T",
+    "task": "Make a toast: wish her a happy new year.",
+    "taskFa": "نوشیدنی بنوش و برایش سال نو مبارک بگو.",
+    "model": "Prost! Ich wünsche dir ein glückliches neues Jahr!",
+    "need": [
+     [
+      "wish / toast",
+      "prost|wünsch|glück|frohes|gutes|alles gute|zum wohl"
+     ]
+    ]
+   }
+  ]
+ }
+}

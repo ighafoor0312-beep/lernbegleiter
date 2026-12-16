@@ -1,0 +1,2239 @@
+{
+ "n": 2,
+ "title": "Gut aussehen",
+ "titleEn": "Looking good",
+ "titleFa": "خوب معلوم شدن",
+ "kb": [
+  19,
+  30
+ ],
+ "ub": [
+  18,
+  35
+ ],
+ "lws": [
+  34,
+  35
+ ],
+ "gx": 28,
+ "topics": [
+  "Wortschatz: Kleidung | Mode | Geschäfte und Einkaufen | Aussehen | Haar- und Augenfarbe",
+  "Grammatik: Demonstrativartikel dies- im Nominativ und Akkusativ | Frageartikel welch- im Nominativ und Akkusativ | Wortbildung: Nationalitäten | Komparativ: schön, groß | Komparativ und Superlativ: gut, viel, gerne",
+  "Aussprache: Satzakzent – der Akzent liegt auf der wichtigen Information",
+  "A In einer Boutique · B Mode · C Filmstars · D Ich empfehle …",
+  "Xtra Lesen: Touristen am Flughafen"
+ ],
+ "cando": [
+  [
+   "Ich kann sagen, welche Kleidung ich und andere Personen heute tragen.",
+   "A 1–3",
+   "Starten wir! 1–2 · A 1–3"
+  ],
+  [
+   "Ich kann in einer Boutique um Hilfe bitten und nach Farbe und Größe fragen.",
+   "A 8 · A 12",
+   "A 8 · A 12"
+  ],
+  [
+   "Ich kann sagen, wie mir Kleidung gefällt, passt und steht.",
+   "A 4–5 · A 9–11",
+   "A 5 · A 8c · A 9 · A 11"
+  ],
+  [
+   "Ich kann Kleidung vergleichen: schön – schöner, groß – größer, gut – besser.",
+   "A 6–7",
+   "A 6–7"
+  ],
+  [
+   "Ich kann einen Text über Mode in Deutschland verstehen.",
+   "B 2–3",
+   "B 2–3"
+  ],
+  [
+   "Ich kann sagen, was ich gerne, lieber und am liebsten mache.",
+   "B 4–8",
+   "B 4–8"
+  ],
+  [
+   "Ich kann Haare, Augen und Aussehen von Personen beschreiben.",
+   "C 1–4 · C 12",
+   "C 1–4 · C 6 · C 12"
+  ],
+  [
+   "Ich kann die Nationalität von Personen nennen (Franzose, Französin …).",
+   "C 5–6",
+   "C 5c–d · C 6"
+  ],
+  [
+   "Ich kann über Filmstars sprechen und mit dies- auf Personen und Dinge zeigen.",
+   "C 7–11",
+   "C 7–11"
+  ],
+  [
+   "Ich kann Geschäfte in meiner Stadt empfehlen und mit welch- und dies- Waren auswählen.",
+   "D 2–9",
+   "D 2–9"
+  ],
+  [
+   "Ich kann sagen, wie ich eine Person finde, und über eine Person schreiben.",
+   "D 10–12",
+   "D 1 · D 10–11"
+  ]
+ ],
+ "cats": [
+  [
+   "kleidung",
+   "Kleidung und Mode",
+   "Clothes and fashion",
+   "کالا و فیشن"
+  ],
+  [
+   "weitere",
+   "weitere Wörter",
+   "More words",
+   "کلمه‌های دیگر"
+  ],
+  [
+   "einkaufen",
+   "einkaufen",
+   "Shopping",
+   "خریداری کردن"
+  ],
+  [
+   "film",
+   "Film",
+   "Film",
+   "فلم"
+  ],
+  [
+   "sprechen",
+   "über Kleidung sprechen",
+   "Talking about clothes",
+   "دربارهٔ کالا صحبت کردن"
+  ],
+  [
+   "nation",
+   "Nationalitäten",
+   "Nationalities",
+   "ملیت‌ها"
+  ],
+  [
+   "charakter",
+   "Charakter",
+   "Character",
+   "اخلاق و شخصیت"
+  ]
+ ],
+ "vocab": [
+  [
+   "kleidung",
+   "die Kleidung",
+   "Sg.",
+   "clothes, clothing",
+   "کالا، لباس",
+   "Im Kaufhaus gibt es viel Kleidung für Kinder.",
+   "In the department store there are lots of clothes for children.",
+   "در فروشگاه بزرگ کالای زیاد برای کودکان پیدا می‌شود."
+  ],
+  [
+   "kleidung",
+   "das Kleidungsstück",
+   "-e",
+   "item of clothing",
+   "یک تکه کالا",
+   "Welches Kleidungsstück trägst du am liebsten?",
+   "Which item of clothing do you like wearing most?",
+   "کدام کالا را از همه بیشتر خوش داری بپوشی؟"
+  ],
+  [
+   "kleidung",
+   "tragen",
+   "trägt, hat getragen",
+   "to wear; to carry",
+   "پوشیدن؛ بردن",
+   "Nina trägt heute einen Rock und Stiefel.",
+   "Nina is wearing a skirt and boots today.",
+   "نینا امروز دامن و موزه پوشیده است."
+  ],
+  [
+   "kleidung",
+   "der Mantel",
+   "¨",
+   "coat",
+   "بالاپوش",
+   "Der Mantel ist warm, aber leider zu groß.",
+   "The coat is warm, but unfortunately too big.",
+   "این بالاپوش گرم است، اما متأسفانه بسیار کلان است."
+  ],
+  [
+   "kleidung",
+   "die Mütze",
+   "-n",
+   "woolly hat, cap",
+   "کلاه",
+   "Im Dezember trage ich immer eine Mütze.",
+   "In December I always wear a woolly hat.",
+   "در ماه دسمبر همیشه کلاه می‌پوشم."
+  ],
+  [
+   "kleidung",
+   "der Anzug",
+   "¨-e",
+   "suit",
+   "دریشی",
+   "Zur Hochzeit trägt mein Bruder einen Anzug.",
+   "My brother is wearing a suit to the wedding.",
+   "برادرم در عروسی دریشی می‌پوشد."
+  ],
+  [
+   "kleidung",
+   "die Krawatte",
+   "-n",
+   "tie",
+   "نکتایی",
+   "Im Büro trägt Herr Rahimi immer eine Krawatte.",
+   "In the office Mr Rahimi always wears a tie.",
+   "آقای رحیمی در دفتر همیشه نکتایی می‌بندد."
+  ],
+  [
+   "kleidung",
+   "das Hemd",
+   "-en",
+   "shirt",
+   "پیراهن مردانه",
+   "Das Hemd in Blau gefällt mir sehr gut.",
+   "I like the shirt in blue very much.",
+   "این پیراهن آبی را بسیار خوش دارم."
+  ],
+  [
+   "kleidung",
+   "die Hose",
+   "-n",
+   "trousers",
+   "پتلون",
+   "Die Hose passt mir nicht, sie ist zu eng.",
+   "The trousers don't fit me, they are too tight.",
+   "این پتلون به من اندازه نیست، بسیار تنگ است."
+  ],
+  [
+   "kleidung",
+   "der Pullover",
+   "-",
+   "jumper, sweater",
+   "جاکت بافتگی، پلوور",
+   "Der Pullover in Grau ist schön warm.",
+   "The grey jumper is nice and warm.",
+   "این پلوور خاکستری خوب گرم است."
+  ],
+  [
+   "kleidung",
+   "das Kleid",
+   "-er",
+   "dress",
+   "پیراهن زنانه",
+   "Für die Party kauft Mina ein Kleid.",
+   "Mina is buying a dress for the party.",
+   "مینا برای مهمانی یک پیراهن زنانه می‌خرد."
+  ],
+  [
+   "kleidung",
+   "der Stiefel",
+   "-",
+   "boot",
+   "موزه",
+   "Im Winter trage ich gerne Stiefel.",
+   "In winter I like wearing boots.",
+   "در زمستان خوش دارم موزه بپوشم."
+  ],
+  [
+   "kleidung",
+   "der Rock",
+   "¨-e",
+   "skirt",
+   "دامن",
+   "Sara trägt lieber Röcke, nicht so gerne Hosen.",
+   "Sara prefers wearing skirts, she doesn't like trousers so much.",
+   "سارا دامن را بیشتر خوش دارد، پتلون را آن‌قدر نه."
+  ],
+  [
+   "kleidung",
+   "grau",
+   "",
+   "grey",
+   "خاکستری",
+   "Die Haare von meinem Opa sind grau.",
+   "My grandpa's hair is grey.",
+   "موهای پدرکلانم خاکستری است."
+  ],
+  [
+   "kleidung",
+   "rosa",
+   "",
+   "pink",
+   "گلابی",
+   "Das T-Shirt gibt es auch in Rosa.",
+   "The T-shirt is also available in pink.",
+   "این تی‌شرت به رنگ گلابی هم موجود است."
+  ],
+  [
+   "kleidung",
+   "die Mode",
+   "-n",
+   "fashion",
+   "فیشن، مُد",
+   "Berliner Mode ist jung und kreativ.",
+   "Berlin fashion is young and creative.",
+   "فیشن برلین جوان و خلاق است."
+  ],
+  [
+   "kleidung",
+   "die Modemesse",
+   "-n",
+   "fashion fair",
+   "نمایشگاه فیشن",
+   "Im Juli gibt es in Berlin eine Modemesse.",
+   "In July there is a fashion fair in Berlin.",
+   "در ماه جولای در برلین یک نمایشگاه فیشن برگزار می‌شود."
+  ],
+  [
+   "kleidung",
+   "die Modefirma",
+   "Modefirmen",
+   "fashion company",
+   "شرکت فیشن",
+   "Ihre Modefirma gibt es seit drei Jahren.",
+   "Her fashion company has existed for three years.",
+   "شرکت فیشن او از سه سال به این طرف وجود دارد."
+  ],
+  [
+   "kleidung",
+   "produzieren",
+   "",
+   "to produce",
+   "تولید کردن",
+   "Die Firma produziert Kleidung nur in Deutschland.",
+   "The company produces clothes only in Germany.",
+   "این شرکت کالا را فقط در آلمان تولید می‌کند."
+  ],
+  [
+   "weitere",
+   "besser",
+   "",
+   "better",
+   "بهتر",
+   "Die Jacke in Schwarz gefällt mir besser.",
+   "I like the black jacket better.",
+   "جاکت سیاه را بهتر خوش دارم."
+  ],
+  [
+   "weitere",
+   "am besten",
+   "",
+   "best",
+   "از همه بهتر",
+   "Dieser Laden gefällt mir am besten.",
+   "I like this shop best.",
+   "این دکان را از همه بهتر خوش دارم."
+  ],
+  [
+   "weitere",
+   "am meisten",
+   "",
+   "most",
+   "از همه بیشتر",
+   "Die Lederjacke kostet am meisten.",
+   "The leather jacket costs the most.",
+   "جاکت چرمی از همه بیشتر قیمت دارد."
+  ],
+  [
+   "weitere",
+   "lieber",
+   "",
+   "rather, preferably",
+   "بیشتر، ترجیحاً",
+   "Ich trinke gerne Kaffee, aber lieber Tee.",
+   "I like drinking coffee, but I prefer tea.",
+   "قهوه را خوش دارم، اما چای را بیشتر."
+  ],
+  [
+   "weitere",
+   "am liebsten",
+   "",
+   "most of all (like best)",
+   "از همه بیشتر خوش داشتن",
+   "Am liebsten trage ich Jeans und ein T-Shirt.",
+   "Most of all I like wearing jeans and a T-shirt.",
+   "از همه بیشتر خوش دارم جینز و تی‌شرت بپوشم."
+  ],
+  [
+   "weitere",
+   "Was machst du am liebsten?",
+   "",
+   "What do you like doing most?",
+   "از همه بیشتر چه کاری را خوش داری؟",
+   "Was machst du am liebsten am Wochenende?",
+   "What do you like doing most at the weekend?",
+   "در آخر هفته از همه بیشتر چه کاری را خوش داری؟"
+  ],
+  [
+   "weitere",
+   "bestimmt",
+   "",
+   "certainly, surely",
+   "حتماً، یقیناً",
+   "Die Frau mit der Brille ist bestimmt Laura.",
+   "The woman with the glasses is certainly Laura.",
+   "آن خانم عینکی حتماً لورا است."
+  ],
+  [
+   "weitere",
+   "beides",
+   "",
+   "both (things)",
+   "هر دو",
+   "Tanzen oder Musik hören? Ich mache gerne beides.",
+   "Dancing or listening to music? I like doing both.",
+   "رقص یا موسیقی شنیدن؟ من هر دو را خوش دارم."
+  ],
+  [
+   "weitere",
+   "zusammen",
+   "",
+   "together",
+   "با هم",
+   "Am Samstag gehen wir zusammen einkaufen.",
+   "On Saturday we are going shopping together.",
+   "روز شنبه با هم به خریداری می‌رویم."
+  ],
+  [
+   "weitere",
+   "spazieren gehen",
+   "",
+   "to go for a walk",
+   "قدم زدن، سیل رفتن",
+   "Nach dem Essen gehen wir gerne spazieren.",
+   "After dinner we like going for a walk.",
+   "بعد از نان خوش داریم قدم بزنیم."
+  ],
+  [
+   "weitere",
+   "die Spaghetti (Pl.)",
+   "Pl.",
+   "spaghetti",
+   "سپاگیتی",
+   "Meine Schwester isst am liebsten Spaghetti.",
+   "My sister likes eating spaghetti most of all.",
+   "خواهرم از همه بیشتر سپاگیتی خوش دارد."
+  ],
+  [
+   "weitere",
+   "blond",
+   "",
+   "blond",
+   "طلایی (موی)",
+   "Ihre Haare sind lang und blond.",
+   "Her hair is long and blond.",
+   "موهای او دراز و طلایی است."
+  ],
+  [
+   "einkaufen",
+   "die Boutique",
+   "-n",
+   "boutique",
+   "بوتیک، دکان کالا",
+   "In dieser Boutique ist die Kleidung sehr schön.",
+   "In this boutique the clothes are very nice.",
+   "در این بوتیک کالاها بسیار مقبول هستند."
+  ],
+  [
+   "einkaufen",
+   "das Kaufhaus",
+   "¨-er",
+   "department store",
+   "فروشگاه بزرگ",
+   "Im Kaufhaus gibt es Kleidung, Schuhe und Kosmetik.",
+   "In the department store there are clothes, shoes and cosmetics.",
+   "در فروشگاه بزرگ کالا، بوت و لوازم آرایشی پیدا می‌شود."
+  ],
+  [
+   "einkaufen",
+   "das Outlet-Center",
+   "-",
+   "outlet centre",
+   "مرکز خرید ارزان",
+   "Im Outlet-Center sind die Preise oft billiger.",
+   "In the outlet centre the prices are often cheaper.",
+   "در مرکز خرید ارزان قیمت‌ها اکثراً ارزان‌تر هستند."
+  ],
+  [
+   "einkaufen",
+   "der Laden",
+   "¨",
+   "shop",
+   "دکان",
+   "Der Laden in der Hauptstraße verkauft Mützen und Schals.",
+   "The shop on the main street sells woolly hats and scarves.",
+   "دکان سرک عمومی کلاه و شال می‌فروشد."
+  ],
+  [
+   "einkaufen",
+   "das Outfit",
+   "-s",
+   "outfit",
+   "سر و وضع، کالای پوشیده",
+   "Dein Outfit ist heute wirklich cool!",
+   "Your outfit is really cool today!",
+   "کالایت امروز واقعاً عالی است!"
+  ],
+  [
+   "einkaufen",
+   "empfehlen",
+   "empfiehlt, hat empfohlen",
+   "to recommend",
+   "پیشنهاد کردن، توصیه کردن",
+   "Welchen Laden empfiehlst du für Schuhe?",
+   "Which shop do you recommend for shoes?",
+   "برای بوت کدام دکان را پیشنهاد می‌کنی؟"
+  ],
+  [
+   "einkaufen",
+   "die Kosmetik",
+   "Sg.",
+   "cosmetics",
+   "لوازم آرایشی",
+   "Meine Freundin kauft Kosmetik am liebsten im Kaufhaus.",
+   "My friend likes buying cosmetics in the department store best.",
+   "دوستم لوازم آرایشی را از همه بیشتر در فروشگاه بزرگ می‌خرد."
+  ],
+  [
+   "einkaufen",
+   "die Creme",
+   "-s",
+   "cream",
+   "کریم",
+   "Im Sommer brauche ich eine Creme für die Haut.",
+   "In summer I need a cream for my skin.",
+   "در تابستان برای پوستم کریم ضرورت دارم."
+  ],
+  [
+   "einkaufen",
+   "das Parfüm",
+   "-s",
+   "perfume",
+   "عطر",
+   "Dieses Parfüm riecht wirklich gut.",
+   "This perfume smells really good.",
+   "این عطر واقعاً خوشبو است."
+  ],
+  [
+   "einkaufen",
+   "der Schmuck",
+   "Sg.",
+   "jewellery",
+   "زیورات",
+   "Sara hat wenig Geld, aber sie liebt Schmuck.",
+   "Sara has little money, but she loves jewellery.",
+   "سارا پول کم دارد، اما زیورات را بسیار دوست دارد."
+  ],
+  [
+   "einkaufen",
+   "der Ring",
+   "-e",
+   "ring",
+   "انگشتر",
+   "Der Ring ist ein Geschenk von meiner Mutter.",
+   "The ring is a present from my mother.",
+   "این انگشتر تحفه‌ای از طرف مادرم است."
+  ],
+  [
+   "einkaufen",
+   "der Ohrring",
+   "-e",
+   "earring",
+   "گوشواره",
+   "Welche Ohrringe trägst du heute Abend?",
+   "Which earrings are you wearing this evening?",
+   "امشب کدام گوشواره‌ها را می‌پوشی؟"
+  ],
+  [
+   "einkaufen",
+   "die Kette",
+   "-n",
+   "necklace, chain",
+   "گلوبند",
+   "Die Kette passt gut zu deinem Kleid.",
+   "The necklace goes well with your dress.",
+   "این گلوبند با پیراهنت خوب جور می‌آید."
+  ],
+  [
+   "einkaufen",
+   "die Brille",
+   "-n",
+   "glasses",
+   "عینک",
+   "Ohne Brille kann ich nicht gut sehen.",
+   "Without glasses I can't see well.",
+   "بدون عینک خوب دیده نمی‌توانم."
+  ],
+  [
+   "einkaufen",
+   "Kann ich Ihnen helfen?",
+   "",
+   "Can I help you?",
+   "می‌توانم به شما کمک کنم؟",
+   "Guten Tag, kann ich Ihnen helfen?",
+   "Hello, can I help you?",
+   "روز بخیر، می‌توانم به شما کمک کنم؟"
+  ],
+  [
+   "einkaufen",
+   "Wie gefällt Ihnen …?",
+   "",
+   "How do you like …?",
+   "… را چطور می‌پسندید؟",
+   "Wie gefällt Ihnen der Mantel hier?",
+   "How do you like this coat here?",
+   "این بالاپوش را چطور می‌پسندید؟"
+  ],
+  [
+   "film",
+   "der Oscar",
+   "-s",
+   "Oscar (film award)",
+   "جایزهٔ اسکار",
+   "Die Schauspielerin hat einen Oscar bekommen.",
+   "The actress has won an Oscar.",
+   "این هنرپیشه جایزهٔ اسکار گرفته است."
+  ],
+  [
+   "film",
+   "der Filmstar",
+   "-s",
+   "film star",
+   "ستارهٔ فلم",
+   "Der Filmstar ist in Irland geboren.",
+   "The film star was born in Ireland.",
+   "این ستارهٔ فلم در آیرلند به دنیا آمده است."
+  ],
+  [
+   "film",
+   "der Lieblingsstar",
+   "-s",
+   "favourite star",
+   "ستارهٔ محبوب",
+   "Mein Lieblingsstar ist eine Schauspielerin aus Frankreich.",
+   "My favourite star is an actress from France.",
+   "ستارهٔ محبوب من یک هنرپیشه از فرانسه است."
+  ],
+  [
+   "film",
+   "der Künstler",
+   "-",
+   "artist",
+   "هنرمند",
+   "Die beiden Künstler kommen aus Marseille.",
+   "The two artists come from Marseille.",
+   "این دو هنرمند از مارسی می‌آیند."
+  ],
+  [
+   "film",
+   "fotografieren",
+   "",
+   "to take photos",
+   "عکس گرفتن",
+   "Mein Vater fotografiert gerne im Urlaub.",
+   "My father likes taking photos on holiday.",
+   "پدرم در رخصتی خوش دارد عکس بگیرد."
+  ],
+  [
+   "sprechen",
+   "dies-",
+   "",
+   "this, these",
+   "این، این‌ها",
+   "Dieser Mantel gefällt mir, diese Schuhe nicht.",
+   "I like this coat, but not these shoes.",
+   "این بالاپوش را خوش دارم، این بوت‌ها را نه."
+  ],
+  [
+   "sprechen",
+   "die Größe",
+   "-n",
+   "size",
+   "سایز، اندازه",
+   "Welche Größe brauchen Sie denn?",
+   "What size do you need?",
+   "شما کدام سایز را ضرورت دارید؟"
+  ],
+  [
+   "sprechen",
+   "in Größe …",
+   "",
+   "in size …",
+   "در سایز …",
+   "Haben Sie die Hose auch in Größe 38?",
+   "Do you have the trousers in size 38 too?",
+   "این پتلون را در سایز 38 هم دارید؟"
+  ],
+  [
+   "sprechen",
+   "stehen",
+   "hat gestanden",
+   "to suit (sb.)",
+   "به کسی زیبیدن، به کسی خوب آمدن",
+   "Die Farbe Rot steht dir sehr gut.",
+   "The colour red suits you very well.",
+   "رنگ سرخ به تو بسیار خوب می‌آید."
+  ],
+  [
+   "sprechen",
+   "… steht dir gut.",
+   "",
+   "… suits you.",
+   "… به تو خوب می‌آید.",
+   "Die Mütze steht dir gut, kauf sie doch!",
+   "The hat suits you, buy it!",
+   "این کلاه به تو خوب می‌آید، آن را بخر!"
+  ],
+  [
+   "sprechen",
+   "… steht Ihnen wirklich (richtig) gut.",
+   "",
+   "… really suits you.",
+   "… واقعاً به شما خوب می‌آید.",
+   "Der Anzug steht Ihnen wirklich gut.",
+   "The suit really suits you.",
+   "این دریشی واقعاً به شما خوب می‌آید."
+  ],
+  [
+   "sprechen",
+   "passen",
+   "",
+   "to fit",
+   "اندازه بودن",
+   "Die Schuhe passen gut, ich nehme sie.",
+   "The shoes fit well, I'll take them.",
+   "این بوت‌ها خوب اندازه هستند، آن‌ها را می‌خرم."
+  ],
+  [
+   "sprechen",
+   "… passt mir.",
+   "",
+   "… fits me.",
+   "… به من اندازه است.",
+   "Die Jacke in Größe M passt mir.",
+   "The jacket in size M fits me.",
+   "جاکت سایز M به من اندازه است."
+  ],
+  [
+   "sprechen",
+   "Es passt mir nicht!",
+   "",
+   "It doesn't fit me!",
+   "به من اندازه نیست!",
+   "Das Kleid ist schön, aber es passt mir nicht!",
+   "The dress is nice, but it doesn't fit me!",
+   "این پیراهن مقبول است، اما به من اندازه نیست!"
+  ],
+  [
+   "sprechen",
+   "zeigen",
+   "",
+   "to show",
+   "نشان دادن",
+   "Können Sie mir bitte die Pullover zeigen?",
+   "Can you show me the jumpers, please?",
+   "لطفاً پلوورها را به من نشان داده می‌توانید؟"
+  ],
+  [
+   "sprechen",
+   "eng",
+   "",
+   "tight, narrow",
+   "تنگ",
+   "Die Hose ist zu eng, ich brauche Größe 40.",
+   "The trousers are too tight, I need size 40.",
+   "این پتلون بسیار تنگ است، سایز 40 ضرورت دارم."
+  ],
+  [
+   "sprechen",
+   "… sieht richtig (wirklich) cool aus.",
+   "",
+   "… looks really cool.",
+   "… واقعاً عالی معلوم می‌شود.",
+   "Deine Jacke sieht richtig cool aus!",
+   "Your jacket looks really cool!",
+   "جاکتت واقعاً عالی معلوم می‌شود!"
+  ],
+  [
+   "nation",
+   "der Franzose",
+   "-n",
+   "Frenchman",
+   "مرد فرانسوی",
+   "Didier ist Franzose und lebt in Berlin.",
+   "Didier is French and lives in Berlin.",
+   "دیدیه فرانسوی است و در برلین زندگی می‌کند."
+  ],
+  [
+   "nation",
+   "die Französin",
+   "-nen",
+   "Frenchwoman",
+   "زن فرانسوی",
+   "Die Schauspielerin ist Französin.",
+   "The actress is French.",
+   "این هنرپیشه فرانسوی است."
+  ],
+  [
+   "nation",
+   "der Amerikaner",
+   "-",
+   "American (man)",
+   "مرد امریکایی",
+   "Gary ist Amerikaner und kommt aus Atlanta.",
+   "Gary is American and comes from Atlanta.",
+   "گری امریکایی است و از اتلانتا می‌آید."
+  ],
+  [
+   "nation",
+   "die Amerikanerin",
+   "-nen",
+   "American (woman)",
+   "زن امریکایی",
+   "Karen ist Amerikanerin und sehr sympathisch.",
+   "Karen is American and very likeable.",
+   "کارن امریکایی و بسیار دوست‌داشتنی است."
+  ],
+  [
+   "nation",
+   "der Ire",
+   "-n",
+   "Irishman",
+   "مرد آیرلندی",
+   "Mein Kollege ist Ire, er spricht Englisch.",
+   "My colleague is Irish, he speaks English.",
+   "همکارم آیرلندی است، او انگلیسی گپ می‌زند."
+  ],
+  [
+   "nation",
+   "die Irin",
+   "-nen",
+   "Irishwoman",
+   "زن آیرلندی",
+   "Seine Mutter ist Irin.",
+   "His mother is Irish.",
+   "مادر او آیرلندی است."
+  ],
+  [
+   "nation",
+   "Deutscher",
+   "Deutsche",
+   "German (man)",
+   "مرد آلمانی",
+   "Er ist Deutscher, aber er wohnt in Wien.",
+   "He is German, but he lives in Vienna.",
+   "او آلمانی است، اما در ویانا زندگی می‌کند."
+  ],
+  [
+   "nation",
+   "Deutsche",
+   "-",
+   "German (woman)",
+   "زن آلمانی",
+   "Meine Nachbarin ist Deutsche und kommt aus Köln.",
+   "My neighbour is German and comes from Cologne.",
+   "همسایهٔ من آلمانی است و از کلن می‌آید."
+  ],
+  [
+   "charakter",
+   "ziemlich",
+   "",
+   "quite, rather",
+   "نسبتاً",
+   "Ich bin ziemlich groß und meine Haare sind kurz.",
+   "I am quite tall and my hair is short.",
+   "من نسبتاً قدبلند هستم و موهایم کوتاه است."
+  ],
+  [
+   "charakter",
+   "schrecklich",
+   "",
+   "terrible",
+   "بسیار بد، وحشتناک",
+   "Einkaufen finde ich schrecklich!",
+   "I find shopping terrible!",
+   "خریداری کردن به نظرم بسیار بد است!"
+  ],
+  [
+   "charakter",
+   "nett",
+   "",
+   "nice, kind",
+   "مهربان",
+   "Die Verkäuferin in der Boutique ist sehr nett.",
+   "The shop assistant in the boutique is very nice.",
+   "فروشندهٔ بوتیک بسیار مهربان است."
+  ],
+  [
+   "charakter",
+   "freundlich",
+   "",
+   "friendly",
+   "خوش‌برخورد، با محبت",
+   "Unser Lehrer ist immer freundlich.",
+   "Our teacher is always friendly.",
+   "استاد ما همیشه خوش‌برخورد است."
+  ],
+  [
+   "charakter",
+   "lustig",
+   "",
+   "funny, cheerful",
+   "خوش‌مشرب، شوخ",
+   "Meine Freundin ist lustig und lacht viel.",
+   "My friend is funny and laughs a lot.",
+   "دوستم خوش‌مشرب است و زیاد می‌خندد."
+  ],
+  [
+   "charakter",
+   "sympathisch",
+   "",
+   "likeable, pleasant",
+   "دوست‌داشتنی",
+   "Ich finde den Schauspieler sehr sympathisch.",
+   "I find the actor very likeable.",
+   "این هنرپیشه به نظرم بسیار دوست‌داشتنی است."
+  ],
+  [
+   "charakter",
+   "das Lächeln",
+   "Sg.",
+   "smile",
+   "لبخند",
+   "Dieses Lächeln finde ich wirklich schön.",
+   "I find this smile really beautiful.",
+   "این لبخند به نظرم واقعاً مقبول است."
+  ],
+  [
+   "charakter",
+   "in der Nähe von",
+   "",
+   "near, close to",
+   "نزدیکِ",
+   "Das Outlet-Center ist in der Nähe von Stuttgart.",
+   "The outlet centre is near Stuttgart.",
+   "مرکز خرید ارزان نزدیک شهر شتوتگارت است."
+  ],
+  [
+   "charakter",
+   "der Bart",
+   "¨-e",
+   "beard",
+   "ریش",
+   "Mein Onkel hat einen Bart und eine Brille.",
+   "My uncle has a beard and glasses.",
+   "کاکایم ریش و عینک دارد."
+  ],
+  [
+   "charakter",
+   "viel Glück",
+   "",
+   "good luck",
+   "موفق باشی",
+   "Du hast morgen eine Prüfung? Viel Glück!",
+   "You have an exam tomorrow? Good luck!",
+   "فردا امتحان داری؟ موفق باشی!"
+  ]
+ ],
+ "families": [
+  {
+   "c": "die Kleidung",
+   "w": [
+    "das Kleidungsstück",
+    "der Mantel",
+    "die Hose",
+    "das Hemd",
+    "der Rock",
+    "das Kleid"
+   ]
+  },
+  {
+   "c": "die Mode",
+   "w": [
+    "die Modemesse",
+    "die Modefirma",
+    "das Modelabel",
+    "der Modedesigner",
+    "die Modestadt"
+   ]
+  },
+  {
+   "c": "einkaufen",
+   "w": [
+    "das Kaufhaus",
+    "die Boutique",
+    "der Laden",
+    "das Outlet-Center",
+    "der Flohmarkt"
+   ]
+  },
+  {
+   "c": "der Schmuck",
+   "w": [
+    "der Ring",
+    "der Ohrring",
+    "die Kette",
+    "der Schmuckladen"
+   ]
+  },
+  {
+   "c": "das Aussehen",
+   "w": [
+    "die Haare (Pl.)",
+    "die Augen (Pl.)",
+    "der Bart",
+    "die Brille",
+    "das Lächeln"
+   ]
+  },
+  {
+   "c": "Nationalitäten",
+   "w": [
+    "der Franzose – die Französin",
+    "der Amerikaner – die Amerikanerin",
+    "der Ire – die Irin",
+    "Deutscher – Deutsche",
+    "der Afghane – die Afghanin"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "tag": "artikel",
+   "title": "Demonstrativartikel dies- im Nominativ und Akkusativ",
+   "en": "With dies- (this/these) you point to a person or thing. The endings are like the definite article: der → dieser, das → dieses, die → diese, plural die → diese. In the accusative only the masculine form changes: den → diesen. Often you add hier: dieser Mantel hier.",
+   "fa": "با dies- به یک شخص یا چیز اشاره می‌کنیم، مثل «این» در دری. پسوندها مثل حرف تعریف هستند: der می‌شود dieser، das می‌شود dieses، die می‌شود diese، و جمع die هم diese. در Akkusativ فقط مذکر تغییر می‌کند: den می‌شود diesen. اکثراً hier را هم اضافه می‌کنیم، مثل dieser Mantel hier.",
+   "table": {
+    "head": [
+     "",
+     "maskulin",
+     "neutral",
+     "feminin",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "Nominativ",
+      "dieser Mantel",
+      "dieses Hemd",
+      "diese Brille",
+      "diese Schuhe"
+     ],
+     [
+      "Akkusativ",
+      "diesen Mantel",
+      "dieses Hemd",
+      "diese Brille",
+      "diese Schuhe"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Dieser Mantel *gefällt* mir sehr gut.",
+     "I like this coat very much.",
+     "این بالاپوش را بسیار خوش دارم."
+    ],
+    [
+     "Ich *nehme* diesen Pullover hier.",
+     "I'll take this jumper here.",
+     "من این پلوور را می‌گیرم."
+    ],
+    [
+     "Dieses Lächeln *finde* ich super.",
+     "I think this smile is great.",
+     "این لبخند به نظرم عالی است."
+    ],
+    [
+     "Diese Schuhe *passen* mir nicht.",
+     "These shoes don't fit me.",
+     "این بوت‌ها به من اندازه نیستند."
+    ]
+   ],
+   "tip": "dies- copies the last letter of der/das/die/den: deR → dieseR, daS → dieseS, diE → diesE, deN → dieseN.",
+   "tipFa": "dies- حرف آخر حرف تعریف را می‌گیرد: der با r، das با s، die با e، و den با n."
+  },
+  {
+   "id": "g2",
+   "tag": "fragen",
+   "title": "Frageartikel welch- im Nominativ und Akkusativ",
+   "en": "With welch- (which) you ask about one thing from a group. welch- has the same endings as dies-: welcher Mantel?, welches T-Shirt?, welche Jacke?, welche Schuhe? In the accusative: welchen Mantel? The answer often uses dies-: Welchen Mantel nehmen Sie? – Diesen Mantel hier.",
+   "fa": "با welch- دربارهٔ یک چیز از یک گروه سؤال می‌کنیم، مثل «کدام» در دری. پسوندهای welch- مثل dies- هستند: welcher، welches، welche. در Akkusativ مذکر می‌شود welchen. در جواب اکثراً dies- می‌آید: Welchen Mantel nehmen Sie؟ – Diesen Mantel hier.",
+   "table": {
+    "head": [
+     "",
+     "maskulin",
+     "neutral",
+     "feminin",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "Nominativ",
+      "Welcher Laden?",
+      "Welches Kaufhaus?",
+      "Welche Boutique?",
+      "Welche Schuhe?"
+     ],
+     [
+      "Akkusativ",
+      "Welchen Laden?",
+      "Welches Kaufhaus?",
+      "Welche Boutique?",
+      "Welche Schuhe?"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Welche Boutique *empfiehlst* du?",
+     "Which boutique do you recommend?",
+     "کدام بوتیک را پیشنهاد می‌کنی؟"
+    ],
+    [
+     "Welchen Schmuck *trägst* du gerne?",
+     "Which jewellery do you like wearing?",
+     "کدام زیورات را خوش داری بپوشی؟"
+    ],
+    [
+     "Welches Parfüm *magst* du am liebsten?",
+     "Which perfume do you like best?",
+     "کدام عطر را از همه بیشتر خوش داری؟"
+    ],
+    [
+     "Welcher Pullover *gefällt* dir besser?",
+     "Which jumper do you like better?",
+     "کدام پلوور را بهتر خوش داری؟"
+    ]
+   ],
+   "tip": "Question and answer rhyme: Welchen …? – Diesen …! Welches …? – Dieses …!",
+   "tipFa": "سؤال و جواب هم‌قافیه هستند: Welchen با Diesen، و Welches با Dieses."
+  },
+  {
+   "id": "g3",
+   "tag": "komparativ",
+   "title": "Komparativ und Superlativ: schön, groß – gut, viel, gerne",
+   "en": "The comparative (++) usually adds -er: schön → schöner. Short words often get an umlaut: groß → größer. gut, viel and gerne are irregular: gut – besser – am besten, viel – mehr – am meisten, gerne – lieber – am liebsten. gerne/lieber/am liebsten go with a verb: Ich trinke gerne Tee, lieber Kaffee, am liebsten Saft.",
+   "fa": "برای مقایسه (++) معمولاً -er اضافه می‌شود: schön می‌شود schöner. کلمه‌های کوتاه اکثراً Umlaut می‌گیرند: groß می‌شود größer. سه کلمه بی‌قاعده هستند: gut، besser، am besten؛ viel، mehr، am meisten؛ gerne، lieber، am liebsten. در دری می‌گوییم «خوش دارم، بیشتر خوش دارم، از همه بیشتر خوش دارم». در آلمانی gerne، lieber و am liebsten با فعل می‌آیند.",
+   "table": {
+    "head": [
+     "+",
+     "++ Komparativ",
+     "+++ Superlativ"
+    ],
+    "rows": [
+     [
+      "schön",
+      "schöner",
+      "–"
+     ],
+     [
+      "groß",
+      "größer",
+      "–"
+     ],
+     [
+      "gut",
+      "besser",
+      "am besten"
+     ],
+     [
+      "viel",
+      "mehr",
+      "am meisten"
+     ],
+     [
+      "gerne",
+      "lieber",
+      "am liebsten"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Die Jacke in Blau *ist* schöner.",
+     "The jacket in blue is nicer.",
+     "جاکت آبی مقبول‌تر است."
+    ],
+    [
+     "Ich *brauche* den Pullover eine Nummer größer.",
+     "I need the jumper one size bigger.",
+     "این پلوور را یک سایز کلان‌تر ضرورت دارم."
+    ],
+    [
+     "Schwarz *gefällt* mir gut, aber Rot *gefällt* mir besser.",
+     "I like black, but I like red better.",
+     "سیاه را خوش دارم، اما سرخ را بهتر."
+    ],
+    [
+     "In München *kosten* die Büros am meisten.",
+     "In Munich the offices cost the most.",
+     "در مونشن دفترها از همه بیشتر قیمت دارند."
+    ],
+    [
+     "Ich *tanze* gerne, aber am liebsten *höre* ich Musik.",
+     "I like dancing, but most of all I like listening to music.",
+     "رقص را خوش دارم، اما از همه بیشتر موسیقی شنیدن را."
+    ]
+   ],
+   "tip": "Learn the three irregular rows like a song: gut – besser – am besten, viel – mehr – am meisten, gerne – lieber – am liebsten.",
+   "tipFa": "سه ردیف بی‌قاعده را مثل یک شعر حفظ کنید: gut، besser، am besten؛ viel، mehr، am meisten؛ gerne، lieber، am liebsten."
+  },
+  {
+   "id": "g4",
+   "tag": "wortbildung",
+   "title": "Wortbildung: Nationalitäten",
+   "en": "Many nationalities for women add -in to the male form: der Amerikaner → die Amerikanerin. If the male form ends in -e, drop the -e: der Ire → die Irin, der Franzose → die Französin (with umlaut!). German is special: er ist Deutscher, sie ist Deutsche. We say Er ist Franzose without an article.",
+   "fa": "برای زن‌ها اکثراً -in به شکل مذکر اضافه می‌شود: Amerikaner می‌شود Amerikanerin. اگر شکل مذکر با -e ختم شود، -e حذف می‌شود: Ire می‌شود Irin، و Franzose می‌شود Französin با Umlaut. کلمهٔ آلمانی خاص است: Er ist Deutscher و Sie ist Deutsche. در جمله بدون حرف تعریف می‌گوییم: Er ist Franzose. در دری برای مرد و زن یک کلمه است، مثل «فرانسوی».",
+   "table": {
+    "head": [
+     "Land",
+     "er",
+     "sie"
+    ],
+    "rows": [
+     [
+      "die USA",
+      "Amerikaner",
+      "Amerikanerin"
+     ],
+     [
+      "Österreich",
+      "Österreicher",
+      "Österreicherin"
+     ],
+     [
+      "Irland",
+      "Ire",
+      "Irin"
+     ],
+     [
+      "Frankreich",
+      "Franzose",
+      "Französin"
+     ],
+     [
+      "Deutschland",
+      "Deutscher",
+      "Deutsche"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Er *ist* Franzose, und sie *ist* Französin.",
+     "He is French and she is French.",
+     "آن مرد فرانسوی است و آن زن هم فرانسوی است."
+    ],
+    [
+     "Karen *kommt* aus den USA, sie *ist* Amerikanerin.",
+     "Karen comes from the USA, she is American.",
+     "کارن از امریکا می‌آید، او امریکایی است."
+    ],
+    [
+     "Sein Vater *ist* Deutscher, seine Mutter *ist* Irin.",
+     "His father is German, his mother is Irish.",
+     "پدرش آلمانی است و مادرش آیرلندی."
+    ],
+    [
+     "Ahmad *ist* Afghane, seine Frau Laila *ist* Afghanin.",
+     "Ahmad is Afghan, his wife Laila is Afghan.",
+     "احمد افغان است و خانمش لیلا هم افغان است."
+    ]
+   ],
+   "tip": "Woman = man + -in. Ending -e? Drop it first: Ire → Irin. Exception: Deutscher → Deutsche.",
+   "tipFa": "زن مساوی است به مرد به اضافهٔ -in. اگر کلمه با -e ختم شود، اول -e را حذف کنید: Ire و Irin. استثنا: Deutscher و Deutsche."
+  }
+ ],
+ "redemittel": [
+  {
+   "t": "In der Boutique: Verkäufer/in",
+   "items": [
+    "Kann ich Ihnen helfen?",
+    "Welche Größe brauchen Sie?",
+    "Welche Farbe möchten Sie?",
+    "Wie gefällt Ihnen …?",
+    "… steht Ihnen wirklich gut.",
+    "Gerne."
+   ]
+  },
+  {
+   "t": "In der Boutique: Kunde/Kundin",
+   "items": [
+    "Können Sie mir bitte … zeigen?",
+    "Ich möchte gerne …",
+    "Haben Sie … auch in Größe 40 / in Blau?",
+    "Was kostet …?",
+    "Dann nehme ich …",
+    "… passt mir nicht. Ich brauche … eine Nummer größer."
+   ]
+  },
+  {
+   "t": "Über Kleidung sprechen",
+   "items": [
+    "… gefällt mir gut.",
+    "Ich finde … schön / schöner.",
+    "… steht dir gut.",
+    "… sieht richtig cool aus.",
+    "Es ist zu eng / zu groß / zu klein."
+   ]
+  },
+  {
+   "t": "Personen beschreiben",
+   "items": [
+    "Sie / Er ist groß / klein.",
+    "Ihre / Seine Haare sind lang / kurz / blond / grau.",
+    "Ihre / Seine Augen sind blau / braun / grün.",
+    "Er hat einen Bart. Sie trägt eine Brille.",
+    "Sie ist Französin. Er ist Amerikaner."
+   ]
+  },
+  {
+   "t": "Empfehlen und Meinung sagen",
+   "items": [
+    "Welchen Laden / Welches Kaufhaus kannst du empfehlen?",
+    "Ich empfehle dir diesen Laden hier.",
+    "Wie findest du …? – Nett / Lustig / Sympathisch.",
+    "Ich finde … schrecklich / langweilig."
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "ub": "Starten wir! 1 · Starten wir! 2",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Kleidung: der, das oder die?",
+   "h": "Wählen Sie den richtigen Artikel.",
+   "en": "Choose the correct article.",
+   "fa": "حرف تعریف درست را انتخاب کنید.",
+   "rule": "Learn every noun with its article: der Anzug, der Mantel, der Rock, der Pullover; das Hemd, das Kleid; die Hose, die Mütze, die Jacke, die Krawatte. Plural is always die.",
+   "ruleFa": "هر اسم را با حرف تعریفش یاد بگیرید: der Anzug، der Mantel، der Rock، der Pullover؛ das Hemd، das Kleid؛ die Hose، die Mütze، die Jacke، die Krawatte. جمع همیشه die است.",
+   "type": "choice",
+   "lines": true,
+   "text": "[der*|das|die] Anzug\n[der|das*|die] Hemd\n[der|das|die*] Hose\n[der*|das|die] Mantel\n[der|das|die*] Mütze\n[der|das*|die] Kleid\n[der*|das|die] Rock\n[der|das|die*] Krawatte\n[der*|das|die] Pullover\n[der|das|die*] Schuhe (Pl.)"
+  },
+  {
+   "id": "e2",
+   "ub": "A 1a · A 1b",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Wer trägt heute was?",
+   "h": "Was ist richtig? Wählen Sie die Verbform und den Artikel im Akkusativ.",
+   "en": "Choose the correct form of tragen and the article in the accusative.",
+   "fa": "شکل درست فعل tragen و حرف تعریف در Akkusativ را انتخاب کنید.",
+   "rule": "tragen changes its vowel: du trägst, er/sie trägt (but ihr tragt). After tragen comes the accusative: einen Mantel (m), ein Hemd (n), eine Hose (f), – Schuhe (pl).",
+   "ruleFa": "فعل tragen در du و er/sie حرف صدادار را تغییر می‌دهد: du trägst، er trägt؛ اما ihr tragt. بعد از tragen، Akkusativ می‌آید: einen Mantel، ein Hemd، eine Hose، و برای جمع بدون حرف تعریف.",
+   "type": "choice",
+   "lines": true,
+   "text": "Nina [trägt*|tragt] heute [einen*|ein] Rock.\nDu [trägst*|tragst] [ein*|einen] Hemd in Weiß.\nIch [trage*|trägt] [eine*|einen] Hose und Stiefel.\nIhr [tragt*|trägt] heute Mützen, es ist kalt.\nOmid [trägt*|tragen] [einen*|eine] Anzug und [eine*|einen] Krawatte.\nWir [tragen*|trägt] im Sommer gerne Kleider."
+  },
+  {
+   "id": "e3",
+   "ub": "A 2a · A 3b",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Welche Farbe? – Wer trägt ihn?",
+   "h": "Wählen Sie hat oder haben und das Personalpronomen im Akkusativ.",
+   "en": "Choose hat or haben and the personal pronoun in the accusative.",
+   "fa": "hat یا haben و ضمیر شخصی در Akkusativ را انتخاب کنید.",
+   "rule": "Singular noun → hat, plural → haben. Accusative pronouns: der Rock → ihn, das Hemd → es, die Jacke → sie, die Schuhe → sie.",
+   "ruleFa": "اسم مفرد با hat و اسم جمع با haben می‌آید. ضمیر در Akkusativ: برای der ضمیر ihn، برای das ضمیر es، برای die ضمیر sie، و برای جمع هم sie.",
+   "type": "choice",
+   "lines": true,
+   "text": "Welche Farbe [hat*|haben] der Mantel? – Grau.\nWelche Farbe [hat|haben*] die Stiefel? – Braun.\nIch sehe einen Rock in Schwarz. – Ja, Lisa trägt [ihn*|es|sie].\nIch sehe ein Hemd in Weiß. – Ja, Karim trägt [ihn|es*|sie].\nIch sehe eine Jacke in Rot. – Ja, Amina trägt [ihn|es|sie*].\nIch sehe Schuhe in Rosa. – Ja, Mia trägt [ihn|es|sie*].\nIch sehe einen Pullover in Grau. – Ja, Ali trägt [ihn*|es|sie]."
+  },
+  {
+   "id": "e4",
+   "ub": "A 5b · A 8c · A 9 · A 11",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Gefällt, steht oder passt?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جای خالی بنویسید.",
+   "rule": "gefallen = to like (Die Jacke gefällt mir). stehen = to suit (Rot steht dir gut). passen = to fit in size (Die Hose passt mir nicht). All three use the dative: mir, dir, Ihnen.",
+   "ruleFa": "gefallen یعنی خوش آمدن، stehen یعنی به کسی خوب آمدن یا زیبیدن، و passen یعنی اندازه بودن. هر سه با Dativ می‌آیند: mir، dir، Ihnen.",
+   "type": "gap",
+   "bank": true,
+   "lines": true,
+   "text": "Das Kleid {gefällt} mir sehr gut. Ich finde es schön.\nAber es {passt} mir nicht, es ist zu klein.\nSieh mal, die Hose ist viel zu {eng}.\nIch brauche sie eine Nummer {größer}.\nHaben Sie die Bluse auch in {Größe} 38?\nWow, der Mantel {steht} dir richtig gut!\nDie Jacke {sieht} wirklich cool aus."
+  },
+  {
+   "id": "e5",
+   "ub": "A 8a · A 12",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "In der Boutique",
+   "h": "Ordnen Sie den Dialog.",
+   "en": "Put the dialogue in the right order.",
+   "fa": "گفتگو را به ترتیب درست بچینید.",
+   "rule": "A shop dialogue: the assistant offers help → the customer says what they want → size → colour/opinion → price → decision.",
+   "ruleFa": "گفتگوی دکان: فروشنده کمک پیشنهاد می‌کند، مشتری می‌گوید چه می‌خواهد، بعد سایز، بعد رنگ و نظر، بعد قیمت و در آخر تصمیم.",
+   "type": "order",
+   "items": [
+    "Guten Tag, kann ich Ihnen helfen?",
+    "Ja, können Sie mir bitte die Pullover zeigen?",
+    "Gerne. Welche Größe brauchen Sie denn?",
+    "Größe M, bitte. Haben Sie den Pullover auch in Grau?",
+    "Ja, hier. Grau steht Ihnen wirklich gut.",
+    "Danke, er gefällt mir. Was kostet er?",
+    "Er kostet 39 Euro.",
+    "Gut, dann nehme ich diesen Pullover."
+   ]
+  },
+  {
+   "id": "e6",
+   "ub": "A 6a · A 6b · A 7",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "Schön – schöner",
+   "h": "Ergänzen Sie den Komparativ.",
+   "en": "Fill in the comparative of the word in brackets.",
+   "fa": "شکل مقایسه‌ای کلمهٔ داخل قوس را بنویسید.",
+   "rule": "Comparative: adjective + -er (schön → schöner). groß → größer (umlaut). gut → besser is irregular. Note: no 'als' yet – just say: Aber … ist schöner.",
+   "ruleFa": "مقایسه: صفت به اضافهٔ -er، مثل schön و schöner. groß می‌شود größer با Umlaut. gut بی‌قاعده است و می‌شود besser.",
+   "type": "gap",
+   "lines": true,
+   "text": "Der Pullover in Rot ist schön. Aber in Blau ist er {schöner}. (schön)\nDie Jacke hier ist groß. Aber die Jacke da ist noch {größer}. (groß)\nDie Schuhe stehen dir gut. Aber die Stiefel stehen dir {besser}. (gut)\nDas Hemd ist klein. Ich brauche es eine Nummer {größer}. (groß)\nDer Rock gefällt mir gut, aber das Kleid gefällt mir noch {besser}. (gut)\nDie Mütze in Grau ist {schöner}, ich nehme sie. (schön)"
+  },
+  {
+   "id": "e7",
+   "ub": "B 4 · B 5a · B 6a · B 7a · B 7b",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "gut, besser, am besten",
+   "h": "Wählen Sie die richtige Form. (+) = gut/viel/gerne, (++) = Komparativ, (+++) = Superlativ.",
+   "en": "Choose the correct form: (+) basic form, (++) comparative, (+++) superlative.",
+   "fa": "شکل درست را انتخاب کنید: (+) شکل ساده، (++) مقایسه‌ای، (+++) عالی.",
+   "rule": "gut – besser – am besten; viel – mehr – am meisten; gerne – lieber – am liebsten. Look at the plus signs.",
+   "ruleFa": "gut، besser، am besten؛ viel، mehr، am meisten؛ gerne، lieber، am liebsten. به علامه‌های جمع نگاه کنید.",
+   "type": "choice",
+   "lines": true,
+   "text": "Ich trinke [gerne*|lieber|am liebsten] Tee. (+)\nAber Kaffee trinke ich noch [gerne|lieber*|am liebsten]. (++)\nUnd [gerne|lieber|am liebsten*] trinke ich Saft. (+++)\nDie Jacke kostet [viel*|mehr|am meisten]. (+)\nDer Mantel kostet [viel|mehr*|am meisten]. (++)\nAber der Anzug kostet [viel|mehr|am meisten*]. (+++)\nBerlin finde ich [gut*|besser|am besten]. (+)\nAber Hamburg gefällt mir [gut|besser*|am besten]. (++)\nUnd Wien gefällt mir [gut|besser|am besten*]. (+++)"
+  },
+  {
+   "id": "e8",
+   "ub": "B 2 · B 3b",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "exam": "A2",
+   "t": "Junge Mode aus Deutschland",
+   "h": "Lesen Sie die Texte. Welche Überschrift passt? Eine Überschrift passt nicht.",
+   "en": "Read the texts. Which headline fits? One headline is left over.",
+   "fa": "متن‌ها را بخوانید. کدام عنوان مناسب است؟ یک عنوان اضافه است.",
+   "rule": "Don't stop at one word you know – look for the main idea of each text (place, product, price, people).",
+   "ruleFa": "فقط به یک کلمهٔ آشنا توجه نکنید. موضوع اصلی هر متن را پیدا کنید: جای، محصول، قیمت و اشخاص.",
+   "type": "match",
+   "long": true,
+   "pairs": [
+    [
+     "Lena ist 26 und hat in Hamburg Mode studiert. Ihre Firma produziert Mützen und Pullover. Alles kommt aus Deutschland, nichts aus Asien.",
+     "Nur regionale Produkte"
+    ],
+    [
+     "Tim und Jonas sind Freunde. Sie haben zusammen in London gearbeitet. Seit einem Jahr haben sie ein Label in Berlin. Ihre Lieblingsfarbe ist Schwarz.",
+     "Zwei Freunde, ein Label"
+    ],
+    [
+     "In München sind die Büros sehr teuer. Die Designerin Mara findet das nicht gut. Sie ist nach Leipzig gegangen. Dort ist alles viel billiger.",
+     "München ist zu teuer"
+    ],
+    [
+     "Jedes Jahr im Juli kommen viele Designer nach Berlin. Auf der Modemesse zeigen sie ihre Kleidung. Viele Fotografen fotografieren die Models.",
+     "Treffpunkt für Designer"
+    ]
+   ],
+   "extra": [
+    "Mode nur für Filmstars"
+   ]
+  },
+  {
+   "id": "e9",
+   "ub": "C 2 · C 3a · C 3b · C 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wie sieht sie aus?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جای خالی بنویسید.",
+   "rule": "Describe people: Ihre/Seine Haare sind lang/kurz/blond. Ihre/Seine Augen sind blau/braun/grün. Er hat einen Bart. Sie trägt eine Brille. Opposites: lang ↔ kurz, groß ↔ klein.",
+   "ruleFa": "برای توصیف اشخاص: Ihre Haare sind lang یعنی موهای او دراز است. Seine Augen sind blau یعنی چشم‌های او آبی است. Er hat einen Bart یعنی او ریش دارد. Sie trägt eine Brille یعنی او عینک می‌زند. متضادها: lang و kurz، groß و klein.",
+   "type": "gap",
+   "bank": true,
+   "text": "Hallo, das bin ich! Meine {Haare} sind lang und {blond}, und meine {Augen} sind grün. Ich bin {ziemlich} groß. Ich kann nicht so gut sehen, ich trage eine {Brille}. Mein Bruder ist klein, seine Haare sind {kurz}, und er hat einen {Bart}."
+  },
+  {
+   "id": "e10",
+   "ub": "C 5c · C 5d · C 6",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Er ist Franzose, sie ist …",
+   "h": "Ergänzen Sie die Nationalität.",
+   "en": "Fill in the nationality.",
+   "fa": "ملیت را بنویسید.",
+   "rule": "Woman = male form + -in (Amerikaner → Amerikanerin). Ending -e is dropped: Ire → Irin, Franzose → Französin. Exception: Deutscher → Deutsche.",
+   "ruleFa": "برای زن به شکل مذکر -in اضافه می‌شود. اگر شکل مذکر با -e ختم شود، -e حذف می‌شود: Ire و Irin، Franzose و Französin. استثنا: Deutscher و Deutsche.",
+   "type": "gap",
+   "lines": true,
+   "text": "Er ist Amerikaner. Sie ist {Amerikanerin}.\nEr ist Franzose. Sie ist {Französin}.\nEr ist Ire. Sie ist {Irin}.\nEr ist Österreicher. Sie ist {Österreicherin}.\nEr ist Schweizer. Sie ist {Schweizerin}.\nEr ist Deutscher. Sie ist {Deutsche}.\nSie ist Afghanin. Er ist {Afghane}."
+  },
+  {
+   "id": "e11",
+   "ub": "C 7 · C 8b · C 9a",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Dieser Mann! Diese Augen!",
+   "h": "Wählen Sie die richtige Form von dies- im Nominativ.",
+   "en": "Choose the correct form of dies- in the nominative.",
+   "fa": "شکل درست dies- را در Nominativ انتخاب کنید.",
+   "rule": "der → dieser, das → dieses, die → diese, plural → diese. First find the article of the noun: der Mann, das Lächeln, die Brille, die Augen (Pl.).",
+   "ruleFa": "der می‌شود dieser، das می‌شود dieses، die و جمع می‌شوند diese. اول حرف تعریف اسم را پیدا کنید: der Mann، das Lächeln، die Brille، die Augen.",
+   "type": "choice",
+   "lines": true,
+   "text": "[Dieser*|Dieses|Diese] Mann gefällt mir! Wer ist das?\n[Dieser|Dieses|Diese*] Brille ist ganz toll!\n[Dieser|Dieses*|Diese] Lächeln finde ich super.\n[Dieser|Dieses|Diese*] Augen! Sie sind so blau.\n[Dieser*|Dieses|Diese] Bart ist wirklich lang.\n[Dieser|Dieses*|Diese] Kleid ist wunderschön.\n[Dieser|Dieses|Diese*] Schauspieler sind alle Amerikaner."
+  },
+  {
+   "id": "e12",
+   "ub": "D 5 · D 6a · D 6b · D 7",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Welchen Laden empfiehlst du?",
+   "h": "Wählen Sie die richtige Form von welch-.",
+   "en": "Choose the correct form of welch-.",
+   "fa": "شکل درست welch- را انتخاب کنید.",
+   "rule": "welch- has the same endings as der/das/die. Subject (Nominativ): welcher/welches/welche. Object (Akkusativ): only masculine changes → welchen.",
+   "ruleFa": "پسوندهای welch- مثل der، das و die هستند. در Nominativ: welcher، welches، welche. در Akkusativ فقط مذکر تغییر می‌کند و می‌شود welchen.",
+   "type": "choice",
+   "lines": true,
+   "text": "[Welcher|Welchen*|Welches] Laden empfiehlst du? – Den Laden am Marktplatz.\n[Welcher|Welchen|Welches*] Kaufhaus findest du gut? – Das Kaufhaus im Zentrum.\n[Welche*|Welcher|Welchen] Boutique empfehlen Sie? – Die Boutique Rosa.\n[Welcher*|Welchen|Welches] Pullover gefällt dir? – Der Pullover in Grau.\n[Welche*|Welchen|Welches] Ohrringe trägst du heute? – Die Ohrringe von Oma.\n[Welcher|Welchen*|Welches] Ring möchten Sie? – Den Ring hier, bitte.\n[Welcher|Welchen|Welches*] Parfüm magst du? – Das Parfüm aus Paris."
+  },
+  {
+   "id": "e13",
+   "ub": "D 8 · D 9a · D 9b",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Welchen? – Diesen hier!",
+   "h": "Bilden Sie Sätze. Tippen Sie die Wörter in der richtigen Reihenfolge an.",
+   "en": "Build questions with welch- and answers with dies- (accusative). Tap the words in the right order.",
+   "fa": "با welch- سؤال و با dies- جواب بسازید، در Akkusativ. کلمه‌ها را به ترتیب درست لمس کنید.",
+   "rule": "Question: Welch- + noun + verb + subject? Answer: Dies- + noun + hier. In the accusative masculine: welchen / diesen.",
+   "ruleFa": "سؤال: welch- با اسم، بعد فعل و بعد فاعل. جواب: dies- با اسم و hier. در Akkusativ مذکر: welchen و diesen.",
+   "type": "build",
+   "items": [
+    [
+     "Welch- / Mantel / möchtest / du (?)",
+     "Welchen Mantel möchtest du"
+    ],
+    [
+     "Dies- / Mantel / hier (!)",
+     "Diesen Mantel hier"
+    ],
+    [
+     "Welch- / T-Shirt / nehmen / Sie (?)",
+     "Welches T-Shirt nehmen Sie"
+    ],
+    [
+     "Welch- / Kette / empfiehlst / du (?)",
+     "Welche Kette empfiehlst du"
+    ],
+    [
+     "Ich / nehme / dies- / Schuhe / hier",
+     "Ich nehme diese Schuhe hier"
+    ],
+    [
+     "Wir / kaufen / dies- / Laptop",
+     "Wir kaufen diesen Laptop"
+    ]
+   ]
+  },
+  {
+   "id": "e14",
+   "ub": "D 2a · D 2c · D 2d · D 10a · D 11",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Schmuck, Kosmetik und Charakter",
+   "h": "Was passt? Wählen Sie.",
+   "en": "What fits? Choose.",
+   "fa": "کدام مناسب است؟ انتخاب کنید.",
+   "rule": "empfehlen changes e → ie: du empfiehlst, er/sie empfiehlt. Schmuck = Ring, Ohrring, Kette; Kosmetik = Creme, Parfüm. Character words: nett, freundlich, lustig, sympathisch ↔ schrecklich, langweilig.",
+   "ruleFa": "در empfehlen حرف e به ie تغییر می‌کند: du empfiehlst، er empfiehlt. زیورات: Ring، Ohrring، Kette. لوازم آرایشی: Creme، Parfüm. صفت‌های اخلاقی: nett، freundlich، lustig، sympathisch در مقابل schrecklich و langweilig.",
+   "type": "choice",
+   "lines": true,
+   "text": "Welche Boutique [empfiehlst*|empfehlst] du?\nCarla [empfiehlt*|empfehlt] die Boutique am Markt.\nEin Ring, eine Kette und Ohrringe sind [Schmuck*|Kosmetik].\nEine Creme und ein Parfüm sind [Kosmetik*|Schmuck].\nMeine Freundin lacht viel, sie ist sehr [lustig*|schrecklich].\nHerr Rau hilft immer, er ist [freundlich*|langweilig].\nEinkaufen mag ich nicht, ich finde es [schrecklich*|sympathisch].\nSein [Lächeln*|Parfüm] ist schön, er lacht immer."
+  }
+ ],
+ "listen": [
+  {
+   "id": "L1",
+   "title": "Ein Mantel für den Winter",
+   "sub": "Dialogue · in a boutique",
+   "lines": [
+    [
+     "T",
+     "Guten Tag, kann ich Ihnen helfen?"
+    ],
+    [
+     "C",
+     "Ja, gerne. Ich suche einen Mantel für den Winter. Können Sie mir bitte die Mäntel zeigen?"
+    ],
+    [
+     "T",
+     "Natürlich. Welche Größe brauchen Sie denn?"
+    ],
+    [
+     "C",
+     "Größe 50, glaube ich."
+    ],
+    [
+     "T",
+     "Hier, wie gefällt Ihnen dieser Mantel in Grau?"
+    ],
+    [
+     "C",
+     "Hm, er ist schön, aber er ist ein bisschen eng. Haben Sie ihn eine Nummer größer?"
+    ],
+    [
+     "T",
+     "Ja, in Größe 52. Und hier ist er auch noch in Blau."
+    ],
+    [
+     "C",
+     "Oh, Blau gefällt mir besser. Und er passt mir gut!"
+    ],
+    [
+     "T",
+     "Der Mantel steht Ihnen wirklich gut."
+    ],
+    [
+     "C",
+     "Danke. Was kostet er denn?"
+    ],
+    [
+     "T",
+     "Er kostet 129 Euro."
+    ],
+    [
+     "C",
+     "Gut, dann nehme ich diesen Mantel hier."
+    ]
+   ],
+   "q": [
+    [
+     "Was sucht der Kunde?",
+     [
+      "Einen Anzug.",
+      "Einen Mantel.",
+      "Einen Pullover."
+     ],
+     1
+    ],
+    [
+     "Was ist das Problem mit dem Mantel in Grau?",
+     [
+      "Er ist zu teuer.",
+      "Er ist zu groß.",
+      "Er ist ein bisschen eng."
+     ],
+     2
+    ],
+    [
+     "Welche Größe kauft der Kunde?",
+     [
+      "Größe 50.",
+      "Größe 52.",
+      "Größe 48."
+     ],
+     1
+    ],
+    [
+     "Welche Farbe nimmt er?",
+     [
+      "Blau.",
+      "Grau.",
+      "Schwarz."
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "Kannst du sie abholen?",
+   "sub": "Voicemail · describing two people",
+   "lines": [
+    [
+     "I",
+     "Hallo Tobias, hier ist Mina. Ich habe eine Bitte. Meine Freunde Lisa und Paul kommen heute um 14 Uhr am Bahnhof an. Aber ich muss arbeiten. Kannst du sie abholen?"
+    ],
+    [
+     "I",
+     "Du kennst sie nicht, also hier eine kurze Beschreibung. Lisa ist Französin, aber sie spricht sehr gut Deutsch. Sie ist ziemlich klein. Ihre Haare sind lang und blond, und sie trägt eine Brille."
+    ],
+    [
+     "I",
+     "Paul ist Ire. Er ist sehr groß, seine Haare sind kurz und rot, und er hat einen Bart. Er trägt meistens eine Mütze, auch im Sommer."
+    ],
+    [
+     "I",
+     "Die beiden sind wirklich nett und lustig. Danke, und viel Glück!"
+    ]
+   ],
+   "q": [
+    [
+     "Wann kommen Lisa und Paul an?",
+     [
+      "Um 12 Uhr.",
+      "Um 14 Uhr.",
+      "Um 16 Uhr."
+     ],
+     1
+    ],
+    [
+     "Woher kommt Lisa?",
+     [
+      "Aus Frankreich.",
+      "Aus Irland.",
+      "Aus Deutschland."
+     ],
+     0
+    ],
+    [
+     "Wie sieht Lisa aus?",
+     [
+      "Sie ist groß, und ihre Haare sind kurz.",
+      "Sie ist klein, blond und trägt eine Brille.",
+      "Ihre Haare sind rot, und sie trägt eine Mütze."
+     ],
+     1
+    ],
+    [
+     "Was trägt Paul meistens?",
+     [
+      "Eine Brille.",
+      "Eine Krawatte.",
+      "Eine Mütze."
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "Umfrage: Wo kaufen Sie Kleidung?",
+   "sub": "Street survey · 3 speakers · exam style",
+   "lines": [
+    [
+     "T",
+     "Ich heiße Sophie. Ich gehe sehr gerne in Boutiquen. Die Kleidung dort ist nicht billig, aber sie ist schön und anders. Und die Verkäuferinnen sind immer nett."
+    ],
+    [
+     "C",
+     "Mein Name ist Reza. Einkaufen finde ich schrecklich! Ich kaufe Kleidung am liebsten im Internet. Das geht schnell, und ich muss nicht in die Stadt fahren."
+    ],
+    [
+     "J",
+     "Ich bin Markus. Meine Frau und ich fahren zweimal im Jahr ins Outlet-Center. Da sind die Preise viel besser, und wir kaufen gleich für die ganze Familie ein."
+    ]
+   ],
+   "statements": [
+    "Für mich darf Kleidung auch ein bisschen teurer sein.",
+    "Ich kaufe meine Kleidung am liebsten auf dem Flohmarkt.",
+    "Ich gehe nicht gerne in Geschäfte.",
+    "Ich kaufe nur Schuhe im Kaufhaus.",
+    "Wir kaufen nicht oft ein, aber dann viel und billig.",
+    "Ich trage am liebsten Kleidung von meiner Schwester."
+   ],
+   "key": [
+    0,
+    2,
+    4
+   ]
+  }
+ ],
+ "pron": {
+  "title": "Aussprache: Wortakzent und Satzakzent",
+  "en": "In a sentence the accent moves to the important information: Er sieht GUT aus. Er sieht WIRKLICH gut aus. In single words the accent is fixed: KAUFhaus, BouTIQUE. Listen to each word and decide which syllable is stressed.",
+  "fa": "در جمله تأکید روی معلومات مهم می‌رود، مثل: Er sieht GUT aus و Er sieht WIRKLICH gut aus. اما در هر کلمه جای تأکید ثابت است، مثل KAUFhaus و BouTIQUE. به هر کلمه گوش کنید و بگویید تأکید روی کدام هجا است.",
+  "opts": [
+   "1. Silbe",
+   "2. Silbe",
+   "3. Silbe"
+  ],
+  "items": [
+   [
+    "Kaufhaus",
+    "1. Silbe"
+   ],
+   [
+    "Mantel",
+    "1. Silbe"
+   ],
+   [
+    "Größe",
+    "1. Silbe"
+   ],
+   [
+    "Künstler",
+    "1. Silbe"
+   ],
+   [
+    "Lächeln",
+    "1. Silbe"
+   ],
+   [
+    "Boutique",
+    "2. Silbe"
+   ],
+   [
+    "Krawatte",
+    "2. Silbe"
+   ],
+   [
+    "Parfüm",
+    "2. Silbe"
+   ],
+   [
+    "Kosmetik",
+    "2. Silbe"
+   ],
+   [
+    "Französin",
+    "2. Silbe"
+   ],
+   [
+    "sympathisch",
+    "2. Silbe"
+   ],
+   [
+    "produzieren",
+    "3. Silbe"
+   ]
+  ]
+ },
+ "dict": [
+  "Die Hose passt mir nicht, sie ist zu eng.",
+  "Haben Sie den Pullover auch in Größe 40?",
+  "Der Mantel in Blau steht dir wirklich gut.",
+  "Ich trinke gerne Tee, aber lieber Kaffee.",
+  "Welchen Laden kannst du in Hamburg empfehlen?",
+  "Seine Haare sind kurz, und er hat einen Bart."
+ ],
+ "writing": {
+  "task": "Schreiben Sie eine Nachricht an Ihren Deutschkurs über Ihre Freundin oder Ihren Freund (40–70 Wörter): Wie heißt sie/er? Woher kommt sie/er? Wie sieht sie/er aus (Haare, Augen …)? Was trägt sie/er gerne? Was macht sie/er am liebsten?",
+  "en": "Write a message to your German class about your friend (40–70 words): What is her/his name? Where does she/he come from? What does she/he look like (hair, eyes …)? What does she/he like wearing? What does she/he like doing most?",
+  "fa": "یک پیام به صنف زبان آلمانی خود دربارهٔ دوست خود بنویسید، 40 تا 70 کلمه: نام او چیست؟ از کجا است؟ چطور معلوم می‌شود، مثلاً مو و چشم؟ چه کالایی را خوش دارد بپوشد؟ از همه بیشتر چه کاری را خوش دارد؟",
+  "min": 40,
+  "max": 70,
+  "model": "Hallo zusammen,\n\ndas ist meine Freundin Farida. Sie ist Afghanin und wohnt jetzt in Hamburg. Sie ist ziemlich klein. Ihre Haare sind lang und schwarz, und ihre Augen sind braun. Sie trägt gerne Röcke, aber lieber Jeans. Farida ist sehr lustig und sympathisch. Am liebsten kocht sie für ihre Freunde.\n\nViele Grüße\nNadia",
+  "checks": [
+   [
+    "Greeting (Hallo / Liebe …)",
+    "^\\s*(hallo|liebe|lieber|hi)\\b"
+   ],
+   [
+    "Hair or eyes (Haare / Augen)",
+    "\\b(haare|augen)\\b"
+   ],
+   [
+    "Nationality or origin (… ist Afghanin / kommt aus …)",
+    "\\b(kommt aus|ist (afghan|deutsch|franz|ir|amerikan|österreich|schweiz|iran|türk|syr)\\w*)"
+   ],
+   [
+    "gerne / lieber / am liebsten",
+    "\\b(gerne?|lieber|am liebsten)\\b"
+   ],
+   [
+    "Clothes (trägt …)",
+    "\\b(trägt|trage|tragen)\\b"
+   ],
+   [
+    "Closing (Viele Grüße / Liebe Grüße / Bis bald)",
+    "\\b(viele|liebe|herzliche) grüße\\b|\\bbis bald\\b"
+   ]
+  ]
+ },
+ "speaking": [
+  {
+   "task": "Rollenspiel: Sie sind in einer Boutique und möchten eine Jacke kaufen. Sagen Sie, was Sie suchen, nennen Sie Ihre Größe und Farbe, fragen Sie nach dem Preis und entscheiden Sie sich.",
+   "en": "Role play: You are in a boutique and want to buy a jacket. Say what you are looking for, give your size and colour, ask about the price and decide.",
+   "fa": "نقش‌بازی: شما در یک بوتیک هستید و می‌خواهید یک جاکت بخرید. بگویید چه می‌خواهید، سایز و رنگ را بگویید، قیمت را بپرسید و تصمیم بگیرید.",
+   "redemittel": [
+    "Können Sie mir bitte … zeigen?",
+    "Ich brauche Größe …",
+    "Haben Sie die Jacke auch in …?",
+    "… passt mir nicht / ist zu eng.",
+    "Was kostet …?",
+    "Dann nehme ich diese Jacke."
+   ],
+   "model": "Guten Tag! Können Sie mir bitte die Jacken zeigen? Ich brauche Größe M. Oh, diese Jacke hier gefällt mir. Haben Sie sie auch in Schwarz? Hm, sie ist ein bisschen eng. Ich brauche sie eine Nummer größer. Ja, jetzt passt sie mir gut. Was kostet die Jacke? 59 Euro? Gut, dann nehme ich diese Jacke."
+  },
+  {
+   "task": "Erzählen Sie: Was tragen Sie gerne, lieber und am liebsten? Und was machen Sie in Ihrer Freizeit gerne, lieber und am liebsten?",
+   "en": "Talk about it: What do you like wearing, prefer wearing and like wearing most? And what do you like, prefer and like most to do in your free time?",
+   "fa": "صحبت کنید: چه کالایی را خوش دارید، بیشتر خوش دارید و از همه بیشتر خوش دارید بپوشید؟ و در وقت فارغ چه کاری را خوش دارید، بیشتر خوش دارید و از همه بیشتر خوش دارید؟",
+   "redemittel": [
+    "Ich trage gerne …",
+    "Aber lieber trage ich …",
+    "Am liebsten trage ich …",
+    "In meiner Freizeit … ich gerne …",
+    "Am liebsten … ich …"
+   ],
+   "model": "Ich trage gerne Hemden, aber lieber trage ich T-Shirts. Am liebsten trage ich Jeans und Pullover, das ist bequem. Einen Anzug trage ich nur zu einer Hochzeit. In meiner Freizeit spiele ich gerne Fußball. Ich gehe noch lieber mit Freunden spazieren. Und am liebsten koche ich zusammen mit meiner Familie."
+  }
+ ],
+ "contrast": [
+  {
+   "de": "Dieser Mantel gefällt mir.",
+   "en": "I like this coat. (literally: This coat pleases me.)",
+   "fa": "این بالاپوش را خوش دارم.",
+   "note": "In English and Dari the person is the subject (I like / من خوش دارم). In German the thing is the subject and the person is in the dative: Der Mantel gefällt mir. The verb agrees with the thing: Die Schuhe gefallen mir.",
+   "noteFa": "در دری شخص فاعل است: «من خوش دارم». در آلمانی چیز فاعل است و شخص در Dativ می‌آید: Der Mantel gefällt mir. فعل با چیز مطابقت می‌کند: Die Schuhe gefallen mir."
+  },
+  {
+   "de": "Ich trinke gerne Tee, aber am liebsten trinke ich Kaffee.",
+   "en": "I like drinking tea, but most of all I like drinking coffee.",
+   "fa": "چای را خوش دارم، اما از همه بیشتر قهوه را خوش دارم.",
+   "note": "Dari uses a verb of liking (خوش داشتن). German keeps the normal verb (trinken) and adds the adverb gerne – lieber – am liebsten. If am liebsten comes first, the verb stays in position 2: Am liebsten trinke ich …",
+   "noteFa": "در دری فعل «خوش داشتن» را می‌گوییم. در آلمانی فعل اصلی، مثل trinken، می‌ماند و gerne، lieber یا am liebsten اضافه می‌شود. اگر am liebsten اول جمله بیاید، فعل باز هم در جایگاه دوم است: Am liebsten trinke ich."
+  }
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Blog",
+   "title": "Meine Shopping-Tipps für Hamburg",
+   "text": "Hallo, ich bin Sahar! Ich wohne seit zwei Jahren in Hamburg und gehe sehr gerne einkaufen. Viele Leute fragen mich: Welchen Laden kannst du empfehlen? Hier sind meine Tipps.\n\nKleidung kaufe ich am liebsten in den Boutiquen im Stadtteil Ottensen. Die Mode dort ist jung und kreativ. Sie ist nicht billig, aber sie sieht richtig cool aus. Meine Lieblingsboutique heißt „Grau und Rosa“. Die Verkäuferin ist sehr nett und hilft immer.\n\nFür Kosmetik, Cremes und Parfüm gehe ich ins Kaufhaus in der Mönckebergstraße. Dort findet man alles zusammen.\n\nSchmuck kaufe ich lieber auf dem Flohmarkt. Jeden Samstag gibt es dort Ringe, Ohrringe und Ketten. Sie sind schön und kosten wenig.\n\nUnd Schuhe? Die kaufe ich im Outlet-Center in der Nähe von Hamburg. Da sind die Preise am besten. Meine Schwester und ich fahren zweimal im Jahr zusammen hin.\n\nWelchen Laden empfehlt ihr? Schreibt mir!",
+   "gloss": [
+    [
+     "Stadtteil",
+     "district (of a city)",
+     "ناحیه"
+    ],
+    [
+     "kreativ",
+     "creative",
+     "خلاق"
+    ],
+    [
+     "Lieblingsboutique",
+     "favourite boutique",
+     "بوتیک محبوب"
+    ],
+    [
+     "Verkäuferin",
+     "shop assistant (f)",
+     "فروشنده (زن)"
+    ],
+    [
+     "Flohmarkt",
+     "flea market",
+     "بازار کهنه‌فروشی"
+    ],
+    [
+     "Preise",
+     "prices",
+     "قیمت‌ها"
+    ],
+    [
+     "hin",
+     "there (direction)",
+     "به آنجا"
+    ],
+    [
+     "empfehlt",
+     "(you all) recommend",
+     "پیشنهاد می‌کنید"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Sahar wohnt seit zwei Jahren in Hamburg.",
+       true
+      ],
+      [
+       "Die Kleidung in den Boutiquen in Ottensen ist sehr billig.",
+       false
+      ],
+      [
+       "Im Kaufhaus kauft Sahar Kosmetik und Parfüm.",
+       true
+      ],
+      [
+       "Den Flohmarkt gibt es jeden Sonntag.",
+       false
+      ],
+      [
+       "Sahar fährt mit ihrer Schwester ins Outlet-Center.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wo kauft Sahar Schmuck?",
+       [
+        "Im Kaufhaus.",
+        "Auf dem Flohmarkt.",
+        "In einer Boutique."
+       ],
+       1
+      ],
+      [
+       "Warum kauft sie Schuhe im Outlet-Center?",
+       [
+        "Die Preise sind dort am besten.",
+        "Es ist im Zentrum.",
+        "Die Verkäuferin ist nett."
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie heißt Sahars Lieblingsboutique?",
+       "Grau und Rosa/„Grau und Rosa“"
+      ],
+      [
+       "Wie oft im Jahr fährt Sahar ins Outlet-Center?",
+       "zweimal/2-mal/zweimal im Jahr"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "E-Mail",
+   "title": "Kannst du meine Tante abholen?",
+   "text": "Lieber Jonas,\n\nich habe eine Bitte. Meine Tante Nasrin und mein Onkel Karim kommen am Freitag aus Kabul. Ihr Flug kommt um 16:20 Uhr in Frankfurt an. Aber ich muss leider bis 18 Uhr arbeiten. Kannst du sie vom Flughafen abholen?\n\nDu kennst sie nicht. Hier ist eine Beschreibung. Meine Tante ist 54 und ziemlich klein. Ihre Haare sind schwarz, und sie trägt eine Brille. Am Freitag trägt sie bestimmt ihren Mantel in Grün, denn er gefällt ihr am besten. Mein Onkel ist 60 und sehr groß. Er hat einen Bart, und seine Haare sind schon grau. Er trägt fast immer einen Anzug, aber keine Krawatte.\n\nDie beiden sprechen nur ein bisschen Deutsch, aber sie sprechen gut Englisch. Sie sind wirklich nett und lustig. Mein Onkel fotografiert sehr gerne, er macht bestimmt auch ein Foto von dir!\n\nVielen Dank und viele Grüße\nYasin",
+   "gloss": [
+    [
+     "Bitte",
+     "request",
+     "خواهش"
+    ],
+    [
+     "Flug",
+     "flight",
+     "پرواز"
+    ],
+    [
+     "abholen",
+     "to pick up",
+     "گرفتن کسی از جایی، استقبال کردن"
+    ],
+    [
+     "Flughafen",
+     "airport",
+     "میدان هوایی"
+    ],
+    [
+     "Beschreibung",
+     "description",
+     "توصیف"
+    ],
+    [
+     "fast",
+     "almost",
+     "تقریباً"
+    ],
+    [
+     "ein bisschen",
+     "a little",
+     "کمی"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Tante Nasrin und Onkel Karim kommen aus Kabul.",
+       true
+      ],
+      [
+       "Yasin kann am Freitag zum Flughafen fahren.",
+       false
+      ],
+      [
+       "Die Tante ist ziemlich groß.",
+       false
+      ],
+      [
+       "Der Onkel hat einen Bart.",
+       true
+      ],
+      [
+       "Die beiden sprechen sehr gut Deutsch.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was trägt die Tante am Freitag bestimmt?",
+       [
+        "Einen Anzug.",
+        "Einen Mantel in Grün.",
+        "Eine Krawatte."
+       ],
+       1
+      ],
+      [
+       "Was macht der Onkel gerne?",
+       [
+        "Er kocht.",
+        "Er fotografiert.",
+        "Er kauft Schmuck."
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Um wie viel Uhr kommt der Flug an?",
+       "16:20/16.20/16:20 Uhr/um 16:20 Uhr"
+      ],
+      [
+       "Wie alt ist der Onkel?",
+       "60/sechzig/60 Jahre"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "In der Boutique",
+  "scene": "Sie sind in einer Boutique. Sie suchen eine Hose. Die Verkäuferin hilft Ihnen.",
+  "sceneEn": "You are in a boutique. You are looking for a pair of trousers. The shop assistant helps you.",
+  "sceneFa": "شما در یک بوتیک هستید. دنبال یک پتلون می‌گردید. فروشنده به شما کمک می‌کند.",
+  "turns": [
+   {
+    "p": "Guten Tag, kann ich Ihnen helfen?",
+    "voice": "T",
+    "task": "Greet her and ask her to show you the trousers.",
+    "taskFa": "سلام کنید و از او خواهش کنید پتلون‌ها را به شما نشان دهد.",
+    "model": "Guten Tag. Ja, können Sie mir bitte die Hosen zeigen?",
+    "need": [
+     [
+      "Greeting or ja",
+      "guten tag|hallo|ja"
+     ],
+     [
+      "Ask to see trousers (Hose/Hosen)",
+      "hose"
+     ]
+    ]
+   },
+   {
+    "p": "Gerne. Welche Größe brauchen Sie denn?",
+    "voice": "T",
+    "task": "Say your size (for example 38 or M).",
+    "taskFa": "سایز خود را بگویید، مثلاً 38 یا M.",
+    "model": "Ich brauche Größe 38.",
+    "need": [
+     [
+      "Say a size (Größe + number/letter)",
+      "größe|\\b(3[0-9]|4[0-9]|5[0-9]|s|m|l|xl)\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Hier, bitte. Wie gefällt Ihnen diese Hose in Grau?",
+    "voice": "T",
+    "task": "Say you like it, but ask if they also have it in another colour (e.g. black).",
+    "taskFa": "بگویید که خوش‌تان می‌آید، اما بپرسید آیا به رنگ دیگری، مثلاً سیاه، هم دارند.",
+    "model": "Sie gefällt mir gut. Haben Sie die Hose auch in Schwarz?",
+    "need": [
+     [
+      "Say you like it (gefällt / schön / gut)",
+      "gefällt|schön|gut"
+     ],
+     [
+      "Ask about another colour (auch in …)",
+      "auch in|haben sie"
+     ]
+    ]
+   },
+   {
+    "p": "Ja, natürlich. Hier ist sie in Schwarz. Passt sie Ihnen?",
+    "voice": "T",
+    "task": "Say it is too tight and you need it one size bigger.",
+    "taskFa": "بگویید که بسیار تنگ است و یک سایز کلان‌تر ضرورت دارید.",
+    "model": "Nein, sie passt mir nicht. Sie ist zu eng. Ich brauche sie eine Nummer größer.",
+    "need": [
+     [
+      "Say it is too tight / doesn't fit",
+      "eng|passt (mir )?nicht|zu klein"
+     ],
+     [
+      "Ask for bigger (größer)",
+      "größer"
+     ]
+    ]
+   },
+   {
+    "p": "So, hier ist Größe 40. Die Hose steht Ihnen wirklich gut!",
+    "voice": "T",
+    "task": "Thank her and ask about the price.",
+    "taskFa": "تشکر کنید و قیمت را بپرسید.",
+    "model": "Danke! Was kostet die Hose?",
+    "need": [
+     [
+      "Thank her",
+      "danke"
+     ],
+     [
+      "Ask the price",
+      "kostet|preis|wie viel"
+     ]
+    ]
+   },
+   {
+    "p": "Sie kostet 49 Euro.",
+    "voice": "T",
+    "task": "Say you will take these trousers (use dies-).",
+    "taskFa": "بگویید که این پتلون را می‌گیرید، با dies-.",
+    "model": "Gut, dann nehme ich diese Hose.",
+    "need": [
+     [
+      "Say you take it (nehme)",
+      "nehme|kaufe"
+     ],
+     [
+      "Use dies-",
+      "\\bdies(e|en|es|er)?\\b"
+     ]
+    ]
+   }
+  ]
+ }
+}

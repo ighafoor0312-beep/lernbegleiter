@@ -1,0 +1,632 @@
+{
+  "n": 12,
+  "title": "Beruf und Leben",
+  "titleEn": "Work and life",
+  "titleFa": "کار و زندگی",
+  "kb": [133, 142],
+  "ub": [189, 204],
+  "lws": [202, 202],
+  "gx": 140,
+  "topics": [
+    "Wortschatz: Traumjobs | Berufe und Arbeitsplätze | Merkmale eines Berufs | Tagesablauf | Work-Life-Balance | Aufgaben im Berufsleben",
+    "Grammatik: Präteritum: haben | Modalverb sollen | Genitiv bei Namen | temporale Präpositionen vor, nach",
+    "Kommunikation: seinen Traumjob nennen und begründen | über Arbeitsplätze sprechen | über Tipps von anderen berichten | über den Tagesablauf berichten | eine Einladung per E-Mail schreiben und beantworten",
+    "Aussprache: die Endung -en | t oder d? | g oder k?",
+    "Starten wir! Beruf und Leben · A Traumjob · B Glücklich! · C Arbeit und Freizeit",
+    "Xtra Lesen: Deutsch ist cool"
+  ],
+  "cando": [
+    ["Ich kann Berufe nennen und sagen, wer wo arbeitet (Die Krankenschwester arbeitet im Krankenhaus.).", "Starten wir! 1–2 · A 4–7", "Starten wir! 1 · A 4–7"],
+    ["Ich kann sagen, wie mein Job sein muss (sicher, spannend, kreativ …).", "Starten wir! 3–4 · A 8", "Starten wir! 3–4 · A 8a–b"],
+    ["Ich kann meinen Traumjob nennen und mit denn begründen.", "A 3 · A 9–10", "A 8c · A 9"],
+    ["Ich kann mit dem Genitiv bei Namen sagen, was zu einer Person gehört (Bens Arbeitsplatz, Thomas' Freundin).", "A 1–2 · A 10", "A 1–2a"],
+    ["Ich kann einen Blog über ein Berufsleben verstehen und mit hatte / hatten über früher sprechen.", "B 2–6", "B 1–6"],
+    ["Ich kann im Perfekt über meinen Tag berichten (Ich habe die Kinder zur Schule gebracht.).", "B 7–9", "B 7–9b"],
+    ["Ich kann Tipps vom Arzt, Lehrer oder Chef mit sollen weitergeben (Mein Arzt sagt, ich soll mehr Sport machen.).", "B 10–14", "B 10–14a"],
+    ["Ich kann Texte über Arbeit und Freizeit verstehen und über die Work-Life-Balance sprechen.", "C 1–5", "C 1–4"],
+    ["Ich kann mit vor und nach sagen, wann ich etwas mache (Nach der Arbeit gehe ich ins Kino.).", "C 6–9", "C 6–9a"],
+    ["Ich kann eine Einladung per E-Mail verstehen und darauf antworten.", "C 10–12 · Xtra Lesen", "C 10–12"]
+  ],
+  "cats": [
+    ["berufe", "Berufe", "Jobs", "وظیفه‌ها"],
+    ["arbeit", "über die Arbeit sprechen", "Talking about work", "صحبت دربارهٔ کار"],
+    ["medien", "Medien", "Media", "رسانه‌ها"],
+    ["email", "eine E-Mail schreiben", "Writing an e-mail", "نوشتن ایمیل"],
+    ["weitere", "weitere Wörter", "More words", "کلمه‌های دیگر"]
+  ],
+  "vocab": [
+    ["berufe", "der Journalist", "-en", "journalist (male)", "ژورنالیست، مرد", "Der Journalist schreibt für eine Zeitung.", "The journalist writes for a newspaper.", "ژورنالیست برای یک روزنامه می‌نویسد."],
+    ["berufe", "die Journalistin", "-nen", "journalist (female)", "ژورنالیست، زن", "Marie ist Journalistin beim Fernsehen.", "Marie is a journalist in television.", "ماری در تلویزیون ژورنالیست است."],
+    ["berufe", "der Pilot", "-en", "pilot (male)", "پیلوت، مرد", "Der Pilot fliegt nach Bangkok.", "The pilot flies to Bangkok.", "پیلوت به بنکاک پرواز می‌کند."],
+    ["berufe", "die Pilotin", "-nen", "pilot (female)", "پیلوت، زن", "Meine Schwester ist Pilotin bei Lufthansa.", "My sister is a pilot with Lufthansa.", "خواهرم در لوفت‌هانزا پیلوت است."],
+    ["berufe", "der Hausmann", "¨-er", "househusband", "مرد خانه‌دار", "Jens ist Hausmann und kocht jeden Tag.", "Jens is a househusband and cooks every day.", "ینس مرد خانه‌دار است و هر روز آشپزی می‌کند."],
+    ["berufe", "die Hausfrau", "-en", "housewife", "زن خانه‌دار", "Die Hausfrau arbeitet zu Hause.", "The housewife works at home.", "زن خانه‌دار در خانه کار می‌کند."],
+    ["berufe", "der Schauspieler", "-", "actor", "هنرپیشه، مرد", "Der Schauspieler spielt im Theater.", "The actor plays in the theatre.", "هنرپیشه در تیاتر بازی می‌کند."],
+    ["berufe", "die Schauspielerin", "-nen", "actress", "هنرپیشه، زن", "Claudia ist Schauspielerin in München.", "Claudia is an actress in Munich.", "کلاودیا در مونشن هنرپیشه است."],
+    ["berufe", "der Fitnesstrainer", "-", "fitness trainer (male)", "مربی فتنس، مرد", "Der Fitnesstrainer arbeitet im Fitness-Studio.", "The fitness trainer works in the gym.", "مربی فتنس در کلب ورزشی کار می‌کند."],
+    ["berufe", "die Fitnesstrainerin", "-nen", "fitness trainer (female)", "مربی فتنس، زن", "Als Fitnesstrainerin trifft sie viele Leute.", "As a fitness trainer she meets many people.", "او به حیث مربی فتنس با مردم زیادی می‌بیند."],
+    ["berufe", "der Krankenpfleger", "-", "nurse (male)", "نرس، مرد", "Der Krankenpfleger arbeitet auch nachts.", "The nurse also works at night.", "نرس شب‌ها هم کار می‌کند."],
+    ["berufe", "die Krankenschwester", "-n", "nurse (female)", "نرس، زن", "Die Krankenschwester arbeitet im Krankenhaus.", "The nurse works in the hospital.", "نرس در شفاخانه کار می‌کند."],
+    ["berufe", "der Automechaniker", "-", "car mechanic (male)", "میخانیک موتر، مرد", "Der Automechaniker repariert mein Auto.", "The car mechanic repairs my car.", "میخانیک موتر من را ترمیم می‌کند."],
+    ["berufe", "die Automechanikerin", "-nen", "car mechanic (female)", "میخانیک موتر، زن", "Die Automechanikerin arbeitet in der Werkstatt.", "The car mechanic works in the workshop.", "میخانیک در ورکشاپ کار می‌کند."],
+    ["berufe", "der Verkäufer", "-", "shop assistant, salesman", "فروشنده، مرد", "Der Verkäufer arbeitet im Supermarkt.", "The shop assistant works in the supermarket.", "فروشنده در سوپرمارکت کار می‌کند."],
+    ["berufe", "die Verkäuferin", "-nen", "shop assistant, saleswoman", "فروشنده، زن", "Die Verkäuferin ist sehr freundlich.", "The shop assistant is very friendly.", "فروشنده بسیار مهربان است."],
+    ["berufe", "der Programmierer", "-", "programmer (male)", "پروگرامر، مرد", "Der Programmierer arbeitet bei Microsoft.", "The programmer works at Microsoft.", "پروگرامر در مایکروسافت کار می‌کند."],
+    ["berufe", "die Programmiererin", "-nen", "programmer (female)", "پروگرامر، زن", "Die Programmiererin arbeitet oft zu Hause.", "The programmer often works at home.", "پروگرامر اکثراً در خانه کار می‌کند."],
+    ["berufe", "der Psychologe", "-n", "psychologist (male)", "روان‌شناس، مرد", "Jens geht zum Psychologen.", "Jens goes to the psychologist.", "ینس نزد روان‌شناس می‌رود."],
+    ["berufe", "die Psychologin", "-nen", "psychologist (female)", "روان‌شناس، زن", "Die Psychologin hilft vielen Menschen.", "The psychologist helps many people.", "روان‌شناس به مردم زیادی کمک می‌کند."],
+    ["berufe", "der Redakteur", "-e", "editor (male)", "ادیتور، مرد", "Der Redakteur arbeitet im TV-Studio.", "The editor works in the TV studio.", "ادیتور در استدیوی تلویزیون کار می‌کند."],
+    ["berufe", "die Redakteurin", "-nen", "editor (female)", "ادیتور، زن", "Die Redakteurin schreibt die Informationen.", "The editor writes the information.", "ادیتور معلومات را می‌نویسد."],
+    ["berufe", "die Küchenhilfe", "-n", "kitchen assistant", "کمک آشپز", "Die Küchenhilfe schält jeden Tag Kartoffeln.", "The kitchen assistant peels potatoes every day.", "کمک آشپز هر روز کچالو پوست می‌کند."],
+    ["arbeit", "zusammenarbeiten", "hat zusammengearbeitet", "to work together", "با هم کار کردن، همکاری کردن", "Wir arbeiten gerne im Team zusammen.", "We like working together in a team.", "ما خوش داریم در تیم با هم کار کنیم."],
+    ["arbeit", "verdienen", "hat verdient", "to earn", "پول کمائی کردن", "Als Pilotin verdient sie viel Geld.", "As a pilot she earns a lot of money.", "او به حیث پیلوت پول زیادی کمائی می‌کند."],
+    ["arbeit", "der Arbeitsplatz", "¨-e", "workplace, job", "جای کار", "Mein Arbeitsplatz ist im Büro.", "My workplace is in the office.", "جای کار من در دفتر است."],
+    ["arbeit", "die Arbeitszeit", "-en", "working hours", "ساعات کار", "Meine Arbeitszeit ist acht Stunden am Tag.", "My working hours are eight hours a day.", "ساعات کار من روزانه هشت ساعت است."],
+    ["arbeit", "der Traumjob", "-s", "dream job", "کار رؤیایی", "Pilotin ist mein Traumjob.", "Pilot is my dream job.", "پیلوتی کار رؤیایی من است."],
+    ["arbeit", "die Werkstatt", "¨-en", "workshop, garage", "ورکشاپ", "Das Auto ist in der Werkstatt.", "The car is in the garage.", "موتر در ورکشاپ است."],
+    ["arbeit", "das Yogastudio", "-s", "yoga studio", "مرکز یوگا", "Julia arbeitet in einem Yogastudio.", "Julia works in a yoga studio.", "جولیا در یک مرکز یوگا کار می‌کند."],
+    ["arbeit", "die Großküche", "-n", "large (industrial) kitchen", "آشپزخانهٔ بزرگ", "In der Großküche kochen wir für 300 Leute.", "In the big kitchen we cook for 300 people.", "در آشپزخانهٔ بزرگ برای 300 نفر آشپزی می‌کنیم."],
+    ["arbeit", "die Forschungsstation", "-en", "research station", "ایستگاه تحقیقاتی", "Die Forschungsstation ist sehr kalt.", "The research station is very cold.", "ایستگاه تحقیقاتی بسیار سرد است."],
+    ["arbeit", "die Aufgabe", "-n", "task, duty", "کار، مسئولیت", "Was sind deine Aufgaben im Job?", "What are your tasks at work?", "مسئولیت‌های تو در کار چیست؟"],
+    ["arbeit", "das Problem", "-e", "problem", "مشکل", "Wir hatten viele Probleme mit dem Chef.", "We had many problems with the boss.", "ما با رئیس مشکلات زیادی داشتیم."],
+    ["arbeit", "der Kunde", "-n", "customer, client", "مشتری", "Der Kunde kauft Obst und Gemüse.", "The customer buys fruit and vegetables.", "مشتری میوه و سبزی می‌خرد."],
+    ["arbeit", "die Karriere", "-n", "career", "پیشرفت کاری", "Deutsch ist wichtig für die Karriere.", "German is important for your career.", "آلمانی برای پیشرفت کاری مهم است."],
+    ["arbeit", "glücklich", "", "happy", "خوشبخت، خوش", "Heute bin ich Hausmann und glücklich.", "Today I'm a househusband and happy.", "امروز مرد خانه‌دار و خوشبخت هستم."],
+    ["arbeit", "spannend", "", "exciting", "هیجان‌انگیز", "Mein Job ist sehr spannend.", "My job is very exciting.", "کار من بسیار هیجان‌انگیز است."],
+    ["arbeit", "stressig", "", "stressful", "پرفشار، پراسترس", "Der Job war sehr stressig.", "The job was very stressful.", "آن کار بسیار پرفشار بود."],
+    ["arbeit", "sicher", "", "safe, secure", "مطمئن، امن", "Mein Job muss sicher sein.", "My job has to be secure.", "کار من باید مطمئن باشد."],
+    ["arbeit", "nützlich", "", "useful", "مفید", "Ich möchte eine nützliche Arbeit machen.", "I'd like to do useful work.", "من می‌خواهم یک کار مفید انجام بدهم."],
+    ["arbeit", "kreativ", "", "creative", "خلاق", "Die Arbeit als Fotograf ist kreativ.", "Work as a photographer is creative.", "کار عکاس خلاق است."],
+    ["arbeit", "international", "", "international", "بین‌المللی", "Ich arbeite für eine internationale Firma.", "I work for an international company.", "من برای یک شرکت بین‌المللی کار می‌کنم."],
+    ["arbeit", "planen", "hat geplant", "to plan", "پلان کردن", "Wir planen eine Party nach dem Kurs.", "We are planning a party after the course.", "ما بعد از کورس یک مهمانی پلان می‌کنیم."],
+    ["arbeit", "schälen", "hat geschält", "to peel", "پوست کردن", "Tim hat heute 40 kg Kartoffeln geschält.", "Tim peeled 40 kg of potatoes today.", "تیم امروز 40 کیلو کچالو پوست کرد."],
+    ["arbeit", "reisen", "ist gereist", "to travel", "سفر کردن", "Ich reise gerne ins Ausland.", "I like travelling abroad.", "من خوش دارم به خارج سفر کنم."],
+    ["arbeit", "eine Auszeit nehmen", "", "to take a break (time off)", "مدتی از کار رخصت گرفتن", "Der Arzt sagt, ich soll eine Auszeit nehmen.", "The doctor says I should take time off.", "داکتر می‌گوید که باید مدتی از کار رخصت بگیرم."],
+    ["medien", "updaten", "hat upgedatet", "to update", "آپدیت کردن، به‌روز کردن", "Ben updatet jeden Tag die Webseite.", "Ben updates the website every day.", "بن هر روز ویب‌سایت را آپدیت می‌کند."],
+    ["medien", "das Video", "-s", "video", "ویدیو", "Ich mache ein Video über meinen Job.", "I'm making a video about my job.", "من یک ویدیو دربارهٔ کارم می‌سازم."],
+    ["medien", "der Blog", "-s", "blog", "بلاگ", "Jens schreibt einen Blog über sein Leben.", "Jens writes a blog about his life.", "ینس یک بلاگ دربارهٔ زندگی‌اش می‌نویسد."],
+    ["medien", "die Zeitung", "-en", "newspaper", "روزنامه", "Am Morgen lese ich Zeitung.", "In the morning I read the newspaper.", "صبح روزنامه می‌خوانم."],
+    ["medien", "das TV-Studio", "-s", "TV studio", "استدیوی تلویزیون", "Das TV-Studio ist in Frankfurt.", "The TV studio is in Frankfurt.", "استدیوی تلویزیون در فرانکفورت است."],
+    ["medien", "das Programm", "-e", "programme, channel", "برنامه", "Wir machen Programme fürs Fernsehen.", "We make programmes for television.", "ما برای تلویزیون برنامه می‌سازیم."],
+    ["medien", "die Information", "-en", "information", "معلومات", "Die E-Mail hat alle Informationen.", "The e-mail has all the information.", "ایمیل همهٔ معلومات را دارد."],
+    ["medien", "das Skript", "-e", "script", "متن، اسکریپت", "Die Redakteurin schreibt das Skript.", "The editor writes the script.", "ادیتور اسکریپت را می‌نویسد."],
+    ["email", "Liebe / Lieber", "", "Dear (female / male)", "… عزیز", "Liebe Nina, lieber David, danke für die E-Mail!", "Dear Nina, dear David, thanks for the e-mail!", "نینای عزیز، دیوید عزیز، تشکر برای ایمیل!"],
+    ["email", "Liebe / Viele Grüße", "", "Best wishes / Kind regards", "با سلام‌های گرم", "Viele Grüße und bis morgen, Karim", "Best wishes and see you tomorrow, Karim", "با سلام‌های گرم و تا فردا، کریم"],
+    ["email", "ich freue mich", "", "I'm happy, I'm looking forward", "خوشحال هستم", "Super Idee! Ich freue mich.", "Great idea! I'm looking forward to it.", "فکر عالی! خوشحال هستم."],
+    ["weitere", "die Leute", "Pl.", "people", "مردم", "Im Job treffe ich viele Leute.", "At work I meet many people.", "در کار با مردم زیادی می‌بینم."],
+    ["weitere", "die Welt", "Sg.", "world", "دنیا، جهان", "Das ist der coolste Job der Welt.", "That's the coolest job in the world.", "این بهترین کار دنیا است."],
+    ["weitere", "das Mittagessen", "-", "lunch", "نان چاشت", "Ich habe das Mittagessen gemacht.", "I made lunch.", "من نان چاشت را تهیه کردم."],
+    ["weitere", "das Abendessen", "-", "dinner, supper", "نان شب", "Nach dem Abendessen sehen wir fern.", "After dinner we watch TV.", "بعد از نان شب تلویزیون می‌بینیم."],
+    ["weitere", "die Hausaufgabe", "-n", "homework", "کارخانگی", "Ich helfe den Kindern bei den Hausaufgaben.", "I help the children with their homework.", "من به اطفال در کارخانگی کمک می‌کنم."],
+    ["weitere", "vor", "", "before", "پیش از", "Vor der Arbeit trinke ich Kaffee.", "Before work I drink coffee.", "پیش از کار قهوه می‌نوشم."],
+    ["weitere", "nach", "", "after", "بعد از", "Nach dem Kurs gehen wir essen.", "After the course we go out to eat.", "بعد از کورس برای نان خوردن می‌رویم."],
+    ["weitere", "jährlich", "", "yearly, every year", "سالانه", "Jährlich lernen viele Menschen Deutsch.", "Every year many people learn German.", "سالانه مردم زیادی آلمانی یاد می‌گیرند."],
+    ["weitere", "verstehen", "hat verstanden", "to understand", "فهمیدن", "Ich habe die Frage nicht verstanden.", "I didn't understand the question.", "من سؤال را نفهمیدم."],
+    ["weitere", "die Muttersprache", "-n", "mother tongue", "زبان مادری", "Meine Muttersprache ist Dari.", "My mother tongue is Dari.", "زبان مادری من دری است."],
+    ["weitere", "das Wort", "¨-er", "word", "کلمه", "Viele deutsche Wörter sind international.", "Many German words are international.", "بسیاری از کلمه‌های آلمانی بین‌المللی هستند."],
+    ["weitere", "der Besuch", "-e", "visit", "بازدید، دیدار", "Ein Besuch im Museum macht Spaß.", "A visit to the museum is fun.", "بازدید از موزیم خوش‌آیند است."]
+  ],
+  "families": [
+    {"c": "Berufe: maskulin und feminin", "w": ["der Journalist / die Journalistin", "der Pilot / die Pilotin", "der Hausmann / die Hausfrau", "der Krankenpfleger / die Krankenschwester", "der Psychologe / die Psychologin", "der Verkäufer / die Verkäuferin", "der Redakteur / die Redakteurin"]},
+    {"c": "Wo arbeiten sie?", "w": ["im Krankenhaus", "in der Werkstatt", "im Supermarkt", "im Fitness-Studio", "im TV-Studio", "in der Großküche", "zu Hause"]},
+    {"c": "Wie muss mein Job sein?", "w": ["sicher", "spannend", "interessant", "kreativ", "nützlich", "international", "stressig"]},
+    {"c": "die Arbeit", "w": ["der Arbeitsplatz", "die Arbeitszeit", "die Aufgabe", "der Traumjob", "der Kunde", "die Karriere"]},
+    {"c": "Medien", "w": ["das Video", "der Blog", "die Zeitung", "das TV-Studio", "das Programm", "das Skript", "updaten"]},
+    {"c": "Mein Tag: vor und nach", "w": ["vor dem Frühstück", "nach dem Mittagessen", "vor dem Abendessen", "nach der Arbeit", "vor dem Kurs", "nach dem Training"]}
+  ],
+  "grammar": [
+    {
+      "id": "g1", "tag": "praeteritum",
+      "title": "Präteritum: haben",
+      "en": "To talk about the past, German uses hatte (from haben) instead of the Perfekt – just like war (from sein). The forms are easy: ich hatte, du hattest, er/es/sie hatte, wir hatten, ihr hattet, sie/Sie hatten. ich and er/es/sie have the same form. hatte is in position 2: Ich hatte nie Zeit.",
+      "fa": "برای گپ زدن دربارهٔ گذشته در آلمانی به جای Perfekt از hatte استفاده می‌کنیم، مثل war از فعل sein. شکل‌ها آسان هستند: ich hatte، du hattest، er/es/sie hatte، wir hatten، ihr hattet، sie/Sie hatten. شکل ich و er/es/sie یکی است. hatte در جای دوم جمله می‌آید: Ich hatte nie Zeit. در دری می‌گوییم: «من هیچ وقت فرصت نداشتم».",
+      "table": {"head": ["", "haben", "sein"], "rows": [
+        ["ich", "hatte", "war"],
+        ["du", "hattest", "warst"],
+        ["er / es / sie", "hatte", "war"],
+        ["wir", "hatten", "waren"],
+        ["ihr", "hattet", "wart"],
+        ["sie / Sie", "hatten", "waren"]
+      ]},
+      "examples": [
+        ["Ich *hatte* nie Zeit für meine Familie.", "I never had time for my family.", "من هیچ وقت برای فامیلم فرصت *نداشتم*."],
+        ["Wir *hatten* viele Probleme mit der Bank.", "We had many problems with the bank.", "ما با بانک مشکلات زیادی *داشتیم*."],
+        ["Gestern *hatte* er keine Zeit.", "Yesterday he had no time.", "دیروز او فرصت *نداشت*."],
+        ["*Hattest* du einen Traumjob?", "Did you have a dream job?", "آیا تو یک کار رؤیایی *داشتی*؟"],
+        ["Der Job *war* stressig, und ich *hatte* Burn-out.", "The job was stressful and I had burnout.", "کار پرفشار *بود* و من خستگی شدید *داشتم*."]
+      ],
+      "tip": "Think of English: have → had, haben → hatte. Use hatte and war for the past, not the Perfekt.",
+      "tipFa": "مثل انگلیسی: have می‌شود had و haben می‌شود hatte. برای گذشته از hatte و war استفاده کنید، نه از Perfekt."
+    },
+    {
+      "id": "g2", "tag": "modal",
+      "title": "Modalverb sollen",
+      "en": "sollen = should / to be supposed to. We use it to pass on a tip or an order from another person: Der Arzt sagt: Machen Sie mehr Sport! → Ich soll mehr Sport machen. Like other modal verbs, ich and er/es/sie have no ending (ich soll, er soll). sollen is in position 2, the second verb goes to the end as an infinitive. A question Soll ich …? asks what someone wants you to do.",
+      "fa": "sollen یعنی «باید»، وقتی کسی دیگر از ما چیزی می‌خواهد. با آن یک توصیه یا امر را از شخص دیگر نقل می‌کنیم: داکتر می‌گوید Machen Sie mehr Sport، پس Ich soll mehr Sport machen. مثل فعل‌های وجهی دیگر، ich و er/es/sie پسوند ندارند: ich soll، er soll. sollen در جای دوم است و فعل دوم به شکل مصدر در آخر جمله می‌آید. سؤال Soll ich یعنی «آیا … کنم؟».",
+      "table": {"head": ["", "sollen"], "rows": [
+        ["ich", "soll"],
+        ["du", "sollst"],
+        ["er / es / sie", "soll"],
+        ["wir", "sollen"],
+        ["ihr", "sollt"],
+        ["sie / Sie", "sollen"]
+      ]},
+      "examples": [
+        ["Mein Arzt sagt, ich *soll* mehr Sport *machen*.", "My doctor says I should do more sport.", "داکترم می‌گوید که *باید* بیشتر ورزش *کنم*."],
+        ["Du *sollst* im Bett *bleiben*.", "You should stay in bed.", "تو *باید* در بستر *بمانی*."],
+        ["Wir *sollen* die Vokabeln *lernen*.", "We are supposed to learn the vocabulary.", "ما *باید* لغت‌ها را *یاد بگیریم*."],
+        ["*Soll* ich das Fenster *aufmachen*?", "Shall I open the window?", "آیا کلکین را *باز کنم*؟"],
+        ["Die Chefin sagt, ihr *sollt* die E-Mail *schreiben*.", "The boss says you should write the e-mail.", "رئیس می‌گوید که شما *باید* ایمیل را *بنویسید*."]
+      ],
+      "tip": "müssen = I must (my own need). sollen = someone else wants it from me (doctor, teacher, boss).",
+      "tipFa": "müssen یعنی خود من مجبور هستم. sollen یعنی کسی دیگر، مثلاً داکتر، معلم یا رئیس، آن را از من می‌خواهد."
+    },
+    {
+      "id": "g3", "tag": "kasus",
+      "title": "Genitiv bei Namen",
+      "en": "To say that something belongs to a person, put -s on the name and put the name BEFORE the thing: Ben + der Arbeitsplatz → Bens Arbeitsplatz. There is no apostrophe and no article: Marias Schwester, Pauls Eltern. If the name ends in -s, -ß, -x or -z, write only an apostrophe: Thomas' Frau, Linus' Freundin, Felix' Baby, Franz' Vater.",
+      "fa": "برای گفتن این که چیزی مال یک شخص است، به آخر نام s اضافه می‌کنیم و نام را پیش از آن چیز می‌آوریم: Bens Arbeitsplatz یعنی «جای کار بن». این‌جا نه آپوستروف می‌آید و نه حرف تعریف: Marias Schwester، Pauls Eltern. اگر نام با s، ß، x یا z ختم شود، فقط آپوستروف می‌نویسیم: Thomas' Frau، Felix' Baby. در دری برعکس است: اول چیز و بعد نام می‌آید، با کسرهٔ اضافت: «خواهرِ ماریا».",
+      "table": {"head": ["Name", "+ -s / '", "Beispiel"], "rows": [
+        ["Ben", "Bens", "Bens Arbeitsplatz"],
+        ["Maria", "Marias", "Marias Schwester"],
+        ["Paul", "Pauls", "Pauls Eltern"],
+        ["Thomas", "Thomas'", "Thomas' Frau"],
+        ["Felix", "Felix'", "Felix' Baby"],
+        ["Franz", "Franz'", "Franz' Vater"]
+      ]},
+      "examples": [
+        ["Bens Arbeitsplatz *ist* der Strand.", "Ben's workplace is the beach.", "جای کار بن ساحل *است*."],
+        ["Das *ist* Annas Chef.", "That is Anna's boss.", "این رئیس آنا *است*."],
+        ["Linus' Freundin *ist* Surflehrerin.", "Linus's girlfriend is a surf teacher.", "دوست‌دختر لینوس معلم موج‌سواری *است*."],
+        ["Wie *findest* du Davids Traumjob?", "What do you think of David's dream job?", "کار رؤیایی دیوید را چطور *می‌بینی*؟"]
+      ],
+      "tip": "Name + s + thing, with NO apostrophe: Bens Auto (not Ben's Auto). Only names ending in s, ß, x, z get an apostrophe.",
+      "tipFa": "نام با s و بعد چیز، بدون آپوستروف: Bens Auto. فقط نام‌هایی که با s، ß، x یا z ختم می‌شوند آپوستروف می‌گیرند."
+    },
+    {
+      "id": "g4", "tag": "temporal",
+      "title": "Temporale Präpositionen vor und nach + Dativ",
+      "en": "vor (before) and nach (after) answer the question Wann? and take the dative: der/das → dem, die → der. Vor dem Kurs, nach dem Essen, nach der Arbeit. If the sentence starts with vor/nach + noun, the verb comes next (position 2): Nach der Arbeit gehe ich ins Kino.",
+      "fa": "vor یعنی «پیش از» و nach یعنی «بعد از». هر دو به سؤال Wann جواب می‌دهند و با Dativ می‌آیند: der و das می‌شوند dem، die می‌شود der. مثال: vor dem Kurs، nach dem Essen، nach der Arbeit. اگر جمله با vor یا nach شروع شود، فعل بعد از آن در جای دوم می‌آید: Nach der Arbeit gehe ich ins Kino.",
+      "table": {"head": ["", "vor", "nach"], "rows": [
+        ["maskulin: der Kurs", "vor dem Kurs", "nach dem Kurs"],
+        ["neutral: das Essen", "vor dem Essen", "nach dem Essen"],
+        ["feminin: die Arbeit", "vor der Arbeit", "nach der Arbeit"]
+      ]},
+      "examples": [
+        ["Nach der Arbeit *gehe* ich ins Fitness-Studio.", "After work I go to the gym.", "بعد از کار به کلب ورزشی *می‌روم*."],
+        ["Vor dem Frühstück *dusche* ich.", "Before breakfast I have a shower.", "پیش از صبحانه شاور *می‌گیرم*."],
+        ["Wir *treffen* uns nach dem Kurs.", "We meet after the course.", "ما بعد از کورس همدیگر را *می‌بینیم*."],
+        ["*Hast* du vor dem Training Zeit?", "Do you have time before training?", "پیش از تمرین فرصت *داری*؟"]
+      ],
+      "tip": "vor/nach + der word → dem (masc./neut.), der (fem.). Same as mit dem / mit der.",
+      "tipFa": "بعد از vor و nach، der و das می‌شوند dem و die می‌شود der، مثل mit dem و mit der."
+    }
+  ],
+  "redemittel": [
+    {"t": "Über den Traumjob sprechen", "items": ["Mein Traumjob ist …", "Mein Job muss sicher / spannend / kreativ sein.", "Ich möchte viel verdienen / im Team arbeiten / reisen.", "… ist ein Traumjob, denn …", "Das ist Davids Karte. Davids Traumjob ist …"]},
+    {"t": "Wo arbeitest du?", "items": ["Wo arbeitest du? – Im Büro. / Bei IT-Services.", "Die Krankenschwester arbeitet im Krankenhaus.", "Der Automechaniker arbeitet in der Werkstatt.", "Der Hausmann arbeitet zu Hause."]},
+    {"t": "Über früher sprechen", "items": ["Ich hatte nie Zeit.", "Wir hatten viel Stress.", "Der Job war sehr stressig.", "Wie war das Meeting? – Ganz gut."]},
+    {"t": "Tipps weitergeben", "items": ["Mein Arzt sagt, ich soll …", "Unser Deutschlehrer meint, wir sollen …", "Die Chefin sagt, ihr sollt …", "Soll ich …?"]},
+    {"t": "Eine Einladung beantworten", "items": ["Liebe Nina, lieber David, danke für …", "Ich komme sehr gerne. / Super Idee! Ich freue mich.", "Ich kann leider nicht kommen. Ich muss …", "Wann? Vor oder nach dem Kurs? – Nach dem Kurs.", "Viele Grüße und bis morgen / Liebe Grüße"]}
+  ],
+  "exercises": [
+    {
+      "id": "e1", "ub": "Starten wir! 1 · B 1", "sec": "Wortschatz", "tag": "wortschatz",
+      "t": "Wer ist das?",
+      "h": "Lesen Sie. Welcher Beruf passt? Ordnen Sie zu.",
+      "en": "Read the sentences. Which job fits? Match.",
+      "fa": "جمله‌ها را بخوانید. کدام وظیفه مناسب است؟ وصل کنید.",
+      "rule": "Find the key word: Flugzeug → Pilotin, Auto reparieren → Automechaniker, Krankenhaus → Krankenpfleger, Zeitung → Journalistin, Theater → Schauspieler, Software → Programmiererin, Kartoffeln schälen → Küchenhilfe.",
+      "ruleFa": "کلمهٔ کلیدی را پیدا کنید: Flugzeug یعنی پیلوت، Auto یعنی میخانیک، Krankenhaus یعنی نرس، Zeitung یعنی ژورنالیست، Theater یعنی هنرپیشه، Software یعنی پروگرامر، Kartoffeln یعنی کمک آشپز.",
+      "type": "match",
+      "pairs": [
+        ["Sie fliegt jeden Tag nach Rom oder Paris.", "die Pilotin"],
+        ["Er repariert Autos in der Werkstatt.", "der Automechaniker"],
+        ["Er hilft kranken Menschen im Krankenhaus.", "der Krankenpfleger"],
+        ["Sie schreibt Texte für eine Zeitung.", "die Journalistin"],
+        ["Er spielt im Theater und im Film.", "der Schauspieler"],
+        ["Sie macht Software am Computer.", "die Programmiererin"],
+        ["Sie wäscht Salat und schält Kartoffeln.", "die Küchenhilfe"],
+        ["Er bleibt zu Hause bei den Kindern.", "der Hausmann"]
+      ],
+      "extra": ["die Psychologin"]
+    },
+    {
+      "id": "e2", "ub": "A 4", "sec": "Wortbildung", "tag": "wortbildung",
+      "t": "Er ist …, sie ist …",
+      "h": "Ergänzen Sie die feminine Form.",
+      "en": "Fill in the female form of the job.",
+      "fa": "شکل زنانهٔ وظیفه را بنویسید.",
+      "rule": "Most female jobs: + -in (Pilot → Pilotin, Redakteur → Redakteurin). Psychologe loses the -e: Psychologin. Special words: Hausmann → Hausfrau, Krankenpfleger → Krankenschwester.",
+      "ruleFa": "بیشتر وظیفه‌های زنانه in می‌گیرند: Pilotin، Redakteurin. در Psychologe حرف e می‌افتد: Psychologin. کلمه‌های خاص: Hausmann و Hausfrau، Krankenpfleger و Krankenschwester.",
+      "type": "gap", "lines": true,
+      "text": "Ben ist Pilot. Lena ist {Pilotin}.\nHerr Roth ist Journalist. Frau Roth ist {Journalistin}.\nJens ist Hausmann. Anna ist {Hausfrau}.\nPaul ist Krankenpfleger. Mia ist {Krankenschwester}.\nTom ist Psychologe. Sara ist {Psychologin}.\nKarim ist Redakteur. Nadia ist {Redakteurin}.\nDavid ist Programmierer. Emma ist {Programmiererin}.\nOmid ist Verkäufer. Lisa ist {Verkäuferin}."
+    },
+    {
+      "id": "e3", "ub": "A 5d · A 6a–c · A 7a", "sec": "Wortschatz", "tag": "praeposition",
+      "t": "Wo arbeitet er? Wo arbeitet sie?",
+      "h": "Was passt? Wählen Sie.",
+      "en": "Which preposition fits? Choose.",
+      "fa": "کدام حرف اضافه مناسب است؟ انتخاب کنید.",
+      "rule": "Wo? in + dative: im (= in dem) for der/das words (im Supermarkt, im Krankenhaus), in der for die words (in der Werkstatt). zu Hause = at home. bei + company name (bei Microsoft).",
+      "ruleFa": "برای Wo از in با Dativ استفاده می‌کنیم: im برای der و das، مثل im Supermarkt، و in der برای die، مثل in der Werkstatt. zu Hause یعنی «در خانه». bei با نام شرکت: bei Microsoft.",
+      "type": "choice", "lines": true,
+      "text": "Die Krankenschwester arbeitet [im*|in der|zu] Krankenhaus. (das Krankenhaus)\nDie Automechanikerin arbeitet [in der*|im|bei] Werkstatt. (die Werkstatt)\nDer Hausmann arbeitet [zu*|im|bei] Hause.\nDer Programmierer arbeitet [bei*|im|zu] Microsoft.\nDer Verkäufer arbeitet [im*|in der|zu] Supermarkt. (der Supermarkt)\nDie Küchenhilfe arbeitet [in der*|im|bei] Großküche. (die Großküche)\nDie Fitnesstrainerin arbeitet [im*|in der|zu] Fitness-Studio. (das Fitness-Studio)\nDer Redakteur arbeitet [im*|in der|bei] TV-Studio. (das TV-Studio)"
+    },
+    {
+      "id": "e4", "ub": "Starten wir! 3 · Starten wir! 4 · A 8a–b", "sec": "Wortschatz", "tag": "adjektiv",
+      "t": "Wie muss mein Job sein?",
+      "h": "Welches Adjektiv passt? Wählen Sie.",
+      "en": "Which adjective fits? Choose.",
+      "fa": "کدام صفت مناسب است؟ انتخاب کنید.",
+      "rule": "Read the reason after denn: a family → sicher; new ideas → kreativ; helping people → nützlich; never boring → spannend; many countries → international; a lot of work and no time → stressig.",
+      "ruleFa": "دلیل بعد از denn را بخوانید: فامیل یعنی sicher، فکرهای نو یعنی kreativ، کمک به مردم یعنی nützlich، هیچ وقت خسته‌کن نیست یعنی spannend، کشورهای زیاد یعنی international، کار زیاد و بی‌وقتی یعنی stressig.",
+      "type": "choice", "lines": true,
+      "text": "Mein Job muss [sicher*|stressig] sein, denn ich habe eine Familie.\nIch male und mache Fotos. Mein Job muss [kreativ*|langweilig] sein.\nIch möchte Menschen helfen. Mein Job muss [nützlich*|teuer] sein.\nMein Job ist nie langweilig. Er ist [spannend*|müde].\nMeine Firma hat Büros in 20 Ländern. Sie ist [international*|glücklich].\nZwölf Stunden Arbeit und nie Pause! Der Job ist [stressig*|kreativ].\nJens lacht wieder. Er ist [glücklich*|stressig]."
+    },
+    {
+      "id": "e5", "ub": "A 1 · A 2a", "sec": "Grammatik", "tag": "kasus",
+      "t": "Bens Arbeitsplatz",
+      "h": "Ergänzen Sie den Namen im Genitiv (-s oder ').",
+      "en": "Write the name in the genitive (-s or ').",
+      "fa": "نام را به شکل Genitiv بنویسید، با s یا آپوستروف.",
+      "rule": "Name + -s, no apostrophe: Bens, Annas, Davids. Names ending in -s, -ß, -x, -z only get ': Thomas', Felix', Franz', Linus'.",
+      "ruleFa": "نام با s و بدون آپوستروف: Bens، Annas، Davids. نام‌هایی که با s، ß، x یا z ختم می‌شوند فقط آپوستروف می‌گیرند: Thomas'، Felix'، Franz'، Linus'.",
+      "type": "gap", "lines": true,
+      "text": "{Bens} Arbeitsplatz ist der Strand. (Ben)\n{Annas} Chef heißt Julian. (Anna)\n{Thomas'} Frau ist Journalistin. (Thomas)\nDas ist {Davids} Karte. (David)\n{Felix'} Baby ist zwei Monate alt. (Felix)\n{Marias} Traumjob ist Pilotin. (Maria)\n{Franz'} Vater ist Automechaniker. (Franz)\n{Linus'} Freundin heißt Cathy. (Linus)"
+    },
+    {
+      "id": "e6", "ub": "B 4 · B 5", "sec": "Grammatik", "tag": "praeteritum",
+      "t": "Früher und heute",
+      "h": "Ergänzen Sie haben im Präsens oder im Präteritum.",
+      "en": "Fill in haben in the present (heute) or the past (früher).",
+      "fa": "فعل haben را در زمان حال، برای امروز، یا گذشته، برای قبلاً، بنویسید.",
+      "rule": "Past: ich/er hatte, wir/sie hatten, du hattest, ihr hattet. Present: ich habe, er hat, wir haben. Look at the time word: früher, gestern, vor zwei Jahren → hatte; heute, jetzt → habe/hat.",
+      "ruleFa": "گذشته: ich و er hatte، wir و sie hatten، du hattest، ihr hattet. حال: ich habe، er hat، wir haben. به کلمهٔ زمان دقت کنید: früher، gestern و vor zwei Jahren یعنی hatte؛ heute و jetzt یعنی habe یا hat.",
+      "type": "gap", "lines": true,
+      "text": "Früher {hatte} ich nie Zeit für meine Familie.\nHeute {habe} ich viel Zeit für meine Kinder.\nVor zwei Jahren {hatten} wir viele Probleme.\nGestern {hatte} Jens Kopfschmerzen.\nJetzt {hat} er keinen Stress mehr.\n{Hattest} du gestern Zeit?\nIhr {hattet} früher ein Auto, oder?\nNina und David {hatten} im Kurs viel Spaß."
+    },
+    {
+      "id": "e7", "ub": "B 6", "sec": "Grammatik", "tag": "praeteritum",
+      "t": "war oder hatte?",
+      "h": "haben oder sein im Präteritum? Wählen Sie.",
+      "en": "haben or sein in the past? Choose.",
+      "fa": "haben یا sein در زمان گذشته؟ انتخاب کنید.",
+      "rule": "sein → war/waren (with adjectives, places, jobs: war stressig, war arbeitslos). haben → hatte/hatten (with a noun object: hatte keine Zeit, hatten Probleme).",
+      "ruleFa": "sein می‌شود war یا waren، با صفت، جای یا وظیفه: war stressig، war arbeitslos. haben می‌شود hatte یا hatten، با یک اسم: hatte keine Zeit، hatten Probleme.",
+      "type": "choice", "lines": true,
+      "text": "Der Job [war*|hatte] sehr stressig.\nIch [hatte*|war] nie Zeit für meine Freunde.\nJens [war*|hatte] zwei Jahre arbeitslos.\nWir [hatten*|waren] immer Probleme mit der Bank.\nAm Ende [war*|hatte] ich nur noch müde.\nVor zehn Jahren [hatten*|waren] wir kein Auto.\nDas Meeting [war*|hatte] ganz gut.\nIhr [wart*|hattet] gestern nicht im Kurs. Wo [wart*|hattet] ihr?"
+    },
+    {
+      "id": "e8", "ub": "B 7a–d · B 8 · B 9a", "sec": "Grammatik", "tag": "perfekt",
+      "t": "Was hat Jens heute gemacht?",
+      "h": "Ergänzen Sie das Partizip (Perfekt).",
+      "en": "Fill in the past participle (Perfekt).",
+      "fa": "شکل سوم فعل، Partizip، را برای Perfekt بنویسید.",
+      "rule": "Regular: ge- … -t (machen → gemacht, kaufen → gekauft). Irregular: bringen → gebracht, lesen → gelesen, trinken → getrunken, helfen → geholfen, gehen → (ist) gegangen. The participle goes to the end.",
+      "ruleFa": "فعل‌های باقاعده: ge در اول و t در آخر، مثل gemacht و gekauft. فعل‌های بی‌قاعده: gebracht، gelesen، getrunken، geholfen، gegangen. Partizip در آخر جمله می‌آید.",
+      "type": "gap", "lines": true,
+      "text": "Um Viertel vor acht hat Jens die Kinder zur Schule {gebracht}. (bringen)\nDann hat er Kaffee {getrunken}. (trinken)\nEr hat Zeitung {gelesen}. (lesen)\nDann ist er auf den Markt {gegangen}. (gehen)\nEr hat Obst und Gemüse {gekauft}. (kaufen)\nAm Nachmittag hat er den Kindern bei den Hausaufgaben {geholfen}. (helfen)\nUm halb sieben hat er das Abendessen {gemacht}. (machen)"
+    },
+    {
+      "id": "e9", "ub": "B 11a · B 13b", "sec": "Grammatik", "tag": "modal",
+      "t": "Was sagt der Arzt?",
+      "h": "Ergänzen Sie sollen in der richtigen Form.",
+      "en": "Fill in sollen in the correct form.",
+      "fa": "فعل sollen را به شکل درست بنویسید.",
+      "rule": "ich soll, du sollst, er/es/sie soll, wir sollen, ihr sollt, sie/Sie sollen. ich and er/sie/es have no ending.",
+      "ruleFa": "ich soll، du sollst، er/es/sie soll، wir sollen، ihr sollt، sie/Sie sollen. ich و er/es/sie پسوند ندارند.",
+      "type": "gap", "lines": true,
+      "text": "Der Arzt sagt, ich {soll} mehr Sport machen.\nDie Lehrerin meint, du {sollst} die Vokabeln lernen.\nDer Chef sagt, er {soll} zu Hause bleiben.\nDie Ärztin sagt, wir {sollen} viel Wasser trinken.\nDer Lehrer meint, ihr {sollt} die Texte lesen.\nDer Arzt sagt, Sie {sollen} eine Auszeit nehmen.\n{Soll} ich das Fenster aufmachen?\nEmilia ist immer müde. Sie {soll} früh schlafen gehen."
+    },
+    {
+      "id": "e10", "ub": "B 11b · B 13a · B 14a", "sec": "Grammatik", "tag": "modal",
+      "t": "Mein Arzt sagt, ich soll …",
+      "h": "Der Arzt gibt Tipps. Was sollen die Personen tun? Bilden Sie Sätze mit sollen.",
+      "en": "The doctor gives tips. What should the people do? Build sentences with sollen.",
+      "fa": "داکتر توصیه می‌کند. این اشخاص چه باید بکنند؟ با sollen جمله بسازید.",
+      "rule": "Imperative → sollen: Machen Sie mehr Sport! → Ich soll mehr Sport machen. sollen in position 2, the infinitive at the end.",
+      "ruleFa": "امر به sollen تبدیل می‌شود: Machen Sie mehr Sport می‌شود Ich soll mehr Sport machen. sollen در جای دوم و مصدر در آخر جمله.",
+      "type": "build",
+      "items": [
+        ["„Machen Sie mehr Sport!“ → ich …", "Ich soll mehr Sport machen"],
+        ["„Trink viel Wasser!“ → du …", "Du sollst viel Wasser trinken"],
+        ["„Spielen Sie mit den Kindern!“ → Jens …", "Jens soll mit den Kindern spielen"],
+        ["„Macht Ausflüge mit der Familie!“ → wir …", "Wir sollen Ausflüge mit der Familie machen"],
+        ["„Bleib im Bett!“ → Frage: … du …?", "Sollst du im Bett bleiben"],
+        ["„Nehmen Sie eine Auszeit!“ → Sie (Pl.) …", "Sie sollen eine Auszeit nehmen"]
+      ]
+    },
+    {
+      "id": "e11", "ub": "C 6 · C 7a–b · C 8a", "sec": "Grammatik", "tag": "temporal",
+      "t": "Vor oder nach dem Kurs?",
+      "h": "dem oder der? Wählen Sie.",
+      "en": "dem or der? Choose.",
+      "fa": "dem یا der؟ انتخاب کنید.",
+      "rule": "vor/nach + dative: der Kurs / das Essen → dem; die Arbeit / die Party → der. am + day, im + month/season, um + time.",
+      "ruleFa": "vor و nach با Dativ: der و das می‌شوند dem، die می‌شود der. برای روز am، برای ماه و فصل im و برای ساعت um.",
+      "type": "choice", "lines": true,
+      "text": "Wann gehst du ins Fitness-Studio? – Nach [der*|dem] Arbeit. (die Arbeit)\nWann trinkst du Kaffee? – Vor [dem*|der] Frühstück. (das Frühstück)\nWann treffen wir uns? – Nach [dem*|der] Kurs. (der Kurs)\nVor [der*|dem] Party kaufe ich Getränke. (die Party)\nNach [dem*|der] Training bin ich müde. (das Training)\nWann kommt Jan? – [Am*|Im|Nach] Sonntag.\nFahren wir [im*|am|vor] Sommer in Urlaub?\nSo [um*|am|nach] halb zwei im Café?"
+    },
+    {
+      "id": "e12", "ub": "C 8b · C 9a", "sec": "Sprechen", "tag": "sprechen",
+      "t": "Wollen wir zusammen etwas machen?",
+      "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+      "en": "Put the dialogue in the correct order.",
+      "fa": "گفتگو را به ترتیب درست بچینید.",
+      "rule": "Suggestion (Wollen wir …?) → yes → ask when (vor oder nach …?) → time → place → confirm and say goodbye.",
+      "ruleFa": "اول پیشنهاد با Wollen wir، بعد جواب مثبت، بعد سؤال دربارهٔ وقت با vor یا nach، بعد ساعت و جای، و در آخر تأیید و خداحافظی.",
+      "type": "order",
+      "items": [
+        "Hast du am Freitag Zeit? Wollen wir ins Kino gehen?",
+        "Ja, gute Idee! Vor oder nach dem Training?",
+        "Nach dem Training. So um acht?",
+        "Okay. Und wo treffen wir uns?",
+        "Vor dem Kino am Marktplatz.",
+        "Super, ich freue mich. Bis Freitag!"
+      ]
+    },
+    {
+      "id": "e13", "ub": "C 1 · C 2 · Xtra Lesen", "sec": "Lesen", "tag": "lesen", "exam": "A1",
+      "t": "Arbeit und Freizeit",
+      "h": "Lesen Sie die Texte. Welche Überschrift passt? Eine Überschrift passt nicht.",
+      "en": "Read the short texts. Which headline fits? One headline is extra.",
+      "fa": "متن‌های کوتاه را بخوانید. کدام عنوان مناسب است؟ یک عنوان اضافه است.",
+      "rule": "Look for key words: Kartoffeln, 200 Leute → kitchen; Arzt, sollen → doctor's tips; hatte nie Zeit → old job; nach der Arbeit, Yoga → free time; Muttersprache, Wörter → learning German.",
+      "ruleFa": "به کلمه‌های کلیدی دقت کنید: Kartoffeln یعنی آشپزخانه، Arzt و sollen یعنی توصیهٔ داکتر، hatte nie Zeit یعنی کار قبلی، nach der Arbeit و Yoga یعنی وقت آزاد، Muttersprache و Wörter یعنی یادگیری آلمانی.",
+      "type": "match", "long": true,
+      "pairs": [
+        ["Ich bin Küchenhilfe in einem Krankenhaus. Wir kochen jeden Tag für 200 Leute. Ich schäle Kartoffeln und wasche Salat. Die Arbeit ist schwer.", "Arbeiten in der Großküche"],
+        ["Ich war beim Arzt. Ich bin immer müde. Der Arzt sagt, ich soll mehr schlafen und weniger arbeiten.", "Tipps vom Arzt"],
+        ["Früher war ich Manager. Ich hatte nie Zeit und viel Stress. Heute bin ich Lehrer und habe Zeit für meine Familie.", "Ein neues Leben"],
+        ["Nach der Arbeit gehe ich ins Yogastudio. Dann koche ich und lese ein Buch. So kann ich gut entspannen.", "Mein Abend"],
+        ["Meine Muttersprache ist Dari. Ich lerne jetzt Deutsch, denn ich möchte in Deutschland als Krankenschwester arbeiten.", "Deutsch für den Job"]
+      ],
+      "extra": ["Urlaub am Strand"]
+    },
+    {
+      "id": "e14", "ub": "C 10 · C 11", "sec": "Schreiben", "tag": "schreiben",
+      "t": "Antwort auf eine Einladung",
+      "h": "Wählen Sie das passende Wort für die E-Mail.",
+      "en": "Choose the right word for the e-mail.",
+      "fa": "کلمهٔ مناسب را برای ایمیل انتخاب کنید.",
+      "rule": "Liebe + woman, Lieber + man. danke für + accusative. Viele/Liebe Grüße at the end. ich freue mich = I'm looking forward. nach + dative: nach dem Kurs.",
+      "ruleFa": "Liebe برای زن و Lieber برای مرد. danke für با Akkusativ. در آخر Viele Grüße یا Liebe Grüße. ich freue mich یعنی خوشحال هستم. nach با Dativ: nach dem Kurs.",
+      "type": "choice", "lines": true,
+      "text": "[Liebe*|Lieber] Nina,\n[lieber*|liebe] David,\ndanke [für*|mit] die Einladung!\nIch komme sehr gerne. Ich [freue*|freut] mich.\nWir treffen uns [nach*|um] dem Kurs, oder?\nWo [ist*|hat] das Parkcafé?\nViele [Grüße*|Liebe] und bis morgen!"
+    }
+  ],
+  "listen": [
+    {
+      "id": "L1", "title": "Früher und heute", "sub": "Dialogue · two old friends meet again (hatte / war)",
+      "lines": [
+        ["C", "Hallo Sara! Wie geht's? Arbeitest du noch bei der Bank?"],
+        ["T", "Nein, nicht mehr. Der Job war sehr stressig. Ich hatte nie Zeit."],
+        ["C", "Und was machst du jetzt?"],
+        ["T", "Ich bin Fitnesstrainerin. Ich arbeite im Fitness-Studio."],
+        ["C", "Wow! Und bist du glücklich?"],
+        ["T", "Ja, sehr. Ich verdiene nicht viel, aber ich treffe viele Leute."],
+        ["C", "Ich hatte auch viel Stress. Mein Arzt sagt, ich soll mehr Sport machen."],
+        ["T", "Dann komm doch nach der Arbeit ins Studio!"]
+      ],
+      "q": [
+        ["Wo hat Sara früher gearbeitet?", ["Bei der Bank.", "Im Krankenhaus.", "Im Fitness-Studio."], 0],
+        ["Wie war ihr Job früher?", ["Sehr stressig.", "Langweilig.", "Sicher."], 0],
+        ["Was ist Sara heute von Beruf?", ["Krankenschwester.", "Fitnesstrainerin.", "Verkäuferin."], 1],
+        ["Was soll der Mann machen?", ["Mehr schlafen.", "Mehr Sport machen.", "Eine Auszeit nehmen."], 1]
+      ]
+    },
+    {
+      "id": "L2", "title": "Eine Nachricht von Julian", "sub": "Voicemail · a boss leaves tasks for his team (sollen, vor / nach)",
+      "lines": [
+        ["C", "Hallo Anna, hier ist Julian. Ich bin noch beim Kunden in Köln und komme erst am Nachmittag. Bitte schreibt die E-Mail an Frau Müller vor dem Mittagessen. Nach dem Mittagessen macht bitte einen Termin mit dem Marketing. Und Tom soll Frau Decker anrufen. Sie hat ein Problem mit dem Programm. Vor dem Meeting um vier brauche ich noch die Informationen. Danke und bis später!"]
+      ],
+      "q": [
+        ["Wo ist Julian?", ["Im Büro.", "Beim Kunden in Köln.", "Zu Hause."], 1],
+        ["Wann sollen Anna und Tom die E-Mail schreiben?", ["Vor dem Mittagessen.", "Nach dem Mittagessen.", "Am Abend."], 0],
+        ["Wer soll Frau Decker anrufen?", ["Anna.", "Julian.", "Tom."], 2],
+        ["Wann ist das Meeting?", ["Um zwei.", "Um vier.", "Um halb fünf."], 1]
+      ]
+    },
+    {
+      "id": "L3", "title": "Was ist Ihr Traumjob?", "sub": "Street survey · 3 speakers · exam style",
+      "lines": [
+        ["T", "Mein Traumjob ist Pilotin. Ich möchte reisen und viele Länder sehen. Und Pilotinnen verdienen gut. Mein Job muss spannend sein!"],
+        ["J", "Ich bin Krankenpfleger in Wien. Das ist mein Traumjob, denn meine Arbeit ist nützlich. Ich helfe Menschen. Aber die Arbeitszeit ist lang."],
+        ["C", "Früher war ich Programmierer. Ich hatte viel Stress. Heute bin ich Hausmann. Ich habe Zeit für meine Kinder und bin glücklich."]
+      ],
+      "statements": [
+        "Ich möchte reisen.",
+        "Ich arbeite in einer Werkstatt.",
+        "Meine Arbeit ist nützlich.",
+        "Ich bin Journalistin.",
+        "Ich habe Zeit für meine Kinder.",
+        "Mein Job muss international sein."
+      ],
+      "key": [0, 2, 4]
+    }
+  ],
+  "pron": {
+    "title": "Aussprache: d/t und g/k am Wortende",
+    "en": "At the end of a word or syllable, d sounds like t and g sounds like k: Hund [t], Tag [k], Flugzeug [k]. When a vowel follows, you hear a soft d or g: Hunde, Tage, fliegen. (Also remember: in the ending -en you hardly hear the e: arbeiten, Stunden.) Listen: is the d or g hard (t/k) or soft (d/g)?",
+    "fa": "در آخر کلمه یا آخر هجا، حرف d مثل t و حرف g مثل k شنیده می‌شود: Hund، Tag، Flugzeug. وقتی بعد از آن یک حرف صدادار بیاید، d و g نرم شنیده می‌شوند: Hunde، Tage، fliegen. این را هم به یاد داشته باشید: در پسوند en حرف e تقریباً شنیده نمی‌شود: arbeiten، Stunden. گوش کنید: d یا g سخت است یا نرم؟",
+    "opts": ["hart: t / k", "weich: d / g"],
+    "items": [
+      ["Hund", "hart: t / k"],
+      ["Hunde", "weich: d / g"],
+      ["Tag", "hart: t / k"],
+      ["Tage", "weich: d / g"],
+      ["Abend", "hart: t / k"],
+      ["Abende", "weich: d / g"],
+      ["Weg", "hart: t / k"],
+      ["Wege", "weich: d / g"],
+      ["Freund", "hart: t / k"],
+      ["Freunde", "weich: d / g"],
+      ["Flugzeug", "hart: t / k"],
+      ["fliegen", "weich: d / g"]
+    ]
+  },
+  "dict": [
+    "Mein Traumjob ist Pilotin.",
+    "Ich hatte früher nie Zeit.",
+    "Der Arzt sagt, ich soll mehr schlafen.",
+    "Nach der Arbeit gehe ich ins Kino.",
+    "Bens Arbeitsplatz ist der Strand.",
+    "Die Krankenschwester arbeitet im Krankenhaus."
+  ],
+  "writing": {
+    "task": "Ihre Kollegin Lena schreibt: „Am Freitag nach der Arbeit gehen wir ins Café Metro. Kommst du mit?“ Antworten Sie Lena per E-Mail (30–50 Wörter): Danken Sie. Kommen Sie? Fragen Sie: Wann genau? Wo ist das Café? Schreiben Sie auch, was Sie vor dem Treffen machen.",
+    "en": "Your colleague Lena writes: 'On Friday after work we're going to Café Metro. Are you coming?' Answer Lena by e-mail (30–50 words): Say thank you. Are you coming? Ask: When exactly? Where is the café? Also write what you do before the meeting.",
+    "fa": "همکار شما لنا می‌نویسد: «روز جمعه بعد از کار به کافه مترو می‌رویم. تو هم می‌آیی؟» به لنا یک ایمیل جواب بنویسید، 30 تا 50 کلمه: تشکر کنید. می‌آیید یا نه؟ بپرسید: دقیقاً چه وقت؟ کافه کجا است؟ همچنان بنویسید که پیش از ملاقات چه کار می‌کنید.",
+    "min": 30, "max": 50,
+    "model": "Liebe Lena,\nvielen Dank für die Einladung! Ich komme sehr gerne. Vor dem Treffen muss ich noch meine Tochter abholen. Wann treffen wir uns genau? Um sechs? Und wo ist das Café Metro? Ich freue mich!\nViele Grüße\nKarim",
+    "checks": [
+      ["A greeting (Liebe / Lieber …)", "\\blieber?\\b"],
+      ["Thank you (danke / vielen Dank)", "\\b(danke|dank)\\b"],
+      ["vor or nach + dem / der", "\\b(vor|nach) (dem|der)\\b"],
+      ["A question (Wann …? / Wo …?)", "\\b(wann|wo)\\b[^.!?]*\\?"],
+      ["A closing (Viele / Liebe Grüße)", "\\bgr(ü|ue)(ß|ss)e\\b"]
+    ]
+  },
+  "speaking": [
+    {
+      "task": "Sprechen Sie über Ihren Traumjob: Was ist Ihr Traumjob? Wo arbeitet man? Wie muss der Job sein? Warum (denn …)?",
+      "en": "Talk about your dream job: What is your dream job? Where do people work? What must the job be like? Why (denn …)?",
+      "fa": "دربارهٔ کار رؤیایی خود گپ بزنید: کار رؤیایی شما چیست؟ کجا کار می‌کنند؟ کار باید چطور باشد؟ چرا؟ با denn جواب بدهید.",
+      "redemittel": ["Mein Traumjob ist …", "Ein … arbeitet im / in der …", "Mein Job muss … sein, denn …", "Ich möchte viel verdienen / reisen / im Team arbeiten.", "Ich möchte Menschen helfen."],
+      "model": "Mein Traumjob ist Krankenschwester. Eine Krankenschwester arbeitet im Krankenhaus. Mein Job muss nützlich sein, denn ich möchte Menschen helfen. Ich arbeite auch gerne im Team. Die Arbeitszeit ist lang, aber das ist okay."
+    },
+    {
+      "task": "Was sagen Ihr Arzt, Ihr Deutschlehrer oder Ihr Chef immer wieder? Berichten Sie mit sollen (drei Tipps).",
+      "en": "What do your doctor, German teacher or boss say again and again? Report three tips using sollen.",
+      "fa": "داکتر، معلم آلمانی یا رئیس شما همیشه چه می‌گوید؟ سه توصیه را با sollen نقل کنید.",
+      "redemittel": ["Mein Arzt sagt, ich soll …", "Unser Deutschlehrer meint, wir sollen …", "Meine Chefin sagt, ich soll …", "Und ich soll nicht …"],
+      "model": "Mein Arzt sagt, ich soll mehr Sport machen und viel Wasser trinken. Unsere Deutschlehrerin meint, wir sollen jeden Tag die Vokabeln lernen. Und mein Chef sagt, ich soll nicht so spät ins Büro kommen."
+    }
+  ],
+  "contrast": [
+    {
+      "de": "Der Arzt sagt, ich soll mehr Sport machen.",
+      "en": "The doctor says I should do more sport.",
+      "fa": "داکتر می‌گوید که باید بیشتر ورزش کنم.",
+      "note": "German: soll is in position 2 and the infinitive machen closes the sentence. Dari uses «باید» + a verb with a personal ending at the end («کنم»), and «که» after «می‌گوید». English keeps should + do together.",
+      "noteFa": "در آلمانی soll در جای دوم است و مصدر machen در آخر جمله می‌آید. در دری «باید» با فعلی که شناسه دارد در آخر جمله می‌آید، مثل «کنم»، و بعد از «می‌گوید» کلمهٔ «که» می‌آید."
+    },
+    {
+      "de": "Bens Arbeitsplatz ist der Strand.",
+      "en": "Ben's workplace is the beach.",
+      "fa": "جای کار بن ساحل است.",
+      "note": "German puts the owner FIRST with -s (Bens Arbeitsplatz), like English Ben's. Dari puts the thing first and links it to the owner with the ezafe: «جای کارِ بن».",
+      "noteFa": "در آلمانی اول صاحب چیز با s می‌آید و بعد خود چیز: Bens Arbeitsplatz. در دری اول چیز می‌آید و با کسرهٔ اضافت به صاحب آن وصل می‌شود: «جای کارِ بن»."
+    }
+  ],
+  "reading": [
+    {
+      "id": "R1", "type": "Blog",
+      "title": "Mein neues Leben als Koch",
+      "text": "Hallo, ich heiße Farid und bin 38 Jahre alt. Früher war ich Manager bei einer Bank in Hamburg. Ich habe viel verdient, aber der Job war sehr stressig. Ich hatte zwölf Stunden Arbeitszeit pro Tag und nie Zeit für meine Familie.\n\nDann war ich krank. Mein Arzt hat gesagt: „Sie sollen eine Auszeit nehmen!“ Also habe ich eine Auszeit genommen und eine Ausbildung als Koch gemacht.\n\nHeute arbeite ich in einem kleinen Restaurant. Vor der Arbeit gehe ich auf den Markt und kaufe Gemüse. Nach dem Mittagessen mache ich eine Pause. Ich verdiene nicht viel, aber die Arbeit ist kreativ und macht Spaß. Und ich bin glücklich!",
+      "gloss": [
+        ["Früher", "in the past, before", "قبلاً"],
+        ["verdient", "earned", "کمائی کردم"],
+        ["stressig", "stressful", "پرفشار"],
+        ["Arbeitszeit", "working hours", "ساعات کار"],
+        ["krank", "ill", "مریض"],
+        ["Auszeit", "time off", "رخصتی از کار"],
+        ["Ausbildung", "vocational training", "آموزش مسلکی"],
+        ["kreativ", "creative", "خلاق"]
+      ],
+      "tasks": [
+        {"kind": "tf", "items": [
+          ["Farid war früher Koch.", false],
+          ["Der Job bei der Bank war stressig.", true],
+          ["Farid hatte früher viel Zeit für seine Familie.", false],
+          ["Der Arzt hat gesagt, Farid soll eine Auszeit nehmen.", true],
+          ["Heute verdient Farid sehr viel Geld.", false]
+        ]},
+        {"kind": "mc", "items": [
+          ["Was macht Farid vor der Arbeit?", ["Er geht ins Fitness-Studio.", "Er kauft Gemüse auf dem Markt.", "Er liest Zeitung."], 1],
+          ["Wie findet Farid seine Arbeit heute?", ["Kreativ und lustig.", "Stressig.", "Langweilig."], 0]
+        ]},
+        {"kind": "find", "items": [
+          ["Wie alt ist Farid?", "38/achtunddreißig/38 Jahre"],
+          ["Wie viele Stunden hat Farid früher pro Tag gearbeitet?", "12/zwölf/zwölf Stunden/12 Stunden"]
+        ]}
+      ]
+    },
+    {
+      "id": "R2", "type": "E-Mail",
+      "title": "Grillfest nach der Arbeit",
+      "text": "Liebe Kolleginnen und Kollegen,\n\nam Freitag ist Lauras letzter Tag in der Firma. Sie geht nach Wien und hat dort einen neuen Job als Redakteurin. Wir möchten ein kleines Grillfest machen!\n\nWann? Am Freitag nach der Arbeit, so um halb sechs.\nWo? Im Garten hinter dem Büro. Das Wetter ist schlecht? Dann feiern wir in der Kantine.\n\nWir haben Würstchen, Salat und Getränke. Jeder soll bitte fünf Euro mitbringen. Kommt ihr? Bitte schreibt mir vor dem Mittwoch.\n\nViele Grüße\nPaul",
+      "gloss": [
+        ["letzter Tag", "last day", "روز آخر"],
+        ["Redakteurin", "editor", "ادیتور"],
+        ["Grillfest", "barbecue party", "مهمانی کباب"],
+        ["hinter", "behind", "پشت"],
+        ["Kantine", "canteen", "غذاخانهٔ کارمندان"],
+        ["Würstchen", "sausages", "ساسیج"],
+        ["mitbringen", "to bring along", "با خود آوردن"]
+      ],
+      "tasks": [
+        {"kind": "tf", "items": [
+          ["Am Freitag ist Lauras letzter Tag.", true],
+          ["Laura hat einen neuen Job in Wien.", true],
+          ["Das Fest ist vor der Arbeit.", false],
+          ["Bei Regen feiern sie in der Kantine.", true],
+          ["Die Getränke kosten zehn Euro.", false]
+        ]},
+        {"kind": "mc", "items": [
+          ["Was ist Lauras neuer Job?", ["Programmiererin.", "Redakteurin.", "Journalistin."], 1],
+          ["Was soll jeder mitbringen?", ["Einen Salat.", "Fünf Euro.", "Getränke."], 1]
+        ]},
+        {"kind": "find", "items": [
+          ["Um wie viel Uhr beginnt das Grillfest?", "um halb sechs/halb sechs/17:30/17.30 Uhr/17:30 Uhr"],
+          ["Bis wann sollen die Kollegen schreiben?", "vor dem Mittwoch/vor Mittwoch/Mittwoch/bis Mittwoch"]
+        ]}
+      ]
+    }
+  ],
+  "dialog": {
+    "title": "Eine Verabredung nach dem Kurs",
+    "scene": "Ihre Freundin aus dem Deutschkurs fragt: Wollen wir zusammen etwas machen? Sie sprechen über Zeit und Ort.",
+    "sceneEn": "Your friend from the German course asks: Shall we do something together? You talk about the time and place.",
+    "sceneFa": "دوست شما از کورس آلمانی می‌پرسد: آیا با هم کاری بکنیم؟ شما دربارهٔ وقت و جای گپ می‌زنید.",
+    "turns": [
+      {
+        "p": "Hallo! Wollen wir morgen zusammen etwas essen?", "voice": "T",
+        "task": "Say yes, it's a good idea.",
+        "taskFa": "بگویید بلی، فکر خوب است.",
+        "model": "Ja, gute Idee!",
+        "need": [["Yes / good idea", "\\bja\\b|gute idee|gerne?|super|klar"]]
+      },
+      {
+        "p": "Und wann? Vor oder nach dem Kurs?", "voice": "T",
+        "task": "Say: after the course (nach + dative).",
+        "taskFa": "بگویید: بعد از کورس، با nach و Dativ.",
+        "model": "Nach dem Kurs.",
+        "need": [["nach dem Kurs", "nach dem kurs"]]
+      },
+      {
+        "p": "Okay. Der Kurs ist um zwölf zu Ende. So um Viertel nach zwölf?", "voice": "T",
+        "task": "Agree and suggest a place (e.g. im Café Metro).",
+        "taskFa": "موافقت کنید و یک جای را پیشنهاد کنید، مثلاً im Café Metro.",
+        "model": "Ja, gut. Im Café Metro?",
+        "need": [["Agree", "\\bja\\b|gut|okay|ok\\b|prima|gerne?"], ["A place (im / in der …)", "\\b(im|in der|ins|in die)\\b"]]
+      },
+      {
+        "p": "Super. Und wie war dein Tag gestern? Du warst nicht im Kurs.", "voice": "T",
+        "task": "Say you had no time yesterday (Präteritum of haben).",
+        "taskFa": "بگویید که دیروز فرصت نداشتید، با Präteritum فعل haben.",
+        "model": "Ich hatte keine Zeit. Ich war beim Arzt.",
+        "need": [["hatte", "\\bhatte\\b"]]
+      },
+      {
+        "p": "Oh! Was sagt der Arzt?", "voice": "T",
+        "task": "Say what the doctor says you should do (ich soll …).",
+        "taskFa": "بگویید داکتر می‌گوید شما چه باید بکنید، با ich soll.",
+        "model": "Er sagt, ich soll mehr schlafen und Sport machen.",
+        "need": [["ich soll …", "\\bsoll\\b"]]
+      }
+    ]
+  }
+}

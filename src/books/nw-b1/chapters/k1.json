@@ -1,0 +1,2769 @@
+{
+ "n": 1,
+ "title": "Gute Reise!",
+ "titleEn": "Have a good trip!",
+ "titleFa": "سفر خوش!",
+ "kb": [
+  8,
+  17
+ ],
+ "ub": [
+  6,
+  17
+ ],
+ "topics": [
+  "Wortschatz: Urlaubsarten | Reiseangebote",
+  "Grammatik: Infinitiv mit zu | Nebensatz mit da/weil | Nebensatz mit obwohl",
+  "Aussprache: n, ng, nk",
+  "Strategie: Durchsagen verstehen",
+  "Landeskunde: Arbeiten auf der Alm",
+  "Film: Ranger im Nationalpark Schwarzwald"
+ ],
+ "cando": [
+  [
+   "Ich kann beim Thema Urlaub über meine Vorlieben und Abneigungen sprechen.",
+   "4a–b, 5",
+   "4b–c, 5c"
+  ],
+  [
+   "Ich kann eine Geschichte erzählen.",
+   "9",
+   "12"
+  ],
+  [
+   "Ich kann Durchsagen verstehen.",
+   "11, 12",
+   "—"
+  ],
+  [
+   "Ich kann Nachrichten aus dem Urlaub verstehen.",
+   "2",
+   "2"
+  ],
+  [
+   "Ich kann Informationen über das Urlaubsverhalten verstehen.",
+   "3",
+   "3"
+  ],
+  [
+   "Ich kann Gespräche über die Reiseplanung verstehen und führen.",
+   "6, 7",
+   "4a, 6, 7a"
+  ],
+  [
+   "Ich kann Details zu Urlaubsanzeigen erfragen.",
+   "—",
+   "7b"
+  ],
+  [
+   "Ich kann Informationen zu Reisezielen verstehen.",
+   "8b–c",
+   "8a–b"
+  ],
+  [
+   "Ich kann einen Blogeintrag verstehen.",
+   "13a–b",
+   "—"
+  ],
+  [
+   "Ich kann eine Radioumfrage verstehen.",
+   "—",
+   "13"
+  ]
+ ],
+ "cats": [
+  [
+   "form",
+   "Urlaubsformen",
+   "Types of holiday",
+   "انواع رخصتی"
+  ],
+  [
+   "plan",
+   "Urlaubsplanung",
+   "Holiday planning",
+   "برنامه‌ریزی سفر"
+  ],
+  [
+   "unter",
+   "Unterkünfte",
+   "Accommodation",
+   "محل اقامت"
+  ],
+  [
+   "reise",
+   "Reisen",
+   "Travelling",
+   "سفر کردن"
+  ],
+  [
+   "natur",
+   "Urlaub in der Natur",
+   "Holidays in nature",
+   "رخصتی در طبیعت"
+  ],
+  [
+   "akt",
+   "Urlaubsaktivitäten",
+   "Holiday activities",
+   "فعالیت‌های رخصتی"
+  ],
+  [
+   "stim",
+   "Stimmung im Urlaub",
+   "Mood on holiday",
+   "حال و هوا در سفر"
+  ],
+  [
+   "andere",
+   "Wichtige Wörter",
+   "Other key words",
+   "واژه‌های مهم دیگر"
+  ],
+  [
+   "extra",
+   "Aus den Übungen",
+   "From the exercises",
+   "از تمرین‌ها"
+  ]
+ ],
+ "vocab": [
+  [
+   "form",
+   "der Winterurlaub",
+   "-e",
+   "winter holiday",
+   "رخصتی زمستانی",
+   "Im Winterurlaub fahren wir immer Ski.",
+   "We always go skiing on our winter holiday.",
+   "در رخصتی زمستانی همیشه اسکی می‌کنیم."
+  ],
+  [
+   "form",
+   "das Skigebiet",
+   "-e",
+   "ski resort, ski area",
+   "منطقهٔ اسکی",
+   "Das Skigebiet ist nur eine Stunde entfernt.",
+   "The ski area is only an hour away.",
+   "منطقهٔ اسکی فقط یک ساعت فاصله دارد."
+  ],
+  [
+   "form",
+   "der Skilift",
+   "-e",
+   "ski lift",
+   "تله‌اسکی",
+   "Am Skilift mussten wir lange warten.",
+   "We had to wait a long time at the ski lift.",
+   "پهلوی تله‌اسکی مجبور شدیم مدت زیاد صبر کنیم."
+  ],
+  [
+   "form",
+   "der Strandurlaub",
+   "-e",
+   "beach holiday",
+   "رخصتی ساحلی",
+   "Ein Strandurlaub ist mir zu langweilig.",
+   "A beach holiday is too boring for me.",
+   "رخصتی ساحلی برای من بسیار خسته‌کننده است."
+  ],
+  [
+   "form",
+   "die Küste",
+   "-n",
+   "coast",
+   "ساحل، کنار دریا",
+   "Wir fahren im Sommer an die Küste.",
+   "We go to the coast in summer.",
+   "تابستان به ساحل می‌رویم."
+  ],
+  [
+   "form",
+   "der Sand",
+   "Sg.",
+   "sand",
+   "ریگ، شن",
+   "Der Sand ist ganz heiß.",
+   "The sand is really hot.",
+   "ریگ بسیار گرم است."
+  ],
+  [
+   "form",
+   "die Strandpromenade",
+   "-n",
+   "beach promenade",
+   "پیاده‌روی کنار ساحل",
+   "Abends gehen wir auf der Strandpromenade spazieren.",
+   "In the evenings we walk along the promenade.",
+   "عصرها در پیاده‌روی کنار ساحل قدم می‌زنیم."
+  ],
+  [
+   "form",
+   "der Urlaubsgruß",
+   "¨-e",
+   "holiday greeting (postcard, message)",
+   "سلام و پیام از سفر",
+   "Viele Urlaubsgrüße aus Italien!",
+   "Lots of holiday greetings from Italy!",
+   "سلام‌های زیاد از سفر ایتالیا!"
+  ],
+  [
+   "plan",
+   "der Zeitpunkt",
+   "Sg.",
+   "moment, point in time",
+   "زمان، لحظهٔ مناسب",
+   "Jetzt ist ein guter Zeitpunkt zum Buchen.",
+   "Now is a good time to book.",
+   "حالا وقت خوبی برای رزرو است."
+  ],
+  [
+   "plan",
+   "der Terminkalender",
+   "-",
+   "diary, appointment calendar",
+   "تقویم قرارها",
+   "Ich schaue schnell in meinen Terminkalender.",
+   "I'll quickly check my diary.",
+   "یک نگاه سریع به تقویمم می‌اندازم."
+  ],
+  [
+   "plan",
+   "rechtzeitig",
+   "",
+   "in good time",
+   "به‌موقع، سرِ وقت",
+   "Wir müssen das Hotel rechtzeitig buchen.",
+   "We have to book the hotel in good time.",
+   "باید هوتل را به‌موقع رزرو کنیم."
+  ],
+  [
+   "plan",
+   "gründlich",
+   "",
+   "thoroughly",
+   "دقیق، با دقت کامل",
+   "Ich plane meine Reisen immer gründlich.",
+   "I always plan my trips thoroughly.",
+   "من همیشه سفرهایم را با دقت برنامه‌ریزی می‌کنم."
+  ],
+  [
+   "plan",
+   "buchen",
+   "",
+   "to book",
+   "رزرو کردن",
+   "Wir haben ein schickes Hotel gebucht.",
+   "We booked a smart hotel.",
+   "یک هوتل شیک رزرو کردیم."
+  ],
+  [
+   "plan",
+   "sich entschließen",
+   "entschließt, hat entschlossen",
+   "to decide, make up one's mind",
+   "تصمیم گرفتن",
+   "Wir haben uns entschlossen, ans Meer zu fahren.",
+   "We decided to go to the sea.",
+   "تصمیم گرفتیم به کنار دریا برویم."
+  ],
+  [
+   "plan",
+   "die Halbpension",
+   "Sg.",
+   "half board (breakfast + dinner)",
+   "نیم‌پانسیون (صبحانه و شام)",
+   "Das Zimmer mit Halbpension kostet 80 Euro.",
+   "The room with half board costs 80 euros.",
+   "اتاق با نیم‌پانسیون 80 یورو است."
+  ],
+  [
+   "plan",
+   "die Vollpension",
+   "Sg.",
+   "full board (all meals)",
+   "پانسیون کامل (همهٔ وعده‌ها)",
+   "Bei Vollpension sind alle Mahlzeiten inklusive.",
+   "With full board all meals are included.",
+   "با پانسیون کامل همهٔ وعده‌ها شامل است."
+  ],
+  [
+   "plan",
+   "höchstens",
+   "",
+   "at most",
+   "حداکثر",
+   "Wir bleiben höchstens eine Woche.",
+   "We'll stay a week at most.",
+   "حداکثر یک هفته می‌مانیم."
+  ],
+  [
+   "plan",
+   "enthalten sein",
+   "",
+   "to be included",
+   "شامل بودن",
+   "Das Frühstück ist im Preis enthalten.",
+   "Breakfast is included in the price.",
+   "صبحانه در قیمت شامل است."
+  ],
+  [
+   "plan",
+   "der Kompromiss",
+   "-e",
+   "compromise",
+   "توافق، راه میانه",
+   "Am Ende haben wir einen Kompromiss gefunden.",
+   "In the end we found a compromise.",
+   "در آخر به یک توافق رسیدیم."
+  ],
+  [
+   "plan",
+   "meinetwegen",
+   "",
+   "fine by me, as far as I'm concerned",
+   "از نظر من مشکلی نیست",
+   "Meinetwegen können wir auch in die Berge fahren.",
+   "Fine by me, we can go to the mountains too.",
+   "از نظر من مشکلی ندارد، می‌توانیم به کوه هم برویم."
+  ],
+  [
+   "plan",
+   "dabei sein",
+   "",
+   "to be included, be there",
+   "در میان بودن، وجود داشتن",
+   "Dann ist für jeden etwas dabei.",
+   "Then there's something for everyone.",
+   "آن‌وقت برای هر کس چیزی هست."
+  ],
+  [
+   "plan",
+   "der Einfall",
+   "¨-e",
+   "idea",
+   "ایده، فکر بکر",
+   "Das ist ein guter Einfall!",
+   "That's a good idea!",
+   "فکر خوبی است!"
+  ],
+  [
+   "plan",
+   "einpacken",
+   "packt ein, hat eingepackt",
+   "to pack",
+   "بسته کردن (بکس)، گذاشتن در بکس",
+   "Hast du die Sonnencreme eingepackt?",
+   "Did you pack the sun cream?",
+   "کریم ضدآفتاب را گذاشتی؟"
+  ],
+  [
+   "plan",
+   "auspacken",
+   "packt aus, hat ausgepackt",
+   "to unpack",
+   "باز کردن (بکس)",
+   "Im Hotel packe ich zuerst den Koffer aus.",
+   "At the hotel I unpack my suitcase first.",
+   "در هوتل اول بکسم را باز می‌کنم."
+  ],
+  [
+   "plan",
+   "der Mitarbeiter",
+   "-",
+   "employee, member of staff (m)",
+   "کارمند (مرد)",
+   "Der Mitarbeiter im Reisebüro hat uns gut beraten.",
+   "The man at the travel agency advised us well.",
+   "کارمند شرکت سیاحتی ما را خوب رهنمایی کرد."
+  ],
+  [
+   "plan",
+   "die Mitarbeiterin",
+   "-nen",
+   "employee, member of staff (f)",
+   "کارمند (زن)",
+   "Die Mitarbeiterin hat uns ein Angebot geschickt.",
+   "The employee sent us an offer.",
+   "کارمند برای ما یک پیشنهاد فرستاد."
+  ],
+  [
+   "unter",
+   "das Ferienhaus",
+   "¨-er",
+   "holiday home",
+   "ویلا، خانهٔ رخصتی",
+   "Wir mieten ein Ferienhaus am See.",
+   "We're renting a holiday home by the lake.",
+   "یک ویلا کنار دریاچه کرایه می‌کنیم."
+  ],
+  [
+   "unter",
+   "das Wellnesshotel",
+   "-s",
+   "spa hotel",
+   "هوتل صحی و آب‌درمانی",
+   "Im Wellnesshotel kann man sich gut erholen.",
+   "You can relax well at a spa hotel.",
+   "در هوتل صحی می‌شود خوب استراحت کرد."
+  ],
+  [
+   "unter",
+   "die Hütte",
+   "-n",
+   "hut, mountain cabin",
+   "کلبه",
+   "Wir übernachten in einer Hütte in den Bergen.",
+   "We're staying the night in a mountain hut.",
+   "در یک کلبه در کوهستان شب را می‌گذرانیم."
+  ],
+  [
+   "unter",
+   "die Badewanne",
+   "-n",
+   "bathtub",
+   "وان حمام",
+   "Das Zimmer hat sogar eine Badewanne.",
+   "The room even has a bathtub.",
+   "اتاق حتی وان حمام دارد."
+  ],
+  [
+   "unter",
+   "im Freien übernachten",
+   "",
+   "to sleep outdoors",
+   "در فضای باز خوابیدن",
+   "Im Sommer übernachte ich gern im Freien.",
+   "In summer I like sleeping outdoors.",
+   "تابستان دوست دارم بیرون بخوابم."
+  ],
+  [
+   "unter",
+   "zelten",
+   "hat gezeltet",
+   "to camp (in a tent)",
+   "خیمه زدن، کمپ کردن",
+   "Letzten Sommer haben wir am See gezeltet.",
+   "Last summer we camped by the lake.",
+   "تابستان گذشته کنار دریاچه خیمه زدیم."
+  ],
+  [
+   "unter",
+   "aufbauen",
+   "baut auf, hat aufgebaut",
+   "to put up, set up",
+   "برپا کردن، سرهم کردن",
+   "Zuerst bauen wir das Zelt auf.",
+   "First we put up the tent.",
+   "اول خیمه را برپا می‌کنیم."
+  ],
+  [
+   "unter",
+   "der Ausblick",
+   "-e",
+   "view (from a place)",
+   "چشم‌انداز",
+   "Vom Balkon hat man einen tollen Ausblick.",
+   "There's a great view from the balcony.",
+   "از بالکن چشم‌انداز فوق‌العاده‌ای دارد."
+  ],
+  [
+   "unter",
+   "die Aussicht",
+   "-en",
+   "view; prospect",
+   "منظره؛ چشم‌انداز آینده",
+   "Die Aussicht auf die Berge ist fantastisch.",
+   "The view of the mountains is fantastic.",
+   "منظرهٔ کوه‌ها فوق‌العاده است."
+  ],
+  [
+   "unter",
+   "herrlich",
+   "",
+   "wonderful, glorious",
+   "باشکوه، عالی",
+   "Das Wetter war einfach herrlich.",
+   "The weather was simply glorious.",
+   "هوا واقعاً عالی بود."
+  ],
+  [
+   "unter",
+   "schick",
+   "",
+   "chic, smart",
+   "شیک",
+   "Das Hotel ist klein, aber sehr schick.",
+   "The hotel is small but very chic.",
+   "هوتل کوچک ولی بسیار شیک است."
+  ],
+  [
+   "unter",
+   "der Aufenthalt",
+   "-e",
+   "stay",
+   "اقامت",
+   "Der Aufenthalt ist leider fast vorbei.",
+   "Sadly the stay is almost over.",
+   "متأسفانه رخصتی تقریباً تمام شده است."
+  ],
+  [
+   "unter",
+   "vorbei sein",
+   "",
+   "to be over",
+   "تمام شدن، گذشتن",
+   "Schade, der Urlaub ist schon vorbei.",
+   "Shame, the holiday is already over.",
+   "حیف، رخصتی تمام شد."
+  ],
+  [
+   "reise",
+   "das Urlaubsziel",
+   "-e",
+   "holiday destination",
+   "مقصد رخصتی",
+   "Mallorca ist ein beliebtes Urlaubsziel.",
+   "Majorca is a popular holiday destination.",
+   "مایورکا یک مقصد محبوب رخصتی است."
+  ],
+  [
+   "reise",
+   "die Entfernung",
+   "-en",
+   "distance",
+   "فاصله",
+   "Die Entfernung zum Strand beträgt nur 300 Meter.",
+   "The distance to the beach is only 300 metres.",
+   "فاصله تا ساحل فقط 300 متر است."
+  ],
+  [
+   "reise",
+   "die Fahrtzeit",
+   "-en",
+   "travel time",
+   "مدت زمان سفر",
+   "Die Fahrtzeit nach Hamburg ist drei Stunden.",
+   "The journey to Hamburg takes three hours.",
+   "مدت سفر تا هامبورگ سه ساعت است."
+  ],
+  [
+   "reise",
+   "gegen",
+   "",
+   "around (with times)",
+   "حدودِ (برای ساعت)",
+   "Wir kommen gegen acht Uhr an.",
+   "We'll arrive around eight o'clock.",
+   "حدود ساعت هشت می‌رسیم."
+  ],
+  [
+   "reise",
+   "der Hauptbahnhof",
+   "¨-e",
+   "main station",
+   "ایستگاه مرکزی ریل",
+   "Wir treffen uns am Hauptbahnhof.",
+   "We'll meet at the main station.",
+   "در ایستگاه مرکزی ریل همدیگر را می‌بینیم."
+  ],
+  [
+   "reise",
+   "der ICE",
+   "-s",
+   "German high-speed train",
+   "ریل سریع‌السیر آلمان",
+   "Mit dem ICE ist man schnell in Berlin.",
+   "By ICE you're in Berlin in no time.",
+   "با ریل ICE زود به برلین می‌رسی."
+  ],
+  [
+   "reise",
+   "der Kofferraum",
+   "¨-e",
+   "car boot, trunk",
+   "دیکی موتر",
+   "Der Kofferraum ist schon voll.",
+   "The boot is already full.",
+   "دیکی موتر دیگر پر است."
+  ],
+  [
+   "reise",
+   "die Schifffahrt",
+   "-en",
+   "boat trip",
+   "سفر با کشتی",
+   "Wir machen eine Schifffahrt auf dem Rhein.",
+   "We're taking a boat trip on the Rhine.",
+   "روی رود راین با کشتی سیل می‌کنیم."
+  ],
+  [
+   "reise",
+   "das Boot",
+   "-e",
+   "boat",
+   "قایق",
+   "Seit drei Tagen fahren wir mit dem Boot.",
+   "We've been travelling by boat for three days.",
+   "سه روز است با قایق سفر می‌کنیم."
+  ],
+  [
+   "natur",
+   "die Alm",
+   "-en",
+   "alpine pasture",
+   "چراگاه کوهستانی",
+   "Im Sommer sind die Kühe auf der Alm.",
+   "In summer the cows are up on the alpine pasture.",
+   "تابستان گاوها در چراگاه کوهستانی هستند."
+  ],
+  [
+   "natur",
+   "die Kuh",
+   "¨-e",
+   "cow",
+   "گاو",
+   "Die Kühe stehen auf der Wiese.",
+   "The cows are standing in the meadow.",
+   "گاوها در چمنزار ایستاده‌اند."
+  ],
+  [
+   "natur",
+   "der Wanderer",
+   "-",
+   "hiker",
+   "کوهنورد، پیاده‌گرد",
+   "Am Wochenende sind viele Wanderer unterwegs.",
+   "At weekends there are lots of hikers about.",
+   "آخر هفته کوهنوردهای زیادی در راه‌اند."
+  ],
+  [
+   "natur",
+   "das Gebirge",
+   "-",
+   "mountains, mountain range",
+   "رشته‌کوه، کوهستان",
+   "Wir machen dieses Jahr Urlaub im Gebirge.",
+   "This year we're holidaying in the mountains.",
+   "امسال در کوهستان رخصتی می‌گذرانیم."
+  ],
+  [
+   "natur",
+   "der Himmel",
+   "Sg.",
+   "sky",
+   "آسمان",
+   "Nachts sieht man tausend Sterne am Himmel.",
+   "At night you see a thousand stars in the sky.",
+   "شب‌ها هزاران ستاره در آسمان دیده می‌شود."
+  ],
+  [
+   "natur",
+   "die Wiese",
+   "-n",
+   "meadow",
+   "چمنزار",
+   "Die Kinder spielen auf der Wiese.",
+   "The children are playing in the meadow.",
+   "بچه‌ها در چمنزار بازی می‌کنند."
+  ],
+  [
+   "natur",
+   "die Traube",
+   "-n",
+   "grape",
+   "انگور",
+   "Im Herbst sind die Trauben reif.",
+   "In autumn the grapes are ripe.",
+   "خزان انگورها رسیده‌اند."
+  ],
+  [
+   "natur",
+   "reif",
+   "",
+   "ripe",
+   "رسیده",
+   "Die Äpfel sind noch nicht reif.",
+   "The apples aren't ripe yet.",
+   "سیب‌ها هنوز نرسیده‌اند."
+  ],
+  [
+   "natur",
+   "brennen",
+   "brennt, hat gebrannt",
+   "to burn",
+   "سوختن",
+   "Abends brennt ein Feuer vor der Hütte.",
+   "In the evening a fire burns in front of the hut.",
+   "عصرها جلوی کلبه آتشی می‌سوزد."
+  ],
+  [
+   "natur",
+   "giftig",
+   "",
+   "poisonous",
+   "زهری",
+   "Pass auf, manche Pilze sind giftig!",
+   "Careful, some mushrooms are poisonous!",
+   "مراقب باش، بعضی قارچ‌ها زهری‌اند!"
+  ],
+  [
+   "natur",
+   "das Insekt",
+   "-en",
+   "insect",
+   "حشره",
+   "Am See gibt es viele Insekten.",
+   "There are lots of insects at the lake.",
+   "کنار دریاچه حشرات زیادی هست."
+  ],
+  [
+   "natur",
+   "der Schutz",
+   "Sg.",
+   "protection",
+   "محافظت، حفاظت",
+   "Wir brauchen einen Schutz gegen Insekten.",
+   "We need protection against insects.",
+   "به یک محافظ در برابر حشرات ضرورت داریم."
+  ],
+  [
+   "natur",
+   "das Netz",
+   "-e",
+   "net",
+   "تور، توری",
+   "Ein Netz vor dem Zelt hilft gegen Mücken.",
+   "A net in front of the tent helps against mosquitoes.",
+   "یک توری جلوی خیمه در برابر پشه کمک می‌کند."
+  ],
+  [
+   "natur",
+   "die Einsamkeit",
+   "Sg.",
+   "solitude, loneliness",
+   "تنهایی، خلوت",
+   "In den Bergen genieße ich die Einsamkeit.",
+   "In the mountains I enjoy the solitude.",
+   "در کوهستان از خلوت لذت می‌برم."
+  ],
+  [
+   "natur",
+   "einsam",
+   "",
+   "lonely, remote",
+   "تنها، دورافتاده",
+   "Die Hütte liegt sehr einsam.",
+   "The hut is very remote.",
+   "کلبه بسیار دورافتاده است."
+  ],
+  [
+   "natur",
+   "der Empfang",
+   "Sg.",
+   "(phone) reception",
+   "آنتن (موبایل)",
+   "Auf der Alm hat das Handy keinen Empfang.",
+   "On the alpine pasture the phone has no reception.",
+   "در چراگاه کوهستانی موبایل آنتن ندارد."
+  ],
+  [
+   "natur",
+   "weg sein",
+   "",
+   "to be away, be far",
+   "دور بودن؛ رفته بودن",
+   "Die nächste Stadt ist weit weg.",
+   "The nearest town is far away.",
+   "نزدیک‌ترین شهر بسیار دور است."
+  ],
+  [
+   "natur",
+   "das Heimweh",
+   "Sg.",
+   "homesickness",
+   "دلتنگی برای خانه/وطن",
+   "Nach drei Wochen hatte ich Heimweh.",
+   "After three weeks I was homesick.",
+   "بعد از سه هفته دلتنگ خانه شدم."
+  ],
+  [
+   "natur",
+   "sich erkälten",
+   "hat sich erkältet",
+   "to catch a cold",
+   "سرما خوردن",
+   "Im Zelt habe ich mich erkältet.",
+   "I caught a cold in the tent.",
+   "در چادر سرما خوردم."
+  ],
+  [
+   "akt",
+   "das Abenteuer",
+   "-",
+   "adventure",
+   "ماجرا، ماجراجویی",
+   "Wir wollen im Urlaub ein Abenteuer erleben.",
+   "We want to have an adventure on holiday.",
+   "می‌خواهیم در رخصتی یک ماجراجویی را تجربه کنیم."
+  ],
+  [
+   "akt",
+   "das Erlebnis",
+   "-se",
+   "experience, event",
+   "تجربه، رویداد به‌یادماندنی",
+   "Die Fahrt mit dem Boot war ein tolles Erlebnis.",
+   "The boat trip was a great experience.",
+   "سفر با قایق تجربهٔ فوق‌العاده‌ای بود."
+  ],
+  [
+   "akt",
+   "entspannend",
+   "",
+   "relaxing",
+   "آرامش‌بخش",
+   "Drei Tage nur Wasser und Natur – das ist entspannend.",
+   "Three days of nothing but water and nature – that's relaxing.",
+   "سه روز فقط آب و طبیعت – آرامش‌بخش است."
+  ],
+  [
+   "akt",
+   "angenehm",
+   "",
+   "pleasant",
+   "دلپذیر، خوشایند",
+   "Im September ist es noch angenehm warm.",
+   "In September it's still pleasantly warm.",
+   "در سپتامبر هوا هنوز به‌طرز دلپذیری گرم است."
+  ],
+  [
+   "akt",
+   "sich erholen",
+   "hat sich erholt",
+   "to recover, rest",
+   "استراحت کردن، تجدید قوا کردن",
+   "Im Urlaub will ich mich einfach nur erholen.",
+   "On holiday I just want to rest.",
+   "در رخصتی فقط می‌خواهم استراحت کنم."
+  ],
+  [
+   "akt",
+   "faulenzen",
+   "hat gefaulenzt",
+   "to laze around",
+   "تنبلی کردن، بیکار لم دادن",
+   "Am Strand faulenze ich am liebsten.",
+   "On the beach I like lazing about best.",
+   "کنار ساحل بیشتر از همه دوست دارم لم بدهم."
+  ],
+  [
+   "akt",
+   "spazieren",
+   "ist spaziert",
+   "to stroll",
+   "قدم زدن",
+   "Wir spazieren am Fluss entlang.",
+   "We stroll along the river.",
+   "کنار رودخانه قدم می‌زنیم."
+  ],
+  [
+   "akt",
+   "der Pilz",
+   "-e",
+   "mushroom",
+   "قارچ",
+   "Im Herbst sammeln wir im Wald Pilze.",
+   "In autumn we gather mushrooms in the forest.",
+   "خزان در جنگل قارچ جمع می‌کنیم."
+  ],
+  [
+   "akt",
+   "mitarbeiten",
+   "arbeitet mit, hat mitgearbeitet",
+   "to help, work along",
+   "همکاری کردن",
+   "Auf dem Bauernhof können die Gäste mitarbeiten.",
+   "On the farm guests can help with the work.",
+   "در مزرعه مهمان‌ها می‌توانند کمک کنند."
+  ],
+  [
+   "akt",
+   "vorbeikommen",
+   "kommt vorbei, ist vorbeigekommen",
+   "to drop by",
+   "سر زدن",
+   "Komm doch mal bei uns vorbei!",
+   "Drop by and see us sometime!",
+   "یک سری به ما بزن!"
+  ],
+  [
+   "stim",
+   "begeistert sein",
+   "",
+   "to be thrilled, enthusiastic",
+   "شیفته/هیجان‌زده بودن",
+   "Ich bin von der Altstadt total begeistert.",
+   "I'm totally thrilled by the old town.",
+   "من واقعاً شیفتهٔ بافت قدیمی شهر شده‌ام."
+  ],
+  [
+   "stim",
+   "gut gelaunt sein",
+   "",
+   "to be in a good mood",
+   "سرحال و خوش‌اخلاق بودن",
+   "Obwohl es geregnet hat, waren wir gut gelaunt.",
+   "Although it rained, we were in a good mood.",
+   "با اینکه باران آمد، سرحال بودیم."
+  ],
+  [
+   "stim",
+   "schlecht gelaunt sein",
+   "",
+   "to be in a bad mood",
+   "بداخلاق، کِسل بودن",
+   "Morgens bin ich oft schlecht gelaunt.",
+   "In the mornings I'm often in a bad mood.",
+   "صبح‌ها اغلب بداخلاقم."
+  ],
+  [
+   "stim",
+   "zufrieden sein",
+   "",
+   "to be satisfied",
+   "راضی بودن",
+   "Mit dem Hotel waren wir sehr zufrieden.",
+   "We were very satisfied with the hotel.",
+   "از هوتل بسیار راضی بودیم."
+  ],
+  [
+   "stim",
+   "genervt sein",
+   "",
+   "to be annoyed",
+   "عصبی، بی‌حوصله بودن",
+   "Ich bin genervt, weil der Zug schon wieder Verspätung hat.",
+   "I'm annoyed because the train is late again.",
+   "بی‌حوصله‌ام چون ریل باز هم تأخیر دارد."
+  ],
+  [
+   "stim",
+   "enttäuscht sein",
+   "",
+   "to be disappointed",
+   "ناامید/دلسرد بودن",
+   "Vom Essen waren wir leider enttäuscht.",
+   "Sadly we were disappointed by the food.",
+   "متأسفانه از غذا ناامید شدیم."
+  ],
+  [
+   "stim",
+   "verzweifelt sein",
+   "",
+   "to be desperate",
+   "درمانده بودن",
+   "Sie war verzweifelt, weil ihr Pass weg war.",
+   "She was desperate because her passport was gone.",
+   "درمانده بود چون پاسپورتش گم شده بود."
+  ],
+  [
+   "andere",
+   "beinahe",
+   "",
+   "almost",
+   "تقریباً؛ نزدیک بود",
+   "Ich war beinahe drei Monate auf der Alm.",
+   "I was on the alpine pasture for almost three months.",
+   "تقریباً سه ماه در چراگاه کوهستانی بودم."
+  ],
+  [
+   "andere",
+   "drüben",
+   "",
+   "over there",
+   "آن طرف",
+   "Die Bushaltestelle ist da drüben.",
+   "The bus stop is over there.",
+   "ایستگاه بس آن طرف است."
+  ],
+  [
+   "andere",
+   "auf",
+   "",
+   "up / open (Ohren auf!)",
+   "باز (گوش‌ها باز!)",
+   "Ohren auf! Gleich kommt eine wichtige Durchsage.",
+   "Ears open! An important announcement is coming up.",
+   "گوش‌ها باز! حالا یک اعلان مهم پخش می‌شود."
+  ],
+  [
+   "andere",
+   "hierher",
+   "",
+   "(to) here",
+   "به اینجا",
+   "Wie seid ihr hierher gekommen?",
+   "How did you get here?",
+   "چطور به اینجا آمدید؟"
+  ],
+  [
+   "andere",
+   "momentan",
+   "",
+   "at the moment",
+   "در حال حاضر",
+   "Momentan habe ich keine Zeit für Urlaub.",
+   "At the moment I don't have time for a holiday.",
+   "در حال حاضر وقت رخصتی ندارم."
+  ],
+  [
+   "andere",
+   "eher",
+   "",
+   "rather, more",
+   "بیشتر، نسبتاً",
+   "Auf der Alm ist es eher einsam.",
+   "It's rather lonely on the alpine pasture.",
+   "در چراگاه کوهستانی نسبتاً خلوت است."
+  ],
+  [
+   "andere",
+   "jedenfalls",
+   "",
+   "in any case, anyway",
+   "به هر حال",
+   "Jedenfalls war es ein schöner Urlaub.",
+   "Anyway, it was a lovely holiday.",
+   "به هر حال رخصتی خوبی بود."
+  ],
+  [
+   "andere",
+   "circa (ca.)",
+   "",
+   "approximately",
+   "تقریباً، حدوداً",
+   "Die Fahrt dauert circa zwei Stunden.",
+   "The journey takes approximately two hours.",
+   "سفر حدوداً دو ساعت طول می‌کشد."
+  ],
+  [
+   "andere",
+   "falls",
+   "",
+   "in case, if",
+   "اگر، در صورتی که",
+   "Falls ihr Lust habt, meldet euch.",
+   "If you feel like it, get in touch.",
+   "اگر حوصله داشتید، خبر بدهید."
+  ],
+  [
+   "andere",
+   "offenbar",
+   "",
+   "apparently",
+   "ظاهراً",
+   "Offenbar hatten auch andere diese Idee.",
+   "Apparently others had this idea too.",
+   "ظاهراً دیگران هم همین فکر را کرده بودند."
+  ],
+  [
+   "andere",
+   "der Typ",
+   "-en",
+   "type; guy (colloquial)",
+   "نوع، تیپ؛ آدم (محاوره)",
+   "Ich bin eher der Strand-Typ.",
+   "I'm more the beach type.",
+   "من بیشتر اهل ساحلم."
+  ],
+  [
+   "andere",
+   "der Chat",
+   "-s",
+   "chat",
+   "چت، گفت‌وگوی آنلاین",
+   "Anna und Paula planen ihren Urlaub im Chat.",
+   "Anna and Paula plan their holiday in a chat.",
+   "آنا و پائولا در چت رخصتی‌شان را برنامه‌ریزی می‌کنند."
+  ],
+  [
+   "andere",
+   "erfahren",
+   "erfährt, hat erfahren",
+   "to find out, learn",
+   "مطلع شدن، فهمیدن",
+   "Ich habe gerade erfahren, dass der Flug ausfällt.",
+   "I've just found out the flight is cancelled.",
+   "همین حالا فهمیدم که پرواز لغو شده."
+  ],
+  [
+   "andere",
+   "die Neuigkeit",
+   "-en",
+   "piece of news",
+   "خبر تازه",
+   "Ich habe eine tolle Neuigkeit für dich!",
+   "I have great news for you!",
+   "یک خبر عالی برایت دارم!"
+  ],
+  [
+   "andere",
+   "der Rückblick",
+   "-e",
+   "review, look back",
+   "مرور گذشته",
+   "Ein kurzer Rückblick auf unseren Urlaub.",
+   "A short look back at our holiday.",
+   "مروری کوتاه بر رخصتی‌مان."
+  ],
+  [
+   "andere",
+   "solche",
+   "",
+   "such",
+   "چنین، این‌جور",
+   "Wir kennen solche Listen aus dem Internet.",
+   "We know such lists from the internet.",
+   "این‌جور فهرست‌ها را از انترنت می‌شناسیم."
+  ],
+  [
+   "andere",
+   "tragen",
+   "trägt, hat getragen",
+   "to carry; to wear",
+   "حمل کردن؛ پوشیدن",
+   "Kannst du bitte den Koffer tragen?",
+   "Can you carry the suitcase, please?",
+   "لطفاً بکس را بیاور، می‌شود؟"
+  ],
+  [
+   "andere",
+   "vorne liegen",
+   "",
+   "to be at the top/front",
+   "در رتبهٔ اول بودن",
+   "Berlin liegt in dieser Liste ganz vorne.",
+   "Berlin is right at the top of this list.",
+   "برلین در این فهرست در صدر است."
+  ],
+  [
+   "andere",
+   "wieso",
+   "",
+   "why",
+   "چرا",
+   "Wieso fahren wir nicht an die Ostsee?",
+   "Why don't we go to the Baltic Sea?",
+   "چرا به دریای بالتیک نرویم؟"
+  ],
+  [
+   "andere",
+   "das Zeug",
+   "Sg.",
+   "stuff",
+   "سامان، وسایل",
+   "Wohin mit dem ganzen Zeug?",
+   "Where should all this stuff go?",
+   "این‌همه سامان را کجا بگذاریم؟"
+  ],
+  [
+   "andere",
+   "da",
+   "",
+   "since, as (reason)",
+   "چون، از آنجا که",
+   "Da die Stadt sehr bekannt ist, gibt es viele Touristen.",
+   "As the town is very famous, there are many tourists.",
+   "از آنجا که شهر بسیار معروف است، سیاح زیاد دارد."
+  ],
+  [
+   "andere",
+   "obwohl",
+   "",
+   "although",
+   "با اینکه، اگرچه",
+   "Obwohl es geregnet hat, waren wir gut gelaunt.",
+   "Although it rained, we were in a good mood.",
+   "با اینکه باران آمد، سرحال بودیم."
+  ],
+  [
+   "andere",
+   "zu",
+   "",
+   "to (before an infinitive)",
+   "حرف اضافهٔ مصدر: zu",
+   "Ich habe keine Lust, im Regen zu wandern.",
+   "I don't feel like hiking in the rain.",
+   "حوصلهٔ پیاده‌روی زیر باران را ندارم."
+  ],
+  [
+   "extra",
+   "das Zelt",
+   "-e",
+   "tent",
+   "خیمه (مسافرتی)",
+   "Das Zelt ist klein, aber gemütlich.",
+   "The tent is small but cosy.",
+   "خیمه کوچک ولی دنج است."
+  ],
+  [
+   "extra",
+   "unterwegs sein",
+   "",
+   "to be on the move, travelling",
+   "در راه/در سفر بودن",
+   "Wir sind seit drei Tagen unterwegs.",
+   "We've been on the road for three days.",
+   "سه روز است در سفریم."
+  ],
+  [
+   "extra",
+   "die Umgebung",
+   "-en",
+   "surroundings, area",
+   "اطراف، محیط پیرامون",
+   "Die Umgebung ist wunderschön.",
+   "The surroundings are beautiful.",
+   "اطراف اینجا بسیار زیبا است."
+  ],
+  [
+   "extra",
+   "die Unterkunft",
+   "¨-e",
+   "accommodation",
+   "محل اقامت",
+   "Wir suchen eine günstige Unterkunft.",
+   "We're looking for cheap accommodation.",
+   "دنبال یک محل اقامت ارزان هستیم."
+  ],
+  [
+   "extra",
+   "die Hauptsaison",
+   "-s",
+   "peak season",
+   "فصل شلوغ (اوج سفر)",
+   "In der Hauptsaison ist alles teurer.",
+   "In peak season everything is more expensive.",
+   "در فصل شلوغ همه‌چیز گران‌تر است."
+  ],
+  [
+   "extra",
+   "die Nebensaison",
+   "-s",
+   "off-season",
+   "فصل خلوت",
+   "In der Nebensaison ist es ruhiger und billiger.",
+   "In the off-season it's quieter and cheaper.",
+   "در فصل خلوت آرام‌تر و ارزان‌تر است."
+  ],
+  [
+   "extra",
+   "das Reisebüro",
+   "-s",
+   "travel agency",
+   "شرکت سیاحتی",
+   "Im Reisebüro bekommt man gute Tipps.",
+   "You get good tips at the travel agency.",
+   "در شرکت سیاحتی مشوره‌های خوب می‌گیری."
+  ],
+  [
+   "extra",
+   "umsteigen",
+   "steigt um, ist umgestiegen",
+   "to change (trains)",
+   "عوض کردن (ریل/وسیله)",
+   "In Madrid müssen wir umsteigen.",
+   "We have to change in Madrid.",
+   "در مادرید باید عوض کنیم."
+  ],
+  [
+   "extra",
+   "die Verbindung",
+   "-en",
+   "connection (transport)",
+   "اتصال، مسیر مستقیم",
+   "Es gibt keine direkte Verbindung.",
+   "There's no direct connection.",
+   "مسیر مستقیمی وجود ندارد."
+  ],
+  [
+   "extra",
+   "das Gleis",
+   "-e",
+   "platform, track",
+   "سکوی ریل",
+   "Der Zug fährt von Gleis 7 ab.",
+   "The train leaves from platform 7.",
+   "سکوی ریل"
+  ],
+  [
+   "extra",
+   "die Verspätung",
+   "-en",
+   "delay",
+   "تأخیر",
+   "Der Zug hat 20 Minuten Verspätung.",
+   "The train is 20 minutes late.",
+   "ریل 20 دقیقه تأخیر دارد."
+  ],
+  [
+   "extra",
+   "der Anschluss",
+   "¨-e",
+   "connecting train",
+   "ریل رابط، اتصال",
+   "Wegen der Verspätung habe ich den Anschluss verpasst.",
+   "Because of the delay I missed my connection.",
+   "به خاطر تأخیر ریل بعدی را از دست دادم."
+  ],
+  [
+   "extra",
+   "verpassen",
+   "hat verpasst",
+   "to miss (train, chance)",
+   "از دست دادن",
+   "Beeil dich, sonst verpassen wir den Zug!",
+   "Hurry, or we'll miss the train!",
+   "عجله کن، وگرنه ریل را از دست می‌دهیم!"
+  ],
+  [
+   "extra",
+   "die Durchsage",
+   "-n",
+   "announcement (PA)",
+   "اعلان بلندگو",
+   "Bitte achten Sie auf die Durchsagen.",
+   "Please pay attention to the announcements.",
+   "لطفاً به اعلان‌ها توجه کنید."
+  ],
+  [
+   "extra",
+   "die Ankunft",
+   "¨-e",
+   "arrival",
+   "رسیدن، ورود",
+   "Die Ankunft ist um 18 Uhr.",
+   "Arrival is at 6 pm.",
+   "زمان رسیدن ساعت 18 است."
+  ],
+  [
+   "extra",
+   "die Abfahrt",
+   "-en",
+   "departure",
+   "حرکت",
+   "Die Abfahrt verschiebt sich um zehn Minuten.",
+   "Departure is delayed by ten minutes.",
+   "حرکت ده دقیقه عقب می‌افتد."
+  ],
+  [
+   "extra",
+   "sammeln",
+   "hat gesammelt",
+   "to collect, gather",
+   "جمع کردن",
+   "Im Wald kann man Beeren sammeln.",
+   "You can gather berries in the forest.",
+   "در جنگل می‌شود توت جمع کرد."
+  ],
+  [
+   "extra",
+   "genießen",
+   "hat genossen",
+   "to enjoy",
+   "لذت بردن",
+   "Ich genieße die Ruhe am See.",
+   "I enjoy the peace at the lake.",
+   "از آرامش کنار دریاچه لذت می‌برم."
+  ],
+  [
+   "extra",
+   "vorhaben",
+   "hat vor, hat vorgehabt",
+   "to plan, intend",
+   "قصد داشتن",
+   "Was hast du am Wochenende vor?",
+   "What are you planning this weekend?",
+   "آخر هفته چه برنامه‌ای داری؟"
+  ],
+  [
+   "extra",
+   "die Entscheidung",
+   "-en",
+   "decision",
+   "تصمیم",
+   "Das war die richtige Entscheidung.",
+   "That was the right decision.",
+   "آن تصمیم درستی بود."
+  ],
+  [
+   "extra",
+   "die Enttäuschung",
+   "-en",
+   "disappointment",
+   "ناامیدی، سرخوردگی",
+   "Das Hotel war eine große Enttäuschung.",
+   "The hotel was a big disappointment.",
+   "هوتل یک ناامیدی بزرگ بود."
+  ]
+ ],
+ "families": [
+  {
+   "c": "die Reise",
+   "w": [
+    "reisen",
+    "der/die Reisende",
+    "das Reiseziel",
+    "das Reisebüro",
+    "die Reiseplanung"
+   ]
+  },
+  {
+   "c": "der Urlaub",
+   "w": [
+    "der Winterurlaub",
+    "der Strandurlaub",
+    "der Urlaubsgruß",
+    "das Urlaubsziel",
+    "der Urlauber / die Urlauberin"
+   ]
+  },
+  {
+   "c": "die Verbindung",
+   "w": [
+    "umsteigen",
+    "der Anschluss",
+    "das Gleis",
+    "die Verspätung",
+    "die Abfahrt",
+    "die Ankunft"
+   ]
+  },
+  {
+   "c": "wandern",
+   "w": [
+    "der Wanderer",
+    "die Wanderung",
+    "der Wanderweg",
+    "die Alm",
+    "das Gebirge"
+   ]
+  },
+  {
+   "c": "die Entscheidung",
+   "w": [
+    "entscheiden",
+    "sich entschließen",
+    "der Entschluss",
+    "die Entscheidung",
+    "das Ergebnis"
+   ]
+  },
+  {
+   "c": "sich erholen",
+   "w": [
+    "die Erholung",
+    "erholsam",
+    "entspannend",
+    "die Entspannung",
+    "faulenzen"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "tag": "zu-inf",
+   "title": "Infinitiv mit zu",
+   "en": "After certain verbs (anfangen, aufhören, planen, vergessen, versuchen, vorhaben, sich entscheiden), after adjectives with sein/finden (es ist schön, ich finde es anstrengend) and after nouns with haben/machen (Lust haben, Zeit haben, Spaß machen) the second verb is an infinitive with zu at the end of the clause, set off by a comma. With separable verbs zu stands between prefix and verb: einzupacken. After modal verbs there is no zu. A verb can also become a neuter noun: beim Wandern, zum Entspannen.",
+   "fa": "بعد از بعضی فعل‌ها، بعد از صفت‌ها با sein یا finden و بعد از اسم‌ها با haben یا machen، فعل دوم به شکل «zu + مصدر» در آخر جمله می‌آید و پیش از آن کاما می‌گذاریم. فعل‌های مهم: anfangen، aufhören، planen، vergessen، versuchen، vorhaben. اسم‌های مهم: Lust haben، Zeit haben. در فعل‌های جداشدنی zu بین پیشوند و فعل قرار می‌گیرد: einzupacken. بعد از فعل‌های وجهی zu نداریم. فعل را می‌توان اسم هم کرد: beim Wandern به معنای «هنگام پیاده‌روی» و zum Entspannen به معنای «برای استراحت». در دری معمولاً از فعل التزامی استفاده می‌کنیم: «حوصله ندارم زود پا شوم».",
+   "table": {
+    "head": [
+     "Infinitiv",
+     "mit zu"
+    ],
+    "rows": [
+     [
+      "gehen",
+      "zu gehen"
+     ],
+     [
+      "einpacken",
+      "einzupacken"
+     ],
+     [
+      "aufstehen",
+      "aufzustehen"
+     ],
+     [
+      "sich erholen",
+      "sich zu erholen"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *habe* vor, im Sommer in den Alpen *zu wandern*.",
+     "I plan to go hiking in the Alps in summer.",
+     "قصد دارم تابستان در آلپ کوهنوردی کنم."
+    ],
+    [
+     "Es *ist* schön, am Meer lange *auszuschlafen*.",
+     "It is nice to sleep in at the seaside.",
+     "کنار دریا تا دیروقت خوابیدن خوب است."
+    ],
+    [
+     "Hast du Lust, mit uns *zu zelten*?",
+     "Do you feel like camping with us?",
+     "حوصله داری با ما خیمه بزنی؟"
+    ],
+    [
+     "Vergiss nicht, die Sonnencreme *einzupacken*!",
+     "Don't forget to pack the sun cream!",
+     "یادت نرود کریم ضدآفتاب را در بکس بگذاری!"
+    ]
+   ],
+   "tip": "Comma + zu + infinitive at the very end. Separable verb: prefix + zu + verb, all one word (ein-zu-packen).",
+   "tipFa": "کاما + zu + مصدر در آخر جمله. فعل جداشدنی: پیشوند + zu + فعل، همه یک کلمه: ein-zu-packen."
+  },
+  {
+   "id": "g2",
+   "tag": "konnektor",
+   "title": "Nebensatz mit weil, da und obwohl",
+   "en": "weil and da introduce a reason, obwohl introduces a contrast (a fact that is surprising). All three start a subordinate clause: the conjugated verb goes to the end. If the subordinate clause comes first, the main clause starts with its verb (verb in position 1 after the comma). da is more formal and usually stands at the beginning.",
+   "fa": "weil و da دلیل می‌آورند و obwohl تضاد را نشان می‌دهد، یعنی چیزی غیرمنتظره: «با اینکه». هر سه جملهٔ پیرو می‌سازند و فعل صرف‌شده به آخر جمله می‌رود. اگر جملهٔ پیرو اول بیاید، جملهٔ اصلی با فعل شروع می‌شود. da رسمی‌تر است و معمولاً اول جمله می‌آید. در دری هم فعل در آخر جمله است، اما در جملهٔ اصلی آلمانی فعل در جایگاه دوم می‌آید.",
+   "table": {
+    "head": [
+     "",
+     "Nebensatz (Verb am Ende)",
+     "Hauptsatz"
+    ],
+    "rows": [
+     [
+      "Grund",
+      "weil das Hotel direkt am Strand liegt",
+      "Wir buchen es."
+     ],
+     [
+      "Grund",
+      "Da das Wetter schön ist,",
+      "gehen wir schwimmen."
+     ],
+     [
+      "Kontrast",
+      "obwohl es geregnet hat",
+      "Wir waren gut gelaunt."
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Wir *bleiben* zu Hause, weil wir Geld sparen *wollen*.",
+     "We stay at home because we want to save money.",
+     "ما در خانه می‌مانیم چون می‌خواهیم پول پس‌انداز کنیم."
+    ],
+    [
+     "Da die Stadt sehr bekannt *ist*, *gibt* es viele Touristen.",
+     "Since the city is very famous, there are many tourists.",
+     "چون شهر بسیار معروف است، سیاح زیاد دارد."
+    ],
+    [
+     "Obwohl es *regnete*, *machten* wir eine Wanderung.",
+     "Although it was raining, we went for a hike.",
+     "با اینکه باران می‌بارید، به پیاده‌روی رفتیم."
+    ],
+    [
+     "Ich fahre ans Meer, obwohl ich nicht gut schwimmen *kann*.",
+     "I go to the sea although I can't swim well.",
+     "به دریا می‌روم، با اینکه خوب شنا کرده نمی‌توانم."
+    ]
+   ],
+   "tip": "weil = because (reason), obwohl = although (contrast): the verb always jumps to the end.",
+   "tipFa": "weil یعنی «چون» و obwohl یعنی «با اینکه»: فعل همیشه به آخر جمله می‌رود."
+  },
+  {
+   "id": "g3",
+   "tag": "konnektor",
+   "title": "deshalb, trotzdem und denn (Hauptsatz-Konnektoren)",
+   "en": "deshalb (therefore) names the consequence, trotzdem (nevertheless) names the contrast. Both are adverbs in a main clause: after them comes the verb (position 2), then the subject. denn (because) joins two main clauses and does not change the word order. Compare: Er ist krank, deshalb bleibt er zu Hause. / Er bleibt zu Hause, weil er krank ist.",
+   "fa": "deshalb به معنای «برای همین» نتیجه را بیان می‌کند و trotzdem به معنای «با وجود این» تضاد را. هر دو قید در جملهٔ مستقل‌اند: بعد از آن‌ها فعل می‌آید، یعنی در جایگاه دوم، و بعد فاعل. denn به معنای «چون» یا «زیرا» دو جملهٔ مستقل را وصل می‌کند و ترتیب جمله را تغییر نمی‌دهد. مقایسه کنید: «او مریض است، برای همین در خانه می‌ماند.»",
+   "examples": [
+    [
+     "Der Zug *hatte* Verspätung, deshalb *habe* ich den Anschluss *verpasst*.",
+     "The train was late, so I missed my connection.",
+     "ریل تأخیر داشت، برای همین ارتباطم را از دست دادم."
+    ],
+    [
+     "Ich *habe* wenig Urlaub, trotzdem *fahre* ich in die Schweiz.",
+     "I have little holiday, nevertheless I'm going to Switzerland.",
+     "رخصتی کم دارم، با این حال به سویس می‌روم."
+    ],
+    [
+     "Wir *bleiben* zu Hause, denn es *regnet* den ganzen Tag.",
+     "We are staying at home because it is raining all day.",
+     "در خانه می‌مانیم، چون تمام روز باران می‌بارد."
+    ]
+   ],
+   "tip": "deshalb / trotzdem + VERB + subject. denn changes nothing.",
+   "tipFa": "deshalb و trotzdem + فعل + فاعل. denn هیچ چیز را تغییر نمی‌دهد."
+  },
+  {
+   "id": "g4",
+   "tag": "modal",
+   "title": "Modalverben im Präteritum",
+   "en": "For telling a past story we usually use the Präteritum of modal verbs, not the Perfekt. Form: stem + -te + ending. The umlaut disappears (können > konnte, müssen > musste, dürfen > durfte, mögen > mochte). ich and er/sie/es have the same form without ending.",
+   "fa": "برای نقل گذشته معمولاً فعل‌های وجهی را در زمان گذشتهٔ ساده، یعنی Präteritum، به کار می‌بریم و نه در Perfekt. ساختار: ریشه + te + شناسه. اوملات حذف می‌شود، مثلاً können > konnte. برای ich و er/sie/es شکل یکسان و بدون شناسه است. در دری معادل آن «می‌خواستم»، «کرده می‌توانستم» و «باید می‌کردم» است.",
+   "table": {
+    "head": [
+     "",
+     "können",
+     "müssen",
+     "wollen",
+     "dürfen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "konnte",
+      "musste",
+      "wollte",
+      "durfte"
+     ],
+     [
+      "du",
+      "konntest",
+      "musstest",
+      "wolltest",
+      "durftest"
+     ],
+     [
+      "er/sie/es",
+      "konnte",
+      "musste",
+      "wollte",
+      "durfte"
+     ],
+     [
+      "wir/sie/Sie",
+      "konnten",
+      "mussten",
+      "wollten",
+      "durften"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Anna *wollte* im Sommer nach Spanien *fahren*.",
+     "Anna wanted to go to Spain in summer.",
+     "آنا می‌خواست تابستان به اسپانیا برود."
+    ],
+    [
+     "Leider *konnten* wir kein günstiges Hotel *finden*.",
+     "Unfortunately we couldn't find a cheap hotel.",
+     "متأسفانه نتوانستیم هوتل ارزانی پیدا کنیم."
+    ],
+    [
+     "Kinder unter 15 *durften* nicht *mitkommen*.",
+     "Children under 15 were not allowed to come along.",
+     "بچه‌های زیر 15 سال اجازهٔ همراهی نداشتند."
+    ]
+   ],
+   "tip": "Modal verbs: Präteritum -te, no umlaut, ich = er (ich wollte, er wollte).",
+   "tipFa": "فعل‌های وجهی: Präteritum با te و بدون اوملات؛ ich = er، مثلاً ich wollte و er wollte."
+  }
+ ],
+ "redemittel": [
+  {
+   "t": "über Vorlieben und Abneigungen sprechen",
+   "items": [
+    "Ist es für dich wichtig, im Urlaub zu faulenzen?",
+    "Macht es dir Spaß, eine Stadt zu besichtigen?",
+    "Findest du es langweilig / interessant / anstrengend / entspannend, …?",
+    "Hast du Lust, Sport zu machen?",
+    "Ich finde es schön, den ganzen Tag am Strand zu sein.",
+    "Nein, eigentlich nicht. / Nein, keine Lust."
+   ]
+  },
+  {
+   "t": "Reiseplanung: Kunde / Kundin",
+   "items": [
+    "Ich möchte eine Reise nach … buchen.",
+    "Was können Sie mir empfehlen?",
+    "Haben Sie noch andere Angebote?",
+    "Wo liegt das Hotel?",
+    "Wie lange dauert die Fahrt / der Flug?",
+    "Was ist im Angebot enthalten?",
+    "Dann würde ich die Reise nach … nehmen."
+   ]
+  },
+  {
+   "t": "Reiseplanung: Reisebüro-Mitarbeiter/in",
+   "items": [
+    "Wohin / Wann / Wie lange möchten Sie denn fahren?",
+    "Waren Sie schon mal in …?",
+    "Es gibt da ein tolles Angebot.",
+    "Das Hotel liegt zentral / direkt am Strand.",
+    "Der Preis ist inklusive Frühstück / Halbpension.",
+    "Gut, dann buchen wir das."
+   ]
+  },
+  {
+   "t": "Gründe und Gegengründe nennen",
+   "items": [
+    "Da / Weil … sehr bekannt ist, …",
+    "Mir gefällt …, weil die Strände schön sind.",
+    "Obwohl das Wetter schlecht war, …",
+    "… , obwohl …"
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "ub": "1a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Urlaub in der Natur",
+   "h": "Ergänzen Sie die Wörter.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌ها را از کادر در جای خالی بنویسید.",
+   "rule": "Nature vocabulary: choose the word that fits the context (a tent, the sky, insects, mushrooms).",
+   "ruleFa": "کلمه‌های طبیعت را بر اساس معنی جمله انتخاب کنید: خیمه، آسمان، حشرات، قارچ.",
+   "type": "gap",
+   "bank": true,
+   "text": "Ich bin gern in der Natur. Am Wochenende kann man am See wunderbar {faulenzen}. Nachts liegen wir vor dem Zelt und sehen die Sterne am {Himmel}. Wir {übernachten} oft im Freien. Gegen {Insekten} hilft ein {Netz} vor dem Eingang. Im Herbst sammeln wir {Pilze} – aber Vorsicht: Manche sind {giftig}!"
+  },
+  {
+   "id": "e2",
+   "ub": "2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Postkarte aus Tirol",
+   "h": "Welches Wort passt? Wählen Sie.",
+   "en": "Choose the word that fits.",
+   "fa": "کلمهٔ مناسب را انتخاب کنید.",
+   "rule": "On a postcard you describe weather, place and feelings; check which noun or adjective fits the collocation (herrlich = wonderful, kein Empfang = no signal).",
+   "ruleFa": "در کارت‌پستال هوا، مکان و احساس را توصیف می‌کنید؛ همراهی کلمه‌ها را بررسی کنید: herrlich = عالی؛ kein Empfang = آنتن نمی‌دهد.",
+   "type": "choice",
+   "text": "Hallo Lena, viele Grüße aus Tirol! Das Wetter ist [herrlich*|giftig]. Wir haben eine kleine [Hütte*|Badewanne] auf einer Alm gemietet. Leider hat das Handy hier keinen [Empfang*|Ausblick], aber das ist mir egal. Gestern haben wir zum ersten Mal im Freien [übernachtet*|gefaulenzt] – ein tolles [Erlebnis*|Zeug]! Morgen [wandern*|faulenzen] wir auf den Gipfel. Der [Ausblick*|Kofferraum] von oben soll fantastisch sein. Nur nachts ist es [eher*|beinahe] kalt. Bis bald, Mia"
+  },
+  {
+   "id": "e3",
+   "ub": "3",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "exam": "B1",
+   "t": "Rund um den Urlaub",
+   "h": "Welche Überschrift passt zu welchem Text? Zwei Überschriften bleiben übrig.",
+   "en": "Match each text to a headline. Two headlines are left over.",
+   "fa": "برای هر متن عنوان مناسب را انتخاب کنید. دو عنوان اضافه است.",
+   "rule": "Reading for gist: find the key idea of each text (farm holiday, booking early, short trips, off-season) and match it to the headline; two headlines are distractors.",
+   "ruleFa": "خواندن برای فهم کلی: ایدهٔ اصلی هر متن را پیدا کنید و با عنوان جور کنید؛ دو عنوان اضافه است.",
+   "type": "match",
+   "long": true,
+   "pairs": [
+    [
+     "Immer mehr Familien verbringen die Ferien nicht am Strand, sondern auf dem Bauernhof. Die Kinder füttern Tiere, helfen bei der Ernte und lernen, woher das Essen kommt.",
+     "Urlaub zum Mitmachen"
+    ],
+    [
+     "Wer seinen Sommerurlaub schon im Januar bucht, spart bei vielen Anbietern bis zu 20 Prozent. Außerdem hat man noch die freie Wahl bei Hotels und Flügen.",
+     "Frühbucher sparen Geld"
+    ],
+    [
+     "Ein Wochenende hier, drei Tage dort: Viele Berufstätige machen heute lieber mehrere kurze Reisen als eine lange. Der Grund: Sie bekommen nicht so lange am Stück frei.",
+     "Lieber oft und kurz"
+    ],
+    [
+     "In den Sommerferien steigen die Preise für Flüge und Hotels stark. Wer nicht an die Schulferien gebunden ist, reist besser im Juni oder September.",
+     "Nebensaison: ruhiger und billiger"
+    ]
+   ],
+   "extra": [
+    "Bauernhöfe suchen neue Mitarbeiter",
+    "Last-Minute ist immer am billigsten"
+   ]
+  },
+  {
+   "id": "e4",
+   "ub": "4b",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "Modalverben im Präteritum",
+   "h": "Ergänzen Sie das Modalverb im Präteritum.",
+   "en": "Fill in the modal verb in the simple past.",
+   "fa": "فعل وجهی را در زمان گذشتهٔ ساده بنویسید.",
+   "rule": "Modal verbs in the simple past: stem (wollen > woll-) + -te + personal ending; ich/er have no ending: ich wollte, er wollte. können/müssen/dürfen lose the umlaut: konnte, musste, durfte.",
+   "ruleFa": "فعل‌های وجهی در گذشتهٔ ساده: ریشه + te + شناسه؛ ich و er بدون شناسه: ich wollte. در können، müssen و dürfen اوملات حذف می‌شود: konnte، musste، durfte.",
+   "type": "gap",
+   "lines": true,
+   "text": "Anna und Paula {wollten} zusammen Urlaub machen. (wollen)\nPaula {wollte} sich einfach nur erholen. (wollen)\nAnna {musste} zuerst ihre Chefin fragen. (müssen)\nKinder unter 15 {durften} nicht mitkommen. (dürfen)\nLeider {konnten} wir kein günstiges Hotel finden. (können)\nDer Arzt sagte, ich {sollte} mehr Sport machen. (sollen)\nAls Kind {mochte} ich keine Berge. (mögen)\n{Konntest} du gestern gut schlafen? (können)"
+  },
+  {
+   "id": "e5",
+   "ub": "4d · 5b",
+   "sec": "Grammatik",
+   "tag": "zu-inf",
+   "t": "Infinitiv mit zu",
+   "h": "Ergänzen Sie den Infinitiv mit zu.",
+   "en": "Write the infinitive with zu. Separable verbs: zu goes in the middle!",
+   "fa": "مصدر با zu بنویسید. در فعل‌های جداشدنی zu در وسط می‌آید!",
+   "rule": "Infinitive with zu stands at the end of the clause. With separable verbs zu goes between prefix and verb: einzupacken, auszuschlafen, anzukommen.",
+   "ruleFa": "مصدر با zu در آخر جمله می‌آید. در فعل‌های جداشدنی zu بین پیشوند و فعل قرار می‌گیرد: einzupacken، auszuschlafen.",
+   "type": "gap",
+   "lines": true,
+   "text": "Ich habe vor, am Samstag ins Kino {zu gehen}. (gehen)\nHast du Lust, mit uns {zu zelten}? (zelten)\nVergiss nicht, die Sonnencreme {einzupacken}! (einpacken)\nEs ist schön, im Urlaub lange {auszuschlafen}. (ausschlafen)\nWir versuchen, rechtzeitig am Bahnhof {anzukommen}. (ankommen)\nEr hat angefangen, Spanisch {zu lernen}. (lernen)\nIch freue mich darauf, euch bald {wiederzusehen}. (wiedersehen)\nDer Arzt hat mir verboten, Sport {zu machen}. (machen)"
+  },
+  {
+   "id": "e6",
+   "ub": "5d",
+   "sec": "Grammatik",
+   "tag": "zu-inf",
+   "t": "Jans Urlaub: mit oder ohne zu?",
+   "h": "Infinitiv oder Infinitiv + zu? Wählen Sie.",
+   "en": "Bare infinitive (after modal verbs) or infinitive + zu?",
+   "fa": "مصدر ساده بعد از فعل‌های وجهی یا مصدر با zu؟",
+   "rule": "After modal verbs (wollen, können) and lieber/wollen use the bare infinitive; after expressions like Lust haben, vorhaben, versuchen, es ist möglich/besser use zu + infinitive.",
+   "ruleFa": "بعد از فعل‌های وجهی مصدر ساده می‌آید؛ بعد از عبارت‌هایی مثل Lust haben، vorhaben، versuchen و es ist besser از zu + مصدر استفاده می‌کنیم.",
+   "type": "choice",
+   "lines": true,
+   "text": "Jan wollte nach Berchtesgaden [fahren*|zu fahren].\nEr hatte vor, jeden Tag eine Bergtour [zu machen*|machen].\nAm Abend hatte er Lust, noch [auszugehen*|ausgehen|zu ausgehen].\nSein Freund konnte leider nicht [mitkommen*|mitzukommen].\nEs war für ihn nicht möglich, [mitzukommen*|mitkommen|zu mitkommen].\nAm Morgen hat Jan versucht, früh [aufzustehen*|aufstehen].\nAber er war so müde und wollte lieber [ausschlafen*|auszuschlafen].\nEr fand es besser, einfach nur [zu faulenzen*|faulenzen]."
+  },
+  {
+   "id": "e7",
+   "ub": "6",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Wegfahren oder nicht?",
+   "h": "Bringen Sie das Gespräch in die richtige Reihenfolge.",
+   "en": "Tap the lines in the right order.",
+   "fa": "جمله‌ها را به ترتیب درست لمس کنید.",
+   "rule": "A planning dialogue follows a logic: question, answer, suggestion, reaction, practical question, answer, decision.",
+   "ruleFa": "گفت‌وگوی برنامه‌ریزی ترتیب مشخصی دارد: پرسش، پاسخ، پیشنهاد، واکنش، پرسش عملی، پاسخ، تصمیم.",
+   "type": "order",
+   "items": [
+    "Hast du im Juni Zeit? Ich möchte ein paar Tage wegfahren.",
+    "Ja, gern! Wohin möchtest du denn?",
+    "Vielleicht nach Hamburg. Was meinst du?",
+    "Hamburg klingt gut. Aber wie kommen wir am besten hin?",
+    "Mit dem ICE. Die Fahrt dauert nur circa drei Stunden.",
+    "Super. Dann suche ich heute Abend nach einer Unterkunft."
+   ]
+  },
+  {
+   "id": "e8",
+   "ub": "7a",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Fragen zum Hotel",
+   "h": "Was passt zusammen?",
+   "en": "Match the questions and answers.",
+   "fa": "پرسش‌ها و پاسخ‌ها را جور کنید.",
+   "rule": "Typical questions to a hotel or travel agency and their matching answers (price, distance, pets, check-in, Wi-Fi, booking).",
+   "ruleFa": "پرسش‌های رایج از هوتل یا شرکت سیاحتی و پاسخ‌های مناسب: قیمت، فاصله، حیوان خانگی، ورود، وای‌فای، رزرو.",
+   "type": "match",
+   "pairs": [
+    [
+     "Was ist im Preis inklusive?",
+     "Übernachtung mit Frühstück."
+    ],
+    [
+     "Wie weit ist es zum Strand?",
+     "Etwa 300 Meter, nur ein paar Minuten zu Fuß."
+    ],
+    [
+     "Sind Haustiere erlaubt?",
+     "Nur auf Anfrage."
+    ],
+    [
+     "Ab wann kann ich einchecken?",
+     "Ab 15 Uhr."
+    ],
+    [
+     "Gibt es WLAN im Zimmer?",
+     "Ja, kostenlos in allen Zimmern."
+    ],
+    [
+     "Kann ich die Buchung noch ändern?",
+     "Leider nein, bei diesem Angebot nicht."
+    ]
+   ]
+  },
+  {
+   "id": "e9",
+   "ub": "8b",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "weil/da oder obwohl?",
+   "h": "Grund oder Gegengrund? Wählen Sie.",
+   "en": "Reason (weil/da) or contrast (obwohl)?",
+   "fa": "دلیل یا تضاد؟ weil و da دلیل‌اند، obwohl تضاد.",
+   "rule": "weil/da give a reason, obwohl gives a contrast (something unexpected). Both send the conjugated verb to the end of the clause.",
+   "ruleFa": "weil و da دلیل می‌آورند، obwohl تضاد را نشان می‌دهد، یعنی چیزی غیرمنتظره. در هر سه، فعل صرف‌شده به آخر جملهٔ پیرو می‌رود.",
+   "type": "choice",
+   "lines": true,
+   "text": "Mir gefällt Lübeck, [weil*|obwohl] ich die Altstadt sehr romantisch finde.\n[Obwohl*|Weil] viele den Ort zu voll finden, fahre ich immer wieder gern hin.\nWir bleiben dieses Jahr zu Hause, [weil*|obwohl] wir Geld sparen wollen.\nIch fahre ans Meer, [obwohl*|weil] ich nicht gut schwimmen kann.\n[Da*|Obwohl] die Stadt sehr bekannt ist, gibt es viele Touristen.\nLena will keinen Wanderurlaub machen, [obwohl*|weil] sie sehr sportlich ist."
+  },
+  {
+   "id": "e10",
+   "ub": "8c · 8e",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "Satzbau: Wohin mit dem Verb?",
+   "h": "Verbinden Sie die Sätze. Tippen Sie die Wörter in der richtigen Reihenfolge an.",
+   "en": "Join the sentences with the connector. Watch the verb!",
+   "fa": "جمله‌ها را با حرف ربط وصل کنید. به جای فعل توجه کنید!",
+   "rule": "weil/obwohl: verb at the end. deshalb/trotzdem: main clause, verb in position 2 right after the connector. denn: position 0, no change of word order.",
+   "ruleFa": "weil و obwohl: فعل در آخر. deshalb و trotzdem: جملهٔ مستقل، فعل فوراً بعد از حرف ربط، یعنی در جایگاه دوم. denn: جایگاه صفر، ترتیب جمله تغییر نمی‌کند.",
+   "type": "build",
+   "items": [
+    [
+     "Der Urlaub war schön. Es hat viel geregnet. (obwohl)",
+     "Der Urlaub war schön obwohl es viel geregnet hat"
+    ],
+    [
+     "Das Hotel war gut. Die Zimmer waren klein. (obwohl)",
+     "Das Hotel war gut obwohl die Zimmer klein waren"
+    ],
+    [
+     "Ich habe wenig Urlaub. Ich fahre in die Schweiz. (trotzdem)",
+     "Ich habe wenig Urlaub trotzdem fahre ich in die Schweiz"
+    ],
+    [
+     "Der Zug hatte Verspätung. Ich habe den Anschluss verpasst. (deshalb)",
+     "Der Zug hatte Verspätung deshalb habe ich den Anschluss verpasst"
+    ],
+    [
+     "Ich bleibe zu Hause. Ich bin krank. (denn)",
+     "Ich bleibe zu Hause denn ich bin krank"
+    ],
+    [
+     "Wir fahren nicht weg. Wir wollen Geld sparen. (weil)",
+     "Wir fahren nicht weg weil wir Geld sparen wollen"
+    ]
+   ]
+  },
+  {
+   "id": "e11",
+   "ub": "8f",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "Das Fotobuch",
+   "h": "weil, da, denn, obwohl, trotzdem oder deshalb?",
+   "en": "Choose the connector. Look at where the verb is!",
+   "fa": "حرف ربط را انتخاب کنید. به جای فعل نگاه کنید!",
+   "rule": "Check the verb position: verb at the end = weil/da/obwohl; verb right after the connector = deshalb/trotzdem; verb after subject = denn.",
+   "ruleFa": "به جای فعل نگاه کنید: فعل در آخر = weil، da، obwohl؛ فعل فوراً بعد از حرف ربط = deshalb، trotzdem؛ فعل بعد از فاعل = denn.",
+   "type": "choice",
+   "text": "Ich wollte ein Fotobuch von unserem Urlaub machen, [weil*|da*|denn|trotzdem] ich mir die Bilder so gern ansehe. Ich habe es online bestellt, [denn*|weil|obwohl|deshalb] das ist am bequemsten. Es hat drei Wochen gedauert, [deshalb*|trotzdem|weil|denn] war ich ziemlich ungeduldig. Endlich war es da! Ich war glücklich, [denn*|weil|trotzdem|obwohl] es war wirklich schön geworden. Aber ich war nicht ganz zufrieden, [weil*|da*|denn|deshalb] die Farben nicht natürlich aussahen. Die Fotos waren in Ordnung. [Trotzdem*|Deshalb|Weil|Obwohl] waren manche Bilder im Buch nicht scharf. [Deshalb*|Trotzdem|Obwohl|Denn] habe ich das Fotobuch zurückgeschickt. Ich mache sicher wieder eins, [obwohl*|weil|trotzdem|deshalb] ich diesmal Pech hatte."
+  },
+  {
+   "id": "e12",
+   "ub": "9",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Gegenteile",
+   "h": "Finden Sie das Gegenteil.",
+   "en": "Find the opposite.",
+   "fa": "متضاد را پیدا کنید.",
+   "rule": "Learn vocabulary in opposite pairs: it is easier to remember both words together.",
+   "ruleFa": "کلمه‌ها را به شکل جفت‌های متضاد یاد بگیرید؛ یاد گرفتن هر دو با هم آسان‌تر است.",
+   "type": "match",
+   "pairs": [
+    [
+     "verzweifelt sein",
+     "glücklich sein"
+    ],
+    [
+     "ein Abenteuer erleben",
+     "sich langweilen"
+    ],
+    [
+     "ankommen",
+     "abfahren"
+    ],
+    [
+     "genervt sein",
+     "entspannt sein"
+    ],
+    [
+     "kaputt machen",
+     "reparieren"
+    ],
+    [
+     "schlechte Stimmung",
+     "gute Laune"
+    ],
+    [
+     "einpacken",
+     "auspacken"
+    ],
+    [
+     "funktionieren",
+     "kaputt sein"
+    ]
+   ]
+  },
+  {
+   "id": "e13",
+   "ub": "11",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Welches Wort passt nicht?",
+   "h": "Wählen Sie das Wort, das nicht in die Reihe passt.",
+   "en": "Pick the odd one out.",
+   "fa": "کلمه‌ای را که به بقیه نمی‌خورد انتخاب کنید.",
+   "rule": "Word fields: find the word from a different field (nature, feeling, vehicle, meal).",
+   "ruleFa": "حوزه‌های معنایی: کلمه‌ای را پیدا کنید که از حوزهٔ دیگری است: طبیعت، احساس، وسیلهٔ نقلیه، وعدهٔ غذا.",
+   "type": "choice",
+   "lines": true,
+   "text": "[der Bahnhof|der Schalter|das Gleis|die Wiese*]\n[das Zelt|die Hütte|das Ferienhaus|der Fahrgast*]\n[die Ankunft|die Abfahrt|die Verspätung|der Pilz*]\n[entspannend|angenehm|herrlich|genervt*]\n[die Halbpension|die Vollpension|das Frühstück|die Küste*]\n[der Himmel|die Alm|die Wiese|der Kofferraum*]"
+  },
+  {
+   "id": "e14",
+   "ub": "12 · R2",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Toms Reise",
+   "h": "Was ist passiert? Bringen Sie die Geschichte in eine logische Reihenfolge.",
+   "en": "Put the story in order.",
+   "fa": "قصه را به ترتیب منطقی بچینید.",
+   "rule": "A story follows time order: plan, departure, problem, consequence (deshalb), solution, end.",
+   "ruleFa": "قصه ترتیب زمانی دارد: برنامه، حرکت، مشکل، نتیجه با deshalb، راه‌حل، پایان.",
+   "type": "order",
+   "items": [
+    "Tom wollte seinen Freund Ali in München besuchen.",
+    "Er ist am Freitag mit dem ICE von Köln losgefahren.",
+    "In Frankfurt hatte der Zug 30 Minuten Verspätung.",
+    "Deshalb hat er seinen Anschluss verpasst.",
+    "Er hat Ali angerufen und alles erklärt.",
+    "Mit dem nächsten Zug ist er zwei Stunden später angekommen.",
+    "Ali hat ihn trotzdem am Bahnhof abgeholt – mit Pizza!"
+   ]
+  },
+  {
+   "id": "e15",
+   "ub": "WB",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Infinitiv als Nomen: beim & zum",
+   "h": "Formulieren Sie mit beim (= wenn) oder zum (= um … zu).",
+   "en": "beim + noun = while/when doing · zum + noun = for doing. Nouns start with a capital!",
+   "fa": "beim = هنگامِ انجام کاری · zum = برای انجام کاری. اسم‌ها با حرف بزرگ!",
+   "rule": "Infinitive as noun: the verb becomes a neuter noun with a capital letter. beim + noun = while doing; zum + noun = for/in order to do.",
+   "ruleFa": "مصدر به حیث اسم: فعل با حرف بزرگ اسمِ خنثی می‌شود. beim + اسم = هنگام انجام کاری؛ zum + اسم = برای انجام کاری.",
+   "type": "gap",
+   "lines": true,
+   "text": "Ich höre Musik, wenn ich jogge. → Ich höre {beim Joggen} Musik.\nWir brauchen ein Zelt, um zu zelten. → Wir brauchen ein Zelt {zum Zelten}.\nWenn ich koche, telefoniere ich nie. → {Beim Kochen} telefoniere ich nie.\nIch gehe in den Park, um mich zu erholen. → Ich gehe {zum Erholen} in den Park.\nWenn er fliegt, hat er Angst. → {Beim Fliegen} hat er Angst.\nReisen macht mir Spaß. → {Das Reisen} macht mir Spaß."
+  },
+  {
+   "id": "e16",
+   "ub": "S. 17",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Welches Verb passt?",
+   "h": "Verbinden Sie Nomen und Verb.",
+   "en": "Match noun and verb (word partnerships).",
+   "fa": "اسم و فعل همراه را جور کنید.",
+   "rule": "Word partnerships (collocations): learn nouns together with their typical verbs.",
+   "ruleFa": "همنشینی کلمه‌ها: اسم‌ها را همراه فعل‌های معمولشان یاد بگیرید.",
+   "type": "match",
+   "pairs": [
+    [
+     "das Zelt",
+     "aufbauen"
+    ],
+    [
+     "ein Abenteuer",
+     "erleben"
+    ],
+    [
+     "Pilze",
+     "sammeln"
+    ],
+    [
+     "im Freien",
+     "übernachten"
+    ],
+    [
+     "den Koffer",
+     "einpacken"
+    ],
+    [
+     "ein Hotel",
+     "buchen"
+    ],
+    [
+     "den Anschluss",
+     "verpassen"
+    ],
+    [
+     "in Madrid",
+     "umsteigen"
+    ]
+   ]
+  }
+ ],
+ "listen": [
+  {
+   "id": "L1",
+   "title": "Im Reisebüro",
+   "sub": "Dialogue · travel agency",
+   "lines": [
+    [
+     "T",
+     "Guten Tag! Was kann ich für Sie tun?"
+    ],
+    [
+     "C",
+     "Guten Tag. Ich möchte im Mai ein paar Tage wegfahren. Am liebsten ans Meer."
+    ],
+    [
+     "T",
+     "Ans Meer, sehr schön. Wie lange möchten Sie denn bleiben?"
+    ],
+    [
+     "C",
+     "Höchstens fünf Tage. Ich kann leider nicht länger freinehmen."
+    ],
+    [
+     "T",
+     "Ich kann Ihnen Husum an der Nordsee empfehlen. Das Hotel liegt nur dreihundert Meter vom Strand entfernt."
+    ],
+    [
+     "C",
+     "Klingt gut. Ist das Frühstück im Preis enthalten?"
+    ],
+    [
+     "T",
+     "Ja, und Halbpension kostet fünfzehn Euro Zuschlag pro Tag."
+    ],
+    [
+     "C",
+     "Und wie komme ich am besten hin? Ich habe kein Auto."
+    ],
+    [
+     "T",
+     "Mit dem ICE bis Hamburg, dort steigen Sie in den Regionalzug um. Die Fahrtzeit ist ungefähr vier Stunden."
+    ],
+    [
+     "C",
+     "Gut, dann buche ich das gleich. Haustiere sind doch erlaubt, oder? Ich nehme meinen Hund mit."
+    ],
+    [
+     "T",
+     "Haustiere nur auf Anfrage. Ich rufe das Hotel kurz an."
+    ]
+   ],
+   "q": [
+    [
+     "Wann möchte der Kunde wegfahren?",
+     [
+      "Im April",
+      "Im Mai",
+      "Im Juni"
+     ],
+     1
+    ],
+    [
+     "Wie lange will er höchstens bleiben?",
+     [
+      "Drei Tage",
+      "Fünf Tage",
+      "Eine Woche"
+     ],
+     1
+    ],
+    [
+     "Was kostet extra?",
+     [
+      "Das Frühstück",
+      "Die Halbpension",
+      "Der Parkplatz"
+     ],
+     1
+    ],
+    [
+     "Wo muss er umsteigen?",
+     [
+      "In Hamburg",
+      "In Berlin",
+      "In Husum"
+     ],
+     0
+    ],
+    [
+     "Was ist noch nicht sicher?",
+     [
+      "Ob es ein Zimmer gibt",
+      "Ob der Hund mitkommen darf",
+      "Ob der Zug fährt"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "Durchsage am Bahnhof",
+   "sub": "Announcement · Hauptbahnhof",
+   "lines": [
+    [
+     "C",
+     "Achtung an Gleis sieben! Der ICE nach München, planmäßige Abfahrt vierzehn Uhr zwölf, hat heute circa zwanzig Minuten Verspätung."
+    ],
+    [
+     "C",
+     "Reisende mit Anschluss nach Salzburg steigen bitte in Rosenheim um. Der Anschlusszug wartet."
+    ],
+    [
+     "C",
+     "Das Bordbistro ist heute leider geschlossen. Wir bitten um Entschuldigung."
+    ]
+   ],
+   "q": [
+    [
+     "Wie viel Verspätung hat der ICE?",
+     [
+      "Zwölf Minuten",
+      "Zwanzig Minuten",
+      "Vierzehn Minuten"
+     ],
+     1
+    ],
+    [
+     "Was sollen Reisende nach Salzburg tun?",
+     [
+      "In Rosenheim umsteigen",
+      "In München umsteigen",
+      "Einen späteren Zug nehmen"
+     ],
+     0
+    ],
+    [
+     "Was gibt es heute nicht?",
+     [
+      "Einen Anschluss",
+      "Das Bordbistro",
+      "Gleis sieben"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "Radioumfrage: Urlaub oder Arbeit?",
+   "sub": "Radio survey · 3 speakers · exam style (DTZ)",
+   "lines": [
+    [
+     "I",
+     "Ich heiße Martina. Diesen Sommer fahre ich nicht weg. Ich arbeite im August in einem Café, weil ich Geld für eine große Reise nach Kanada brauche. Nächstes Jahr geht es los!"
+    ],
+    [
+     "C",
+     "Mein Name ist Jonas. Urlaub zu Hause? Nein, danke. Zu Hause klingelt ständig das Telefon, und auf dem Schreibtisch wartet die Arbeit. Ich muss einfach weg, sonst kann ich mich nicht erholen."
+    ],
+    [
+     "T",
+     "Ich bin Sabine. Ich mache jedes Jahr eine Woche bei einem Umweltprojekt in den Alpen mit. Wir bauen Wanderwege. Das ist anstrengend, aber es tut mir gut und ich treffe nette Leute."
+    ]
+   ],
+   "statements": [
+    "Ich arbeite im Urlaub, weil ich später weit weg reisen will.",
+    "Ich mache nur ein paar Tage Urlaub und gehe dann wieder arbeiten.",
+    "Ich helfe gern in einem Projekt, weil es mir selbst gut tut.",
+    "Ich besuche meine Eltern und helfe ihnen im Garten.",
+    "Ich bleibe am liebsten zu Hause, Reisen ist Stress.",
+    "Ich fahre weg, weil zu Hause immer jemand etwas von mir will."
+   ],
+   "key": [
+    0,
+    5,
+    2
+   ]
+  }
+ ],
+ "pron": {
+  "title": "Aussprache: n, ng oder nk",
+  "en": "Listen and decide which sound you hear in the underlined part: a plain n (Kino), ng = one nasal sound as in Zeitung, or nk = the same nasal sound followed by k as in danke. In ng the g is NOT pronounced separately.",
+  "fa": "گوش کنید و تشخیص دهید کدام صدا را می‌شنوید: n ساده مثل Kino، ng = یک صدای بینی واحد مثل Zeitung، یا nk = همان صدای بینی همراه با k مثل danke. در ng حرف g جدا تلفظ نمی‌شود.",
+  "opts": [
+   "n",
+   "ng",
+   "nk"
+  ],
+  "items": [
+   [
+    "Bank",
+    "nk"
+   ],
+   [
+    "lang",
+    "ng"
+   ],
+   [
+    "dann",
+    "n"
+   ],
+   [
+    "Zeitung",
+    "ng"
+   ],
+   [
+    "denken",
+    "nk"
+   ],
+   [
+    "krank",
+    "nk"
+   ],
+   [
+    "singen",
+    "ng"
+   ],
+   [
+    "Sonne",
+    "n"
+   ],
+   [
+    "Anfang",
+    "ng"
+   ],
+   [
+    "danke",
+    "nk"
+   ],
+   [
+    "Wohnung",
+    "ng"
+   ],
+   [
+    "Kino",
+    "n"
+   ]
+  ]
+ },
+ "dict": [
+  "Im Sommer übernachten wir gern im Freien.",
+  "Obwohl es geregnet hat, waren wir gut gelaunt.",
+  "Ich habe vor, nächstes Jahr ans Meer zu fahren.",
+  "Wir wollten eigentlich nach Spanien fliegen.",
+  "Der Zug hat Verspätung, deshalb verpasse ich meinen Anschluss.",
+  "Beim Wandern vergesse ich die Arbeit.",
+  "Das Frühstück ist im Preis enthalten.",
+  "Ich bin genervt, weil das Handy keinen Empfang hat."
+ ],
+ "writing": {
+  "task": "Schreiben Sie einen Blogeintrag über Ihren letzten Urlaub oder Ausflug (60–100 Wörter). Was wollten Sie dort machen? Was war schön, was war schlecht? Verwenden Sie weil, obwohl und deshalb.",
+  "en": "Write a blog post about your last holiday or trip (60–100 words). What did you want to do there? What was good, what was bad? Use weil, obwohl and deshalb.",
+  "fa": "یک پست وبلاگی دربارهٔ آخرین سفر یا سیل خود بنویسید، 60 تا 100 کلمه. چه قصدی داشتید؟ چه چیزی خوب و چه چیزی بد بود؟ از weil، obwohl و deshalb استفاده کنید.",
+  "min": 60,
+  "max": 100,
+  "model": "Letzten Sommer wollten wir eigentlich eine Woche in den Bergen wandern. Obwohl wir lange gesucht haben, konnten wir kein günstiges Hotel finden. Deshalb haben wir ein kleines Zelt gekauft und im Freien übernachtet. Das war ein tolles Erlebnis, weil wir morgens den Sonnenaufgang gesehen haben. Leider hatte mein Handy keinen Empfang, aber ich fand es angenehm, nicht erreichbar zu sein. Am dritten Tag hat es stark geregnet, trotzdem sind wir weitergegangen. Nächstes Jahr haben wir vor, wieder zu zelten.",
+  "checks": [
+   [
+    "A reason with weil",
+    "\\bweil\\b"
+   ],
+   [
+    "A contrast with obwohl",
+    "\\bobwohl\\b"
+   ],
+   [
+    "A consequence with deshalb",
+    "\\bdeshalb\\b"
+   ],
+   [
+    "Modal verb in the Präteritum",
+    "\\b(wollten|konnten|musste|mussten|konnte|wollte|durften)\\b"
+   ],
+   [
+    "Infinitive with zu",
+    "\\b\\w+zu\\w+\\b|\\bzu \\w+en\\b"
+   ]
+  ]
+ },
+ "speaking": [
+  {
+   "task": "Sie planen mit einer Freundin / einem Freund einen Kurzurlaub. Sprechen Sie über Vorlieben und Abneigungen (Stadt, Meer, Berge) und einigen Sie sich auf ein Ziel.",
+   "en": "You plan a short trip with a friend. Talk about likes and dislikes (city, sea, mountains) and agree on a destination.",
+   "fa": "با دوستتان یک سفر کوتاه را برنامه‌ریزی می‌کنید. دربارهٔ چیزهایی که دوست دارید و ندارید، مثل شهر، دریا و کوه، صحبت کنید و روی یک مقصد توافق کنید.",
+   "redemittel": [
+    "Hast du Lust, …zu…?",
+    "Ich finde es … , …zu…",
+    "Ich würde lieber … , weil …",
+    "Wie wäre es mit …?"
+   ],
+   "model": "Hast du Lust, im Mai ein Wochenende wegzufahren? Ich finde es anstrengend, nur in der Stadt zu sein. Ich würde lieber in die Berge fahren, weil ich dort gut entspannen kann. Obwohl du lieber am Meer bist, können wir vielleicht an einen See fahren. Wie wäre es mit dem Bodensee? Dort kann man wandern und schwimmen. Ich suche heute Abend eine Unterkunft."
+  },
+  {
+   "task": "Sie sind im Reisebüro. Sie möchten eine Reise buchen und stellen Fragen zu Lage, Dauer und Preis.",
+   "en": "You are at a travel agency. You want to book a trip and ask about location, duration and price.",
+   "fa": "در شرکت سیاحتی هستید. می‌خواهید سفری رزرو کنید و دربارهٔ موقعیت، مدت و قیمت می‌پرسید.",
+   "redemittel": [
+    "Ich möchte eine Reise nach … buchen.",
+    "Was ist im Angebot enthalten?",
+    "Wie lange dauert die Fahrt?",
+    "Dann würde ich … nehmen."
+   ],
+   "model": "Guten Tag, ich möchte eine Reise nach Südtirol buchen. Was können Sie mir empfehlen? Wo liegt das Hotel? Ist das Frühstück im Preis enthalten? Wie lange dauert die Fahrt mit dem Zug? Gut, dann würde ich das Angebot mit Halbpension nehmen. Können Sie das Zimmer bitte für fünf Nächte buchen?"
+  }
+ ],
+ "contrast": [
+  {
+   "de": "Ich bleibe zu Hause, weil ich krank bin.",
+   "en": "I stay at home because I am ill.",
+   "fa": "من در خانه می‌مانم چون مریضم.",
+   "note": "After weil the conjugated verb goes to the end (…, weil ich krank bin). In Persian the verb is also last, but in the German main clause the verb stays in position 2.",
+   "noteFa": "بعد از weil فعل صرف‌شده به آخر جمله می‌رود. در دری هم فعل آخر جمله است، اما در جملهٔ اصلی آلمانی فعل باید در جایگاه دوم بماند."
+  },
+  {
+   "de": "Ich habe keine Lust, früh aufzustehen.",
+   "en": "I don't feel like getting up early.",
+   "fa": "حوصله ندارم زود پا شوم.",
+   "note": "German uses zu + infinitive at the end of the clause (aufzustehen); Persian uses a subjunctive verb (پا شوم) with a personal ending.",
+   "noteFa": "آلمانی از zu + مصدر در آخر جمله استفاده می‌کند: aufzustehen. دری فعل التزامی با شناسه می‌آورد: پا شوم."
+  }
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Blog",
+   "title": "Mein erster Winterurlaub in den Bergen",
+   "text": "Ich hatte nie Lust, im Winter in die Berge zu fahren. Skifahren war mir zu teuer, und ich finde es anstrengend, schwere Skischuhe zu tragen. Trotzdem habe ich mich im Januar entschieden, mit meiner Schwester eine Woche in ein kleines Skigebiet in Tirol zu fahren, weil sie dort ihren Geburtstag feiern wollte.\n\nObwohl wir Anfängerinnen waren, hat uns der Skikurs sofort Spaß gemacht. Unser Lehrer, Herr Moser, hat uns geduldig erklärt, wie man bremst. Am zweiten Tag haben wir es sogar geschafft, den Skilift allein zu benutzen. Am Abend waren wir immer sehr müde, da wir den ganzen Tag draußen gewesen waren.\n\nBesonders schön fand ich die Ruhe am Morgen. Ich habe versucht, jeden Tag ein Foto vom Sonnenaufgang zu machen. Das Hotel war einfach, aber gemütlich, und das Frühstück war ausgezeichnet. Leider hat es am letzten Tag so stark geschneit, dass die Busse nicht mehr fahren konnten. Wir mussten einen Tag länger bleiben. Das war kein Problem, denn wir hatten ohnehin nicht vor, schon früh abzureisen. Nächstes Jahr möchte ich wieder hinfahren.",
+   "gloss": [
+    [
+     "Skigebiet",
+     "ski area",
+     "منطقهٔ اسکی"
+    ],
+    [
+     "Anfängerinnen",
+     "beginners (female)",
+     "مبتدی‌ها (خانم‌ها)"
+    ],
+    [
+     "geduldig",
+     "patiently",
+     "با حوصله"
+    ],
+    [
+     "bremst",
+     "brakes, slows down",
+     "ترمز می‌کند"
+    ],
+    [
+     "Skilift",
+     "ski lift",
+     "تله‌اسکی"
+    ],
+    [
+     "Sonnenaufgang",
+     "sunrise",
+     "طلوع آفتاب"
+    ],
+    [
+     "gemütlich",
+     "cosy",
+     "راحت و دل‌چسپ"
+    ],
+    [
+     "abzureisen",
+     "to leave, to depart",
+     "حرکت کردن، رفتن از جایی"
+    ],
+    [
+     "anstrengend",
+     "tiring",
+     "خسته‌کننده"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Die Autorin hatte vor der Reise große Lust auf einen Winterurlaub.",
+       false
+      ],
+      [
+       "Die Autorin fährt mit ihrer Schwester nach Tirol.",
+       true
+      ],
+      [
+       "Die beiden Frauen konnten vor der Reise schon gut Ski fahren.",
+       false
+      ],
+      [
+       "Der Skikurs hat den Frauen Spaß gemacht.",
+       true
+      ],
+      [
+       "Sie sind einen Tag früher als geplant abgereist.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Warum fahren sie nach Tirol?",
+       [
+        "Die Schwester wollte dort ihren Geburtstag feiern.",
+        "Die Autorin wollte Skilehrerin werden.",
+        "Das Hotel war sehr billig."
+       ],
+       0
+      ],
+      [
+       "Warum mussten sie einen Tag länger bleiben?",
+       [
+        "Das Hotel war voll.",
+        "Es hat so stark geschneit, dass die Busse nicht fuhren.",
+        "Die Autorin war krank."
+       ],
+       1
+      ],
+      [
+       "Wie war das Hotel?",
+       [
+        "Luxuriös und teuer",
+        "Einfach, aber gemütlich",
+        "Laut und schmutzig"
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie heißt der Skilehrer?",
+       "Moser/Herr Moser"
+      ],
+      [
+       "Wie lange dauert die Reise?",
+       "eine Woche/1 Woche/sieben Tage/7 Tage"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Anzeige",
+   "title": "Reiseangebote für den Frühling",
+   "text": "Sonne, Strand und Meer! Acht Tage an der türkischen Küste ab 499 Euro pro Person. Das Hotel liegt direkt am Strand, die Strandpromenade ist nur fünf Minuten entfernt. Obwohl der Preis niedrig ist, sind Halbpension und Flughafentransfer inklusive. Buchen Sie bis zum 31. März, um zehn Prozent zu sparen!\n\nAktiv in den Alpen: Wandern, Klettern, Entspannen. Wir bieten Ihnen sechs Tage in einer gemütlichen Berghütte in Südtirol für 380 Euro. Vergessen Sie nicht, feste Schuhe mitzubringen! Weil die Gruppe klein ist (höchstens zwölf Personen), ist es nötig, früh zu reservieren. Die Anreise mit dem Zug ist möglich.\n\nStädtereise nach Wien: Drei Tage Kultur, Kaffeehäuser und Musik für nur 245 Euro. Da das Hotel im Zentrum liegt, brauchen Sie kein Auto. Es lohnt sich, die Stadtführung am Samstag zu machen, sie ist im Preis enthalten. Anmeldung unter 0800 555 12 34.",
+   "gloss": [
+    [
+     "Küste",
+     "coast",
+     "ساحل"
+    ],
+    [
+     "Strandpromenade",
+     "beach promenade",
+     "پیاده‌روی کنار ساحل"
+    ],
+    [
+     "Halbpension",
+     "half board",
+     "صبحانه و شام"
+    ],
+    [
+     "inklusive",
+     "included",
+     "شامل"
+    ],
+    [
+     "Berghütte",
+     "mountain hut",
+     "کلبهٔ کوهستانی"
+    ],
+    [
+     "reservieren",
+     "to reserve",
+     "رزرو کردن"
+    ],
+    [
+     "Anreise",
+     "journey there, arrival",
+     "رسیدن به مقصد"
+    ],
+    [
+     "Stadtführung",
+     "guided city tour",
+     "گشت با رهنما در شهر"
+    ],
+    [
+     "Anmeldung",
+     "registration",
+     "ثبت‌نام"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Das Angebot an der Küste dauert acht Tage.",
+       true
+      ],
+      [
+       "Das Hotel an der Küste ist weit vom Strand entfernt.",
+       false
+      ],
+      [
+       "Die Reise nach Südtirol kostet 380 Euro.",
+       true
+      ],
+      [
+       "In Wien braucht man unbedingt ein Auto.",
+       false
+      ],
+      [
+       "Die Stadtführung in Wien kostet extra.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was ist beim Angebot an der Küste inklusive?",
+       [
+        "Halbpension und Flughafentransfer",
+        "Nur das Hotelzimmer",
+        "Eine Stadtführung"
+       ],
+       0
+      ],
+      [
+       "Warum muss man in Südtirol früh reservieren?",
+       [
+        "Die Gruppe ist klein.",
+        "Die Reise ist sehr billig.",
+        "Es gibt keinen Zug."
+       ],
+       0
+      ],
+      [
+       "Bis wann kann man für die Reise an die Küste Rabatt bekommen?",
+       [
+        "bis zum 31. März",
+        "bis zum 1. Mai",
+        "bis zum Samstag"
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie viel kostet die Städtereise nach Wien?",
+       "245/245 Euro"
+      ],
+      [
+       "Wie viele Personen können höchstens nach Südtirol mitfahren?",
+       "zwölf/12"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Im Reisebüro",
+  "scene": "Sie sind im Reisebüro und möchten einen Urlaub buchen. Die Mitarbeiterin berät Sie.",
+  "sceneEn": "You are in a travel agency and want to book a holiday. The employee advises you.",
+  "sceneFa": "شما در دفتر سیاحتی هستید و می‌خواهید یک سفر رخصتی رزرو کنید. کارمند شما را رهنمایی می‌کند.",
+  "turns": [
+   {
+    "p": "Guten Tag! Wie kann ich Ihnen helfen?",
+    "voice": "T",
+    "task": "Say that you would like to book a holiday and where (e.g. by the sea).",
+    "taskFa": "بگویید که می‌خواهید یک سفر رخصتی رزرو کنید و کجا (مثلاً کنار دریا).",
+    "model": "Guten Tag! Ich möchte einen Urlaub am Meer buchen.",
+    "need": [
+     [
+      "a wish (möchte/will ...)",
+      "\\b(möchte|möchten|will|würde gern|würde gerne|hätte gern|hätte gerne|suche|brauche)\\b"
+     ],
+     [
+      "holiday / place",
+      "(urlaub|reise|meer|strand|küste|berge|stadt|ferien)"
+     ]
+    ]
+   },
+   {
+    "p": "Gern. Wann möchten Sie fahren, und wie lange?",
+    "voice": "T",
+    "task": "Say when you plan to travel and for how long.",
+    "taskFa": "بگویید چه وقت قصد سفر دارید و برای چه مدت.",
+    "model": "Ich habe vor, im August zwei Wochen zu fahren.",
+    "need": [
+     [
+      "time or duration",
+      "(woche|wochen|tage|tag|monat|januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember|sommer|herbst|winter|frühling|ferien)"
+     ]
+    ]
+   },
+   {
+    "p": "Möchten Sie lieber ein Hotel am Strand oder eine Ferienwohnung in der Stadt?",
+    "voice": "C",
+    "task": "Choose one and give a reason with weil or da.",
+    "taskFa": "یکی را انتخاب کنید و دلیلش را با weil یا da بگویید.",
+    "model": "Ich möchte ein Hotel am Strand, weil ich gern schwimme.",
+    "need": [
+     [
+      "a choice",
+      "(hotel|strand|ferienwohnung|stadt)"
+     ],
+     [
+      "reason with weil/da",
+      "\\b(weil|da)\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Das Angebot kostet 890 Euro pro Person. Ist das in Ordnung?",
+    "voice": "T",
+    "task": "Say that it is expensive, but you will book it anyway (use obwohl).",
+    "taskFa": "بگویید گران است، اما با وجود آن رزرو می‌کنید (با obwohl).",
+    "model": "Obwohl es ziemlich teuer ist, buche ich das Angebot.",
+    "need": [
+     [
+      "obwohl clause",
+      "\\bobwohl\\b"
+     ],
+     [
+      "decision (book / take)",
+      "(buche|nehme|nehm|bleibe|fahre|möchte|will)"
+     ]
+    ]
+   },
+   {
+    "p": "Sehr gut. Haben Sie noch eine Frage?",
+    "voice": "C",
+    "task": "Ask whether you need to bring a document (e.g. passport), using Ist es nötig/wichtig, ... zu ...",
+    "taskFa": "بپرسید آیا لازم است سندی (مثلاً پاسپورت) همراه ببرید. از ساختار zu + مصدر استفاده کنید.",
+    "model": "Ja, ist es nötig, einen Reisepass mitzunehmen?",
+    "need": [
+     [
+      "document",
+      "(reisepass|pass|ausweis|personalausweis|visum|dokument|versicherung|impf)"
+     ]
+    ]
+   }
+  ]
+ }
+}

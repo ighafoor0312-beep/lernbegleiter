@@ -1,0 +1,2505 @@
+{
+ "n": 8,
+ "title": "Glück und Gesundheit",
+ "titleEn": "Happiness and health",
+ "titleFa": "خوشبختی و صحت",
+ "kb": [
+  87,
+  96
+ ],
+ "ub": [
+  117,
+  130
+ ],
+ "lws": [
+  129,
+  130
+ ],
+ "gx": 94,
+ "topics": [
+  "Wortschatz: Körper | Arztbesuch | Krankheiten | Charaktereigenschaften | Nationalitäten | Arbeit",
+  "Grammatik: Konjunktiv II: sein | temporale Präpositionen bis und von … bis | Komparativ und Superlativ: Vergleiche mit genauso … wie, als | Adjektivdeklination nach indefinitem Artikel im Nominativ",
+  "Aussprache: Wortakzent | Satzzeichen und Pausen beim Lesen | Satzakzent auf dem Adjektiv",
+  "A Fragen Sie Ihren Arzt … · B Glücklich und zufrieden · C Ein glücklicher Mensch",
+  "Xtra Lesen: Kulturschock"
+ ],
+ "cando": [
+  [
+   "Ich kann über ein Quiz zum Körper sprechen und Vermutungen äußern (Ich glaube, … / Ich bin sicher, …).",
+   "Starten wir! 1",
+   "Starten wir! 1"
+  ],
+  [
+   "Ich kann sagen, wo ich Schmerzen habe und was mir fehlt.",
+   "A 1–8",
+   "A 1–3 · A 6–8"
+  ],
+  [
+   "Ich kann sagen, wie lange etwas dauert (bis morgen, von 9 bis 12 Uhr).",
+   "A 4–5",
+   "A 4–5"
+  ],
+  [
+   "Ich kann verstehen, wo jemand Schmerzen hat und wie man ein Medikament nehmen muss.",
+   "A 9–11",
+   "A 10"
+  ],
+  [
+   "Ich kann in der Apotheke nach einem Medikament fragen und um Rat bitten.",
+   "A 12",
+   "A 11–12"
+  ],
+  [
+   "Ich kann Gefühle beschreiben und Menschen oder Länder vergleichen (als, genauso … wie, am …sten).",
+   "B 1–7",
+   "B 1–9"
+  ],
+  [
+   "Ich kann sagen, was für mich Glück bedeutet.",
+   "B 8",
+   "B 10"
+  ],
+  [
+   "Ich kann über meine Wünsche sprechen (Ich wäre gern …).",
+   "B 9–14",
+   "B 11–15"
+  ],
+  [
+   "Ich kann nach der Bedeutung von unbekannten Wörtern fragen und Wörter erklären.",
+   "C 1–4",
+   "C 1–4"
+  ],
+  [
+   "Ich kann Personen und Dinge beschreiben (ein netter Mann, eine schöne Reise).",
+   "C 5–7",
+   "C 5–9"
+  ],
+  [
+   "Ich kann sagen, was bei Stress hilft.",
+   "C 8–10",
+   "C 10–12"
+  ]
+ ],
+ "cats": [
+  [
+   "weitere",
+   "weitere Wörter",
+   "Other words",
+   "کلمه‌های دیگر"
+  ],
+  [
+   "koerper",
+   "Körper",
+   "The body",
+   "بدن"
+  ],
+  [
+   "praxis",
+   "in der Arztpraxis",
+   "At the doctor's surgery",
+   "در مطب داکتر"
+  ],
+  [
+   "gesund",
+   "über die Gesundheit sprechen",
+   "Talking about health",
+   "صحبت دربارهٔ صحت"
+  ],
+  [
+   "apotheke",
+   "in der Apotheke",
+   "At the pharmacy",
+   "در دواخانه"
+  ],
+  [
+   "gefuehle",
+   "über Gefühle sprechen",
+   "Talking about feelings",
+   "صحبت دربارهٔ احساسات"
+  ],
+  [
+   "vergleich",
+   "etwas vergleichen",
+   "Comparing things",
+   "مقایسه کردن"
+  ],
+  [
+   "nation",
+   "Nationalitäten",
+   "Nationalities",
+   "ملیت‌ها"
+  ],
+  [
+   "buecher",
+   "Arbeit mit Büchern",
+   "Working with books",
+   "کار با کتاب‌ها"
+  ],
+  [
+   "ausland",
+   "im Ausland leben",
+   "Living abroad",
+   "زندگی در خارج"
+  ]
+ ],
+ "vocab": [
+  [
+   "weitere",
+   "der Besserwisser",
+   "-",
+   "know-it-all",
+   "همه‌چیزدان",
+   "Mein Bruder ist ein Besserwisser, er weiß immer alles.",
+   "My brother is a know-it-all, he always knows everything.",
+   "برادرم همه‌چیزدان است، او همیشه همه چیز را می‌داند."
+  ],
+  [
+   "weitere",
+   "das Quiz",
+   "-",
+   "quiz",
+   "کوئیز، مسابقهٔ سوال و جواب",
+   "Im Deutschkurs machen wir heute ein Quiz zum Körper.",
+   "In the German course we're doing a quiz about the body today.",
+   "امروز در کورس آلمانی یک کوئیز دربارهٔ بدن داریم."
+  ],
+  [
+   "weitere",
+   "raten",
+   "rät, riet, hat geraten",
+   "to guess",
+   "حدس زدن",
+   "Ich weiß die Antwort nicht, ich muss raten.",
+   "I don't know the answer, I have to guess.",
+   "جواب را نمی‌دانم، باید حدس بزنم."
+  ],
+  [
+   "koerper",
+   "das Herz",
+   "-en",
+   "heart",
+   "قلب",
+   "Das Herz ist ungefähr so groß wie eine Hand.",
+   "The heart is about as big as a hand.",
+   "قلب تقریباً به اندازهٔ یک دست است."
+  ],
+  [
+   "koerper",
+   "schlagen",
+   "schlägt, schlug, hat geschlagen",
+   "to beat",
+   "زدن، تپیدن",
+   "Nach dem Sport schlägt mein Herz sehr schnell.",
+   "After sport my heart beats very fast.",
+   "بعد از ورزش قلبم بسیار تند می‌زند."
+  ],
+  [
+   "koerper",
+   "der Magen",
+   "¨-en",
+   "stomach",
+   "معده",
+   "Nach dem Essen ist mein Magen voll.",
+   "After the meal my stomach is full.",
+   "بعد از نان خوردن معده‌ام پر است."
+  ],
+  [
+   "koerper",
+   "der Zahn",
+   "¨-e",
+   "tooth",
+   "دندان",
+   "Erwachsene haben normalerweise 32 Zähne.",
+   "Adults normally have 32 teeth.",
+   "بزرگسالان معمولاً ۳۲ دندان دارند."
+  ],
+  [
+   "koerper",
+   "der Rücken",
+   "-",
+   "back",
+   "کمر، پشت",
+   "Ich sitze zu viel, deshalb tut mein Rücken weh.",
+   "I sit too much, so my back hurts.",
+   "زیاد می‌نشینم، به همین دلیل کمرم درد می‌کند."
+  ],
+  [
+   "koerper",
+   "schwer",
+   "",
+   "heavy",
+   "سنگین",
+   "Wie schwer ist ein Kopf? Ungefähr fünf Kilo.",
+   "How heavy is a head? About five kilos.",
+   "یک سر چقدر سنگین است؟ تقریباً پنج کیلو."
+  ],
+  [
+   "koerper",
+   "heiß",
+   "",
+   "hot",
+   "داغ، بسیار گرم",
+   "Im Sommer ist es in Kabul oft sehr heiß.",
+   "In summer it is often very hot in Kabul.",
+   "در تابستان کابل اکثراً بسیار گرم است."
+  ],
+  [
+   "koerper",
+   "der Spaziergang",
+   "¨-e",
+   "walk, stroll",
+   "چکر، قدم‌زدن",
+   "Ein langer Spaziergang hilft gegen Stress.",
+   "A long walk helps against stress.",
+   "یک چکر طولانی در مقابل فشار روانی کمک می‌کند."
+  ],
+  [
+   "koerper",
+   "das Bad",
+   "¨-er",
+   "bath",
+   "حمام، آب‌تنی در وان",
+   "Am Abend nehme ich gern ein heißes Bad.",
+   "In the evening I like to take a hot bath.",
+   "شب‌ها دوست دارم یک حمام گرم بگیرم."
+  ],
+  [
+   "praxis",
+   "die Praxis",
+   "Praxen",
+   "(doctor's) practice, surgery",
+   "مطب",
+   "Die Praxis ist im ersten Stock.",
+   "The practice is on the first floor.",
+   "مطب در منزل اول است."
+  ],
+  [
+   "praxis",
+   "die Arztpraxis",
+   "-praxen",
+   "doctor's surgery",
+   "مطب داکتر",
+   "In der Arztpraxis warten heute viele Patienten.",
+   "Many patients are waiting in the doctor's surgery today.",
+   "امروز در مطب داکتر مریض‌های زیادی منتظر هستند."
+  ],
+  [
+   "praxis",
+   "der Landarzt",
+   "¨-e",
+   "country doctor",
+   "داکتر روستا",
+   "Der Landarzt kennt alle Leute im Dorf.",
+   "The country doctor knows everyone in the village.",
+   "داکتر روستا همهٔ مردم قریه را می‌شناسد."
+  ],
+  [
+   "praxis",
+   "der Zahnarzt",
+   "¨-e",
+   "dentist",
+   "داکتر دندان",
+   "Ich habe Zahnschmerzen und gehe morgen zum Zahnarzt.",
+   "I have toothache and I'm going to the dentist tomorrow.",
+   "دندان‌دردی دارم و فردا پیش داکتر دندان می‌روم."
+  ],
+  [
+   "praxis",
+   "die Hausärztin",
+   "-nen",
+   "family doctor (female)",
+   "داکتر فامیلی (زن)",
+   "Meine Hausärztin hat am Freitag keine Sprechstunde.",
+   "My family doctor has no consulting hours on Friday.",
+   "داکتر فامیلی من روز جمعه وقت ملاقات ندارد."
+  ],
+  [
+   "praxis",
+   "der Orthopäde",
+   "-n",
+   "orthopaedist",
+   "داکتر ارتوپید، متخصص استخوان",
+   "Mit Rückenschmerzen gehen Sie am besten zum Orthopäden.",
+   "With back pain it's best to go to the orthopaedist.",
+   "با کمردردی بهتر است پیش داکتر ارتوپید بروید."
+  ],
+  [
+   "praxis",
+   "die Sprechstunde",
+   "-n",
+   "consulting hours",
+   "وقت ملاقات داکتر",
+   "Die Sprechstunde ist von 8 bis 12 Uhr.",
+   "Consulting hours are from 8 to 12 o'clock.",
+   "وقت ملاقات داکتر از ساعت ۸ تا ۱۲ است."
+  ],
+  [
+   "praxis",
+   "überweisen",
+   "überwies, hat überwiesen",
+   "to refer (to another doctor)",
+   "راجع کردن، به داکتر دیگر معرفی کردن",
+   "Die Ärztin überweist mich zum Orthopäden.",
+   "The doctor refers me to the orthopaedist.",
+   "داکتر مرا به داکتر ارتوپید راجع می‌کند."
+  ],
+  [
+   "praxis",
+   "die Grippe",
+   "-n",
+   "flu",
+   "انفلونزا، زکام سخت",
+   "Ich habe Grippe und bleibe drei Tage im Bett.",
+   "I have the flu and I'm staying in bed for three days.",
+   "انفلونزا دارم و سه روز در بستر می‌مانم."
+  ],
+  [
+   "praxis",
+   "untersuchen",
+   "",
+   "to examine",
+   "معاینه کردن",
+   "Der Arzt untersucht das Kind sehr genau.",
+   "The doctor examines the child very carefully.",
+   "داکتر طفل را بسیار دقیق معاینه می‌کند."
+  ],
+  [
+   "praxis",
+   "das Blut",
+   "Sg.",
+   "blood",
+   "خون",
+   "Ein Mensch hat ungefähr fünf Liter Blut.",
+   "A person has about five litres of blood.",
+   "یک انسان تقریباً پنج لیتر خون دارد."
+  ],
+  [
+   "praxis",
+   "Blut ab·nehmen",
+   "nimmt ab, hat abgenommen",
+   "to take blood",
+   "خون گرفتن",
+   "Die Ärztin nimmt mir heute Blut ab.",
+   "The doctor is taking a blood sample from me today.",
+   "داکتر امروز از من خون می‌گیرد."
+  ],
+  [
+   "gesund",
+   "die Gesundheit",
+   "Sg.",
+   "health",
+   "صحت",
+   "Sport und gutes Essen sind wichtig für die Gesundheit.",
+   "Sport and good food are important for your health.",
+   "ورزش و غذای خوب برای صحت مهم هستند."
+  ],
+  [
+   "gesund",
+   "Was fehlt dir / Ihnen denn?",
+   "",
+   "What's the matter with you?",
+   "چه تکلیف داری / دارید؟",
+   "Guten Tag, Herr Karimi. Was fehlt Ihnen denn?",
+   "Hello, Mr Karimi. What's the matter with you?",
+   "سلام آقای کریمی. چه تکلیف دارید؟"
+  ],
+  [
+   "gesund",
+   "Was ist denn passiert?",
+   "",
+   "What happened?",
+   "چه اتفاق افتاده؟",
+   "Dein Arm ist ja ganz rot. Was ist denn passiert?",
+   "Your arm is all red. What happened?",
+   "بازویت کاملاً سرخ است. چه اتفاق افتاده؟"
+  ],
+  [
+   "gesund",
+   "Wo ist der Schmerz?",
+   "",
+   "Where is the pain?",
+   "درد کجاست؟",
+   "Zeigen Sie mal: Wo ist der Schmerz genau?",
+   "Show me: where exactly is the pain?",
+   "نشان بدهید: درد دقیقاً کجاست؟"
+  ],
+  [
+   "gesund",
+   "Ist das in Ordnung?",
+   "",
+   "Is that OK?",
+   "آیا این درست است؟ / مشکلی نیست؟",
+   "Ich nehme Ihnen jetzt Blut ab. Ist das in Ordnung?",
+   "I'm going to take some blood now. Is that OK?",
+   "حالا از شما خون می‌گیرم. مشکلی نیست؟"
+  ],
+  [
+   "gesund",
+   "Was hast du?",
+   "",
+   "What's wrong with you?",
+   "چه شده؟ چه مشکل داری؟",
+   "Du siehst so müde aus. Was hast du?",
+   "You look so tired. What's wrong?",
+   "بسیار خسته معلوم می‌شوی. چه شده؟"
+  ],
+  [
+   "gesund",
+   "Was ist los?",
+   "",
+   "What's up? What's wrong?",
+   "چه گپ است؟",
+   "Du bist heute so still. Was ist los?",
+   "You're so quiet today. What's wrong?",
+   "امروز بسیار خاموش هستی. چه گپ است؟"
+  ],
+  [
+   "gesund",
+   "der Unfall",
+   "¨-e",
+   "accident",
+   "حادثه",
+   "Mein Nachbar hatte gestern einen Unfall mit dem Fahrrad.",
+   "My neighbour had a bike accident yesterday.",
+   "همسایه‌ام دیروز با بایسکل حادثه داشت."
+  ],
+  [
+   "gesund",
+   "verletzt",
+   "",
+   "injured, hurt",
+   "زخمی",
+   "Er ist vom Fahrrad gefallen und hat sich verletzt.",
+   "He fell off his bike and hurt himself.",
+   "او از بایسکل افتاد و زخمی شد."
+  ],
+  [
+   "gesund",
+   "müde",
+   "",
+   "tired",
+   "خسته",
+   "Nach der Arbeit bin ich oft sehr müde.",
+   "After work I'm often very tired.",
+   "بعد از کار اکثراً بسیار خسته هستم."
+  ],
+  [
+   "gesund",
+   "Ich bin müde.",
+   "",
+   "I'm tired.",
+   "خسته هستم.",
+   "Ich bin müde, ich gehe heute früh ins Bett.",
+   "I'm tired, I'm going to bed early today.",
+   "خسته هستم، امروز وقت می‌خوابم."
+  ],
+  [
+   "gesund",
+   "Ich bin krank.",
+   "",
+   "I'm ill.",
+   "مریض هستم.",
+   "Ich bin krank und kann heute nicht arbeiten.",
+   "I'm ill and can't work today.",
+   "مریض هستم و امروز نمی‌توانم کار کنم."
+  ],
+  [
+   "gesund",
+   "Ich habe Grippe.",
+   "",
+   "I have the flu.",
+   "انفلونزا دارم.",
+   "Ich habe Grippe, deshalb komme ich nicht zum Kurs.",
+   "I have the flu, so I'm not coming to the course.",
+   "انفلونزا دارم، به همین دلیل به کورس نمی‌آیم."
+  ],
+  [
+   "gesund",
+   "der Schmerz",
+   "-en",
+   "pain",
+   "درد",
+   "Der Schmerz ist am Abend besser geworden.",
+   "The pain got better in the evening.",
+   "درد شب بهتر شد."
+  ],
+  [
+   "gesund",
+   "Mein Kopf tut weh.",
+   "",
+   "My head hurts.",
+   "سرم درد می‌کند.",
+   "Mein Kopf tut weh, ich brauche eine Tablette.",
+   "My head hurts, I need a tablet.",
+   "سرم درد می‌کند، یک تابلیت لازم دارم."
+  ],
+  [
+   "gesund",
+   "die Kopfschmerzen (Pl.)",
+   "Pl.",
+   "headache",
+   "سردردی",
+   "Bei Kopfschmerzen trinke ich viel Wasser.",
+   "When I have a headache I drink a lot of water.",
+   "وقتی سردردی دارم، آب زیاد می‌نوشم."
+  ],
+  [
+   "gesund",
+   "Mein Rücken tut weh.",
+   "",
+   "My back hurts.",
+   "کمرم درد می‌کند.",
+   "Mein Rücken tut weh, ich kann nicht lange sitzen.",
+   "My back hurts, I can't sit for long.",
+   "کمرم درد می‌کند، نمی‌توانم زیاد بنشینم."
+  ],
+  [
+   "gesund",
+   "die Zahnschmerzen (Pl.)",
+   "Pl.",
+   "toothache",
+   "دندان‌دردی",
+   "Gegen Zahnschmerzen hilft nur der Zahnarzt.",
+   "Only the dentist helps against toothache.",
+   "در مقابل دندان‌دردی فقط داکتر دندان کمک می‌کند."
+  ],
+  [
+   "gesund",
+   "Ich habe Zahnschmerzen.",
+   "",
+   "I have toothache.",
+   "دندان‌دردی دارم.",
+   "Ich habe Zahnschmerzen und kann nichts essen.",
+   "I have toothache and can't eat anything.",
+   "دندان‌دردی دارم و هیچ چیز خورده نمی‌توانم."
+  ],
+  [
+   "gesund",
+   "die Halsschmerzen (Pl.)",
+   "Pl.",
+   "sore throat",
+   "گلودردی",
+   "Bei Halsschmerzen trinke ich Tee mit Honig.",
+   "When I have a sore throat I drink tea with honey.",
+   "وقتی گلودردی دارم، چای با عسل می‌نوشم."
+  ],
+  [
+   "gesund",
+   "die Magenschmerzen (Pl.)",
+   "Pl.",
+   "stomach ache",
+   "معده‌دردی، دل‌دردی",
+   "Nach dem Essen hatte das Kind Magenschmerzen.",
+   "After the meal the child had a stomach ache.",
+   "بعد از غذا طفل دل‌دردی داشت."
+  ],
+  [
+   "apotheke",
+   "die Apotheke",
+   "-n",
+   "pharmacy",
+   "دواخانه",
+   "Die Apotheke neben der Praxis ist bis 20 Uhr offen.",
+   "The pharmacy next to the surgery is open until 8 pm.",
+   "دواخانهٔ پهلوی مطب تا ساعت ۸ شب باز است."
+  ],
+  [
+   "apotheke",
+   "der Apotheker",
+   "-",
+   "pharmacist (male)",
+   "دواساز (مرد)",
+   "Der Apotheker erklärt mir, wie ich die Tabletten nehme.",
+   "The pharmacist explains to me how to take the tablets.",
+   "دواساز برایم توضیح می‌دهد که تابلیت‌ها را چطور بخورم."
+  ],
+  [
+   "apotheke",
+   "die Apothekerin",
+   "-nen",
+   "pharmacist (female)",
+   "دواساز (زن)",
+   "Die Apothekerin empfiehlt mir einen Tee gegen Husten.",
+   "The pharmacist recommends a tea for my cough.",
+   "دواساز برای سرفه‌ام یک چای را پیشنهاد می‌کند."
+  ],
+  [
+   "apotheke",
+   "Was kann ich für Sie tun?",
+   "",
+   "What can I do for you?",
+   "برای شما چه کار کرده می‌توانم؟",
+   "Guten Morgen! Was kann ich für Sie tun?",
+   "Good morning! What can I do for you?",
+   "صبح بخیر! برای شما چه کار کرده می‌توانم؟"
+  ],
+  [
+   "apotheke",
+   "das Rezept",
+   "-e",
+   "prescription",
+   "نسخه",
+   "Für dieses Medikament brauchen Sie ein Rezept.",
+   "You need a prescription for this medicine.",
+   "برای این دوا نسخه لازم دارید."
+  ],
+  [
+   "apotheke",
+   "die Rezeptgebühr",
+   "-en",
+   "prescription charge",
+   "فیس نسخه",
+   "Die Rezeptgebühr kostet heute fünf Euro.",
+   "The prescription charge is five euros today.",
+   "فیس نسخه امروز پنج یورو است."
+  ],
+  [
+   "apotheke",
+   "bezahlen",
+   "",
+   "to pay",
+   "پرداختن، پول دادن",
+   "Muss ich für das Medikament etwas bezahlen?",
+   "Do I have to pay anything for the medicine?",
+   "آیا برای این دوا باید پول بپردازم؟"
+  ],
+  [
+   "apotheke",
+   "die Quittung",
+   "-en",
+   "receipt",
+   "رسید",
+   "Bringen Sie bitte morgen die Quittung mit.",
+   "Please bring the receipt with you tomorrow.",
+   "لطفاً فردا رسید را با خود بیاورید."
+  ],
+  [
+   "apotheke",
+   "das Medikament",
+   "-e",
+   "medicine",
+   "دوا",
+   "Das Medikament müssen wir leider bestellen.",
+   "Unfortunately we have to order the medicine.",
+   "متأسفانه این دوا را باید فرمایش بدهیم."
+  ],
+  [
+   "apotheke",
+   "pro Tag",
+   "",
+   "per day",
+   "در یک روز",
+   "Nehmen Sie maximal drei Tabletten pro Tag.",
+   "Take a maximum of three tablets per day.",
+   "در یک روز حداکثر سه تابلیت بخورید."
+  ],
+  [
+   "apotheke",
+   "täglich",
+   "",
+   "daily",
+   "روزانه، هر روز",
+   "Nehmen Sie das Medikament zweimal täglich nach dem Essen.",
+   "Take the medicine twice daily after meals.",
+   "این دوا را روزانه دو بار بعد از غذا بخورید."
+  ],
+  [
+   "gefuehle",
+   "positiv",
+   "",
+   "positive",
+   "مثبت",
+   "Meine Kollegin denkt immer positiv.",
+   "My colleague always thinks positively.",
+   "همکارم همیشه مثبت فکر می‌کند."
+  ],
+  [
+   "gefuehle",
+   "negativ",
+   "",
+   "negative",
+   "منفی",
+   "Am Montag ist mein Mann oft negativ.",
+   "On Mondays my husband is often negative.",
+   "شوهرم روزهای دوشنبه اکثراً منفی است."
+  ],
+  [
+   "gefuehle",
+   "optimistisch",
+   "",
+   "optimistic",
+   "خوش‌بین",
+   "Ich bin optimistisch, ich finde bald eine Arbeit.",
+   "I'm optimistic, I'll find a job soon.",
+   "من خوش‌بین هستم، به زودی کار پیدا می‌کنم."
+  ],
+  [
+   "gefuehle",
+   "pessimistisch",
+   "",
+   "pessimistic",
+   "بدبین",
+   "Sei nicht so pessimistisch, die Prüfung ist nicht schwer!",
+   "Don't be so pessimistic, the exam isn't hard!",
+   "این قدر بدبین نباش، امتحان سخت نیست!"
+  ],
+  [
+   "gefuehle",
+   "gestresst",
+   "",
+   "stressed",
+   "تحت فشار، پریشان",
+   "Vor der Prüfung sind viele Schüler gestresst.",
+   "Before the exam many pupils are stressed.",
+   "پیش از امتحان بسیاری از شاگردان تحت فشار هستند."
+  ],
+  [
+   "gefuehle",
+   "Spaß am Leben haben",
+   "",
+   "to enjoy life",
+   "از زندگی لذت بردن",
+   "Meine Oma ist 85 und hat immer noch Spaß am Leben.",
+   "My grandma is 85 and still enjoys life.",
+   "مادرکلانم ۸۵ ساله است و هنوز هم از زندگی لذت می‌برد."
+  ],
+  [
+   "gefuehle",
+   "offen sein",
+   "",
+   "to be open(-minded)",
+   "روحیهٔ باز داشتن",
+   "In einem neuen Land muss man offen sein.",
+   "In a new country you have to be open-minded.",
+   "در یک کشور نو باید روحیهٔ باز داشت."
+  ],
+  [
+   "vergleich",
+   "ungefähr",
+   "",
+   "about, approximately",
+   "تقریباً",
+   "Die Praxis ist ungefähr zehn Minuten von hier.",
+   "The surgery is about ten minutes from here.",
+   "مطب تقریباً ده دقیقه از اینجا فاصله دارد."
+  ],
+  [
+   "vergleich",
+   "gleich",
+   "",
+   "the same, equal; right away",
+   "یکسان، برابر؛ فوراً",
+   "Mein Bruder und ich sind gleich groß.",
+   "My brother and I are the same height.",
+   "من و برادرم هم‌قد هستیم."
+  ],
+  [
+   "vergleich",
+   "maximal",
+   "",
+   "at most, maximum",
+   "حداکثر",
+   "Sie dürfen maximal zwei Tabletten pro Tag nehmen.",
+   "You may take two tablets a day at most.",
+   "در یک روز حداکثر دو تابلیت خورده می‌توانید."
+  ],
+  [
+   "vergleich",
+   "genauso",
+   "",
+   "just as",
+   "درست همان‌قدر",
+   "Meine Tochter ist genauso fröhlich wie ihr Vater.",
+   "My daughter is just as cheerful as her father.",
+   "دخترم درست مثل پدرش خوش‌حال است."
+  ],
+  [
+   "vergleich",
+   "als",
+   "",
+   "than",
+   "از (در مقایسه)",
+   "Im Sommer ist es in Kabul wärmer als in Berlin.",
+   "In summer it is warmer in Kabul than in Berlin.",
+   "در تابستان کابل از برلین گرم‌تر است."
+  ],
+  [
+   "weitere",
+   "bis morgen",
+   "",
+   "see you tomorrow; until tomorrow",
+   "تا فردا",
+   "Danke, Frau Doktor, bis morgen!",
+   "Thank you, doctor, see you tomorrow!",
+   "تشکر داکتر صاحب، تا فردا!"
+  ],
+  [
+   "weitere",
+   "das Musikstück",
+   "-e",
+   "piece of music",
+   "قطعهٔ موسیقی، آهنگ",
+   "Dieses Musikstück finde ich sehr traurig.",
+   "I find this piece of music very sad.",
+   "این آهنگ به نظرم بسیار غمگین است."
+  ],
+  [
+   "weitere",
+   "werden",
+   "wird, wurde, ist geworden",
+   "to become, to get",
+   "شدن",
+   "Nimm die Tabletten, dann wirst du schnell gesund.",
+   "Take the tablets, then you'll get well quickly.",
+   "تابلیت‌ها را بخور، بعد زود جور می‌شوی."
+  ],
+  [
+   "weitere",
+   "die Reihenfolge",
+   "-n",
+   "order, sequence",
+   "ترتیب",
+   "Hören Sie und bringen Sie die Sätze in die richtige Reihenfolge.",
+   "Listen and put the sentences in the right order.",
+   "گوش کنید و جمله‌ها را به ترتیب درست بگذارید."
+  ],
+  [
+   "nation",
+   "der Australier",
+   "-",
+   "Australian (man)",
+   "آسترالیایی",
+   "Die Australier sind am glücklichsten, sagt die Studie.",
+   "The Australians are the happiest, says the study.",
+   "مطالعه می‌گوید آسترالیایی‌ها از همه خوش‌بخت‌تر هستند."
+  ],
+  [
+   "nation",
+   "der Spanier",
+   "-",
+   "Spaniard (man)",
+   "هسپانوی",
+   "Die Spanier essen oft sehr spät zu Abend.",
+   "Spaniards often have dinner very late.",
+   "هسپانوی‌ها اکثراً شام را بسیار دیر می‌خورند."
+  ],
+  [
+   "nation",
+   "der Pole",
+   "-n",
+   "Pole (man)",
+   "پولندی",
+   "Mein Kollege ist Pole und kommt aus Krakau.",
+   "My colleague is Polish and comes from Kraków.",
+   "همکارم پولندی است و از کراکوف می‌آید."
+  ],
+  [
+   "nation",
+   "der Italiener",
+   "-",
+   "Italian (man)",
+   "ایتالوی",
+   "Der Italiener im Kurs kocht sehr gut.",
+   "The Italian in the course cooks very well.",
+   "مرد ایتالوی در کورس بسیار خوب آشپزی می‌کند."
+  ],
+  [
+   "nation",
+   "der Ire",
+   "-n",
+   "Irishman",
+   "آیرلندی",
+   "Die Iren sind genauso fröhlich wie die Spanier.",
+   "The Irish are just as cheerful as the Spanish.",
+   "آیرلندی‌ها درست مثل هسپانوی‌ها خوش‌حال هستند."
+  ],
+  [
+   "nation",
+   "der Franzose",
+   "-n",
+   "Frenchman",
+   "فرانسوی",
+   "Unser Nachbar ist Franzose und spricht gut Deutsch.",
+   "Our neighbour is French and speaks good German.",
+   "همسایهٔ ما فرانسوی است و آلمانی را خوب گپ می‌زند."
+  ],
+  [
+   "weitere",
+   "der Prinz",
+   "-en",
+   "prince",
+   "شهزاده",
+   "Mein kleiner Sohn wäre gern ein Prinz in einem Schloss.",
+   "My little son would like to be a prince in a castle.",
+   "پسر کوچکم دوست دارد شهزاده‌ای در یک قصر باشد."
+  ],
+  [
+   "weitere",
+   "auf·hören",
+   "hört auf, hat aufgehört",
+   "to stop, to finish",
+   "تمام کردن، بس کردن",
+   "Mein Opa ist 70, aber er will noch nicht aufhören.",
+   "My grandpa is 70, but he doesn't want to stop yet.",
+   "پدرکلانم ۷۰ ساله است، ولی هنوز نمی‌خواهد کار را بس کند."
+  ],
+  [
+   "weitere",
+   "der LKW",
+   "-s",
+   "lorry, truck",
+   "لاری",
+   "Mein Onkel fährt seit 20 Jahren einen LKW.",
+   "My uncle has been driving a lorry for 20 years.",
+   "کاکایم ۲۰ سال است که لاری می‌راند."
+  ],
+  [
+   "buecher",
+   "die Buchhändlerin",
+   "-nen",
+   "bookseller (female)",
+   "کتاب‌فروش (زن)",
+   "Die Buchhändlerin kennt jedes Buch in ihrem Laden.",
+   "The bookseller knows every book in her shop.",
+   "کتاب‌فروش هر کتاب دکانش را می‌شناسد."
+  ],
+  [
+   "buecher",
+   "der Krimi",
+   "-s",
+   "crime novel, detective story",
+   "داستان جنایی",
+   "Am Wochenende lese ich gern Krimis.",
+   "At the weekend I like reading crime novels.",
+   "آخر هفته دوست دارم داستان‌های جنایی بخوانم."
+  ],
+  [
+   "buecher",
+   "das Geheimnis",
+   "-se",
+   "secret",
+   "راز",
+   "Was ist das Geheimnis für ein langes Leben?",
+   "What is the secret of a long life?",
+   "راز یک عمر طولانی چیست؟"
+  ],
+  [
+   "buecher",
+   "übersetzen",
+   "",
+   "to translate",
+   "ترجمه کردن",
+   "Kannst du mir das Wort ins Dari übersetzen?",
+   "Can you translate the word into Dari for me?",
+   "می‌توانی این کلمه را برایم به دری ترجمه کنی؟"
+  ],
+  [
+   "buecher",
+   "liefern",
+   "",
+   "to deliver",
+   "رساندن، تحویل دادن",
+   "Der Laden liefert die Bücher auch nach Hause.",
+   "The shop also delivers the books to your home.",
+   "دکان کتاب‌ها را به خانه هم می‌رساند."
+  ],
+  [
+   "buecher",
+   "erklären",
+   "",
+   "to explain",
+   "توضیح دادن",
+   "Kannst du mir bitte das Wort „Geheimnis“ erklären?",
+   "Can you please explain the word 'Geheimnis' to me?",
+   "می‌توانی لطفاً کلمهٔ «Geheimnis» را برایم توضیح بدهی؟"
+  ],
+  [
+   "ausland",
+   "Dänemark",
+   "",
+   "Denmark",
+   "دنمارک",
+   "Ich wäre jetzt gern in Dänemark am Meer.",
+   "I'd like to be at the sea in Denmark now.",
+   "دوست داشتم حالا در دنمارک کنار بحر باشم."
+  ],
+  [
+   "ausland",
+   "die Akzeptanz",
+   "Sg.",
+   "acceptance",
+   "پذیرش",
+   "Für die Integration ist Akzeptanz sehr wichtig.",
+   "Acceptance is very important for integration.",
+   "برای ادغام، پذیرش بسیار مهم است."
+  ],
+  [
+   "ausland",
+   "die Integration",
+   "Sg.",
+   "integration",
+   "ادغام، جذب در جامعه",
+   "Der Sprachkurs hilft bei der Integration.",
+   "The language course helps with integration.",
+   "کورس زبان در ادغام کمک می‌کند."
+  ],
+  [
+   "ausland",
+   "der Kulturschock",
+   "Sg.",
+   "culture shock",
+   "شوک فرهنگی",
+   "Am Anfang hatte ich in Deutschland einen Kulturschock.",
+   "At first I had a culture shock in Germany.",
+   "در اول در آلمان شوک فرهنگی داشتم."
+  ],
+  [
+   "ausland",
+   "die Phase",
+   "-n",
+   "phase, stage",
+   "مرحله",
+   "Die erste Phase war für mich am schwersten.",
+   "The first phase was the hardest for me.",
+   "مرحلهٔ اول برای من از همه سخت‌تر بود."
+  ],
+  [
+   "ausland",
+   "die Chance",
+   "-n",
+   "chance, opportunity",
+   "فرصت، موقع",
+   "Ein neues Land ist auch eine große Chance.",
+   "A new country is also a big opportunity.",
+   "یک کشور نو یک فرصت بزرگ هم است."
+  ]
+ ],
+ "families": [
+  {
+   "c": "der Arzt",
+   "w": [
+    "der Arzt",
+    "die Ärztin",
+    "die Arztpraxis",
+    "der Zahnarzt",
+    "der Landarzt",
+    "die Hausärztin"
+   ]
+  },
+  {
+   "c": "der Schmerz",
+   "w": [
+    "der Schmerz",
+    "die Kopfschmerzen (Pl.)",
+    "die Zahnschmerzen (Pl.)",
+    "die Halsschmerzen (Pl.)",
+    "die Magenschmerzen (Pl.)",
+    "die Rückenschmerzen (Pl.)"
+   ]
+  },
+  {
+   "c": "die Apotheke",
+   "w": [
+    "die Apotheke",
+    "der Apotheker",
+    "die Apothekerin",
+    "das Rezept",
+    "die Rezeptgebühr",
+    "das Medikament",
+    "die Quittung"
+   ]
+  },
+  {
+   "c": "das Glück",
+   "w": [
+    "das Glück",
+    "glücklich",
+    "unglücklich",
+    "zum Glück",
+    "am glücklichsten"
+   ]
+  },
+  {
+   "c": "gesund",
+   "w": [
+    "gesund",
+    "die Gesundheit",
+    "krank",
+    "die Krankheit",
+    "das Krankenhaus"
+   ]
+  },
+  {
+   "c": "das Buch",
+   "w": [
+    "das Buch",
+    "die Buchhandlung",
+    "die Buchhändlerin",
+    "der Krimi",
+    "übersetzen",
+    "liefern"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "tag": "temporal",
+   "title": "Temporale Präpositionen: bis und von … bis",
+   "en": "bis tells you the end point of a time: bis morgen, bis Montag, bis 18 Uhr. von … bis gives the start and the end: von 9 bis 12 Uhr, von Montag bis Freitag. Before days and times there is no article. Compare seit (start in the past until now) and in (in the future): in fünf Minuten.",
+   "fa": "bis پایان یک زمان را نشان می‌دهد: bis morgen یعنی تا فردا، bis 18 Uhr یعنی تا ساعت ۶ شام. von … bis شروع و پایان را نشان می‌دهد، مثل «از … تا …» در دری: von 9 bis 12 Uhr یعنی از ساعت ۹ تا ۱۲. پیش از روزها و ساعت‌ها حرف تعریف نمی‌آید. seit یعنی از یک وقت در گذشته تا حالا، و in یعنی بعد از یک مدت در آینده.",
+   "table": {
+    "head": [
+     "",
+     "Beispiel",
+     "Bedeutung"
+    ],
+    "rows": [
+     [
+      "bis",
+      "bis morgen / bis Montag / bis 18 Uhr",
+      "Ende"
+     ],
+     [
+      "von … bis",
+      "von 8 bis 12 Uhr / von Montag bis Freitag",
+      "Anfang und Ende"
+     ],
+     [
+      "seit",
+      "seit Montag / seit einer Woche",
+      "Anfang in der Vergangenheit"
+     ],
+     [
+      "in",
+      "in fünf Minuten / in einer Stunde",
+      "Zukunft"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Die Sprechstunde *ist* von 8 bis 12 Uhr.",
+     "Consulting hours are from 8 to 12.",
+     "وقت ملاقات داکتر از ساعت ۸ تا ۱۲ *است*."
+    ],
+    [
+     "Die Apotheke *hat* bis 20 Uhr *geöffnet*.",
+     "The pharmacy is open until 8 pm.",
+     "دواخانه تا ساعت ۸ شب *باز است*."
+    ],
+    [
+     "*Bleiben* Sie bis Freitag zu Hause!",
+     "Stay at home until Friday!",
+     "تا روز جمعه در خانه *بمانید*!"
+    ],
+    [
+     "Ich *habe* seit Montag Kopfschmerzen.",
+     "I've had a headache since Monday.",
+     "از دوشنبه سردردی *دارم*."
+    ],
+    [
+     "Der Doktor *kommt* in fünf Minuten.",
+     "The doctor is coming in five minutes.",
+     "داکتر بعد از پنج دقیقه *می‌آید*."
+    ]
+   ],
+   "tip": "bis = until (end). von … bis = from … to. Think of a line: von is the left end, bis is the right end.",
+   "tipFa": "bis یعنی «تا» و پایان را نشان می‌دهد. von … bis یعنی «از … تا». یک خط را تصور کنید: von سر چپ خط است و bis سر راست آن."
+  },
+  {
+   "id": "g2",
+   "tag": "komparativ",
+   "title": "Komparativ und Superlativ: als, genauso … wie",
+   "en": "Comparative: adjective + -er (glücklich → glücklicher). Superlative: am + adjective + -sten (am glücklichsten). Many short adjectives get an umlaut: warm → wärmer → am wärmsten, jung → jünger, groß → größer → am größten. Irregular: gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten. Different: Comparative + als. Same: (genau)so + adjective + wie.",
+   "fa": "برای مقایسه به صفت -er اضافه می‌کنیم: glücklich ← glücklicher، مثل «تر» در دری: خوش‌بخت‌تر. برای عالی‌ترین درجه am و -sten می‌آید: am glücklichsten، مثل «از همه خوش‌بخت‌تر». صفت‌های کوتاه اکثراً اوملاوت می‌گیرند: warm ← wärmer ← am wärmsten. بی‌قاعده: gut ← besser ← am besten، viel ← mehr ← am meisten، gern ← lieber ← am liebsten. وقتی دو چیز فرق دارند als می‌آید، یعنی «از»: größer als. وقتی برابر هستند genauso … wie می‌آید، یعنی «درست مثل».",
+   "table": {
+    "head": [
+     "+",
+     "++",
+     "+++"
+    ],
+    "rows": [
+     [
+      "glücklich",
+      "glücklicher",
+      "am glücklichsten"
+     ],
+     [
+      "schön",
+      "schöner",
+      "am schönsten"
+     ],
+     [
+      "warm",
+      "wärmer",
+      "am wärmsten"
+     ],
+     [
+      "groß",
+      "größer",
+      "am größten"
+     ],
+     [
+      "jung",
+      "jünger",
+      "am jüngsten"
+     ],
+     [
+      "gut",
+      "besser",
+      "am besten"
+     ],
+     [
+      "viel",
+      "mehr",
+      "am meisten"
+     ],
+     [
+      "gern",
+      "lieber",
+      "am liebsten"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Die Australier *sind* glücklicher als die Deutschen.",
+     "Australians are happier than Germans.",
+     "آسترالیایی‌ها از آلمانی‌ها خوش‌بخت‌تر *هستند*."
+    ],
+    [
+     "Mein Bruder *ist* genauso groß wie ich.",
+     "My brother is just as tall as me.",
+     "برادرم درست هم‌قد من *است*."
+    ],
+    [
+     "Im Sommer *ist* es in Kabul wärmer als in Hamburg.",
+     "In summer it is warmer in Kabul than in Hamburg.",
+     "در تابستان کابل از هامبورگ گرم‌تر *است*."
+    ],
+    [
+     "Wo *sind* die Menschen am glücklichsten?",
+     "Where are people the happiest?",
+     "مردم در کجا از همه خوش‌بخت‌تر *هستند*؟"
+    ],
+    [
+     "Mittags *esse* ich am liebsten Reis.",
+     "At lunchtime I like eating rice best.",
+     "چاشت از همه بیشتر برنج *می‌خورم*."
+    ]
+   ],
+   "tip": "Different → als (größer als). Same → wie (so groß wie). Never 'größer wie'!",
+   "tipFa": "اگر فرق دارد ← als: größer als. اگر برابر است ← wie: so groß wie. هیچ وقت größer wie نگویید!"
+  },
+  {
+   "id": "g3",
+   "tag": "konjunktiv2",
+   "title": "Konjunktiv II: sein (wäre)",
+   "en": "We use wäre (Konjunktiv II of sein) for wishes and dreams, often with gern, lieber or am liebsten: Ich wäre gern in Kanada. It is not real now – it is only a wish. Forms: ich/er/es/sie wäre, du wärst, wir/sie/Sie wären, ihr wärt.",
+   "fa": "wäre شکل Konjunktiv II فعل sein است. از آن برای آرزوها و خیال‌ها استفاده می‌کنیم، اکثراً با gern، lieber یا am liebsten: Ich wäre gern in Kanada یعنی «دوست داشتم در کانادا باشم». این چیز حالا واقعی نیست، فقط یک آرزو است. شکل‌ها: ich و er/es/sie ← wäre، du ← wärst، wir و sie/Sie ← wären، ihr ← wärt.",
+   "table": {
+    "head": [
+     "",
+     "sein (Präsens)",
+     "Konjunktiv II"
+    ],
+    "rows": [
+     [
+      "ich",
+      "bin",
+      "wäre"
+     ],
+     [
+      "du",
+      "bist",
+      "wärst"
+     ],
+     [
+      "er/es/sie",
+      "ist",
+      "wäre"
+     ],
+     [
+      "wir",
+      "sind",
+      "wären"
+     ],
+     [
+      "ihr",
+      "seid",
+      "wärt"
+     ],
+     [
+      "sie/Sie",
+      "sind",
+      "wären"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *wäre* jetzt gern am Meer.",
+     "I'd like to be at the sea now.",
+     "دوست داشتم حالا کنار بحر *باشم*."
+    ],
+    [
+     "Wo *wärst* du jetzt am liebsten?",
+     "Where would you most like to be now?",
+     "حالا بیشتر از همه دوست داشتی کجا *باشی*؟"
+    ],
+    [
+     "Sie ist krank. Sie *wäre* lieber gesund.",
+     "She is ill. She would rather be healthy.",
+     "او مریض است. ترجیح می‌داد صحت‌مند *باشد*."
+    ],
+    [
+     "Wir *wären* gern wieder in Afghanistan bei unserer Familie.",
+     "We'd like to be back in Afghanistan with our family.",
+     "دوست داشتیم دوباره در افغانستان پیش فامیل خود *باشیم*."
+    ],
+    [
+     "*Wärt* ihr nicht lieber zu Hause?",
+     "Wouldn't you rather be at home?",
+     "آیا ترجیح نمی‌دادید در خانه *باشید*؟"
+    ]
+   ],
+   "tip": "wäre = war + umlaut + -e. Ich war (past, real) → ich wäre (wish, not real).",
+   "tipFa": "wäre همان war است با اوملاوت و -e در آخر. ich war یعنی «بودم»، واقعی. ich wäre یعنی «کاش باشم»، آرزو."
+  },
+  {
+   "id": "g4",
+   "tag": "adjektiv",
+   "title": "Adjektivdeklination nach ein/eine im Nominativ",
+   "en": "After sein an adjective has no ending: Der Mann ist nett. Before a noun it gets an ending. After ein/eine in the nominative the ending shows the gender: ein netter Mann (der), ein großes Glück (das), eine nette Frau (die). Plural without article: nette Leute (-e).",
+   "fa": "بعد از فعل sein صفت پسوند ندارد: Der Mann ist nett. ولی وقتی صفت پیش از اسم بیاید، پسوند می‌گیرد. بعد از ein/eine در حالت Nominativ پسوند جنس اسم را نشان می‌دهد: ein netter Mann برای der، ein großes Glück برای das، eine nette Frau برای die. در جمع بدون حرف تعریف: nette Leute. در دری صفت بعد از اسم می‌آید و هیچ پسوند جنس ندارد: «مرد مهربان».",
+   "table": {
+    "head": [
+     "",
+     "Artikel",
+     "Adjektiv",
+     "Nomen"
+    ],
+    "rows": [
+     [
+      "der (m)",
+      "ein",
+      "netter",
+      "Mann"
+     ],
+     [
+      "das (n)",
+      "ein",
+      "großes",
+      "Glück"
+     ],
+     [
+      "die (f)",
+      "eine",
+      "nette",
+      "Frau"
+     ],
+     [
+      "die (Pl.)",
+      "–",
+      "nette",
+      "Leute"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Das *ist* ein glücklicher Mensch.",
+     "That's a happy person.",
+     "این یک انسان خوش‌بخت *است*."
+    ],
+    [
+     "Das *ist* aber ein großes Glück!",
+     "That's really great luck!",
+     "این واقعاً یک خوشبختی بزرگ *است*!"
+    ],
+    [
+     "Frau Ahmadi *ist* eine sehr nette Ärztin.",
+     "Ms Ahmadi is a very nice doctor.",
+     "خانم احمدی یک داکتر بسیار مهربان *است*."
+    ],
+    [
+     "Ein langer Spaziergang *hilft* bei Stress.",
+     "A long walk helps with stress.",
+     "یک چکر طولانی در وقت فشار روانی کمک *می‌کند*."
+    ],
+    [
+     "Das *sind* sehr nette Leute.",
+     "Those are very nice people.",
+     "این‌ها مردم بسیار مهربان *هستند*."
+    ]
+   ],
+   "tip": "The adjective 'borrows' the ending of der/das: ein (der) → -er, ein (das) → -es. die → eine nette.",
+   "tipFa": "صفت پسوند را از der و das قرض می‌گیرد: ein برای der ← -er، ein برای das ← -es. برای die ← eine nette."
+  }
+ ],
+ "redemittel": [
+  {
+   "t": "Beim Arzt",
+   "items": [
+    "Was fehlt Ihnen denn?",
+    "Was ist denn passiert?",
+    "Wo ist der Schmerz?",
+    "Mein Kopf / Mein Rücken tut weh.",
+    "Ich habe Kopfschmerzen / Grippe.",
+    "Ich bin krank / müde.",
+    "Seit wann haben Sie die Schmerzen? – Seit gestern."
+   ]
+  },
+  {
+   "t": "In der Apotheke",
+   "items": [
+    "Was kann ich für Sie tun?",
+    "Haben Sie etwas gegen Kopfschmerzen?",
+    "Können Sie etwas empfehlen?",
+    "Hier bitte, ich habe ein Rezept.",
+    "Muss ich Rezeptgebühr bezahlen?",
+    "Wie oft muss ich die Tabletten nehmen?",
+    "Dreimal täglich nach dem Essen."
+   ]
+  },
+  {
+   "t": "Vergleichen",
+   "items": [
+    "Die … sind glücklicher als die …",
+    "Ich finde, die … sind genauso glücklich wie die …",
+    "Am glücklichsten sind …",
+    "Meinst du? Ich glaube, …"
+   ]
+  },
+  {
+   "t": "Wünsche äußern",
+   "items": [
+    "Wo wärst du jetzt am liebsten?",
+    "Ich wäre jetzt am liebsten in …",
+    "Ich wäre gern …",
+    "Wir wären lieber zu Hause."
+   ]
+  },
+  {
+   "t": "Nach Wörtern fragen",
+   "items": [
+    "Was heißt / bedeutet …?",
+    "Kannst du mir das erklären?",
+    "Kannst du mir das übersetzen?",
+    "Ich verstehe das Wort … nicht."
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "ub": "Starten wir! 1 · A 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wer hilft?",
+   "h": "Wohin gehen die Personen? Ordnen Sie zu.",
+   "en": "Where do the people go? Match.",
+   "fa": "این اشخاص کجا می‌روند؟ وصل کنید.",
+   "rule": "Zahnarzt = teeth, Orthopäde = bones and back, Apotheke = medicine and prescriptions, Hausärztin = first doctor for everything, Krankenhaus = after a bad accident.",
+   "ruleFa": "Zahnarzt برای دندان، Orthopäde برای استخوان و کمر، Apotheke برای دوا و نسخه، Hausärztin داکتر اول برای همه چیز، Krankenhaus بعد از یک حادثهٔ سخت.",
+   "type": "match",
+   "pairs": [
+    [
+     "Mein Zahn tut sehr weh.",
+     "zum Zahnarzt"
+    ],
+    [
+     "Mein Rücken tut seit Wochen weh.",
+     "zum Orthopäden"
+    ],
+    [
+     "Ich habe ein Rezept und brauche das Medikament.",
+     "in die Apotheke"
+    ],
+    [
+     "Ich habe Fieber und Halsschmerzen.",
+     "zur Hausärztin"
+    ],
+    [
+     "Nach dem Unfall kann er nicht laufen.",
+     "ins Krankenhaus"
+    ],
+    [
+     "Ich bin gestresst und brauche Ruhe.",
+     "einen Spaziergang machen"
+    ]
+   ],
+   "extra": [
+    "zur Buchhändlerin"
+   ]
+  },
+  {
+   "id": "e2",
+   "ub": "A 1 · A 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "In der Arztpraxis",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل کادر را در جای خالی بنویسید.",
+   "rule": "Collocations: Sprechstunde haben, einen Unfall haben, sich verletzen (verletzt), den Patienten untersuchen, Blut abnehmen, zum Orthopäden überweisen, ein Rezept schreiben.",
+   "ruleFa": "این کلمه‌ها با هم می‌آیند: Sprechstunde haben، einen Unfall haben، sich verletzen، den Patienten untersuchen، Blut abnehmen، zum Orthopäden überweisen، ein Rezept schreiben.",
+   "type": "gap",
+   "bank": true,
+   "text": "Dr. Weber ist Hausarzt. Heute hat er von 8 bis 12 Uhr {Sprechstunde}. Der erste Patient ist Herr Sultani. Er hatte gestern einen {Unfall} mit dem Fahrrad und hat sich am Arm {verletzt}. Dr. Weber {untersucht} den Arm. Dann {überweist} er Herrn Sultani zum Orthopäden. Die zweite Patientin hat Fieber und Kopfschmerzen. Sie hat wahrscheinlich {Grippe}. Dr. Weber nimmt ihr {Blut} ab und schreibt ein {Rezept}."
+  },
+  {
+   "id": "e3",
+   "ub": "A 6 · A 7",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "ist, tut oder hat?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Which verb fits? Choose.",
+   "fa": "کدام فعل مناسب است؟ انتخاب کنید.",
+   "rule": "Body part + tut weh (Mein Kopf tut weh). haben + illness or …schmerzen (Ich habe Grippe / Zahnschmerzen). sein + adjective (Ich bin krank / müde). Plural body parts: tun weh.",
+   "ruleFa": "عضو بدن + tut weh: Mein Kopf tut weh. فعل haben + مریضی یا …schmerzen: Ich habe Grippe. فعل sein + صفت: Ich bin krank. برای جمع: Meine Füße tun weh.",
+   "type": "choice",
+   "lines": true,
+   "text": "Mein Kopf [tut*|hat|ist] weh.\nIch [habe*|bin|tue] Zahnschmerzen.\nMeine Tochter [ist*|hat|tut] heute krank.\nEr [hat*|ist|tut] seit Montag Grippe.\nNach der Arbeit [bin*|habe|tue] ich immer sehr müde.\nMeine Füße [tun*|haben|sind] weh.\nDas Kind [hat*|ist|tut] Magenschmerzen."
+  },
+  {
+   "id": "e4",
+   "ub": "A 3 · A 8",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Beim Arzt",
+   "h": "Bringen Sie das Gespräch in die richtige Reihenfolge.",
+   "en": "Put the conversation in the right order.",
+   "fa": "گفتگو را به ترتیب درست بگذارید.",
+   "rule": "The doctor greets and asks what is wrong (Was fehlt Ihnen denn?), the patient describes the pain, the doctor asks since when and where, examines, then gives advice.",
+   "ruleFa": "داکتر سلام می‌دهد و می‌پرسد چه تکلیف دارید، مریض درد خود را می‌گوید، داکتر می‌پرسد از کی و کجا، معاینه می‌کند و بعد مشوره می‌دهد.",
+   "type": "order",
+   "items": [
+    "Guten Tag, Frau Rahimi. Was fehlt Ihnen denn?",
+    "Guten Tag, Herr Doktor. Mein Rücken tut sehr weh.",
+    "Seit wann haben Sie die Schmerzen?",
+    "Seit einer Woche. Ich arbeite viel am Computer.",
+    "Zeigen Sie mal. Wo ist der Schmerz genau?",
+    "Hier unten. Oh, das tut weh!",
+    "Ich überweise Sie zum Orthopäden. Ist das in Ordnung?",
+    "Ja, natürlich. Vielen Dank!"
+   ]
+  },
+  {
+   "id": "e5",
+   "ub": "A 4 · A 5",
+   "sec": "Grammatik",
+   "tag": "temporal",
+   "t": "in, seit oder bis?",
+   "h": "Wählen Sie die richtige Präposition.",
+   "en": "Choose the right preposition.",
+   "fa": "حرف اضافهٔ درست را انتخاب کنید.",
+   "rule": "bis = end point (bis morgen, bis 18 Uhr). von … bis = start and end. seit = started in the past and still going. in = after a time in the future (in fünf Minuten).",
+   "ruleFa": "bis پایان را نشان می‌دهد: bis morgen. von … bis یعنی از … تا. seit یعنی از گذشته تا حالا. in یعنی بعد از یک مدت در آینده: in fünf Minuten.",
+   "type": "choice",
+   "lines": true,
+   "text": "Die Sprechstunde ist [von*|seit|in] 8 [bis*|seit|in] 12 Uhr.\nDanke, Frau Doktor! Auf Wiedersehen und [bis*|seit|in] morgen!\nIch habe [seit*|bis|in] drei Tagen Halsschmerzen.\nWarten Sie bitte, der Doktor kommt [in*|seit|bis] zehn Minuten.\nDie Apotheke hat heute [bis*|seit|in] 20 Uhr geöffnet.\nBleiben Sie [bis*|seit|in] Freitag im Bett!\nWir sind [seit*|bis|in] einer Stunde in der Praxis."
+  },
+  {
+   "id": "e6",
+   "ub": "A 10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Medikamente richtig nehmen",
+   "h": "Was bedeutet das? Ordnen Sie zu.",
+   "en": "What does it mean? Match.",
+   "fa": "این یعنی چه؟ وصل کنید.",
+   "rule": "täglich = pro Tag. vor dem Essen = first the tablet, then the meal. nach dem Essen = first eat, then the tablet. maximal = not more than.",
+   "ruleFa": "täglich یعنی pro Tag، یعنی در یک روز. vor dem Essen یعنی اول تابلیت، بعد غذا. nach dem Essen یعنی اول غذا، بعد تابلیت. maximal یعنی بیشتر نه.",
+   "type": "match",
+   "pairs": [
+    [
+     "einmal täglich",
+     "eine Tablette pro Tag"
+    ],
+    [
+     "dreimal täglich",
+     "morgens, mittags und abends eine Tablette"
+    ],
+    [
+     "vor dem Essen",
+     "zuerst die Tablette, dann essen"
+    ],
+    [
+     "nach dem Essen",
+     "zuerst essen, dann die Tablette"
+    ],
+    [
+     "maximal zwei pro Tag",
+     "nicht mehr als zwei Tabletten am Tag"
+    ],
+    [
+     "am besten gleich",
+     "jetzt sofort eine Tablette nehmen"
+    ]
+   ],
+   "extra": [
+    "nur am Wochenende"
+   ]
+  },
+  {
+   "id": "e7",
+   "ub": "A 11c",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "In der Apotheke",
+   "h": "Bringen Sie das Gespräch in die richtige Reihenfolge.",
+   "en": "Put the conversation at the pharmacy in the right order.",
+   "fa": "گفتگو در دواخانه را به ترتیب درست بگذارید.",
+   "rule": "Pharmacist offers help → customer shows the prescription → the medicine must be ordered → customer asks about the fee → pharmacist says the price and asks for the receipt next time.",
+   "ruleFa": "دواساز کمک پیشنهاد می‌کند ← مشتری نسخه را نشان می‌دهد ← دوا باید فرمایش داده شود ← مشتری دربارهٔ فیس می‌پرسد ← دواساز قیمت را می‌گوید و رسید را می‌خواهد.",
+   "type": "order",
+   "items": [
+    "Guten Morgen! Was kann ich für Sie tun?",
+    "Guten Morgen. Hier bitte, ich habe ein Rezept.",
+    "Oh, das Medikament haben wir leider nicht da. Das muss ich bestellen.",
+    "Kein Problem. Wann kann ich es abholen?",
+    "Morgen ab 10 Uhr. Wäre das in Ordnung?",
+    "Ja, sicher. Muss ich Rezeptgebühr bezahlen?",
+    "Ja, das macht dann fünf Euro. Bringen Sie morgen bitte die Quittung mit."
+   ]
+  },
+  {
+   "id": "e8",
+   "ub": "B 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Das Gegenteil",
+   "h": "Was ist das Gegenteil? Ordnen Sie zu.",
+   "en": "What is the opposite? Match.",
+   "fa": "متضاد هر کلمه چیست؟ وصل کنید.",
+   "rule": "Learn adjectives in pairs: optimistisch – pessimistisch, positiv – negativ, glücklich – unglücklich, fröhlich – traurig, gestresst – entspannt, ledig – verheiratet.",
+   "ruleFa": "صفت‌ها را جفت جفت یاد بگیرید: optimistisch – pessimistisch، positiv – negativ، glücklich – unglücklich، fröhlich – traurig، gestresst – entspannt.",
+   "type": "match",
+   "pairs": [
+    [
+     "optimistisch",
+     "pessimistisch"
+    ],
+    [
+     "positiv",
+     "negativ"
+    ],
+    [
+     "glücklich",
+     "unglücklich"
+    ],
+    [
+     "fröhlich",
+     "traurig"
+    ],
+    [
+     "gestresst",
+     "entspannt"
+    ],
+    [
+     "verheiratet",
+     "ledig"
+    ],
+    [
+     "krank",
+     "gesund"
+    ]
+   ],
+   "extra": [
+    "müde"
+   ]
+  },
+  {
+   "id": "e9",
+   "ub": "B 5",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "Komparativ und Superlativ",
+   "h": "Ergänzen Sie die richtige Form.",
+   "en": "Write the correct form (comparative or superlative).",
+   "fa": "شکل درست صفت را بنویسید: مقایسه‌ای یا عالی.",
+   "rule": "Comparative = -er (+ als). Superlative = am …-sten. Short adjectives often add an umlaut (warm → wärmer, jung → jünger, groß → größer). Irregular: gut – besser – am besten, viel – mehr – am meisten, gern – lieber – am liebsten.",
+   "ruleFa": "مقایسه‌ای با -er ساخته می‌شود و بعد als می‌آید. عالی با am …-sten. صفت‌های کوتاه اکثراً اوملاوت می‌گیرند: warm ← wärmer. بی‌قاعده: gut – besser – am besten، viel – mehr – am meisten، gern – lieber – am liebsten.",
+   "type": "gap",
+   "lines": true,
+   "text": "Im Sommer ist es in Kabul {wärmer} als in Berlin. (warm, ++)\nMeine Schwester ist {jünger} als ich. (jung, ++)\nIch trinke Tee {lieber} als Kaffee. (gern, ++)\nWer ist am {glücklichsten}? (glücklich, +++)\nMein Deutsch ist heute viel {besser} als vor einem Jahr. (gut, ++)\nAm {besten} hilft mir ein Spaziergang. (gut, +++)\nHamburg ist {größer} als Bremen. (groß, ++)\nMein Vater arbeitet am {meisten}. (viel, +++)"
+  },
+  {
+   "id": "e10",
+   "ub": "B 8 · B 9",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "als oder wie?",
+   "h": "Wählen Sie: als oder wie?",
+   "en": "Choose: als or wie?",
+   "fa": "انتخاب کنید: als یا wie؟",
+   "rule": "Different (comparative -er) → als. The same ((genau)so + adjective) → wie.",
+   "ruleFa": "وقتی فرق دارد و صفت -er دارد ← als. وقتی برابر است و genauso یا so آمده ← wie.",
+   "type": "choice",
+   "lines": true,
+   "text": "Die Spanier sind fröhlicher [als*|wie] die Deutschen.\nMein Sohn ist schon genauso groß [wie*|als] mein Mann.\nIn Australien ist es wärmer [als*|wie] in Irland.\nMeine Kollegin ist so müde [wie*|als] ich.\nKarim spricht besser Deutsch [als*|wie] sein Bruder.\nDie Iren sind genauso optimistisch [wie*|als] die Australier.\nEin Spaziergang hilft mir mehr [als*|wie] eine Tablette."
+  },
+  {
+   "id": "e11",
+   "ub": "B 13 · B 15a",
+   "sec": "Grammatik",
+   "tag": "konjunktiv2",
+   "t": "Wünsche mit wäre",
+   "h": "Ergänzen Sie sein im Konjunktiv II.",
+   "en": "Fill in the Konjunktiv II of sein.",
+   "fa": "فعل sein را به شکل Konjunktiv II بنویسید.",
+   "rule": "ich/er/es/sie wäre, du wärst, wir/sie/Sie wären, ihr wärt. Look at the subject of each sentence.",
+   "ruleFa": "ich و er/es/sie ← wäre، du ← wärst، wir و sie/Sie ← wären، ihr ← wärt. به فاعل هر جمله دقت کنید.",
+   "type": "gap",
+   "lines": true,
+   "text": "Es regnet schon wieder. Ich {wäre} jetzt gern in Spanien.\nDu arbeitest so viel. {Wärst} du nicht lieber zu Hause?\nMeine Eltern {wären} gern hier bei uns in Deutschland.\nWir sind im Büro, aber wir {wären} lieber im Park.\nLena ist krank. Sie {wäre} lieber gesund.\nIhr seid immer so gestresst. {Wärt} ihr nicht lieber im Urlaub?\nWo {wären} Sie jetzt am liebsten, Frau Haidari?"
+  },
+  {
+   "id": "e12",
+   "ub": "B 14",
+   "sec": "Grammatik",
+   "tag": "konjunktiv2",
+   "t": "Wo wärst du am liebsten?",
+   "h": "Bilden Sie Sätze.",
+   "en": "Build the sentences.",
+   "fa": "جمله بسازید.",
+   "rule": "wäre is the conjugated verb in position 2 (or position 1 in a yes/no question). gern / lieber / am liebsten come after the verb and the subject.",
+   "ruleFa": "wäre فعل صرف‌شده است و در جای دوم جمله می‌آید. در سوال بلی/نه در جای اول. gern، lieber و am liebsten بعد از فعل و فاعل می‌آیند.",
+   "type": "build",
+   "items": [
+    [
+     "Frage: Wo / du / jetzt am liebsten / sein?",
+     "Wo wärst du jetzt am liebsten"
+    ],
+    [
+     "Ich / am liebsten / in Kanada / sein",
+     "Ich wäre am liebsten in Kanada"
+    ],
+    [
+     "Wir / lieber / zu Hause / sein",
+     "Wir wären lieber zu Hause"
+    ],
+    [
+     "Mein Bruder / gern / Arzt / sein",
+     "Mein Bruder wäre gern Arzt"
+    ],
+    [
+     "Ja/Nein-Frage: Sie / nicht lieber / in Spanien / sein?",
+     "Wären Sie nicht lieber in Spanien"
+    ]
+   ]
+  },
+  {
+   "id": "e13",
+   "ub": "C 7 · C 8a · C 10b",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Was für ein netter Mensch!",
+   "h": "Ergänzen Sie die Adjektivendungen.",
+   "en": "Add the adjective endings.",
+   "fa": "پسوند صفت‌ها را بنویسید.",
+   "rule": "Nominative after ein/eine: der → ein …er (ein netter Mann), das → ein …es (ein großes Glück), die → eine …e (eine nette Frau). Plural without article → …e (nette Leute).",
+   "ruleFa": "در حالت Nominativ بعد از ein/eine: برای der ← ein …er، برای das ← ein …es، برای die ← eine …e. در جمع بدون حرف تعریف ← …e.",
+   "type": "gap",
+   "lines": true,
+   "text": "Was für ein nett{er} Mann! (der Mann)\nDas ist aber ein groß{es} Glück! (das Glück)\nFrau Popal ist eine sehr gut{e} Ärztin. (die Ärztin)\nEin lang{er} Spaziergang hilft bei Stress. (der Spaziergang)\nEin heiß{es} Bad ist auch gut. (das Bad)\nDas sind wirklich nett{e} Kollegen! (die Kollegen, Pl.)\nGrete ist eine glücklich{e} Frau. (die Frau)\nWas für ein spannend{er} Krimi! (der Krimi)"
+  },
+  {
+   "id": "e14",
+   "ub": "A 10 · C 3a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "exam": "A2",
+   "t": "Anzeigen und Aushänge",
+   "h": "Lesen Sie die Situationen und die Anzeigen. Welche Anzeige passt? Für eine Situation gibt es keine Anzeige.",
+   "en": "Read the situations and the ads. Which ad fits? One ad is not needed.",
+   "fa": "موقعیت‌ها و اعلان‌ها را بخوانید. کدام اعلان مناسب است؟ یک اعلان اضافه است.",
+   "rule": "Look for key information: time (bis, von … bis), day, and what the person needs (Zahnarzt, Apotheke, Kurs). Don't choose an ad only because one word is the same.",
+   "ruleFa": "به معلومات مهم دقت کنید: وقت مثل bis و von … bis، روز، و اینکه شخص چه لازم دارد. یک اعلان را فقط به خاطر یک کلمهٔ مشترک انتخاب نکنید.",
+   "type": "match",
+   "long": true,
+   "pairs": [
+    [
+     "Samira hat am Sonntag starke Zahnschmerzen. Ihr Zahnarzt hat am Wochenende keine Sprechstunde.",
+     "Notdienst für Zahnschmerzen: Samstag und Sonntag von 10 bis 18 Uhr, Tel. 0221 55 44 33."
+    ],
+    [
+     "Herr Wolf braucht abends um 21 Uhr noch ein Medikament gegen Fieber für sein Kind.",
+     "Apotheke am Markt: Heute Notdienst – geöffnet bis 8 Uhr morgen früh."
+    ],
+    [
+     "Rana ist oft gestresst und möchte lernen, wie man entspannt.",
+     "Neuer Kurs: Yoga gegen Stress, jeden Dienstag von 18 bis 19.30 Uhr im Gesundheitszentrum."
+    ],
+    [
+     "Ahmad liest gern Krimis und möchte die Bücher nicht selbst abholen.",
+     "Buchhandlung Seitenweise: Wir liefern Ihre Bücher kostenlos nach Hause!"
+    ],
+    [
+     "Die Familie Noori sucht für ihre Kinder eine Ärztin in der Nähe, auch für Termine am Nachmittag.",
+     "Kinderarztpraxis Dr. Lehmann: Sprechstunde Mo–Fr 8–12 Uhr und 15–18 Uhr. Neue Patienten willkommen!"
+    ]
+   ],
+   "extra": [
+    "Orthopädie-Praxis Dr. Klein: Bitte beachten Sie, die Praxis ist vom 1. bis 14. August geschlossen."
+   ]
+  }
+ ],
+ "listen": [
+  {
+   "id": "L1",
+   "title": "In der Apotheke",
+   "sub": "Dialogue · pharmacist and customer",
+   "lines": [
+    [
+     "T",
+     "Guten Tag, was kann ich für Sie tun?"
+    ],
+    [
+     "C",
+     "Guten Tag. Ich habe seit gestern Halsschmerzen und Husten. Können Sie mir etwas empfehlen?"
+    ],
+    [
+     "T",
+     "Haben Sie auch Fieber?"
+    ],
+    [
+     "C",
+     "Nein, Fieber habe ich nicht. Aber ich bin sehr müde."
+    ],
+    [
+     "T",
+     "Dann nehmen Sie diese Tabletten. Dreimal täglich eine, immer nach dem Essen. Maximal drei pro Tag, bitte."
+    ],
+    [
+     "C",
+     "Gut, das mache ich. Und was kostet das?"
+    ],
+    [
+     "T",
+     "Das macht 6,50 Euro. Trinken Sie auch viel Tee. Wenn es bis Montag nicht besser ist, gehen Sie bitte zum Arzt."
+    ],
+    [
+     "C",
+     "Vielen Dank. Auf Wiedersehen!"
+    ]
+   ],
+   "q": [
+    [
+     "Was hat der Kunde?",
+     [
+      "Kopfschmerzen und Fieber",
+      "Halsschmerzen und Husten",
+      "Magenschmerzen"
+     ],
+     1
+    ],
+    [
+     "Wie soll er die Tabletten nehmen?",
+     [
+      "Dreimal täglich nach dem Essen",
+      "Einmal täglich vor dem Essen",
+      "Zweimal täglich, morgens und abends"
+     ],
+     0
+    ],
+    [
+     "Was kosten die Tabletten?",
+     [
+      "5,60 Euro",
+      "16,50 Euro",
+      "6,50 Euro"
+     ],
+     2
+    ],
+    [
+     "Wann soll er zum Arzt gehen?",
+     [
+      "Sofort",
+      "Am Freitag",
+      "Wenn es bis Montag nicht besser ist"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "Was ist für Sie Glück?",
+   "sub": "Radio survey · three people",
+   "lines": [
+    [
+     "I",
+     "Glück? Für mich ist Glück, wenn meine Familie gesund ist. Gesundheit ist viel wichtiger als Geld. Ohne meine Kinder wäre ich nie glücklich."
+    ],
+    [
+     "C",
+     "Ich bin im Moment sehr gestresst, denn ich habe zwei Jobs. Ich wäre jetzt am liebsten im Urlaub in Spanien, am Meer. Das wäre für mich Glück!"
+    ],
+    [
+     "T",
+     "Ich lache gern und treffe oft Freunde. Ein langer Spaziergang am Sonntag mit meiner Freundin – das ist für mich Glück. Ich bin einfach ein optimistischer Mensch."
+    ]
+   ],
+   "statements": [
+    "Die Person findet Gesundheit wichtiger als Geld.",
+    "Die Person möchte mehr Geld verdienen.",
+    "Die Person wäre gern am Meer.",
+    "Die Person ist pessimistisch.",
+    "Für die Person sind Freunde und Spaziergänge wichtig.",
+    "Die Person hat keine Kinder."
+   ],
+   "key": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "Ein Anruf in der Arztpraxis",
+   "sub": "Phone call · receptionist and patient",
+   "lines": [
+    [
+     "I",
+     "Praxis Dr. Huber, guten Morgen!"
+    ],
+    [
+     "C",
+     "Guten Morgen, hier ist Reza Amiri. Ich brauche bitte einen Termin. Mein Rücken tut seit einer Woche weh."
+    ],
+    [
+     "I",
+     "Oh, das tut mir leid. Hatten Sie einen Unfall?"
+    ],
+    [
+     "C",
+     "Nein, ich arbeite viel am Computer. Ich glaube, ich sitze zu viel."
+    ],
+    [
+     "I",
+     "Heute ist die Sprechstunde nur bis 12 Uhr, und wir haben leider keinen Termin mehr frei. Geht es morgen um 15 Uhr?"
+    ],
+    [
+     "C",
+     "Ja, das passt gut. Muss ich etwas mitbringen?"
+    ],
+    [
+     "I",
+     "Bringen Sie bitte Ihre Versichertenkarte mit. Vielleicht überweist Sie der Doktor dann zum Orthopäden."
+    ],
+    [
+     "C",
+     "Gut, vielen Dank. Bis morgen!"
+    ]
+   ],
+   "q": [
+    [
+     "Was hat Herr Amiri?",
+     [
+      "Rückenschmerzen",
+      "Zahnschmerzen",
+      "Grippe"
+     ],
+     0
+    ],
+    [
+     "Warum hat er Schmerzen?",
+     [
+      "Er hatte einen Unfall.",
+      "Er sitzt zu viel am Computer.",
+      "Er macht zu viel Sport."
+     ],
+     1
+    ],
+    [
+     "Wann ist sein Termin?",
+     [
+      "Heute um 12 Uhr",
+      "Morgen um 12 Uhr",
+      "Morgen um 15 Uhr"
+     ],
+     2
+    ],
+    [
+     "Was soll er mitbringen?",
+     [
+      "Die Versichertenkarte",
+      "Ein Rezept",
+      "Die Quittung"
+     ],
+     0
+    ]
+   ]
+  }
+ ],
+ "pron": {
+  "title": "Aussprache: Wortakzent",
+  "en": "In German most words have the stress on the first syllable (Unfall, Sprechstunde). But many words from other languages have the stress near the end: Rezept, Apotheke, Medikament, Integration. Listen and choose the stressed syllable.",
+  "fa": "در آلمانی بیشتر کلمه‌ها تکیه را روی هجای اول دارند: Unfall، Sprechstunde. ولی بسیاری از کلمه‌هایی که از زبان‌های دیگر آمده‌اند تکیه را نزدیک آخر کلمه دارند: Rezept، Apotheke، Medikament، Integration. گوش کنید و هجای تکیه‌دار را انتخاب کنید.",
+  "opts": [
+   "1. Silbe",
+   "2. Silbe",
+   "3. Silbe",
+   "4. Silbe"
+  ],
+  "items": [
+   [
+    "Unfall",
+    "1. Silbe"
+   ],
+   [
+    "Sprechstunde",
+    "1. Silbe"
+   ],
+   [
+    "Gesundheit",
+    "2. Silbe"
+   ],
+   [
+    "Rezept",
+    "2. Silbe"
+   ],
+   [
+    "Arztpraxis",
+    "1. Silbe"
+   ],
+   [
+    "Apotheke",
+    "3. Silbe"
+   ],
+   [
+    "Medikament",
+    "4. Silbe"
+   ],
+   [
+    "Quittung",
+    "1. Silbe"
+   ],
+   [
+    "optimistisch",
+    "3. Silbe"
+   ],
+   [
+    "Orthopäde",
+    "3. Silbe"
+   ],
+   [
+    "Akzeptanz",
+    "3. Silbe"
+   ],
+   [
+    "Integration",
+    "4. Silbe"
+   ]
+  ]
+ },
+ "dict": [
+  "Die Sprechstunde ist von acht bis zwölf Uhr.",
+  "Mein Rücken tut weh, und ich habe Kopfschmerzen.",
+  "Nehmen Sie die Tabletten dreimal täglich nach dem Essen.",
+  "Die Australier sind glücklicher als die Deutschen.",
+  "Ich wäre jetzt am liebsten bei meiner Familie.",
+  "Ein langer Spaziergang hilft mir am besten bei Stress."
+ ],
+ "writing": {
+  "task": "Sie sind krank und können diese Woche nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Kursleiterin, Frau Schneider, eine E-Mail (40–70 Wörter): Was fehlt Ihnen? Seit wann sind Sie krank? Bis wann müssen Sie zu Hause bleiben? Bitten Sie um die Hausaufgaben.",
+  "en": "You are ill and can't come to the German course this week. Write an e-mail to your teacher, Ms Schneider (40–70 words): What's wrong with you? Since when have you been ill? Until when do you have to stay at home? Ask for the homework.",
+  "fa": "شما مریض هستید و این هفته به کورس آلمانی آمده نمی‌توانید. به استاد کورس، خانم شنایدر، یک ایمیل بنویسید، 40 تا 70 کلمه: چه تکلیف دارید؟ از کی مریض هستید؟ تا کی باید در خانه بمانید؟ کارخانگی را از او بخواهید.",
+  "min": 40,
+  "max": 70,
+  "model": "Liebe Frau Schneider,\nleider kann ich diese Woche nicht zum Deutschkurs kommen. Ich bin krank und habe Grippe. Seit Sonntag habe ich Fieber und Halsschmerzen, und mein Kopf tut weh. Meine Hausärztin sagt, ich muss bis Freitag zu Hause bleiben. Können Sie mir bitte die Hausaufgaben per E-Mail schicken? Am Montag bin ich hoffentlich wieder gesund.\nViele Grüße\nFarida Ahmadi",
+  "checks": [
+   [
+    "A greeting (Liebe / Sehr geehrte / Hallo)",
+    "\\b(liebe|lieber|sehr geehrte|hallo)\\b"
+   ],
+   [
+    "Say what is wrong (krank, Grippe, …schmerzen, tut weh)",
+    "(krank|grippe|schmerzen|tut weh|fieber)"
+   ],
+   [
+    "Since when (seit)",
+    "\\bseit\\b"
+   ],
+   [
+    "Until when (bis)",
+    "\\bbis\\b"
+   ],
+   [
+    "Ask for the homework",
+    "hausaufgabe"
+   ],
+   [
+    "A closing (Viele Grüße / Liebe Grüße)",
+    "gr(ü|ue)(ß|ss)e"
+   ]
+  ]
+ },
+ "speaking": [
+  {
+   "task": "Was bedeutet Glück für Sie? Was macht Sie glücklich? Wo wären Sie jetzt am liebsten und warum?",
+   "en": "What does happiness mean to you? What makes you happy? Where would you most like to be now and why?",
+   "fa": "خوشبختی برای شما چه معنا دارد؟ چه چیز شما را خوش‌حال می‌کند؟ حالا بیشتر از همه دوست داشتید کجا باشید و چرا؟",
+   "redemittel": [
+    "Für mich bedeutet Glück …",
+    "Ich bin glücklich, wenn …",
+    "Am glücklichsten bin ich …",
+    "Ich wäre jetzt am liebsten in/bei …",
+    "…, weil …"
+   ],
+   "model": "Für mich bedeutet Glück: Ich bin gesund und habe Zeit für meine Familie. Ich bin glücklich, wenn meine Kinder lachen. Am glücklichsten bin ich am Wochenende, dann machen wir zusammen einen Spaziergang. Ich wäre jetzt am liebsten bei meinen Eltern in Herat, weil ich sie schon lange nicht gesehen habe."
+  },
+  {
+   "task": "Vergleichen Sie Ihr Heimatland und Deutschland: das Wetter, die Städte, das Essen, die Menschen. Was ist gleich, was ist anders?",
+   "en": "Compare your home country and Germany: the weather, the cities, the food, the people. What is the same, what is different?",
+   "fa": "کشور خود را با آلمان مقایسه کنید: هوا، شهرها، غذا و مردم. چه چیز یکسان است و چه چیز فرق دارد؟",
+   "redemittel": [
+    "In … ist es wärmer / kälter als in …",
+    "… ist größer / kleiner als …",
+    "Die Menschen in … sind genauso … wie …",
+    "Am besten gefällt mir …",
+    "Ich finde … schöner als …"
+   ],
+   "model": "In Afghanistan ist es im Sommer viel heißer als in Deutschland. Kabul ist ungefähr so groß wie Berlin, aber die Stadt ist lauter. Das Essen in Afghanistan finde ich besser als hier, besonders den Reis. Die Menschen in Deutschland sind genauso freundlich wie in Afghanistan, aber sie haben weniger Zeit. Am besten gefallen mir hier die Parks."
+  }
+ ],
+ "contrast": [
+  {
+   "de": "Kabul ist größer als Herat.",
+   "en": "Kabul is bigger than Herat.",
+   "fa": "کابل از هرات بزرگ‌تر است.",
+   "note": "German puts the comparative (größer) first and als + the second thing after it. Dari puts «از» + the second thing before the comparative: «از هرات بزرگ‌تر». German -er = Dari «تر».",
+   "noteFa": "در آلمانی اول صفت مقایسه‌ای می‌آید: größer، و بعد als و چیز دوم. در دری «از» و چیز دوم پیش از صفت می‌آید: «از هرات بزرگ‌تر». پسوند -er در آلمانی مثل «تر» در دری است."
+  },
+  {
+   "de": "Das ist ein netter Mann.",
+   "en": "That is a nice man.",
+   "fa": "این یک مرد مهربان است.",
+   "note": "In German the adjective comes before the noun and gets an ending that shows the gender (ein netter Mann, ein großes Glück, eine nette Frau). In Dari the adjective comes after the noun with «ـِ» and never changes.",
+   "noteFa": "در آلمانی صفت پیش از اسم می‌آید و پسوندی می‌گیرد که جنس اسم را نشان می‌دهد: ein netter Mann، ein großes Glück، eine nette Frau. در دری صفت بعد از اسم می‌آید و هیچ وقت تغییر نمی‌کند: «مرد مهربان»، «زن مهربان»."
+  }
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Forum",
+   "title": "Was hilft euch bei Stress?",
+   "text": "Mina, 34: Ich arbeite als Krankenschwester im Krankenhaus und bin oft gestresst. Nach der Arbeit mache ich am liebsten einen Spaziergang im Park. Nach zwanzig Minuten bin ich viel entspannter als vorher. Am Wochenende nehme ich gern ein heißes Bad.\n\nJawad, 27: Bei mir ist es anders. Ich studiere und habe im Moment viele Prüfungen. Sport hilft mir mehr als alles andere. Ich spiele dreimal pro Woche Fußball mit Freunden. Danach schlafe ich besser, und mein Kopf ist frei. Ehrlich gesagt: Ich wäre jetzt lieber am Strand als in der Bibliothek!\n\nHelga, 68: Früher war ich Lehrerin und hatte viel Stress. Heute bin ich glücklicher als damals. Mein Geheimnis? Ich lache viel, treffe jeden Tag Freunde und lese gern Krimis. Ein gutes Buch ist für mich genauso wichtig wie gutes Essen. Und wenn ich Kopfschmerzen habe, gehe ich früh ins Bett. Das hilft am besten.",
+   "gloss": [
+    [
+     "Krankenschwester",
+     "nurse",
+     "نرس"
+    ],
+    [
+     "gestresst",
+     "stressed",
+     "تحت فشار"
+    ],
+    [
+     "entspannter",
+     "more relaxed",
+     "آرام‌تر"
+    ],
+    [
+     "Prüfungen",
+     "exams",
+     "امتحان‌ها"
+    ],
+    [
+     "Ehrlich gesagt",
+     "to be honest",
+     "راستش را بگویم"
+    ],
+    [
+     "Bibliothek",
+     "library",
+     "کتابخانه"
+    ],
+    [
+     "damals",
+     "back then",
+     "در آن وقت"
+    ],
+    [
+     "Geheimnis",
+     "secret",
+     "راز"
+    ],
+    [
+     "Krimis",
+     "crime novels",
+     "داستان‌های جنایی"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Mina arbeitet in einem Krankenhaus.",
+       true
+      ],
+      [
+       "Nach einem Spaziergang ist Mina gestresster als vorher.",
+       false
+      ],
+      [
+       "Jawad spielt jeden Tag Fußball.",
+       false
+      ],
+      [
+       "Jawad wäre jetzt gern am Strand.",
+       true
+      ],
+      [
+       "Helga ist heute glücklicher als früher.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was macht Mina am Wochenende gegen Stress?",
+       [
+        "Sie spielt Fußball.",
+        "Sie nimmt ein heißes Bad.",
+        "Sie liest Krimis."
+       ],
+       1
+      ],
+      [
+       "Was ist für Helga genauso wichtig wie gutes Essen?",
+       [
+        "Ein gutes Buch",
+        "Sport",
+        "Ein Spaziergang"
+       ],
+       0
+      ],
+      [
+       "Was macht Helga bei Kopfschmerzen?",
+       [
+        "Sie nimmt eine Tablette.",
+        "Sie geht zum Arzt.",
+        "Sie geht früh ins Bett."
+       ],
+       2
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie alt ist Jawad?",
+       "27/27 Jahre"
+      ],
+      [
+       "Was war Helga früher von Beruf?",
+       "Lehrerin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Infotext",
+   "title": "Krank in Deutschland – was tun?",
+   "text": "Sie sind krank und brauchen einen Arzt? Dann gehen Sie zuerst zu Ihrer Hausärztin oder zu Ihrem Hausarzt. Machen Sie am besten vorher einen Termin, am Telefon oder online. Viele Praxen haben von Montag bis Freitag Sprechstunde, oft von 8 bis 12 Uhr und von 15 bis 18 Uhr. Am Mittwochnachmittag sind viele Praxen geschlossen.\n\nBringen Sie immer Ihre Versichertenkarte mit. Die Ärztin untersucht Sie und schreibt Ihnen vielleicht ein Rezept. Mit dem Rezept gehen Sie in die Apotheke. Für viele Medikamente bezahlen Erwachsene eine Rezeptgebühr, normalerweise fünf bis zehn Euro. Kinder bis 18 Jahre bezahlen nichts.\n\nBrauchen Sie einen Spezialisten, zum Beispiel einen Orthopäden? Dann überweist Ihr Hausarzt Sie. Zum Zahnarzt können Sie ohne Überweisung gehen.\n\nUnd in der Nacht oder am Wochenende? Dann rufen Sie die Nummer 116 117 an. Ist es ein Notfall, zum Beispiel ein Unfall? Dann rufen Sie sofort die 112 an.",
+   "gloss": [
+    [
+     "vorher",
+     "beforehand",
+     "پیش از آن"
+    ],
+    [
+     "geschlossen",
+     "closed",
+     "بسته"
+    ],
+    [
+     "Versichertenkarte",
+     "health insurance card",
+     "کارت بیمهٔ صحی"
+    ],
+    [
+     "Erwachsene",
+     "adults",
+     "بزرگسالان"
+    ],
+    [
+     "normalerweise",
+     "normally",
+     "معمولاً"
+    ],
+    [
+     "Spezialisten",
+     "specialist",
+     "داکتر متخصص"
+    ],
+    [
+     "Überweisung",
+     "referral",
+     "راجع‌نامه، معرفی‌نامه"
+    ],
+    [
+     "Notfall",
+     "emergency",
+     "حالت عاجل"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Bei Krankheit geht man zuerst zum Hausarzt.",
+       true
+      ],
+      [
+       "Am Mittwochnachmittag haben alle Praxen Sprechstunde.",
+       false
+      ],
+      [
+       "Kinder bezahlen keine Rezeptgebühr.",
+       true
+      ],
+      [
+       "Für den Zahnarzt braucht man eine Überweisung.",
+       false
+      ],
+      [
+       "Bei einem Unfall ruft man die 112 an.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was bekommt man vielleicht vom Arzt?",
+       [
+        "Eine Quittung",
+        "Ein Rezept",
+        "Einen Termin in der Apotheke"
+       ],
+       1
+      ],
+      [
+       "Wann ruft man die Nummer 116 117 an?",
+       [
+        "Nachts oder am Wochenende",
+        "Bei einem Unfall",
+        "Für einen Termin beim Zahnarzt"
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Was muss man immer in die Praxis mitbringen?",
+       "die Versichertenkarte/Versichertenkarte"
+      ],
+      [
+       "Wie viel kostet die Rezeptgebühr normalerweise?",
+       "fünf bis zehn Euro/5 bis 10 Euro/5–10 Euro"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Beim Arzt",
+  "scene": "Sie fühlen sich nicht gut und sind in der Sprechstunde bei Ihrer Hausärztin, Dr. Krüger.",
+  "sceneEn": "You don't feel well and you are at your family doctor's, Dr. Krüger, during consulting hours.",
+  "sceneFa": "حال شما خوب نیست و در وقت ملاقات پیش داکتر فامیلی خود، داکتر کروگر، هستید.",
+  "turns": [
+   {
+    "p": "Guten Tag! Bitte nehmen Sie Platz. Was fehlt Ihnen denn?",
+    "voice": "T",
+    "task": "Say what is wrong: what hurts or what illness you have.",
+    "taskFa": "بگویید چه تکلیف دارید: کجای شما درد می‌کند یا چه مریضی دارید.",
+    "model": "Guten Tag, Frau Doktor. Mein Kopf tut weh, und ich habe Halsschmerzen.",
+    "need": [
+     [
+      "a complaint (… tut weh / …schmerzen / Grippe / krank)",
+      "(tut weh|tun weh|schmerzen|grippe|krank|fieber|husten)"
+     ]
+    ]
+   },
+   {
+    "p": "Oh, das tut mir leid. Seit wann haben Sie die Schmerzen?",
+    "voice": "T",
+    "task": "Say since when (seit + time).",
+    "taskFa": "بگویید از کی. از seit استفاده کنید.",
+    "model": "Seit drei Tagen. Am Montag war ich noch gesund.",
+    "need": [
+     [
+      "seit + time",
+      "\\bseit\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Haben Sie auch Fieber? Und sind Sie müde?",
+    "voice": "T",
+    "task": "Answer both questions (ja / nein, Fieber, müde).",
+    "taskFa": "به هر دو سوال جواب بدهید: بلی یا نه، تب، خسته.",
+    "model": "Nein, Fieber habe ich nicht, aber ich bin sehr müde.",
+    "need": [
+     [
+      "say something about Fieber",
+      "fieber"
+     ],
+     [
+      "say something about müde",
+      "m(ü|ue)de"
+     ]
+    ]
+   },
+   {
+    "p": "Ich schreibe Ihnen ein Rezept. Nehmen Sie die Tabletten dreimal täglich nach dem Essen. Haben Sie noch Fragen?",
+    "voice": "T",
+    "task": "Ask until when you have to stay at home (Bis wann …?).",
+    "taskFa": "بپرسید تا کی باید در خانه بمانید. از «Bis wann» استفاده کنید.",
+    "model": "Ja, bis wann muss ich zu Hause bleiben?",
+    "need": [
+     [
+      "ask bis wann / wie lange",
+      "(bis wann|wie lange)"
+     ]
+    ]
+   },
+   {
+    "p": "Bleiben Sie bitte bis Freitag zu Hause. Wenn es dann nicht besser ist, kommen Sie noch einmal.",
+    "voice": "T",
+    "task": "Thank the doctor and say goodbye.",
+    "taskFa": "از داکتر تشکر کنید و خداحافظی کنید.",
+    "model": "Gut, vielen Dank, Frau Doktor. Auf Wiedersehen!",
+    "need": [
+     [
+      "thank",
+      "(danke|dank)"
+     ],
+     [
+      "say goodbye",
+      "(auf wiedersehen|tsch(ü|ue)ss|bis (freitag|bald|dann))"
+     ]
+    ]
+   }
+  ]
+ }
+}

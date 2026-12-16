@@ -1,0 +1,1989 @@
+{
+ "n": 3,
+ "title": "Familie und Freunde",
+ "titleEn": "Family and friends",
+ "titleFa": "خانواده و دوستان",
+ "kb": [
+  31,
+  40
+ ],
+ "ub": [
+  36,
+  48
+ ],
+ "lws": [
+  48,
+  48
+ ],
+ "gx": 38,
+ "topics": [
+  "Grammatik: Präteritum: regelmäßige und unregelmäßige Verben | Konjunktiv II sollen | reziproke Verben | Wortbildung: un + Adjektiv",
+  "Wortschatz: Familie | Familientypen | Aussehen und Charakter | Freunde und soziale Medien",
+  "Aussprache: ei und ie | lange und kurze Vokale | Wortakzent in Komposita",
+  "A Familien: über seine Familie schreiben und sprechen",
+  "B Paare: Aussehen und Charakter, Wie hast du … kennengelernt?",
+  "C Freunde: Freunde, Bekannte und soziale Netzwerke",
+  "Xtra Lesen: Brief in die Zukunft"
+ ],
+ "cando": [
+  [
+   "Ich kann über meine Familie schreiben und sprechen.",
+   "Starten wir! 1–2, A 1–2, A 8–10",
+   "Starten wir! 1–2, A 1–2, A 8"
+  ],
+  [
+   "Ich kann Fragen zu einem Text formulieren.",
+   "A 7",
+   "A 7, A 9"
+  ],
+  [
+   "Ich kann mit sein und haben im Präteritum über die Vergangenheit sprechen.",
+   "A 11–12",
+   "A 11–12"
+  ],
+  [
+   "Ich kann das Aussehen und den Charakter von Personen beschreiben.",
+   "B 2–6",
+   "B 2–6"
+  ],
+  [
+   "Ich kann schreiben, wie ich meine Partnerin / meinen Partner kennengelernt habe.",
+   "B 7–9, B 13–14",
+   "B 7–10"
+  ],
+  [
+   "Ich kann über Ereignisse in der Vergangenheit schreiben.",
+   "B 11–12",
+   "B 11–12"
+  ],
+  [
+   "Ich kann über Freunde und Bekannte sprechen.",
+   "C 1–5",
+   "C 1–5"
+  ],
+  [
+   "Ich kann mich über soziale Netzwerke austauschen.",
+   "C 6–9",
+   "C 6–9"
+  ],
+  [
+   "Ich kann positiv oder negativ auf eine Meinung reagieren.",
+   "C 10, C 14",
+   "C 10"
+  ],
+  [
+   "Ich kann Tipps zum Umgang mit sozialen Medien geben.",
+   "C 11–13",
+   "C 11–14"
+  ]
+ ],
+ "cats": [
+  [
+   "familie",
+   "Familie",
+   "Family",
+   "خانواده"
+  ],
+  [
+   "charakter",
+   "über den Charakter sprechen",
+   "Talking about character",
+   "صحبت دربارهٔ اخلاق و شخصیت"
+  ],
+  [
+   "aussehen",
+   "über das Aussehen sprechen",
+   "Talking about appearance",
+   "صحبت دربارهٔ ظاهر"
+  ],
+  [
+   "medien",
+   "soziale Medien",
+   "Social media",
+   "رسانه‌های اجتماعی"
+  ],
+  [
+   "meinung",
+   "seine Meinung sagen",
+   "Giving your opinion",
+   "نظر خود را گفتن"
+  ]
+ ],
+ "vocab": [
+  [
+   "familie",
+   "der Enkel",
+   "-",
+   "grandson",
+   "نواسه",
+   "Mein Enkel besucht mich jeden Sonntag.",
+   "My grandson visits me every Sunday.",
+   "نواسه‌ام هر یک‌شنبه به دیدنم می‌آید."
+  ],
+  [
+   "familie",
+   "die Enkelin",
+   "-nen",
+   "granddaughter",
+   "نواسهٔ دختر",
+   "Meine Enkelin ist erst drei Jahre alt.",
+   "My granddaughter is only three years old.",
+   "نواسهٔ دخترم تنها سه سال دارد."
+  ],
+  [
+   "familie",
+   "der Onkel",
+   "-",
+   "uncle",
+   "کاکا یا ماما",
+   "Mein Onkel wohnt mit seiner Familie in Hamburg.",
+   "My uncle lives with his family in Hamburg.",
+   "کاکایم با خانواده‌اش در هامبورگ زندگی می‌کند."
+  ],
+  [
+   "familie",
+   "die Tante",
+   "-n",
+   "aunt",
+   "عمه یا خاله",
+   "Meine Tante kocht am besten in der Familie.",
+   "My aunt cooks best in the family.",
+   "خاله‌ام در خانواده از همه بهتر پخت‌وپز می‌کند."
+  ],
+  [
+   "familie",
+   "der Sohn",
+   "¨-e",
+   "son",
+   "پسر",
+   "Unser Sohn geht schon in die Schule.",
+   "Our son already goes to school.",
+   "پسر ما حالا به مکتب می‌رود."
+  ],
+  [
+   "familie",
+   "die Tochter",
+   "¨",
+   "daughter",
+   "دختر",
+   "Ihre Tochter studiert Medizin in Berlin.",
+   "Her daughter studies medicine in Berlin.",
+   "دخترش در برلین طب می‌خواند."
+  ],
+  [
+   "familie",
+   "der Cousin",
+   "-s",
+   "cousin (male)",
+   "پسرِ کاکا، ماما، عمه یا خاله",
+   "Mein Cousin und ich spielen zusammen Fußball.",
+   "My cousin and I play football together.",
+   "من و پسر کاکایم با هم فوتبال بازی می‌کنیم."
+  ],
+  [
+   "familie",
+   "die Cousine",
+   "-n",
+   "cousin (female)",
+   "دخترِ کاکا، ماما، عمه یا خاله",
+   "Meine Cousine hatte gestern Geburtstag.",
+   "My cousin had her birthday yesterday.",
+   "دختر خاله‌ام دیروز روز تولدش بود."
+  ],
+  [
+   "familie",
+   "die Verwandten (Pl.)",
+   "Pl.",
+   "relatives",
+   "خویشاوندان، اقارب",
+   "Am Wochenende besuchen wir unsere Verwandten.",
+   "At the weekend we visit our relatives.",
+   "آخر هفته به دیدن خویشاوندان خود می‌رویم."
+  ],
+  [
+   "familie",
+   "der Stammbaum",
+   "¨-e",
+   "family tree",
+   "شجرهٔ خانوادگی",
+   "Im Kurs zeichnen wir einen Stammbaum.",
+   "In the course we draw a family tree.",
+   "در کورس یک شجرهٔ خانوادگی رسم می‌کنیم."
+  ],
+  [
+   "familie",
+   "die Kernfamilie",
+   "-n",
+   "nuclear family",
+   "خانوادهٔ کوچک: پدر، مادر و فرزندان",
+   "Eine Kernfamilie sind Vater, Mutter und Kinder.",
+   "A nuclear family is father, mother and children.",
+   "خانوادهٔ کوچک یعنی پدر، مادر و فرزندان."
+  ],
+  [
+   "familie",
+   "die Multikulti-Familie",
+   "-n",
+   "multicultural family",
+   "خانوادهٔ چندفرهنگی",
+   "In unserer Multikulti-Familie sprechen wir drei Sprachen.",
+   "In our multicultural family we speak three languages.",
+   "در خانوادهٔ چندفرهنگی ما به سه زبان گپ می‌زنیم."
+  ],
+  [
+   "familie",
+   "die Patchwork-Familie",
+   "-n",
+   "blended family",
+   "خانوادهٔ مختلط با فرزندان ازدواج‌های قبلی",
+   "In einer Patchwork-Familie gibt es oft viele Kinder.",
+   "In a blended family there are often many children.",
+   "در یک خانوادهٔ مختلط اکثراً فرزندان زیادی هستند."
+  ],
+  [
+   "familie",
+   "schwanger",
+   "",
+   "pregnant",
+   "حامله",
+   "Meine Schwester ist schwanger und sehr glücklich.",
+   "My sister is pregnant and very happy.",
+   "خواهرم حامله است و بسیار خوش‌حال است."
+  ],
+  [
+   "familie",
+   "unglücklich",
+   "",
+   "unhappy",
+   "ناخوش، بدبخت",
+   "Er war in seiner Ehe lange unglücklich.",
+   "He was unhappy in his marriage for a long time.",
+   "او مدت زیادی در ازدواجش ناخوش بود."
+  ],
+  [
+   "familie",
+   "die Ausbildung",
+   "-en",
+   "vocational training",
+   "آموزش مسلکی",
+   "Die Ausbildung dauert drei Jahre.",
+   "The training takes three years.",
+   "آموزش مسلکی سه سال طول می‌کشد."
+  ],
+  [
+   "familie",
+   "eine Ausbildung machen",
+   "",
+   "to do vocational training",
+   "آموزش مسلکی دیدن",
+   "Mein Bruder macht eine Ausbildung als Koch.",
+   "My brother is training as a cook.",
+   "برادرم آموزش مسلکی آشپزی می‌بیند."
+  ],
+  [
+   "familie",
+   "die Kindergärtnerin",
+   "-nen",
+   "nursery teacher (female)",
+   "مربی کودکستان",
+   "Die Kindergärtnerin singt jeden Morgen mit den Kindern.",
+   "The nursery teacher sings with the children every morning.",
+   "مربی کودکستان هر صبح با کودکان آواز می‌خواند."
+  ],
+  [
+   "familie",
+   "der Kindergarten",
+   "¨",
+   "kindergarten, nursery",
+   "کودکستان",
+   "Unsere Tochter geht gern in den Kindergarten.",
+   "Our daughter likes going to kindergarten.",
+   "دختر ما با خوشی به کودکستان می‌رود."
+  ],
+  [
+   "familie",
+   "der Kinderwagen",
+   "-",
+   "pram, baby buggy",
+   "کراچی طفل",
+   "Das Baby schläft im Kinderwagen.",
+   "The baby is sleeping in the pram.",
+   "طفل در کراچی خواب است."
+  ],
+  [
+   "charakter",
+   "der Charakter",
+   "Sg.",
+   "character, personality",
+   "اخلاق، شخصیت",
+   "Sie hat einen sehr guten Charakter.",
+   "She has a very good character.",
+   "او اخلاق بسیار خوبی دارد."
+  ],
+  [
+   "charakter",
+   "streiten",
+   "stritt, hat gestritten",
+   "to argue, to quarrel",
+   "جنجال کردن، دعوا کردن",
+   "Meine Geschwister streiten oft über das Fernsehprogramm.",
+   "My siblings often argue about the TV programme.",
+   "خواهر و برادرانم اکثراً سر برنامهٔ تلویزیون جنجال می‌کنند."
+  ],
+  [
+   "charakter",
+   "traurig",
+   "",
+   "sad",
+   "غمگین",
+   "Nach dem Film war ich ein bisschen traurig.",
+   "After the film I was a bit sad.",
+   "بعد از فلم کمی غمگین بودم."
+  ],
+  [
+   "charakter",
+   "fröhlich",
+   "",
+   "cheerful, happy",
+   "خوش‌حال، خوش‌مشرب",
+   "Meine Oma ist immer fröhlich und lacht viel.",
+   "My grandma is always cheerful and laughs a lot.",
+   "مادرکلانم همیشه خوش‌حال است و زیاد می‌خندد."
+  ],
+  [
+   "charakter",
+   "unfreundlich",
+   "",
+   "unfriendly",
+   "بداخلاق، نامهربان",
+   "Der Kellner war heute sehr unfreundlich.",
+   "The waiter was very unfriendly today.",
+   "پیشخدمت امروز بسیار بداخلاق بود."
+  ],
+  [
+   "charakter",
+   "unsympathisch",
+   "",
+   "unpleasant, not likeable",
+   "ناخوشایند",
+   "Ich finde den neuen Kollegen unsympathisch.",
+   "I find the new colleague unpleasant.",
+   "همکار نو به نظرم ناخوشایند است."
+  ],
+  [
+   "charakter",
+   "faul",
+   "",
+   "lazy",
+   "تنبل",
+   "Am Sonntag bin ich gern faul.",
+   "On Sunday I like being lazy.",
+   "روز یک‌شنبه دوست دارم تنبلی کنم."
+  ],
+  [
+   "charakter",
+   "dumm",
+   "",
+   "stupid",
+   "احمق، بی‌عقل",
+   "Das war eine dumme Idee von mir.",
+   "That was a stupid idea of mine.",
+   "این یک فکر احمقانه از من بود."
+  ],
+  [
+   "charakter",
+   "fleißig",
+   "",
+   "hard-working",
+   "کوشا، زحمتکش",
+   "Meine Cousine ist sehr fleißig und lernt jeden Tag.",
+   "My cousin is very hard-working and studies every day.",
+   "دختر کاکایم بسیار کوشا است و هر روز درس می‌خواند."
+  ],
+  [
+   "charakter",
+   "intelligent",
+   "",
+   "intelligent",
+   "هوشیار، باهوش",
+   "Unser Sohn ist intelligent, aber manchmal faul.",
+   "Our son is intelligent but sometimes lazy.",
+   "پسر ما هوشیار است، اما گاهی تنبل است."
+  ],
+  [
+   "aussehen",
+   "das Aussehen",
+   "Sg.",
+   "appearance, looks",
+   "ظاهر، قیافه",
+   "Das Aussehen ist für mich nicht so wichtig.",
+   "Appearance is not so important to me.",
+   "ظاهر برای من چندان مهم نیست."
+  ],
+  [
+   "aussehen",
+   "nicht besonders",
+   "",
+   "not particularly",
+   "نه چندان",
+   "Der Film war nicht besonders gut.",
+   "The film was not particularly good.",
+   "فلم چندان خوب نبود."
+  ],
+  [
+   "aussehen",
+   "total",
+   "",
+   "totally, really",
+   "کاملاً، واقعاً",
+   "Deine neue Freundin ist total nett.",
+   "Your new girlfriend is really nice.",
+   "دوست‌دختر نوی تو واقعاً مهربان است."
+  ],
+  [
+   "aussehen",
+   "dick",
+   "",
+   "fat",
+   "چاق",
+   "Mein Kater ist ein bisschen zu dick.",
+   "My tomcat is a bit too fat.",
+   "پشک من کمی زیاد چاق است."
+  ],
+  [
+   "aussehen",
+   "schlank",
+   "",
+   "slim",
+   "لاغراندام، باریک",
+   "Meine Schwester ist groß und schlank.",
+   "My sister is tall and slim.",
+   "خواهرم قدبلند و لاغراندام است."
+  ],
+  [
+   "aussehen",
+   "hübsch",
+   "",
+   "pretty",
+   "مقبول",
+   "Auf dem Foto sieht deine Tochter sehr hübsch aus.",
+   "In the photo your daughter looks very pretty.",
+   "در عکس دخترت بسیار مقبول معلوم می‌شود."
+  ],
+  [
+   "aussehen",
+   "der Regenschirm",
+   "-e",
+   "umbrella",
+   "چتری",
+   "Es regnete, aber ich hatte keinen Regenschirm.",
+   "It was raining, but I had no umbrella.",
+   "باران می‌بارید، اما من چتری نداشتم."
+  ],
+  [
+   "aussehen",
+   "leihen",
+   "lieh, hat geliehen",
+   "to lend, to borrow",
+   "قرض دادن، به امانت دادن",
+   "Kannst du mir bitte dein Fahrrad leihen?",
+   "Can you lend me your bike, please?",
+   "لطفاً بایسکلت را به من قرض می‌دهی؟"
+  ],
+  [
+   "aussehen",
+   "der Bekannte",
+   "-n",
+   "acquaintance (male)",
+   "آشنا",
+   "Ein Bekannter hat mir die Wohnung gezeigt.",
+   "An acquaintance showed me the flat.",
+   "یک آشنا آپارتمان را به من نشان داد."
+  ],
+  [
+   "aussehen",
+   "die Bekannte",
+   "-n",
+   "acquaintance (female)",
+   "آشنا",
+   "Sie ist keine Freundin, nur eine Bekannte.",
+   "She is not a friend, only an acquaintance.",
+   "او دوستم نیست، فقط یک آشنا است."
+  ],
+  [
+   "aussehen",
+   "die Nachbarin",
+   "-nen",
+   "neighbour (female)",
+   "همسایه",
+   "Unsere Nachbarin hilft uns oft mit den Kindern.",
+   "Our neighbour often helps us with the children.",
+   "همسایهٔ ما اکثراً در کار کودکان کمک‌مان می‌کند."
+  ],
+  [
+   "aussehen",
+   "Indonesisch",
+   "",
+   "Indonesian (language)",
+   "زبان اندونیزیایی",
+   "Mein Mann lernt seit einem Jahr Indonesisch.",
+   "My husband has been learning Indonesian for a year.",
+   "شوهرم از یک سال به این طرف زبان اندونیزیایی می‌آموزد."
+  ],
+  [
+   "medien",
+   "niemand",
+   "",
+   "nobody",
+   "هیچ‌کس",
+   "Am Telefon war niemand.",
+   "Nobody was on the phone.",
+   "هیچ‌کس پشت تیلفون نبود."
+  ],
+  [
+   "medien",
+   "die meisten",
+   "Pl.",
+   "most (people)",
+   "بیشتر مردم، اکثر",
+   "Die meisten in meinem Kurs haben ein Smartphone.",
+   "Most people in my course have a smartphone.",
+   "بیشتر شاگردان کورس من موبایل هوشمند دارند."
+  ],
+  [
+   "medien",
+   "benutzen",
+   "",
+   "to use",
+   "استفاده کردن",
+   "Ich benutze mein Handy jeden Tag für WhatsApp.",
+   "I use my mobile every day for WhatsApp.",
+   "من هر روز از موبایلم برای واتس‌اپ استفاده می‌کنم."
+  ],
+  [
+   "medien",
+   "posten",
+   "",
+   "to post (online)",
+   "پست کردن، نشر کردن",
+   "Sie postet jeden Tag Fotos von ihrem Essen.",
+   "She posts photos of her food every day.",
+   "او هر روز عکس‌های غذایش را پست می‌کند."
+  ],
+  [
+   "medien",
+   "auf Facebook sein",
+   "",
+   "to be on Facebook",
+   "در فیسبوک بودن",
+   "Mein Opa ist jetzt auch auf Facebook.",
+   "My grandpa is now on Facebook too.",
+   "پدرکلانم حالا در فیسبوک هم است."
+  ],
+  [
+   "medien",
+   "vorsichtig",
+   "",
+   "careful",
+   "محتاط",
+   "Im Internet sollte man vorsichtig sein.",
+   "You should be careful on the internet.",
+   "در انترنت باید محتاط بود."
+  ],
+  [
+   "medien",
+   "gefährlich",
+   "",
+   "dangerous",
+   "خطرناک",
+   "Fotos von Kindern im Internet sind gefährlich.",
+   "Photos of children on the internet are dangerous.",
+   "عکس‌های کودکان در انترنت خطرناک است."
+  ],
+  [
+   "medien",
+   "auswählen",
+   "wählt aus, hat ausgewählt",
+   "to choose, to select",
+   "انتخاب کردن",
+   "Ich wähle nur zwei Fotos für Facebook aus.",
+   "I'm choosing only two photos for Facebook.",
+   "من فقط دو عکس برای فیسبوک انتخاب می‌کنم."
+  ],
+  [
+   "meinung",
+   "denken",
+   "dachte, hat gedacht",
+   "to think",
+   "فکر کردن",
+   "Ich dachte, du warst gestern im Kino.",
+   "I thought you were at the cinema yesterday.",
+   "فکر کردم دیروز در سینما بودی."
+  ],
+  [
+   "meinung",
+   "Ja, das glaube / finde ich auch.",
+   "",
+   "Yes, I think so too.",
+   "بلی، من هم همین فکر را می‌کنم.",
+   "Facebook ist praktisch. – Ja, das finde ich auch.",
+   "Facebook is practical. – Yes, I think so too.",
+   "فیسبوک کارآمد است. – بلی، من هم همین فکر را می‌کنم."
+  ],
+  [
+   "meinung",
+   "Ich denke / meine, das ist richtig. / das ist falsch.",
+   "",
+   "I think that's right. / that's wrong.",
+   "فکر می‌کنم این درست است. / این غلط است.",
+   "Kinder brauchen kein Handy. – Ich meine, das ist richtig.",
+   "Children don't need a mobile. – I think that's right.",
+   "کودکان به موبایل ضرورت ندارند. – فکر می‌کنم این درست است."
+  ],
+  [
+   "meinung",
+   "Du hast recht.",
+   "",
+   "You're right.",
+   "حق به جانب توست.",
+   "Du hast recht, wir sollten mehr zusammen machen.",
+   "You're right, we should do more together.",
+   "حق به جانب توست، باید بیشتر با هم وقت بگذرانیم."
+  ],
+  [
+   "meinung",
+   "Also, ich weiß nicht.",
+   "",
+   "Well, I don't know.",
+   "خوب، نمی‌دانم.",
+   "Alle Fotos posten? Also, ich weiß nicht.",
+   "Post all the photos? Well, I don't know.",
+   "همهٔ عکس‌ها را پست کنیم؟ خوب، نمی‌دانم."
+  ],
+  [
+   "meinung",
+   "antworten",
+   "",
+   "to answer, to reply",
+   "جواب دادن",
+   "Bitte antworte mir schnell auf meine Nachricht.",
+   "Please reply to my message quickly.",
+   "لطفاً زود به پیامم جواب بده."
+  ],
+  [
+   "meinung",
+   "der Brief",
+   "-e",
+   "letter",
+   "نامه",
+   "Ich schreibe meiner Oma einen langen Brief.",
+   "I'm writing my grandma a long letter.",
+   "برای مادرکلانم یک نامهٔ طولانی می‌نویسم."
+  ],
+  [
+   "meinung",
+   "die Zukunft",
+   "Sg.",
+   "future",
+   "آینده",
+   "In der Zukunft möchte ich als Kindergärtnerin arbeiten.",
+   "In the future I'd like to work as a nursery teacher.",
+   "در آینده می‌خواهم به حیث مربی کودکستان کار کنم."
+  ]
+ ],
+ "families": [
+  {
+   "c": "die Familie",
+   "w": [
+    "die Eltern (Pl.)",
+    "die Geschwister (Pl.)",
+    "die Großeltern (Pl.)",
+    "der Enkel / die Enkelin",
+    "die Verwandten (Pl.)",
+    "der Stammbaum"
+   ]
+  },
+  {
+   "c": "Kinder-",
+   "w": [
+    "das Kind",
+    "der Kindergarten",
+    "die Kindergärtnerin",
+    "der Kinderwagen",
+    "das Kinderbett",
+    "das Kinderzimmer"
+   ]
+  },
+  {
+   "c": "un- + Adjektiv",
+   "w": [
+    "glücklich – unglücklich",
+    "freundlich – unfreundlich",
+    "sympathisch – unsympathisch",
+    "höflich – unhöflich",
+    "gefährlich – ungefährlich"
+   ]
+  },
+  {
+   "c": "Gegenteile: Aussehen und Charakter",
+   "w": [
+    "dick – schlank",
+    "hübsch – hässlich",
+    "fleißig – faul",
+    "intelligent – dumm",
+    "fröhlich – traurig"
+   ]
+  },
+  {
+   "c": "Freunde und Bekannte",
+   "w": [
+    "der Freund / die Freundin",
+    "der Bekannte / die Bekannte",
+    "der Nachbar / die Nachbarin",
+    "der Kollege / die Kollegin",
+    "sich kennen",
+    "sich treffen"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "tag": "praeteritum",
+   "title": "Präteritum: regelmäßige und unregelmäßige Verben",
+   "en": "The Präteritum is a past tense used mainly in written stories, letters and reports; in speaking, sein and haben are almost always used in the Präteritum (war, hatte). Regular verbs add -te- to the stem (sagen → sagte; stems ending in -d/-t add -ete: reden → redete). Irregular verbs change the stem vowel and take no ending in the ich/er form (kommen → kam, sprechen → sprach); denken and kennen mix both (dachte, kannte). ich and er/sie/es always have the same form.",
+   "fa": "زمان گذشتهٔ ساده یعنی Präteritum بیشتر در قصه، نامه و گزارش نوشتاری به کار می‌رود. در گفتار برای sein و haben تقریباً همیشه همین شکل را استفاده می‌کنیم: war و hatte. فعل‌های باقاعده به ریشه ‎-te- اضافه می‌کنند: sagen ← sagte. اگر ریشه به d یا t ختم شود ‎-ete- می‌آید: reden ← redete. فعل‌های بی‌قاعده واکهٔ ریشه را تغییر می‌دهند و در شکل ich و er پسوند ندارند: kommen ← kam، sprechen ← sprach. denken و kennen هر دو حالت را دارند: dachte، kannte. شکل ich و er همیشه یکی است.",
+   "table": {
+    "head": [
+     "",
+     "sagen",
+     "reden",
+     "denken",
+     "kommen",
+     "sein",
+     "haben"
+    ],
+    "rows": [
+     [
+      "ich",
+      "sagte",
+      "redete",
+      "dachte",
+      "kam",
+      "war",
+      "hatte"
+     ],
+     [
+      "du",
+      "sagtest",
+      "redetest",
+      "dachtest",
+      "kamst",
+      "warst",
+      "hattest"
+     ],
+     [
+      "er/es/sie",
+      "sagte",
+      "redete",
+      "dachte",
+      "kam",
+      "war",
+      "hatte"
+     ],
+     [
+      "wir",
+      "sagten",
+      "redeten",
+      "dachten",
+      "kamen",
+      "waren",
+      "hatten"
+     ],
+     [
+      "ihr",
+      "sagtet",
+      "redetet",
+      "dachtet",
+      "kamt",
+      "wart",
+      "hattet"
+     ],
+     [
+      "sie/Sie",
+      "sagten",
+      "redeten",
+      "dachten",
+      "kamen",
+      "waren",
+      "hatten"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Gestern *war* ich bei meiner Tante.",
+     "Yesterday I was at my aunt's.",
+     "دیروز خانهٔ خاله‌ام *بودم*."
+    ],
+    [
+     "Wir *hatten* keine Lust auf die Party.",
+     "We didn't feel like going to the party.",
+     "ما حوصلهٔ مهمانی را *نداشتیم*."
+    ],
+    [
+     "Am Abend *regnete* es sehr stark.",
+     "In the evening it rained very hard.",
+     "شام باران بسیار شدید *بارید*."
+    ],
+    [
+     "Dann *kam* ein junger Mann und *sprach* mit mir.",
+     "Then a young man came and spoke to me.",
+     "بعد یک مرد جوان *آمد* و با من *گپ زد*."
+    ],
+    [
+     "Ich *kannte* niemanden auf der Party.",
+     "I didn't know anybody at the party.",
+     "در مهمانی هیچ‌کس را *نمی‌شناختم*."
+    ]
+   ],
+   "tip": "ich = er/sie/es in the Präteritum: ich kam – er kam, ich sagte – sie sagte. Learn irregular verbs in threes: kommen – kam – ist gekommen.",
+   "tipFa": "در Präteritum شکل ich و er یکی است: ich kam – er kam. فعل‌های بی‌قاعده را سه‌تایی یاد بگیرید: kommen – kam – ist gekommen."
+  },
+  {
+   "id": "g2",
+   "tag": "konjunktiv2",
+   "title": "Konjunktiv II von sollen: Tipps geben",
+   "en": "To give advice or tips, use the Konjunktiv II of sollen: ich/er sollte, du solltest, wir/sie sollten, ihr solltet. sollte is the conjugated verb in position 2; the main verb goes to the end of the sentence as an infinitive. It is softer and more polite than an imperative: Du solltest vorsichtig sein = You should be careful.",
+   "fa": "برای مشوره و نصیحت از شکل Konjunktiv II فعل sollen استفاده می‌کنیم: ich و er sollte، du solltest، wir و sie sollten، ihr solltet. sollte فعل صرف‌شده است و در جای دوم جمله می‌آید. فعل اصلی به شکل مصدر در آخر جمله قرار می‌گیرد. این شکل نرم‌تر و مؤدبانه‌تر از امر است. در دری هم می‌گوییم «بهتر است…» یا «باید…».",
+   "table": {
+    "head": [
+     "",
+     "sollen (Konjunktiv II)"
+    ],
+    "rows": [
+     [
+      "ich",
+      "sollte"
+     ],
+     [
+      "du",
+      "solltest"
+     ],
+     [
+      "er/es/sie",
+      "sollte"
+     ],
+     [
+      "wir",
+      "sollten"
+     ],
+     [
+      "ihr",
+      "solltet"
+     ],
+     [
+      "sie/Sie",
+      "sollten"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Du *solltest* nicht alle Fotos *posten*.",
+     "You shouldn't post all your photos.",
+     "بهتر است همهٔ عکس‌هایت را *پست نکنی*."
+    ],
+    [
+     "Ich *sollte* mehr Sport *machen*.",
+     "I should do more sport.",
+     "باید بیشتر ورزش *کنم*."
+    ],
+    [
+     "Ihr *solltet* im Internet vorsichtig *sein*.",
+     "You should be careful on the internet.",
+     "شما باید در انترنت محتاط *باشید*."
+    ],
+    [
+     "Wir *sollten* unsere Großeltern öfter *besuchen*.",
+     "We should visit our grandparents more often.",
+     "ما باید بیشتر به دیدن پدرکلان و مادرکلان خود *برویم*."
+    ]
+   ],
+   "tip": "sollte looks like the Präteritum of a regular verb (sag-te → soll-te). Verb bracket: solltest … posten.",
+   "tipFa": "sollte مثل گذشتهٔ یک فعل باقاعده ساخته می‌شود: sagte و sollte. فعل اصلی همیشه در آخر جمله می‌آید."
+  },
+  {
+   "id": "g3",
+   "tag": "reflexiv",
+   "title": "Reziproke Verben: uns, euch, sich",
+   "en": "Some verbs describe an action that two or more people do to each other: sich kennen, sich lieben, sich sehen, sich treffen, sich streiten. The pronoun means 'each other': wir → uns, ihr → euch, sie / man → sich. The verb has a plural subject (wir, ihr, sie) or man.",
+   "fa": "بعضی فعل‌ها کاری را نشان می‌دهند که دو یا چند نفر نسبت به یکدیگر انجام می‌دهند: sich kennen، sich lieben، sich sehen، sich treffen. ضمیر در این‌جا معنای «یکدیگر» یا «همدیگر» را دارد: wir ← uns، ihr ← euch، sie و man ← sich. در دری می‌گوییم «همدیگر را می‌شناسیم».",
+   "table": {
+    "head": [
+     "",
+     "Verb",
+     "Pronomen"
+    ],
+    "rows": [
+     [
+      "wir",
+      "kennen",
+      "uns"
+     ],
+     [
+      "ihr",
+      "kennt",
+      "euch"
+     ],
+     [
+      "sie",
+      "kennen",
+      "sich"
+     ],
+     [
+      "man",
+      "kennt",
+      "sich"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Wir *kennen* uns schon seit zehn Jahren.",
+     "We have known each other for ten years.",
+     "ما از ده سال به این طرف همدیگر را *می‌شناسیم*."
+    ],
+    [
+     "Lisa und Tom *lieben* sich sehr.",
+     "Lisa and Tom love each other very much.",
+     "لیزا و توم همدیگر را بسیار *دوست دارند*."
+    ],
+    [
+     "Wo *habt* ihr euch *kennengelernt*?",
+     "Where did you meet each other?",
+     "شما در کجا با همدیگر *آشنا شدید*؟"
+    ],
+    [
+     "Man *trifft* sich manchmal im Treppenhaus.",
+     "You meet each other now and then on the stairs.",
+     "گاهی در زینه‌ها همدیگر را *می‌بینیم*."
+    ]
+   ],
+   "tip": "Think 'each other': wir → uns, ihr → euch, sie/man → sich.",
+   "tipFa": "به «همدیگر» فکر کنید: wir با uns، ihr با euch، sie و man با sich."
+  },
+  {
+   "id": "g4",
+   "tag": "wortbildung",
+   "title": "Wortbildung: un- + Adjektiv",
+   "en": "The prefix un- turns many adjectives into their opposite, like English un-: freundlich → unfreundlich, glücklich → unglücklich, sympathisch → unsympathisch, höflich → unhöflich, gefährlich → ungefährlich. The stress moves to un-: UNfreundlich. Not every adjective works: the opposite of groß is klein, not *ungroß.",
+   "fa": "پیشوند un- بسیاری از صفت‌ها را به ضد آن‌ها تبدیل می‌کند، مثل «نا» یا «بی» در دری: freundlich ← unfreundlich یعنی مهربان ← نامهربان، glücklich ← unglücklich یعنی خوش‌بخت ← بدبخت. تأکید روی un- می‌افتد. همهٔ صفت‌ها این‌طور نیستند: ضد groß کلمهٔ klein است.",
+   "examples": [
+    [
+     "Der Verkäufer *war* sehr unfreundlich.",
+     "The shop assistant was very unfriendly.",
+     "فروشنده بسیار نامهربان *بود*."
+    ],
+    [
+     "Ich *finde* ihn total unsympathisch.",
+     "I find him really unpleasant.",
+     "به نظرم او واقعاً ناخوشایند *است*."
+    ],
+    [
+     "Meine Tante *war* in ihrer Ehe unglücklich.",
+     "My aunt was unhappy in her marriage.",
+     "خاله‌ام در ازدواجش ناخوش *بود*."
+    ],
+    [
+     "E-Mails im Büro *sind* total ungefährlich.",
+     "E-mails at the office are totally harmless.",
+     "ایمیل‌ها در دفتر کاملاً بی‌خطر *هستند*."
+    ]
+   ],
+   "tip": "un- = 'not': like English unfriendly, unhappy. Stress the un-!",
+   "tipFa": "un- یعنی «نا» یا «بی»: نامهربان، ناخوش. هنگام تلفظ روی un- تأکید کنید."
+  }
+ ],
+ "redemittel": [
+  {
+   "t": "über die Familie sprechen",
+   "items": [
+    "Ich habe … Geschwister.",
+    "Meine Eltern wohnen in …",
+    "Ich bin ledig / verheiratet.",
+    "Wie heißen deine Kinder?",
+    "Ist deine Schwester verheiratet?",
+    "Meine Familie kommt aus …"
+   ]
+  },
+  {
+   "t": "Aussehen und Charakter beschreiben",
+   "items": [
+    "Wie sieht … aus?",
+    "Er/Sie ist ziemlich groß / schlank.",
+    "Wie findest du …?",
+    "Ich finde, er sieht nett aus.",
+    "Sie ist nicht besonders groß.",
+    "Er ist total sympathisch."
+   ]
+  },
+  {
+   "t": "über das Kennenlernen sprechen",
+   "items": [
+    "Wie habt ihr euch kennengelernt?",
+    "Wir haben uns auf einer Party kennengelernt.",
+    "Das war vor … Jahren.",
+    "Wir kennen uns seit …",
+    "Er/Sie war total nett."
+   ]
+  },
+  {
+   "t": "auf eine Meinung reagieren",
+   "items": [
+    "Ja, das glaube / finde ich auch.",
+    "Ja, das stimmt.",
+    "Du hast recht.",
+    "Nein, das glaube / finde ich nicht.",
+    "Nein, das stimmt nicht.",
+    "Ich denke / meine, das ist falsch.",
+    "Also, ich weiß nicht."
+   ]
+  },
+  {
+   "t": "Tipps geben",
+   "items": [
+    "Du solltest …",
+    "Ihr solltet nicht …",
+    "Man sollte vorsichtig sein.",
+    "Was denkst / glaubst / meinst du?"
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "ub": "Starten wir! 2 · B 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wer ist das?",
+   "h": "Ordnen Sie zu.",
+   "en": "Match the descriptions to the family words.",
+   "fa": "توضیحات را با کلمه‌های خانوادگی وصل کنید.",
+   "rule": "Onkel/Tante = brother/sister of a parent; Cousin/Cousine = child of an uncle or aunt; Enkel/Enkelin = child of your son or daughter; Geschwister = brothers and sisters.",
+   "ruleFa": "Onkel و Tante برادر یا خواهر پدر و مادر هستند. Cousin و Cousine فرزندان کاکا، ماما، عمه یا خاله هستند. Enkelin فرزند پسر یا دختر شماست. Geschwister یعنی خواهران و برادران.",
+   "type": "match",
+   "pairs": [
+    [
+     "der Bruder von meiner Mutter",
+     "mein Onkel"
+    ],
+    [
+     "die Schwester von meinem Vater",
+     "meine Tante"
+    ],
+    [
+     "der Sohn von meinem Onkel",
+     "mein Cousin"
+    ],
+    [
+     "die Tochter von meiner Tante",
+     "meine Cousine"
+    ],
+    [
+     "die Tochter von meinem Sohn",
+     "meine Enkelin"
+    ],
+    [
+     "mein Bruder und meine Schwester",
+     "meine Geschwister"
+    ],
+    [
+     "meine Mutter und mein Vater",
+     "meine Eltern"
+    ]
+   ],
+   "extra": [
+    "meine Großeltern"
+   ]
+  },
+  {
+   "id": "e2",
+   "ub": "A 2a–d",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Familien und Familientypen",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌ها را از کادر در جای خالی بنویسید.",
+   "rule": "Read the context: a baby is coming → schwanger; father, mother, children → Kernfamilie; parents from different countries → Multikulti-Familie; children from earlier marriages → Patchwork-Familie.",
+   "ruleFa": "به معنای جمله توجه کنید: طفل در راه است یعنی schwanger. پدر، مادر و فرزندان یعنی Kernfamilie. پدر و مادر از کشورهای مختلف یعنی Multikulti-Familie. فرزندان از ازدواج‌های قبلی یعنی Patchwork-Familie.",
+   "type": "gap",
+   "bank": true,
+   "lines": true,
+   "text": "Lena bekommt im Mai ein Baby. Sie ist {schwanger}.\nMeine Tochter liebt Kinder. Sie möchte {Kindergärtnerin} werden.\nTim macht eine {Ausbildung} als Koch.\nVater, Mutter und zwei Kinder: Das ist eine {Kernfamilie}.\nMein Vater kommt aus Ghana, meine Mutter aus Polen. Wir sind eine {Multikulti-Familie}.\nPaul und Anna haben beide Kinder aus der ersten Ehe. Jetzt sind sie eine {Patchwork-Familie}.\nMeine Geschwister {streiten} oft, aber sie lieben sich.\nDie Ehe war nicht gut. Meine Tante war {unglücklich}."
+  },
+  {
+   "id": "e3",
+   "ub": "A 5",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Komposita mit Kinder-",
+   "h": "Ergänzen Sie die Wörter mit Kinder-.",
+   "en": "Fill in the compound nouns with Kinder-.",
+   "fa": "اسم‌های مرکب با Kinder- را در جای خالی بنویسید.",
+   "rule": "Kinder- + noun = a thing for children. The last word gives the article: der Garten → der Kindergarten, das Bett → das Kinderbett, der Wagen → der Kinderwagen.",
+   "ruleFa": "Kinder- با یک اسم یعنی چیزی برای کودکان. حرف تعریف را کلمهٔ آخر تعیین می‌کند: der Garten ← der Kindergarten، das Bett ← das Kinderbett.",
+   "type": "gap",
+   "bank": true,
+   "lines": true,
+   "text": "Das Baby schläft in seinem {Kinderbett}.\nWir fahren mit dem {Kinderwagen} in den Park.\nMein Sohn geht jeden Morgen in den {Kindergarten}.\nDie Kinder spielen im {Kinderzimmer}.\nAm Abend lese ich aus einem {Kinderbuch} vor.\nDie {Kindergärtnerin} heißt Frau Schulz und ist sehr nett."
+  },
+  {
+   "id": "e4",
+   "ub": "A 11c–e",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "sein und haben im Präteritum",
+   "h": "Was ist richtig? Wählen Sie.",
+   "en": "Choose the correct form of sein or haben in the Präteritum.",
+   "fa": "شکل درست sein یا haben را در زمان گذشته انتخاب کنید.",
+   "rule": "sein: war, warst, war, waren, wart, waren. haben: hatte, hattest, hatte, hatten, hattet, hatten. ich and er/sie/es have the same form.",
+   "ruleFa": "sein: war، warst، war، waren، wart، waren. haben: hatte، hattest، hatte، hatten، hattet، hatten. شکل ich و er یکی است.",
+   "type": "choice",
+   "lines": true,
+   "text": "Wo [warst*|wart|war] du gestern Abend?\nIch [hatte*|hattest|hatten] leider keine Zeit.\nWir [waren*|wart|war] am Wochenende bei meinen Eltern.\n[Hattet*|Hatten|Hattest] ihr Spaß auf der Party?\nMeine Großeltern [hatten*|hattet|hatte] ein kleines Haus in Herat.\nEs [war*|waren|warst] gestern sehr kalt.\nIhr [wart*|waren|war] doch im Kino, oder?\nMein Onkel [hatte*|hattet|hatten] früher eine Bäckerei."
+  },
+  {
+   "id": "e5",
+   "ub": "A 12b",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Meine Großeltern",
+   "h": "Ergänzen Sie sein oder haben im Präteritum.",
+   "en": "Fill in sein or haben in the Präteritum.",
+   "fa": "sein یا haben را به زمان گذشته در جای خالی بنویسید.",
+   "rule": "Find the subject first: Opa → war/hatte, sie / wir → waren/hatten, du → warst/hattest.",
+   "ruleFa": "اول فاعل را پیدا کنید: Opa با war یا hatte، sie و wir با waren یا hatten، du با warst یا hattest.",
+   "type": "gap",
+   "text": "Mein Opa {war} (sein) früher Lehrer in Herat. Meine Oma und er {hatten} (haben) fünf Kinder. Das Leben {war} (sein) nicht leicht, denn sie {hatten} (haben) nicht viel Geld. Aber die Familie {war} (sein) immer zusammen. Meine Mutter sagt oft: „Wir {hatten} (haben) wenig, aber wir {waren} (sein) glücklich.“ Und du? {Hattest} (haben) du auch eine große Familie?"
+  },
+  {
+   "id": "e6",
+   "ub": "B 9–10",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "exam": "A2",
+   "t": "Wie habt ihr euch kennengelernt?",
+   "h": "Lesen Sie den Forumsbeitrag. Richtig oder falsch?",
+   "en": "Read the forum post. True or false?",
+   "fa": "پست تالار گفت‌وگو را بخوانید. درست است یا غلط؟",
+   "rule": "Compare each statement with the text: Samira had no umbrella, the man lent her his umbrella, and she brought it back the next day.",
+   "ruleFa": "هر جمله را با متن مقایسه کنید: سمیرا چتری نداشت، مرد چتری خود را به او قرض داد و او روز بعد آن را پس برد.",
+   "type": "choice",
+   "lines": true,
+   "text": "Samira (34): Ich habe meinen Mann Daniel vor zehn Jahren in Köln kennengelernt. Es war ein Samstagabend im November, und es regnete stark. Ich wartete an der Haltestelle und hatte keinen Regenschirm. Da kam ein junger Mann und sagte: „Nehmen Sie meinen Schirm!“ Am nächsten Tag habe ich ihm den Schirm zurückgebracht. Wir redeten zwei Stunden in einem Café. Heute haben wir zwei Kinder.\nSamira hat Daniel in Köln kennengelernt. [richtig*|falsch]\nSie haben sich an einem Sonntag kennengelernt. [richtig|falsch*]\nSamira hatte einen Regenschirm dabei. [richtig|falsch*]\nDaniel hat Samira seinen Schirm geliehen. [richtig*|falsch]\nAm nächsten Tag waren sie zusammen in einem Café. [richtig*|falsch]\nSamira und Daniel haben drei Kinder. [richtig|falsch*]"
+  },
+  {
+   "id": "e7",
+   "ub": "B 4 · B 5a",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Gegenteile",
+   "h": "Ordnen Sie die Gegenteile zu.",
+   "en": "Match the opposites.",
+   "fa": "صفت‌های متضاد را با هم وصل کنید.",
+   "rule": "Learn adjectives in pairs of opposites: dick ↔ schlank, fleißig ↔ faul, intelligent ↔ dumm, fröhlich ↔ traurig.",
+   "ruleFa": "صفت‌ها را جفت‌جفت با ضد آن‌ها یاد بگیرید: چاق و لاغراندام، کوشا و تنبل، هوشیار و احمق، خوش‌حال و غمگین.",
+   "type": "match",
+   "pairs": [
+    [
+     "dick",
+     "schlank"
+    ],
+    [
+     "hübsch",
+     "hässlich"
+    ],
+    [
+     "fleißig",
+     "faul"
+    ],
+    [
+     "intelligent",
+     "dumm"
+    ],
+    [
+     "fröhlich",
+     "traurig"
+    ],
+    [
+     "groß",
+     "klein"
+    ],
+    [
+     "alt",
+     "jung"
+    ]
+   ]
+  },
+  {
+   "id": "e8",
+   "ub": "B 5",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Mit oder ohne un-?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Which fits? Choose the adjective with or without un-.",
+   "fa": "کدام مناسب است؟ صفت با un- یا بدون آن را انتخاب کنید.",
+   "rule": "un- makes the opposite: freundlich → unfreundlich. Read the first sentence: is it positive or negative?",
+   "ruleFa": "un- ضد صفت را می‌سازد: freundlich ← unfreundlich. جملهٔ اول را بخوانید: مثبت است یا منفی؟",
+   "type": "choice",
+   "lines": true,
+   "text": "Der Verkäufer sagt nie „Guten Tag“. Er ist [unfreundlich*|freundlich].\nAnna lacht viel und hilft allen. Sie ist sehr [sympathisch*|unsympathisch].\nHerr Weber hat keine Arbeit und keine Freunde. Er ist [unglücklich*|glücklich].\nMein Nachbar sagt nie „Danke“. Das ist [unhöflich*|höflich].\nIm Büro E-Mails schreiben ist total [ungefährlich*|gefährlich].\nMit dem Fahrrad auf der Autobahn fahren ist [gefährlich*|ungefährlich].\nWir haben ein Baby bekommen! Wir sind so [glücklich*|unglücklich]!"
+  },
+  {
+   "id": "e9",
+   "ub": "B 11 · B 12b",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Eine Party im Präteritum",
+   "h": "Ergänzen Sie die Verben im Präteritum.",
+   "en": "Fill in the verbs in the Präteritum.",
+   "fa": "فعل‌ها را به شکل Präteritum در جای خالی بنویسید.",
+   "rule": "Regular: stem + -te (feierte, sagte, wohnte); stem in -d/-t/-n after consonant: -ete (redete, regnete). Irregular: new stem without ending (kam, sprach); mixed: kannte, dachte.",
+   "ruleFa": "باقاعده: ریشه + ‎-te‎ مثل feierte، sagte. اگر ریشه به d یا t ختم شود: ‎-ete‎ مثل redete، regnete. بی‌قاعده: ریشهٔ نو بدون پسوند مثل kam، sprach. مختلط: kannte، dachte.",
+   "type": "gap",
+   "lines": true,
+   "text": "Am Samstag {feierte} meine Cousine ihren Geburtstag. (feiern)\nDraußen {regnete} es den ganzen Abend. (regnen)\nIch {kannte} nur zwei Leute auf der Party. (kennen)\nUm zehn Uhr {kam} endlich mein Freund Ali. (kommen)\nEr {sprach} mit allen Gästen. (sprechen)\nWir {redeten} lange über Musik und Filme. (reden)\nMein Bruder {sagte}: „Komm, wir tanzen!“ (sagen)\nIch {dachte}: Das ist eine tolle Party! (denken)\nFrüher {wohnte} meine Cousine in Kabul. (wohnen)"
+  },
+  {
+   "id": "e10",
+   "ub": "B 6",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Wie sieht er aus?",
+   "h": "Ordnen Sie das Gespräch.",
+   "en": "Put the conversation in the right order.",
+   "fa": "گفت‌وگو را به ترتیب درست بچینید.",
+   "rule": "Question → answer: Wie sieht … aus? → appearance; Wie findest du …? → opinion; Wo habt ihr euch kennengelernt? → place.",
+   "ruleFa": "هر سؤال جواب خود را دارد: Wie sieht … aus؟ دربارهٔ ظاهر است. Wie findest du …؟ دربارهٔ نظر است. Wo habt ihr euch kennengelernt؟ دربارهٔ جا است.",
+   "type": "order",
+   "items": [
+    "Wie sieht dein neuer Freund aus?",
+    "Er ist ziemlich groß und schlank.",
+    "Und wie findest du ihn?",
+    "Ich finde ihn total nett. Er ist auch sehr intelligent.",
+    "Wo habt ihr euch kennengelernt?",
+    "Auf einer Party bei meiner Cousine.",
+    "Toll! Ich möchte ihn bald kennenlernen."
+   ]
+  },
+  {
+   "id": "e11",
+   "ub": "C 4–5",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "Wir kennen uns.",
+   "h": "Ergänzen Sie uns, euch oder sich.",
+   "en": "Fill in uns, euch or sich.",
+   "fa": "uns، euch یا sich را در جای خالی بنویسید.",
+   "rule": "Reciprocal pronoun = 'each other': wir → uns, ihr → euch, sie (plural) and man → sich.",
+   "ruleFa": "ضمیر به معنای «همدیگر»: wir با uns، ihr با euch، sie جمع و man با sich.",
+   "type": "gap",
+   "lines": true,
+   "text": "Mein Mann und ich lieben {uns} sehr.\nLisa und Tom kennen {sich} seit der Schule.\nWir sehen {uns} morgen im Deutschkurs.\nMeine Nachbarn und ich? Man trifft {sich} manchmal im Treppenhaus.\nSeit wann kennt ihr {euch}?\nAnna und ihre Schwester verstehen {sich} sehr gut.\nWir treffen {uns} am Samstag im Café."
+  },
+  {
+   "id": "e12",
+   "ub": "C 8",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "alle, die meisten, viele, wenige, niemand",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌ها را از کادر در جای خالی بنویسید.",
+   "rule": "From 100% to 0%: alle → die meisten → viele → wenige → niemand. niemand takes a singular verb (niemand möchte).",
+   "ruleFa": "از صد فیصد تا صفر: alle ← die meisten ← viele ← wenige ← niemand. بعد از niemand فعل مفرد می‌آید: niemand möchte.",
+   "type": "gap",
+   "bank": true,
+   "lines": true,
+   "text": "{Alle} Menschen brauchen Freunde – wirklich jeder.\n{Niemand} möchte ohne Freunde leben.\nIn meinem Kurs sind zwanzig Leute. {Die meisten} sind auf Facebook, nur zwei nicht.\nNur {wenige} posten wirklich alle ihre Fotos.\nIch habe nicht wenige, sondern {viele} Freunde auf Instagram."
+  },
+  {
+   "id": "e13",
+   "ub": "C 12–13",
+   "sec": "Grammatik",
+   "tag": "konjunktiv2",
+   "t": "Tipps mit sollte",
+   "h": "Bilden Sie Sätze mit sollen im Konjunktiv II.",
+   "en": "Build sentences with sollen in the Konjunktiv II.",
+   "fa": "با شکل Konjunktiv II فعل sollen جمله بسازید.",
+   "rule": "Position 2: sollte/solltest/sollten/solltet; the infinitive goes to the end. nicht stands before the part it negates or before the infinitive.",
+   "ruleFa": "در جای دوم: sollte، solltest، sollten یا solltet. مصدر در آخر جمله می‌آید. nicht پیش از مصدر یا بخشی که منفی می‌شود قرار می‌گیرد.",
+   "type": "build",
+   "items": [
+    [
+     "du / vorsichtig sein (Du …)",
+     "Du solltest vorsichtig sein"
+    ],
+    [
+     "ich / mehr Sport machen (Ich …)",
+     "Ich sollte mehr Sport machen"
+    ],
+    [
+     "wir / unsere Großeltern besuchen (Wir …)",
+     "Wir sollten unsere Großeltern besuchen"
+    ],
+    [
+     "ihr / nur zwei Fotos posten (Ihr …)",
+     "Ihr solltet nur zwei Fotos posten"
+    ],
+    [
+     "Lena / heute zu Hause bleiben (Lena …)",
+     "Lena sollte heute zu Hause bleiben"
+    ],
+    [
+     "du / deine Adresse nicht posten (Du …)",
+     "Du solltest deine Adresse nicht posten"
+    ]
+   ]
+  },
+  {
+   "id": "e14",
+   "ub": "C 10",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Zustimmen oder widersprechen?",
+   "h": "Wie reagiert die Person? Wählen Sie.",
+   "en": "How does the person react: agree, disagree or unsure?",
+   "fa": "این شخص چطور واکنش نشان می‌دهد: موافق، مخالف یا نامطمئن؟",
+   "rule": "Agree: Ja, das glaube/finde ich auch. Ja, das stimmt. Du hast recht. Ich meine, das ist richtig. Disagree: Nein, das … nicht. Ich denke, das ist falsch. Unsure: Also, ich weiß nicht.",
+   "ruleFa": "موافقت: Ja, das finde ich auch، Du hast recht. مخالفت: Nein, das stimmt nicht، Ich denke, das ist falsch. نامطمئن: Also, ich weiß nicht.",
+   "type": "choice",
+   "lines": true,
+   "text": "Ja, das glaube ich auch. [zustimmen*|widersprechen|unsicher sein]\nNein, das finde ich nicht. [zustimmen|widersprechen*|unsicher sein]\nDu hast recht. [zustimmen*|widersprechen|unsicher sein]\nAlso, ich weiß nicht. [zustimmen|widersprechen|unsicher sein*]\nIch denke, das ist falsch. [zustimmen|widersprechen*|unsicher sein]\nJa, das stimmt. [zustimmen*|widersprechen|unsicher sein]\nNein, das stimmt nicht. [zustimmen|widersprechen*|unsicher sein]\nIch meine, das ist richtig. [zustimmen*|widersprechen|unsicher sein]"
+  }
+ ],
+ "listen": [
+  {
+   "id": "L1",
+   "title": "Wie haben sich deine Eltern kennengelernt?",
+   "sub": "Dialogue · two friends",
+   "lines": [
+    [
+     "T",
+     "Sag mal, Jonas, wie haben sich deine Eltern eigentlich kennengelernt?"
+    ],
+    [
+     "C",
+     "Das ist eine lustige Geschichte. Mein Vater war damals Student in Leipzig. Meine Mutter machte dort eine Ausbildung als Krankenschwester."
+    ],
+    [
+     "T",
+     "Und wo haben sie sich getroffen?"
+    ],
+    [
+     "C",
+     "Im Bus! Es regnete stark, und meine Mutter hatte keinen Regenschirm. Sie war total nass."
+    ],
+    [
+     "T",
+     "Oh nein! Und dann?"
+    ],
+    [
+     "C",
+     "Mein Vater sprach mit ihr und lieh ihr seinen Schirm. Am nächsten Tag hat sie ihm den Schirm zurückgebracht."
+    ],
+    [
+     "T",
+     "Wie romantisch! Und wann haben sie geheiratet?"
+    ],
+    [
+     "C",
+     "Zwei Jahre später. Jetzt sind sie schon dreißig Jahre verheiratet."
+    ]
+   ],
+   "q": [
+    [
+     "Was machte die Mutter von Jonas in Leipzig?",
+     [
+      "Sie studierte an der Universität.",
+      "Sie machte eine Ausbildung.",
+      "Sie arbeitete im Bus."
+     ],
+     1
+    ],
+    [
+     "Wo haben sich die Eltern kennengelernt?",
+     [
+      "im Bus",
+      "auf einer Party",
+      "an der Universität"
+     ],
+     0
+    ],
+    [
+     "Was hatte die Mutter nicht?",
+     [
+      "einen Regenschirm",
+      "eine Fahrkarte",
+      "ein Handy"
+     ],
+     0
+    ],
+    [
+     "Wie lange sind die Eltern schon verheiratet?",
+     [
+      "zwei Jahre",
+      "zwanzig Jahre",
+      "dreißig Jahre"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "Umfrage: Freunde auf Facebook",
+   "sub": "Radio survey · exam style (match the statements)",
+   "lines": [
+    [
+     "I",
+     "Ich bin seit fünf Jahren auf Facebook. Ich habe dort dreihundert Freunde, aber meine echten Freunde sind nur fünf oder sechs. Die meisten kenne ich gar nicht richtig. Facebook ist für mich nur ein Spiel."
+    ],
+    [
+     "C",
+     "Ich finde Facebook gefährlich. Meine Tochter postete früher alle Fotos, sogar unsere Adresse. Ich habe lange mit ihr geredet. Jetzt ist sie vorsichtiger."
+    ],
+    [
+     "T",
+     "Ich benutze Facebook jeden Tag, denn meine Familie wohnt in Kanada und in Australien. So sehen wir uns fast jeden Tag. Für mich ist das toll."
+    ]
+   ],
+   "statements": [
+    "Diese Person hat kein Facebook mehr.",
+    "Diese Person hat online viele Freunde, aber nur wenige echte Freunde.",
+    "Diese Person hat ihren Partner auf Facebook kennengelernt.",
+    "Diese Person bleibt online in Kontakt mit ihrer Familie.",
+    "Diese Person spricht über Gefahren im Internet.",
+    "Diese Person postet jeden Tag Fotos von ihrem Essen."
+   ],
+   "key": [
+    1,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "Nachricht von Tante Maria",
+   "sub": "Voicemail · family party",
+   "lines": [
+    [
+     "I",
+     "Hallo Sara, hier ist Tante Maria. Am Samstag feiern wir den achtzigsten Geburtstag von Opa."
+    ],
+    [
+     "I",
+     "Die ganze Familie kommt: deine Cousins aus Wien, Onkel Peter und auch die Enkelkinder. Wir essen um ein Uhr im Restaurant „Linde“."
+    ],
+    [
+     "I",
+     "Kannst du bitte einen Kuchen mitbringen? Und du solltest deinen Regenschirm nicht vergessen, denn am Samstag regnet es."
+    ],
+    [
+     "I",
+     "Opa freut sich schon sehr auf dich. Er hat gestern gesagt: „Sara war so lange nicht da!“"
+    ],
+    [
+     "I",
+     "Ruf mich bitte bis Donnerstag an. Tschüs und bis bald!"
+    ]
+   ],
+   "q": [
+    [
+     "Was feiert die Familie?",
+     [
+      "Opas Geburtstag",
+      "eine Hochzeit",
+      "ein Baby"
+     ],
+     0
+    ],
+    [
+     "Wann beginnt das Essen?",
+     [
+      "um elf Uhr",
+      "um ein Uhr",
+      "um drei Uhr"
+     ],
+     1
+    ],
+    [
+     "Was soll Sara mitbringen?",
+     [
+      "Blumen",
+      "einen Kuchen",
+      "Fotos"
+     ],
+     1
+    ],
+    [
+     "Bis wann soll Sara anrufen?",
+     [
+      "bis Mittwoch",
+      "bis Donnerstag",
+      "bis Samstag"
+     ],
+     1
+    ]
+   ]
+  }
+ ],
+ "pron": {
+  "title": "Aussprache: ei und ie",
+  "en": "In German, ei is pronounced like English 'eye' [ai] (mein, heiraten), but ie is a long [iː] like English 'see' (wie, spielen). Listen and decide: ei or ie?",
+  "fa": "در آلمانی ei مثل «آی» تلفظ می‌شود: mein، heiraten. اما ie یک «ای» کشیده است: wie، spielen. گوش کنید و تشخیص دهید: ei یا ie؟",
+  "opts": [
+   "ei [ai]",
+   "ie [iː]"
+  ],
+  "items": [
+   [
+    "heiraten",
+    "ei [ai]"
+   ],
+   [
+    "streiten",
+    "ei [ai]"
+   ],
+   [
+    "fleißig",
+    "ei [ai]"
+   ],
+   [
+    "leihen",
+    "ei [ai]"
+   ],
+   [
+    "schreiben",
+    "ei [ai]"
+   ],
+   [
+    "mein",
+    "ei [ai]"
+   ],
+   [
+    "spielen",
+    "ie [iː]"
+   ],
+   [
+    "viele",
+    "ie [iː]"
+   ],
+   [
+    "wie",
+    "ie [iː]"
+   ],
+   [
+    "lieben",
+    "ie [iː]"
+   ],
+   [
+    "Brief",
+    "ie [iː]"
+   ],
+   [
+    "niemand",
+    "ie [iː]"
+   ]
+  ]
+ },
+ "dict": [
+  "Meine Cousine war letztes Jahr in Wien.",
+  "Wir hatten am Wochenende keine Zeit für die Familie.",
+  "Mein Onkel macht eine Ausbildung als Koch.",
+  "Auf der Party kannte ich niemanden.",
+  "Du solltest nicht alle Fotos im Internet posten.",
+  "Meine Eltern kennen sich schon seit zwanzig Jahren."
+ ],
+ "writing": {
+  "task": "Schreiben Sie einen kurzen Text (40–70 Wörter): Wann und wo haben Sie Ihre Partnerin / Ihren Partner oder eine gute Freundin / einen guten Freund kennengelernt? Wie sieht sie / er aus? Wie ist ihr / sein Charakter? Verwenden Sie das Präteritum (war, hatte, kam …).",
+  "en": "Write a short text (40–70 words): When and where did you meet your partner or a good friend? What does she/he look like? What is her/his character like? Use the Präteritum (war, hatte, kam …).",
+  "fa": "یک متن کوتاه بنویسید، 40 تا 70 کلمه: همسر یا یک دوست خوب خود را چه وقت و در کجا شناختید؟ او چه ظاهری دارد؟ اخلاقش چطور است؟ از زمان گذشته استفاده کنید: war، hatte، kam.",
+  "min": 40,
+  "max": 70,
+  "model": "Ich habe meine Freundin Mina vor drei Jahren kennengelernt. Es war ein Montag im Deutschkurs in Hamburg. Ich kannte dort niemanden und war ein bisschen traurig. Dann kam Mina und sprach mit mir. Wir redeten lange über unsere Familien und lachten viel. Mina ist klein und schlank und hat lange schwarze Haare. Sie ist sehr fröhlich und fleißig. Heute sehen wir uns fast jeden Tag.",
+  "checks": [
+   [
+    "Präteritum of sein (war / waren)",
+    "\\bwar(en|st)?\\b"
+   ],
+   [
+    "Präteritum of another verb (kam, sprach, kannte, redete …)",
+    "\\b(kam|kamen|sprach|kannte|kannten|redete|redeten|sagte|dachte|lachten|hatte|hatten)\\b"
+   ],
+   [
+    "Says when (vor … Jahren / am …)",
+    "\\bvor\\s+\\w+\\s+(jahr|monat|woche)|\\bam\\s+\\w+"
+   ],
+   [
+    "Describes appearance",
+    "(groß|klein|schlank|dick|hübsch|haare)"
+   ],
+   [
+    "Describes character",
+    "(fröhlich|freundlich|nett|intelligent|fleißig|sympathisch|lustig)"
+   ]
+  ]
+ },
+ "speaking": [
+  {
+   "task": "Erzählen Sie über Ihre Familie: Wer gehört zu Ihrer Familie? Wo wohnen die Personen? Wie sind sie?",
+   "en": "Talk about your family: Who belongs to your family? Where do they live? What are they like?",
+   "fa": "دربارهٔ خانوادهٔ خود صحبت کنید: چه کسانی عضو خانوادهٔ شما هستند؟ آن‌ها در کجا زندگی می‌کنند؟ اخلاق‌شان چطور است؟",
+   "redemittel": [
+    "Ich habe … Geschwister.",
+    "Meine Eltern wohnen in …",
+    "Mein Bruder / Meine Schwester ist …",
+    "Ich bin ledig / verheiratet.",
+    "Wir sehen uns …"
+   ],
+   "model": "Meine Familie ist ziemlich groß. Ich habe zwei Brüder und eine Schwester. Meine Eltern wohnen in Mazar-e Sharif, aber meine Schwester wohnt mit ihrem Mann in Köln. Sie ist sehr fröhlich und fleißig. Mein kleiner Bruder ist intelligent, aber ein bisschen faul. Wir sehen uns nicht oft, aber wir telefonieren jede Woche."
+  },
+  {
+   "task": "Was denken Sie über Facebook und andere soziale Medien? Sagen Sie Ihre Meinung und geben Sie einen Tipp mit „sollte“.",
+   "en": "What do you think about Facebook and other social media? Give your opinion and a tip with 'sollte'.",
+   "fa": "دربارهٔ فیسبوک و رسانه‌های اجتماعی دیگر چه فکر می‌کنید؟ نظر خود را بگویید و با sollte یک مشوره بدهید.",
+   "redemittel": [
+    "Ich finde Facebook toll / gefährlich, weil …",
+    "Die meisten …",
+    "Man sollte vorsichtig sein.",
+    "Du solltest nicht …"
+   ],
+   "model": "Ich finde soziale Medien praktisch, weil meine Familie in Afghanistan wohnt. So sehen wir uns fast jeden Tag. Aber Facebook ist auch gefährlich. Viele posten ihre Adresse und alle Familienfotos. Das finde ich nicht gut. Man sollte vorsichtig sein. Du solltest nur wenige Fotos auswählen und nicht alles posten."
+  }
+ ],
+ "contrast": [
+  {
+   "de": "Wir kennen uns seit zehn Jahren.",
+   "en": "We have known each other for ten years.",
+   "fa": "ما از ده سال به این طرف همدیگر را می‌شناسیم.",
+   "note": "German uses the present tense with seit for something that is still going on; English needs the present perfect. 'Each other' is the short pronoun uns, which stands right after the verb.",
+   "noteFa": "در آلمانی با seit زمان حال به کار می‌رود، چون کار هنوز ادامه دارد؛ دری هم زمان حال را استفاده می‌کند. «همدیگر» در آلمانی ضمیر کوتاه uns است و درست بعد از فعل می‌آید."
+  },
+  {
+   "de": "Du solltest nicht alle Fotos posten.",
+   "en": "You shouldn't post all your photos.",
+   "fa": "بهتر است همهٔ عکس‌هایت را پست نکنی.",
+   "note": "German puts sollte in position 2 and the main verb (posten) at the very end; nicht comes before the part it negates. Dari puts the whole verb at the end and marks the negation on the verb itself (نکنی).",
+   "noteFa": "در آلمانی sollte در جای دوم و فعل اصلی posten در آخر جمله می‌آید و nicht پیش از بخشی که منفی می‌شود قرار می‌گیرد. در دری فعل کامل در آخر جمله است و نفی روی خود فعل می‌آید: «پست نکنی»."
+  }
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Brief",
+   "title": "Liebe Oma, …",
+   "text": "Liebe Oma,\n\nwie geht es dir? Uns geht es gut. Letzte Woche hatte ich Geburtstag, und wir feierten zu Hause. Die ganze Familie kam: Onkel Farid, Tante Laila und meine Cousins Omid und Samir. Nur du warst nicht da, das war ein bisschen traurig.\n\nIch mache jetzt eine Ausbildung als Kindergärtnerin. Die Arbeit im Kindergarten ist anstrengend, aber ich liebe die Kinder. Meine Kolleginnen sind sehr nett, nur die Chefin ist manchmal unfreundlich.\n\nUnd es gibt eine große Neuigkeit: Meine Schwester Nadia ist schwanger! Im März bekommst du also eine Urenkelin. Nadia und ihr Mann sind total glücklich.\n\nIch habe dir ein paar Fotos auf WhatsApp geschickt. Du solltest sie unbedingt ansehen. Auf einem Foto siehst du auch meinen Freund Jan. Er ist groß und schlank und sehr fröhlich.\n\nIch vermisse dich sehr!\n\nViele Grüße und Küsse\ndeine Mariam",
+   "gloss": [
+    [
+     "feierten",
+     "celebrated",
+     "جشن گرفتیم"
+    ],
+    [
+     "anstrengend",
+     "tiring, hard",
+     "خسته‌کن"
+    ],
+    [
+     "Kolleginnen",
+     "colleagues (female)",
+     "همکاران"
+    ],
+    [
+     "Neuigkeit",
+     "piece of news",
+     "خبر نو"
+    ],
+    [
+     "Urenkelin",
+     "great-granddaughter",
+     "کواسهٔ دختر"
+    ],
+    [
+     "unbedingt",
+     "definitely",
+     "حتماً"
+    ],
+    [
+     "vermisse",
+     "miss",
+     "دلم تنگ شده"
+    ],
+    [
+     "Küsse",
+     "kisses",
+     "بوسه‌ها"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Mariam hatte letzte Woche Geburtstag.",
+       true
+      ],
+      [
+       "Die Oma war auch auf der Party.",
+       false
+      ],
+      [
+       "Mariam arbeitet schon als Lehrerin in einer Schule.",
+       false
+      ],
+      [
+       "Nadia bekommt im März ein Baby.",
+       true
+      ],
+      [
+       "Mariams Freund ist klein und dick.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wie findet Mariam ihre Arbeit?",
+       [
+        "langweilig und leicht",
+        "anstrengend, aber schön",
+        "total gefährlich"
+       ],
+       1
+      ],
+      [
+       "Wer ist manchmal unfreundlich?",
+       [
+        "die Chefin",
+        "Tante Laila",
+        "Nadias Mann"
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie heißt Mariams Schwester?",
+       "Nadia"
+      ],
+      [
+       "Wie hat Mariam die Fotos geschickt?",
+       "auf WhatsApp/WhatsApp/mit WhatsApp"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Forum",
+   "title": "Echte Freunde oder Facebook-Freunde?",
+   "text": "Ben (19): Ich habe 450 Freunde auf Facebook und Instagram. Aber ehrlich? Die meisten kenne ich gar nicht. Gestern hatte ich ein Problem mit meiner Freundin, und niemand von diesen 450 Leuten hat mir geholfen. Nur mein alter Schulfreund Tim war für mich da.\n\nSabine (45): Ich bin nicht auf Facebook, denn ich finde es gefährlich. Viele Leute posten ihre Adresse, ihre Handynummer und alle Familienfotos. Das sollte man nicht machen! Meine Freunde treffe ich lieber im Café.\n\nHamid (28): Ich wohne seit drei Jahren in Deutschland. Meine Eltern und Geschwister sind in Afghanistan. Ohne soziale Medien sehe ich sie nie. Wir telefonieren jeden Sonntag mit Video, und die Kinder von meiner Schwester zeigen mir ihre Bilder. Für mich sind soziale Medien wichtig. Aber man sollte vorsichtig sein und gut auswählen: Was poste ich, was nicht?",
+   "gloss": [
+    [
+     "ehrlich",
+     "honestly",
+     "راستش"
+    ],
+    [
+     "geholfen",
+     "helped",
+     "کمک کرده"
+    ],
+    [
+     "Schulfreund",
+     "school friend",
+     "دوست مکتب"
+    ],
+    [
+     "Handynummer",
+     "mobile number",
+     "نمبر موبایل"
+    ],
+    [
+     "lieber",
+     "rather, preferably",
+     "ترجیحاً"
+    ],
+    [
+     "Geschwister",
+     "brothers and sisters",
+     "خواهران و برادران"
+    ],
+    [
+     "zeigen",
+     "show",
+     "نشان می‌دهند"
+    ],
+    [
+     "auswählen",
+     "choose",
+     "انتخاب کردن"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Ben kennt alle seine Facebook-Freunde gut.",
+       false
+      ],
+      [
+       "Tim hat Ben geholfen.",
+       true
+      ],
+      [
+       "Sabine ist auf Facebook.",
+       false
+      ],
+      [
+       "Hamids Familie lebt in Afghanistan.",
+       true
+      ],
+      [
+       "Hamid telefoniert jeden Tag mit seiner Familie.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Warum ist Sabine nicht auf Facebook?",
+       [
+        "Sie hat keine Zeit.",
+        "Sie findet es gefährlich.",
+        "Sie hat keine Freunde."
+       ],
+       1
+      ],
+      [
+       "Was ist Hamids Tipp?",
+       [
+        "Man sollte alle Fotos posten.",
+        "Man sollte vorsichtig sein.",
+        "Man sollte keine Videos machen."
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie viele Freunde hat Ben online?",
+       "450/vierhundertfünfzig"
+      ],
+      [
+       "Wo trifft Sabine ihre Freunde?",
+       "im Café/Café"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Auf dem Kursfest",
+  "scene": "Sie sind auf einem Fest von Ihrem Deutschkurs. Petra, eine neue Bekannte, fragt Sie nach Ihrer Familie.",
+  "sceneEn": "You are at a party of your German course. Petra, a new acquaintance, asks you about your family.",
+  "sceneFa": "شما در جشن کورس آلمانی خود هستید. پترا، یک آشنای نو، دربارهٔ خانواده‌تان از شما می‌پرسد.",
+  "turns": [
+   {
+    "p": "Hallo, ich bin Petra! Erzähl mal, hast du eine große Familie?",
+    "voice": "T",
+    "task": "Say how many brothers and sisters you have.",
+    "taskFa": "بگویید چند خواهر و برادر دارید.",
+    "model": "Ja, ich habe zwei Brüder und eine Schwester.",
+    "need": [
+     [
+      "brothers / sisters",
+      "brüder|bruder|schwester|geschwister"
+     ],
+     [
+      "verb haben",
+      "\\bhabe\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Und wo wohnt deine Familie?",
+    "voice": "T",
+    "task": "Say where your parents live.",
+    "taskFa": "بگویید پدر و مادرتان در کجا زندگی می‌کنند.",
+    "model": "Meine Eltern wohnen in Kabul, aber mein Bruder wohnt in Hamburg.",
+    "need": [
+     [
+      "parents",
+      "eltern|mutter|vater"
+     ],
+     [
+      "verb wohnen",
+      "wohn"
+     ]
+    ]
+   },
+   {
+    "p": "Bist du eigentlich verheiratet?",
+    "voice": "T",
+    "task": "Say if you are married or single.",
+    "taskFa": "بگویید متأهل هستید یا مجرد.",
+    "model": "Ja, ich bin seit fünf Jahren verheiratet.",
+    "need": [
+     [
+      "verheiratet / ledig",
+      "verheiratet|ledig|single"
+     ]
+    ]
+   },
+   {
+    "p": "Und wo warst du letztes Wochenende? Bei deiner Familie?",
+    "voice": "T",
+    "task": "Say where you were last weekend. Use 'war'.",
+    "taskFa": "بگویید آخر هفتهٔ گذشته کجا بودید. از war استفاده کنید.",
+    "model": "Ich war bei meinem Onkel in Berlin. Es war sehr schön.",
+    "need": [
+     [
+      "Präteritum war",
+      "\\bwar\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Meine Tochter postet alle Familienfotos auf Facebook. Was denkst du?",
+    "voice": "T",
+    "task": "React to her opinion and give a tip with 'sollte'.",
+    "taskFa": "به نظر او واکنش نشان دهید و با sollte یک مشوره بدهید.",
+    "model": "Also, ich weiß nicht. Sie sollte vorsichtig sein und nicht alle Fotos posten.",
+    "need": [
+     [
+      "tip with sollte",
+      "sollte"
+     ]
+    ]
+   }
+  ]
+ }
+}

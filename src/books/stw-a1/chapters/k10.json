@@ -1,0 +1,641 @@
+{
+  "n": 10,
+  "title": "Ich war noch nie …",
+  "titleEn": "I've never been …",
+  "titleFa": "من هرگز … نبوده‌ام",
+  "kb": [111, 120],
+  "ub": [155, 168],
+  "lws": [168, 168],
+  "gx": 118,
+  "topics": [
+    "Wortschatz: Jahreszeiten | Urlaub | Aktivitäten im Urlaub | Reiseziele | Übernachtungsmöglichkeiten",
+    "Grammatik: Perfekt: unregelmäßige Verben, Verben mit sein | Konjunktiv II (würde + Infinitiv) | Fragepronomen welch- im Nominativ | temporale Präposition im + Monat, Jahreszeit | lokale Präpositionen in, auf, nach",
+    "Kommunikation: sagen, wo man schon war und wohin man noch möchte | Wünsche ausdrücken | Informationen über ein Reiseziel erfragen | Übernachtungsmöglichkeiten benennen | über den letzten Urlaub berichten",
+    "Aussprache: sch, schp, scht",
+    "Starten wir! Urlaubsfotos · A Frühling, Sommer … · B Die Insel · C hotels.com",
+    "Xtra Lesen: Ich war noch nie … Kempinski Hotels"
+  ],
+  "cando": [
+    ["Ich kann Urlaubsorte und Aktivitäten im Urlaub benennen (der Strand, der Berg, segeln, wandern).", "Starten wir! 1–3 · A 1", "Starten wir! 1–3 · A 1–2a"],
+    ["Ich kann die Jahreszeiten nennen und sagen, wann ich gerne Urlaub mache (im Sommer, im Juli).", "A 2–5", "A 2b–5"],
+    ["Ich kann sagen, wo ich Urlaub mache und wohin ich fahre (in Spanien, auf Sylt, nach Rom).", "A 4 · A 6–7", "A 3a · A 6a"],
+    ["Ich kann Wünsche ausdrücken (Ich würde gerne mal nach Japan fliegen.).", "A 6–9", "A 6b–8b"],
+    ["Ich kann sagen, wo ich schon war und wo noch nie (Da war ich noch nie!).", "A 7 · A 10", "A 8–9"],
+    ["Ich kann ein Interview über ein Reiseziel verstehen und Fragen dazu stellen (Wo liegt …? Wie kommt man hin?).", "B 1–3", "B 1–3"],
+    ["Ich kann mit welch- nach Informationen fragen (Welche Insel ist das? Welcher Monat fehlt?).", "B 4–7", "B 4–7"],
+    ["Ich kann über meine Lieblingsorte sprechen und sagen, wohin ich gerne fahren würde.", "B 8–9", "B 8–9"],
+    ["Ich kann Übernachtungsmöglichkeiten benennen und kurze Hotelangebote verstehen (Pension, Doppelzimmer, Frühstücksbuffet).", "C 1–3", "C 1–3"],
+    ["Ich kann über meinen letzten Urlaub berichten und fragen, wie der Urlaub war (Wo warst du? Wie war's? Was hast du gemacht?).", "C 4–11 · Xtra Lesen", "C 4–11"]
+  ],
+  "cats": [
+    ["urlaub", "Urlaub machen", "Going on holiday", "رخصتی رفتن"],
+    ["weitere", "weitere Wörter", "More words", "کلمه‌های دیگر"],
+    ["jahr", "Jahreszeiten", "Seasons", "فصل‌ها"],
+    ["nacht", "übernachten", "Staying overnight", "شب ماندن"]
+  ],
+  "vocab": [
+    ["urlaub", "der Urlaub", "Sg.", "holiday, vacation", "رخصتی", "Im Sommer mache ich zwei Wochen Urlaub.", "In summer I take two weeks of holiday.", "در تابستان دو هفته رخصتی می‌گیرم."],
+    ["urlaub", "der Campingurlaub", "Sg.", "camping holiday", "رخصتی با خیمه", "Wir machen gerne Campingurlaub am See.", "We like going on camping holidays at the lake.", "ما خوش داریم رخصتی را با خیمه کنار جهیل بگذرانیم."],
+    ["urlaub", "in Urlaub", "", "on holiday", "در رخصتی", "Mein Chef ist im Juli in Urlaub.", "My boss is on holiday in July.", "مدیرم در ماه جولای در رخصتی است."],
+    ["urlaub", "nach Spanien / Madrid …", "", "to Spain / Madrid …", "به اسپانیا / مادرید …", "Im Mai fliegen wir nach Spanien.", "In May we're flying to Spain.", "در ماه می به اسپانیا پرواز می‌کنیم."],
+    ["urlaub", "Wo liegt …?", "", "Where is … (located)?", "… کجا موقعیت دارد؟", "Wo liegt Rügen? – In der Ostsee.", "Where is Rügen? – In the Baltic Sea.", "روگن کجا موقعیت دارد؟ – در بحیرهٔ بالتیک."],
+    ["urlaub", "eine Wanderung machen", "", "to go on a hike", "پیاده‌روی در طبیعت کردن", "Am Sonntag machen wir eine Wanderung.", "On Sunday we're going on a hike.", "روز یکشنبه در طبیعت پیاده‌روی می‌کنیم."],
+    ["urlaub", "der Berg", "-e", "mountain", "کوه", "In den Bergen kann man gut wandern.", "You can hike well in the mountains.", "در کوه‌ها می‌شود خوب پیاده‌روی کرد."],
+    ["urlaub", "die Insel", "-n", "island", "جزیره", "Mallorca ist eine Insel im Mittelmeer.", "Mallorca is an island in the Mediterranean.", "مایورکا یک جزیره در بحیرهٔ مدیترانه است."],
+    ["urlaub", "der Strand", "¨-e", "beach", "ساحل", "Wir sind jeden Tag an den Strand gegangen.", "We went to the beach every day.", "ما هر روز به ساحل رفتیم."],
+    ["urlaub", "der See", "-n", "lake", "جهیل", "Im Sommer schwimme ich gerne im See.", "In summer I like swimming in the lake.", "در تابستان خوش دارم در جهیل شنا کنم."],
+    ["urlaub", "der Wald", "¨-er", "forest, woods", "جنگل", "Im Herbst ist der Wald sehr schön.", "In autumn the forest is very beautiful.", "در خزان جنگل بسیار مقبول است."],
+    ["urlaub", "das Meer", "-e", "sea", "بحر", "Das Meer ist heute warm und ruhig.", "The sea is warm and calm today.", "بحر امروز گرم و آرام است."],
+    ["urlaub", "die Nordsee", "Sg.", "North Sea", "بحیرهٔ شمال", "Sylt und Föhr liegen in der Nordsee.", "Sylt and Föhr are in the North Sea.", "سیلت و فور در بحیرهٔ شمال موقعیت دارند."],
+    ["urlaub", "der Urlaubsort", "-e", "holiday destination", "جای رخصتی", "Kreta ist ein toller Urlaubsort.", "Crete is a great holiday destination.", "کریت یک جای عالی برای رخصتی است."],
+    ["urlaub", "der Ort", "-e", "place", "جای", "Der Ort ist klein, aber sehr schön.", "The place is small but very beautiful.", "این جای کوچک است، اما بسیار مقبول است."],
+    ["urlaub", "der Lieblingsort", "-e", "favourite place", "جای دلخواه", "Mein Lieblingsort ist der Strand.", "My favourite place is the beach.", "جای دلخواه من ساحل است."],
+    ["urlaub", "das Museum", "Museen", "museum", "موزیم", "In Berlin haben wir viele Museen besucht.", "In Berlin we visited many museums.", "در برلین از موزیم‌های زیادی دیدن کردیم."],
+    ["urlaub", "besichtigen", "hat besichtigt", "to visit, to see (sights)", "دیدن کردن، تماشا کردن", "In Rom besichtigen wir das Kolosseum.", "In Rome we're visiting the Colosseum.", "در روم از کولوسیوم دیدن می‌کنیم."],
+    ["urlaub", "segeln", "ist gesegelt", "to sail", "با کشتی بادبانی رفتن", "Auf dem Bodensee kann man segeln.", "You can go sailing on Lake Constance.", "در جهیل بودن‌زه می‌شود با کشتی بادبانی رفت."],
+    ["urlaub", "windsurfen", "", "to windsurf", "موج‌سواری با بادبان کردن", "Auf Sylt kann man gut windsurfen.", "On Sylt you can windsurf well.", "در سیلت می‌شود خوب موج‌سواری با بادبان کرد."],
+    ["urlaub", "Ski fahren", "", "to ski", "اسکی کردن", "Im Winter fahren wir in Österreich Ski.", "In winter we ski in Austria.", "در زمستان در اتریش اسکی می‌کنیم."],
+    ["urlaub", "Ich würde gerne mal nach …", "", "I'd like to go to … sometime", "دلم می‌خواهد یک بار به … بروم", "Ich würde gerne mal nach Japan fliegen.", "I'd like to fly to Japan sometime.", "دلم می‌خواهد یک بار به جاپان پرواز کنم."],
+    ["urlaub", "Da war ich nie!", "", "I've never been there!", "من هرگز آن‌جا نبوده‌ام!", "Paris? Da war ich nie! Ist es schön?", "Paris? I've never been there! Is it nice?", "پاریس؟ من هرگز آن‌جا نبوده‌ام! مقبول است؟"],
+    ["urlaub", "Wie war's?", "", "How was it?", "چطور بود؟", "Du warst in Wien? Wie war's?", "You were in Vienna? How was it?", "تو در ویانا بودی؟ چطور بود؟"],
+    ["weitere", "der Alltag", "Sg.", "everyday life, daily routine", "زندگی روزمره", "Mein Alltag ist nur Arbeit und Stress.", "My everyday life is just work and stress.", "زندگی روزمرهٔ من فقط کار و فشار است."],
+    ["weitere", "jeden Tag", "", "every day", "هر روز", "Im Urlaub schwimme ich jeden Tag.", "On holiday I swim every day.", "در رخصتی هر روز شنا می‌کنم."],
+    ["weitere", "der Typ", "-en", "type", "نوع، تیپ", "Ich bin ein Sommertyp. Ich liebe die Sonne.", "I'm a summer type. I love the sun.", "من آدم تابستانی هستم. آفتاب را دوست دارم."],
+    ["weitere", "früh", "", "early", "وقت، زود", "Im Urlaub stehe ich nicht früh auf.", "On holiday I don't get up early.", "در رخصتی وقت از خواب برنمی‌خیزم."],
+    ["weitere", "allein", "", "alone", "تنها", "Lena fährt allein nach Amsterdam.", "Lena is going to Amsterdam alone.", "لینا تنها به امستردام می‌رود."],
+    ["weitere", "der Rap", "-s", "rap", "رپ", "Der Rap über den Alltag ist lustig.", "The rap about everyday life is funny.", "رپ دربارهٔ زندگی روزمره خنده‌دار است."],
+    ["weitere", "Ist das nicht …?", "", "Isn't that …?", "آیا این … نیست؟", "Ist das nicht Mallorca? – Nein, Kreta.", "Isn't that Mallorca? – No, Crete.", "آیا این مایورکا نیست؟ – نی، کریت است."],
+    ["weitere", "Nein, das ist doch …", "", "No, that's …", "نی، این که … است", "Ist das Hawaii? – Nein, das ist doch Sylt!", "Is that Hawaii? – No, that's Sylt!", "این هاوایی است؟ – نی، این که سیلت است!"],
+    ["weitere", "welch-", "", "which", "کدام", "Welche Jahreszeit ist ideal für Kreta?", "Which season is ideal for Crete?", "کدام فصل برای کریت بهترین است؟"],
+    ["weitere", "wie lange", "", "how long", "چه مدت", "Wie lange warst du in Spanien? – Zwei Wochen.", "How long were you in Spain? – Two weeks.", "چه مدت در اسپانیا بودی؟ – دو هفته."],
+    ["weitere", "eigentlich", "", "actually", "در اصل، راستش", "Rügen ist eigentlich immer schön.", "Rügen is actually always beautiful.", "روگن در اصل همیشه مقبول است."],
+    ["weitere", "fehlen", "hat gefehlt", "to be missing", "کم بودن، نبودن", "Montag, Mittwoch … Welcher Tag fehlt?", "Monday, Wednesday … Which day is missing?", "دوشنبه، چهارشنبه … کدام روز کم است؟"],
+    ["jahr", "die Jahreszeit", "-en", "season", "فصل", "Das Jahr hat vier Jahreszeiten.", "The year has four seasons.", "سال چهار فصل دارد."],
+    ["jahr", "der Winter", "Sg.", "winter", "زمستان", "Im Winter ist es kalt und es schneit.", "In winter it's cold and it snows.", "در زمستان هوا سرد است و برف می‌بارد."],
+    ["jahr", "der Frühling", "Sg.", "spring", "بهار", "Im Frühling fahren wir nach Rom.", "In spring we're going to Rome.", "در بهار به روم می‌رویم."],
+    ["jahr", "der Sommer", "Sg.", "summer", "تابستان", "Der Sommer ist meine Lieblingsjahreszeit.", "Summer is my favourite season.", "تابستان فصل دلخواه من است."],
+    ["jahr", "der Herbst", "Sg.", "autumn, fall", "خزان", "Im Herbst ist es kühl und windig.", "In autumn it's cool and windy.", "در خزان هوا خنک است و باد می‌وزد."],
+    ["jahr", "im Winter / Sommer …", "", "in winter / summer …", "در زمستان / تابستان …", "Im Sommer gehen wir oft an den Strand.", "In summer we often go to the beach.", "در تابستان اکثراً به ساحل می‌رویم."],
+    ["weitere", "der Wochentag", "-e", "day of the week", "روز هفته", "Welcher Wochentag ist heute? – Freitag.", "What day of the week is it today? – Friday.", "امروز کدام روز هفته است؟ – جمعه."],
+    ["weitere", "der Kilometer", "-", "kilometre", "کیلومتر", "Der Strand ist zehn Kilometer lang.", "The beach is ten kilometres long.", "ساحل ده کیلومتر طول دارد."],
+    ["weitere", "der Film", "-e", "film", "فلم", "Gestern habe ich einen Film gesehen.", "Yesterday I watched a film.", "دیروز یک فلم دیدم."],
+    ["weitere", "schon", "", "already, ever", "قبلاً، تا حالا", "Warst du schon in Italien?", "Have you ever been to Italy?", "آیا تا حالا در ایتالیا بوده‌ای؟"],
+    ["weitere", "gerade", "", "just (now)", "تازه، همین حالا", "Anna ist gerade aus dem Urlaub gekommen.", "Anna has just come back from holiday.", "آنا تازه از رخصتی برگشته است."],
+    ["nacht", "die Übernachtung", "-en", "overnight stay, night", "یک شب اقامت", "Eine Übernachtung kostet 60 Euro.", "One night costs 60 euros.", "یک شب اقامت 60 یورو قیمت دارد."],
+    ["nacht", "übernachten", "hat übernachtet", "to stay overnight", "شب ماندن", "Wir haben in einer Pension übernachtet.", "We stayed in a guesthouse.", "ما در یک مهمانخانهٔ خانوادگی شب ماندیم."],
+    ["nacht", "das Einzelzimmer", "-", "single room", "اتاق یک‌نفره", "Ich brauche ein Einzelzimmer für drei Nächte.", "I need a single room for three nights.", "من به یک اتاق یک‌نفره برای سه شب ضرورت دارم."],
+    ["nacht", "das Doppelzimmer", "-", "double room", "اتاق دونفره", "Das Doppelzimmer hat eine Dusche.", "The double room has a shower.", "اتاق دونفره شاور دارد."],
+    ["nacht", "die Suite", "-s", "suite", "سویت", "Die Suite im Hotel ist sehr teuer.", "The suite in the hotel is very expensive.", "سویت هوتل بسیار قیمت است."],
+    ["nacht", "das Appartement", "-s", "holiday apartment", "آپارتمان", "Das Appartement ist für vier Personen.", "The apartment is for four people.", "آپارتمان برای چهار نفر است."],
+    ["nacht", "die Terrasse", "-n", "terrace", "تراس", "Wir frühstücken auf der Terrasse.", "We have breakfast on the terrace.", "ما در تراس صبحانه می‌خوریم."],
+    ["nacht", "das Frühstücksbuffet", "-s", "breakfast buffet", "بوفهٔ صبحانه", "Das Frühstücksbuffet ist von sieben bis zehn Uhr.", "The breakfast buffet is from seven to ten.", "بوفهٔ صبحانه از ساعت هفت تا ده است."],
+    ["nacht", "die Pension", "-en", "guesthouse, B&B", "مهمانخانهٔ خانوادگی", "Die Pension ist klein, aber nicht teuer.", "The guesthouse is small but not expensive.", "مهمانخانهٔ خانوادگی کوچک است، اما قیمت نیست."],
+    ["nacht", "die Jugendherberge", "-n", "youth hostel", "لیلیهٔ جوانان", "In der Jugendherberge übernachten wir billig.", "We stay cheaply in the youth hostel.", "در لیلیهٔ جوانان ارزان شب می‌مانیم."],
+    ["weitere", "sterben", "du stirbst, er stirbt, ist gestorben", "to die", "مردن، وفات کردن", "Mein Opa ist 2015 gestorben.", "My grandpa died in 2015.", "پدرکلانم در سال 2015 وفات کرد."],
+    ["weitere", "der Geschäftsmann", "¨-er", "businessman", "تاجر", "Der Geschäftsmann reist oft nach Asien.", "The businessman often travels to Asia.", "تاجر اکثراً به آسیا سفر می‌کند."],
+    ["weitere", "der Hotelier", "-s", "hotelier, hotel owner", "صاحب هوتل", "Der Hotelier hat drei Hotels in Wien.", "The hotelier has three hotels in Vienna.", "صاحب هوتل سه هوتل در ویانا دارد."]
+  ],
+  "families": [
+    {"c": "die Jahreszeiten", "w": ["die Jahreszeit", "der Frühling", "der Sommer", "der Herbst", "der Winter", "im Sommer"]},
+    {"c": "Urlaub in der Natur", "w": ["der Berg", "der See", "der Wald", "das Meer", "der Strand", "die Insel"]},
+    {"c": "Aktivitäten im Urlaub", "w": ["segeln", "windsurfen", "Ski fahren", "schwimmen", "eine Wanderung machen", "besichtigen"]},
+    {"c": "übernachten", "w": ["die Übernachtung", "das Hotel", "die Pension", "die Jugendherberge", "das Appartement", "das Einzelzimmer", "das Doppelzimmer"]},
+    {"c": "der Urlaub", "w": ["der Campingurlaub", "der Urlaubsort", "der Lieblingsort", "Urlaub machen", "in Urlaub sein"]},
+    {"c": "Perfekt mit sein", "w": ["ist gefahren", "ist gegangen", "ist gekommen", "ist geflogen", "ist gesegelt", "ist gestorben"]}
+  ],
+  "grammar": [
+    {
+      "id": "g1", "tag": "perfekt",
+      "title": "Perfekt: unregelmäßige Verben und Verben mit sein",
+      "en": "Irregular verbs form the participle with ge- + stem (often with a new vowel) + -en: sehen → gesehen, essen → gegessen, trinken → getrunken, schlafen → geschlafen. Most verbs use haben. Verbs of movement from A to B use sein: kommen → ist gekommen, gehen → ist gegangen, fahren → ist gefahren, fliegen → ist geflogen, also segeln → ist gesegelt. haben/sein is in position 2, the participle goes to the END. Verbs with be- or über- have no ge-: besichtigt, übernachtet.",
+      "fa": "فعل‌های بی‌قاعده Partizip را با ge، ریشهٔ فعل و en در آخر می‌سازند، اکثراً با تغییر حرف صدادار: gesehen، gegessen، getrunken، geschlafen. بیشتر فعل‌ها با haben می‌آیند. فعل‌های حرکت از یک جای به جای دیگر با sein می‌آیند: ist gekommen، ist gegangen، ist gefahren، ist geflogen و همچنان ist gesegelt. فعل کمکی haben یا sein در جای دوم است و Partizip در آخر جمله. فعل‌هایی که با be یا über شروع می‌شوند ge نمی‌گیرند: besichtigt، übernachtet. در دری گذشته فقط یک فعل در آخر جمله دارد: «رفتیم»، «خوردیم».",
+      "table": {"head": ["Infinitiv", "Partizip Perfekt", "haben / sein"], "rows": [
+        ["sehen", "gesehen", "hat"],
+        ["essen", "gegessen", "hat"],
+        ["trinken", "getrunken", "hat"],
+        ["schlafen", "geschlafen", "hat"],
+        ["kommen", "gekommen", "ist"],
+        ["gehen", "gegangen", "ist"],
+        ["fahren", "gefahren", "ist"],
+        ["fliegen", "geflogen", "ist"]
+      ]},
+      "examples": [
+        ["Im Urlaub *haben* wir viel Fisch *gegessen*.", "On holiday we ate a lot of fish.", "در رخصتی زیاد ماهی *خوردیم*."],
+        ["Ich *bin* mit dem Zug nach Hamburg *gefahren*.", "I went to Hamburg by train.", "من با ریل به هامبورگ *رفتم*."],
+        ["*Bist* du gestern ins Museum *gegangen*?", "Did you go to the museum yesterday?", "آیا دیروز به موزیم *رفتی*؟"],
+        ["Lisa *hat* im Hotel sehr gut *geschlafen*.", "Lisa slept very well in the hotel.", "لیزا در هوتل بسیار خوب *خوابید*."],
+        ["Wir *sind* nach Mallorca *geflogen*.", "We flew to Mallorca.", "ما به مایورکا *پرواز کردیم*."]
+      ],
+      "tip": "Movement from A to B (kommen, gehen, fahren, fliegen) → sein. Everything else → haben.",
+      "tipFa": "حرکت از یک جای به جای دیگر، مثل kommen، gehen، fahren و fliegen، با sein است. باقی فعل‌ها با haben."
+    },
+    {
+      "id": "g2", "tag": "konjunktiv2",
+      "title": "Konjunktiv II: würde + Infinitiv (Wünsche)",
+      "en": "To talk about wishes and dreams, use würde + infinitive, often with gerne (mal): Ich würde gerne mal nach Paris fahren. würde is in position 2 and changes with the person; the infinitive goes to the END. gerne usually comes right after würde. In a yes/no question würde goes to position 1: Würdest du gerne auf einer Insel leben?",
+      "fa": "برای گفتن آرزو و خواب‌های خود از würde با مصدر استفاده می‌کنیم، اکثراً با gerne یا gerne mal: Ich würde gerne mal nach Paris fahren. فعل würde در جای دوم است و با شخص تغییر می‌کند. مصدر در آخر جمله می‌آید. gerne معمولاً درست بعد از würde است. در سؤال بلی یا نی، würde در جای اول است: Würdest du gerne auf einer Insel leben. در دری می‌گوییم: «دلم می‌خواهد … بروم».",
+      "table": {"head": ["", "würde", "…", "Ende"], "rows": [
+        ["ich", "würde", "gerne nach Rom", "fahren"],
+        ["du", "würdest", "gerne in Wien", "leben"],
+        ["er / es / sie", "würde", "gerne Ski", "fahren"],
+        ["wir", "würden", "gerne im Hotel", "übernachten"],
+        ["ihr", "würdet", "gerne auf Kreta", "segeln"],
+        ["sie / Sie", "würden", "gerne das Museum", "besichtigen"]
+      ]},
+      "examples": [
+        ["Ich *würde* gerne mal nach Japan *fliegen*.", "I'd like to fly to Japan sometime.", "دلم می‌خواهد یک بار به جاپان *پرواز کنم*."],
+        ["*Würdest* du gerne auf einer Insel *wohnen*?", "Would you like to live on an island?", "آیا دلت می‌خواهد در یک جزیره *زندگی کنی*؟"],
+        ["Wir *würden* gerne Campingurlaub *machen*.", "We'd like to go on a camping holiday.", "دل ما می‌خواهد با خیمه رخصتی *برویم*."],
+        ["Mein Bruder *würde* gerne segeln *lernen*.", "My brother would like to learn to sail.", "برادرم دلش می‌خواهد کشتی‌رانی بادبانی *یاد بگیرد*."]
+      ],
+      "tip": "würde is like 'would': Ich würde gerne … = I would like to … – and the infinitive waits at the end.",
+      "tipFa": "würde مثل «می‌خواستم» برای آرزو است: Ich würde gerne یعنی «دلم می‌خواهد». مصدر در آخر جمله منتظر است."
+    },
+    {
+      "id": "g3", "tag": "fragen",
+      "title": "Fragepronomen welch- im Nominativ",
+      "en": "Welch- asks for one thing from a group (which?). It has the same ending as the article der/das/die: der Monat → Welcher Monat?, das Land → Welches Land?, die Insel → Welche Insel?, Plural die Inseln → Welche Inseln? Ask with welch- when you didn't understand: Der See ist schön. – Welcher See?",
+      "fa": "welch یعنی «کدام» و برای پرسیدن یک چیز از یک گروه است. آخر آن مثل حرف تعریف der، das، die است: der Monat می‌شود Welcher Monat، das Land می‌شود Welches Land، die Insel می‌شود Welche Insel و جمع Welche Inseln. وقتی چیزی را نفهمیدید هم با welch بپرسید: Der See ist schön. – Welcher See. در دری «کدام» هیچ وقت تغییر نمی‌کند.",
+      "table": {"head": ["", "Artikel", "welch-", "Beispiel"], "rows": [
+        ["maskulin", "der", "welcher", "Welcher Monat fehlt?"],
+        ["neutral", "das", "welches", "Welches Land ist das?"],
+        ["feminin", "die", "welche", "Welche Insel ist das?"],
+        ["Plural", "die", "welche", "Welche Städte liegen am Meer?"]
+      ]},
+      "examples": [
+        ["Welcher Wochentag *ist* heute?", "What day of the week is it today?", "امروز کدام روز هفته *است*؟"],
+        ["Welches Museum *besichtigen* wir?", "Which museum are we visiting?", "از کدام موزیم *دیدن می‌کنیم*؟"],
+        ["Welche Jahreszeit *ist* ideal?", "Which season is ideal?", "کدام فصل بهترین *است*؟"],
+        ["Welche Sprachen *spricht* er?", "Which languages does he speak?", "او کدام زبان‌ها را *گپ می‌زند*؟"]
+      ],
+      "tip": "der → welcher, das → welches, die → welche: the last letter of the article (r, s, e) is the ending.",
+      "tipFa": "der می‌شود welcher، das می‌شود welches، die می‌شود welche. حرف آخر حرف تعریف، یعنی r، s، e، آخر welch می‌شود."
+    },
+    {
+      "id": "g4", "tag": "praeposition",
+      "title": "Wo? Wohin? Wann? – in, auf, nach, im",
+      "en": "Wo? (where): in + city or country (in Rom, in Italien), auf + island (auf Sylt, auf Kreta). Countries with an article: in der Schweiz. Wohin? (where to): nach + city, country or island without article (nach Paris, nach Polen, nach Sylt). Wann? (when): im + month or season (im Juli, im Sommer) – im = in + dem.",
+      "fa": "برای Wo یعنی «کجا؟»: in با شهر یا کشور، مثل in Rom، in Italien. auf با جزیره، مثل auf Sylt، auf Kreta. کشورهایی که حرف تعریف دارند: in der Schweiz. برای Wohin یعنی «به کجا؟»: nach با شهر، کشور یا جزیرهٔ بدون حرف تعریف، مثل nach Paris، nach Polen، nach Sylt. برای Wann یعنی «چه وقت؟»: im با ماه یا فصل، مثل im Juli، im Sommer. im همان in و dem است.",
+      "table": {"head": ["Frage", "Präposition", "Beispiel"], "rows": [
+        ["Wo? (Stadt, Land)", "in", "Wir waren in Rom / in Italien."],
+        ["Wo? (Insel)", "auf", "Wir waren auf Sylt."],
+        ["Wohin? (Stadt, Land, Insel)", "nach", "Wir fahren nach Paris / nach Sylt."],
+        ["Wann? (Monat, Jahreszeit)", "im", "im Juli, im Sommer"]
+      ]},
+      "examples": [
+        ["Im August *waren* wir auf Kreta.", "In August we were on Crete.", "در ماه آگست در کریت *بودیم*."],
+        ["Mein Bruder *fliegt* nach Kanada.", "My brother is flying to Canada.", "برادرم به کانادا *پرواز می‌کند*."],
+        ["Im Winter *fahren* wir in die Berge.", "In winter we go to the mountains.", "در زمستان به کوه‌ها *می‌رویم*."],
+        ["Lisa *wohnt* in Wien, in Österreich.", "Lisa lives in Vienna, in Austria.", "لیزا در ویانا، در اتریش *زندگی می‌کند*."]
+      ],
+      "tip": "Island? Wo → auf Sylt, Wohin → nach Sylt. City/country? Wo → in Rom, Wohin → nach Rom.",
+      "tipFa": "جزیره: برای Wo می‌گوییم auf Sylt و برای Wohin می‌گوییم nach Sylt. شهر یا کشور: برای Wo می‌گوییم in Rom و برای Wohin می‌گوییم nach Rom."
+    }
+  ],
+  "redemittel": [
+    {"t": "Über Urlaubswünsche sprechen", "items": ["Wann machst du gerne Urlaub? – Im Sommer.", "Wo machst du gerne Urlaub? – In Spanien. / Auf Mallorca.", "Welcher Jahreszeiten-Typ bist du? – Ein Wintertyp.", "Ich würde gerne mal nach … fahren.", "Ich auch, denn ich war noch nie in …"]},
+    {"t": "Wer war schon wo?", "items": ["Warst du schon in …?", "Nein, noch nie. Aber ich möchte gerne mal nach …", "Ja, aber erst einmal.", "Ja, schon oft.", "Da war ich noch nie!"]},
+    {"t": "Informationen über einen Ort erfragen", "items": ["Wo liegt …?", "Wie kommt man da hin?", "Was kann man da machen?", "Welche Jahreszeit ist ideal?", "Welche Insel ist das? – Ist das nicht …? – Nein, das ist doch …"]},
+    {"t": "Über den Urlaub berichten", "items": ["Wo warst du? – Auf Rügen.", "Wie war's? – Super! / Schön. / Na ja.", "Wie war das Wetter? – Sehr schön. / Es geht. / Schlecht.", "Was hast du da gemacht?", "Wo hast du übernachtet? – In einem Hotel. / In einer Pension.", "Wie lange warst du da? – Eine Woche."]},
+    {"t": "Lieblingsorte", "items": ["Welcher Ort ist dein Lieblingsort?", "Wohin würdest du gerne fahren?", "Ja, cool! Nach … möchte ich auch.", "Nein, nach … möchte ich nicht."]}
+  ],
+  "exercises": [
+    {
+      "id": "e1", "ub": "Starten wir! 1–2 · A 1 · A 2a", "sec": "Wortschatz", "tag": "wortschatz",
+      "t": "Urlaub in der Natur",
+      "h": "Lesen Sie. Welches Wort passt? Ordnen Sie zu.",
+      "en": "Read the descriptions. Which word fits? Match.",
+      "fa": "توضیحات را بخوانید. کدام کلمه مناسب است؟ وصل کنید.",
+      "rule": "Look for key words: Sand → Strand, hoch + Ski → Berg, Bäume → Wald, Wasser im Land → See, im Meer → Insel, Bilder → Museum, die Nordsee → Meer.",
+      "ruleFa": "به کلمه‌های کلیدی توجه کنید: ریگ یعنی Strand، بلند و اسکی یعنی Berg، درخت‌ها یعنی Wald، آب در میان خشکه یعنی See، در میان بحر یعنی Insel، تصویرها یعنی Museum.",
+      "type": "match",
+      "pairs": [
+        ["Hier gibt es Sand und Wasser. Man kann schwimmen.", "der Strand"],
+        ["Er ist sehr hoch. Man kann wandern und Ski fahren.", "der Berg"],
+        ["Hier gibt es viele Bäume.", "der Wald"],
+        ["Wasser mitten im Land. Man kann dort segeln.", "der See"],
+        ["Sie liegt im Meer. Mallorca ist eine.", "die Insel"],
+        ["Hier kann man Bilder und alte Dinge sehen.", "das Museum"],
+        ["Sehr viel Wasser, zum Beispiel die Nordsee.", "das Meer"]
+      ],
+      "extra": ["die Jugendherberge"]
+    },
+    {
+      "id": "e2", "ub": "A 2b–c · A 5", "sec": "Wortschatz", "tag": "wortschatz",
+      "t": "Die vier Jahreszeiten",
+      "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+      "en": "Fill in the words from the box.",
+      "fa": "کلمه‌ها را از کادر در جای خالی بنویسید.",
+      "rule": "Winter = Dezember–Februar (kalt, Schnee) · Frühling = März–Mai (kühl, Regen) · Sommer = Juni–August (warm, Sonne) · Herbst = September–November (kühl, Wind).",
+      "ruleFa": "زمستان از دسمبر تا فبروری است، سرد و برفی. بهار از مارچ تا می است. تابستان از جون تا آگست است، گرم و آفتابی. خزان از سپتامبر تا نومبر است، خنک و بادی.",
+      "type": "gap", "bank": true, "lines": true,
+      "text": "Dezember, Januar und Februar sind im {Winter}.\nIm {Frühling} sind März, April und Mai.\nJuni, Juli und August: Das ist der {Sommer}.\nIm {Herbst} ist es kühl und windig.\nDas Jahr hat vier {Jahreszeiten}.\nIch bin ein Wintertyp, denn ich liebe {Schnee}."
+    },
+    {
+      "id": "e3", "ub": "A 3a · A 6a", "sec": "Grammatik", "tag": "praeposition",
+      "t": "in, auf, nach oder im?",
+      "h": "Was ist richtig? Wählen Sie.",
+      "en": "Choose the correct preposition.",
+      "fa": "حرف اضافهٔ درست را انتخاب کنید.",
+      "rule": "Wo? in + city/country, auf + island. Wohin? nach + city/country/island. Wann? im + month/season.",
+      "ruleFa": "برای Wo: in با شهر و کشور، auf با جزیره. برای Wohin: nach با شهر، کشور و جزیره. برای Wann: im با ماه و فصل.",
+      "type": "choice", "lines": true,
+      "text": "Wir waren zwei Wochen [in*|auf|nach] Italien.\nIm Juli waren wir [auf*|in|nach] Mallorca.\nIch fahre morgen [nach*|in|auf] Hamburg.\n[Im*|In|Auf] Sommer ist es auf Kreta sehr warm.\nMein Bruder fliegt [nach*|in|auf] Kanada.\nWir machen gerne [im*|in|am] Herbst Urlaub.\nSylt kenne ich nicht, aber ich war schon [auf*|in|nach] Rügen.\nLisa wohnt [in*|nach|auf] Wien."
+    },
+    {
+      "id": "e4", "ub": "C 2b · C 3", "sec": "Wortschatz", "tag": "wortschatz",
+      "t": "Was passt nicht?",
+      "h": "Ein Wort passt nicht. Wählen Sie es.",
+      "en": "One word doesn't fit. Choose it.",
+      "fa": "یک کلمه مناسب نیست. آن را انتخاب کنید.",
+      "rule": "Find the group: rooms (Einzelzimmer, Suite …), activities (segeln, schwimmen …), seasons, water and beach, places to stay, days, hotel extras.",
+      "ruleFa": "گروه را پیدا کنید: اتاق‌ها، کارها در رخصتی، فصل‌ها، آب و ساحل، جای شب ماندن، روزهای هفته و امکانات هوتل.",
+      "type": "choice", "lines": true,
+      "text": "[Einzelzimmer|Doppelzimmer|Suite|Berg*]\n[segeln|windsurfen|schwimmen|übernachten*]\n[Frühling|Sommer|Wochentag*|Herbst]\n[Strand|Meer|See|Frühstücksbuffet*]\n[Pension|Appartement|Jugendherberge|Wald*]\n[Montag|Freitag|Sonntag|Juli*]\n[Terrasse|Sauna|Bar|Kilometer*]"
+    },
+    {
+      "id": "e5", "ub": "A 6b · A 7a", "sec": "Grammatik", "tag": "konjunktiv2",
+      "t": "Ich würde gerne …",
+      "h": "Ergänzen Sie würde in der richtigen Form.",
+      "en": "Fill in the correct form of würde.",
+      "fa": "شکل درست würde را بنویسید.",
+      "rule": "ich würde, du würdest, er/es/sie würde, wir würden, ihr würdet, sie/Sie würden – like the endings of a normal verb, but ich and er/es/sie are the same.",
+      "ruleFa": "ich würde، du würdest، er، es، sie würde، wir würden، ihr würdet، sie و Sie würden. ich و er، es، sie یک شکل دارند.",
+      "type": "gap", "lines": true,
+      "text": "Ich {würde} gerne mal nach Japan fliegen.\n{Würdest} du gerne in Wien leben?\nMein Bruder {würde} gerne Ski fahren.\nWir {würden} gerne Campingurlaub machen.\n{Würdet} ihr gerne auf einer Insel wohnen?\nLisa und Tom {würden} gerne nach Kanada fahren.\nUnd Sie, Frau Berg? Wohin {würden} Sie gerne fahren?"
+    },
+    {
+      "id": "e6", "ub": "A 7b · A 8a", "sec": "Grammatik", "tag": "konjunktiv2",
+      "t": "Wünsche mit würde",
+      "h": "Schreiben Sie Wünsche mit würde. gerne steht direkt nach würde.",
+      "en": "Write wishes with würde. gerne comes right after würde; the infinitive goes to the end.",
+      "fa": "آرزوها را با würde بنویسید. gerne درست بعد از würde می‌آید و مصدر در آخر جمله.",
+      "rule": "Position 2: würde (+ gerne). End: the infinitive (fahren, segeln, übernachten). In a W-question: W-word – würde – subject – gerne – … – infinitive.",
+      "ruleFa": "در جای دوم würde و بعد gerne می‌آید. مصدر در آخر جمله است. در سؤال: کلمهٔ سؤالی، würde، فاعل، gerne و مصدر در آخر.",
+      "type": "build",
+      "items": [
+        ["Ich fahre nach Rom. (würde gerne)", "Ich würde gerne nach Rom fahren"],
+        ["Paul segelt auf dem See. (würde gerne)", "Paul würde gerne auf dem See segeln"],
+        ["Wir übernachten im Hotel. (würden gerne)", "Wir würden gerne im Hotel übernachten"],
+        ["Frage: Fährst du Ski? (würdest gerne)", "Würdest du gerne Ski fahren"],
+        ["Sie besichtigt das Museum. (würde gerne)", "Sie würde gerne das Museum besichtigen"],
+        ["Frage: Wohin fliegt ihr? (würdet gerne)", "Wohin würdet ihr gerne fliegen"]
+      ]
+    },
+    {
+      "id": "e7", "ub": "A 9", "sec": "Wortschatz", "tag": "wortschatz",
+      "t": "Mein Alltag",
+      "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+      "en": "Fill in the words from the box.",
+      "fa": "کلمه‌ها را از کادر در جای خالی بنویسید.",
+      "rule": "Alltag = everyday life · früh = early · jeden Tag = every day · allein = alone · eigentlich = actually · Typ = type.",
+      "ruleFa": "Alltag یعنی زندگی روزمره، früh یعنی وقت، jeden Tag یعنی هر روز، allein یعنی تنها، eigentlich یعنی در اصل، Typ یعنی نوع.",
+      "type": "gap", "bank": true, "lines": true,
+      "text": "Mein {Alltag} ist langweilig: Arbeit, Kochen, Fernsehen.\nIch stehe sehr {früh} auf, schon um fünf Uhr.\nIch arbeite {jeden Tag}, auch am Samstag.\nIch würde gerne mal ganz {allein} Urlaub machen.\nIch mag den Winter {eigentlich} nicht, aber Ski fahren ist super.\nIch bin ein Sommertyp. Und welcher {Typ} bist du?"
+    },
+    {
+      "id": "e8", "ub": "A 8 · KB A 10", "sec": "Sprechen", "tag": "sprechen",
+      "t": "Warst du schon in …?",
+      "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+      "en": "Put the dialogue in the correct order.",
+      "fa": "گفتگو را به ترتیب درست بچینید.",
+      "rule": "Ask: Warst du schon in …? Answer: Nein, da war ich noch nie. / Ja, schon oft. Then ask Wann? and say your wish with Ich würde gerne mal …",
+      "ruleFa": "بپرسید: Warst du schon in. جواب: Nein, da war ich noch nie یا Ja, schon oft. بعد با Wann بپرسید و آرزوی خود را با Ich würde gerne mal بگویید.",
+      "type": "order",
+      "items": [
+        "Warst du schon mal in Wien?",
+        "Nein, da war ich noch nie. Und du?",
+        "Ja, schon oft. Wien ist super!",
+        "Wann warst du da?",
+        "Im Herbst. Es war kühl, aber sonnig.",
+        "Ich würde gerne mal nach Wien fahren.",
+        "Dann komm doch mit! Ich fahre im Mai wieder hin."
+      ]
+    },
+    {
+      "id": "e9", "ub": "B 4c · B 6 · B 7a", "sec": "Grammatik", "tag": "fragen",
+      "t": "Welcher, welches oder welche?",
+      "h": "Was ist richtig? Wählen Sie.",
+      "en": "Choose the correct form of welch-.",
+      "fa": "شکل درست welch را انتخاب کنید.",
+      "rule": "der → welcher (der Monat), das → welches (das Land), die → welche (die Insel), plural → welche (die Städte).",
+      "ruleFa": "der می‌شود welcher، das می‌شود welches، die می‌شود welche و جمع هم welche است.",
+      "type": "choice", "lines": true,
+      "text": "[Welche*|Welcher|Welches] Insel ist das? – Sylt.\n[Welches*|Welcher|Welche] Land ist das? – Die Schweiz.\n[Welcher*|Welches|Welche] Monat fehlt? – Der März.\n[Welche*|Welcher|Welches] Sprachen spricht er? – Deutsch und Arabisch.\n[Welches*|Welcher|Welche] Museum ist das? – Das Pergamonmuseum.\n[Welcher*|Welche|Welches] Wochentag ist heute? – Mittwoch.\n[Welche*|Welcher|Welches] Jahreszeit ist ideal? – Der Frühling.\n[Welche*|Welcher|Welches] Städte liegen in Österreich? – Wien und Graz."
+    },
+    {
+      "id": "e10", "ub": "B 5 · B 7b", "sec": "Grammatik", "tag": "fragen",
+      "t": "Nichts verstanden!",
+      "h": "Fragen Sie nach. Ergänzen Sie welch-, was oder wer.",
+      "en": "Ask again. Fill in welch-, was or wer.",
+      "fa": "دوباره بپرسید. welch، was یا wer را بنویسید.",
+      "rule": "welch- asks for one thing from a group and takes the ending of the article (der See → Welcher See?). wer asks for a person, was for a thing or an activity.",
+      "ruleFa": "welch یک چیز را از یک گروه می‌پرسد و آخر آن مثل حرف تعریف است: der See می‌شود Welcher See. wer برای شخص است و was برای چیز یا کار.",
+      "type": "gap", "lines": true,
+      "text": "Die Jugendherberge ist am See. – {Welcher} See?\nDas Museum ist heute zu. – {Welches} Museum?\nDie Insel ist wunderschön. – {Welche} Insel?\nDie Hotels hier sind teuer. – {Welche} Hotels?\n{Was} kann man auf Rügen machen? – Wandern und segeln.\n{Wer} ist das? – Das ist doch Herr Kaya, mein Chef."
+    },
+    {
+      "id": "e11", "ub": "B 9 · C 2–3", "sec": "Lesen", "tag": "lesen", "exam": "A1",
+      "t": "Kurze Texte",
+      "h": "Lesen Sie die Texte. Welche Überschrift passt? Eine Überschrift passt nicht.",
+      "en": "Read the short texts. Which headline fits? One headline is extra.",
+      "fa": "متن‌های کوتاه را بخوانید. کدام عنوان مناسب است؟ یک عنوان اضافه است.",
+      "rule": "Look for key words: Insel + Ostsee → island in the north; 25 Euro → cheap; Einzel- und Doppelzimmer + Alpen → hotel in the mountains; Ski → snow; würde gerne → a wish; Museen → culture in the city.",
+      "ruleFa": "به کلمه‌های کلیدی توجه کنید: Insel و Ostsee، قیمت 25 یورو، اتاق‌ها و کوه‌ها، اسکی، würde gerne برای آرزو و Museen برای شهر.",
+      "type": "match", "long": true,
+      "pairs": [
+        ["Rügen liegt in der Ostsee. Man kommt mit dem Auto oder mit dem Zug hin. Die Insel hat viele Strände.", "Eine Insel im Norden"],
+        ["Unsere Jugendherberge liegt im Wald. Eine Übernachtung mit Frühstück kostet nur 25 Euro.", "Billig übernachten"],
+        ["Hotel Alpenblick: Einzel- und Doppelzimmer mit Dusche und WC, Sauna, Terrasse und Frühstücksbuffet.", "Ein Hotel in den Bergen"],
+        ["Im Winter fahren viele Touristen nach Tirol. Dort kann man Ski fahren und snowboarden.", "Urlaub im Schnee"],
+        ["Ich war noch nie in Paris. Ich würde gerne mal den Eiffelturm sehen und gut essen.", "Ein Traum"],
+        ["Wir waren eine Woche in Wien. Wir haben viele Museen besichtigt. Das Wetter war leider schlecht.", "Kultur in der Stadt"]
+      ],
+      "extra": ["Camping am See"]
+    },
+    {
+      "id": "e12", "ub": "C 7b–c · C 8a", "sec": "Grammatik", "tag": "perfekt",
+      "t": "haben oder sein?",
+      "h": "Was ist richtig? Wählen Sie.",
+      "en": "Choose haben or sein.",
+      "fa": "haben یا sein را انتخاب کنید.",
+      "rule": "sein with movement from A to B: gehen, fahren, fliegen, kommen, segeln. haben with all other verbs: essen, schlafen, übernachten, besichtigen.",
+      "ruleFa": "sein برای حرکت از یک جای به جای دیگر است: gehen، fahren، fliegen، kommen، segeln. haben برای باقی فعل‌ها: essen، schlafen، übernachten، besichtigen.",
+      "type": "choice", "lines": true,
+      "text": "Wir [sind*|haben] nach Kreta geflogen.\nIch [habe*|bin] im Hotel gut geschlafen.\n[Bist*|Hast] du gestern ins Museum gegangen?\nPaul [hat*|ist] viel Fisch gegessen.\nWann [seid*|habt] ihr gekommen?\nLena [ist*|hat] jeden Tag gesegelt.\nWir [haben*|sind] in einer Pension übernachtet.\nSie [hat*|ist] viele Museen besichtigt."
+    },
+    {
+      "id": "e13", "ub": "C 6b · C 7a · C 8c", "sec": "Grammatik", "tag": "perfekt",
+      "t": "Unser Urlaub in Wien",
+      "h": "Ergänzen Sie das Partizip Perfekt.",
+      "en": "Fill in the past participle.",
+      "fa": "Partizip Perfekt را بنویسید.",
+      "rule": "Irregular: ge- + stem + -en (gefahren, gegessen, getrunken, geschlafen, gegangen, gekommen). Regular: ge- + stem + -t (gemacht). be-/über- verbs: no ge- (besichtigt, übernachtet).",
+      "ruleFa": "فعل‌های بی‌قاعده: ge، ریشه و en، مثل gefahren، gegessen، getrunken. فعل‌های باقاعده: ge، ریشه و t، مثل gemacht. فعل‌های با be و über بدون ge: besichtigt، übernachtet.",
+      "type": "gap", "lines": true,
+      "text": "Wir sind mit dem Zug nach Wien {gefahren}. (fahren)\nDort haben wir die Stadt {besichtigt}. (besichtigen)\nAm Abend haben wir Schnitzel {gegessen}. (essen)\nDann haben wir Tee {getrunken}. (trinken)\nIm Hotel habe ich sehr gut {geschlafen}. (schlafen)\nAm Sonntag sind wir ins Museum {gegangen}. (gehen)\nWir haben in einer Pension {übernachtet}. (übernachten)\nMeine Schwester ist am Montag {gekommen}. (kommen)\nWir haben auch eine Wanderung {gemacht}. (machen)"
+    },
+    {
+      "id": "e14", "ub": "C 4b · C 9 · C 11", "sec": "Sprechen", "tag": "sprechen",
+      "t": "Wie war dein Urlaub?",
+      "h": "Welches Fragewort oder welche Antwort passt? Wählen Sie.",
+      "en": "Which question word or answer fits? Choose.",
+      "fa": "کدام کلمهٔ سؤالی یا کدام جواب مناسب است؟ انتخاب کنید.",
+      "rule": "Wo? → a place · Wie? → an opinion · Wann? → a time (im Mai) · Wie lange? → a period (zwei Wochen) · schon? → Ja, schon. / Nein, noch nicht.",
+      "ruleFa": "Wo برای جای، Wie برای نظر، Wann برای وقت مثل im Mai، Wie lange برای مدت مثل zwei Wochen. جواب سؤال با schon: Ja, schon یا Nein, noch nicht.",
+      "type": "choice", "lines": true,
+      "text": "[Wo*|Wie|Wann] warst du? – Auf Kreta.\n[Wie*|Wo|Wer] war's? – Super!\n[Wie lange*|Wann|Wo] warst du da? – Zwei Wochen.\n[Wann*|Wie|Wer] warst du da? – Im Mai.\n[Wo*|Wie lange|Wer] hast du übernachtet? – In einer Pension.\nWie war das Wetter? – [Sonnig und warm.*|Eine Woche.]\nBist du schon Ski gefahren? – Nein, [noch nicht.*|schon.]"
+    }
+  ],
+  "listen": [
+    {
+      "id": "L1", "title": "Urlaubspläne", "sub": "Dialogue · two colleagues talk about holiday wishes",
+      "lines": [
+        ["T", "Du, Max, wann machst du dieses Jahr Urlaub?"],
+        ["C", "Im August. Ich habe drei Wochen frei."],
+        ["T", "Und wohin fährst du?"],
+        ["C", "Ich weiß noch nicht. Ich würde gerne mal nach Norwegen fahren. Da war ich noch nie."],
+        ["T", "Norwegen? Ist es da nicht kalt?"],
+        ["C", "Im Sommer nicht so. Man kann wandern und segeln. Und du?"],
+        ["T", "Ich bin ein Sommertyp. Ich würde gerne auf eine Insel fliegen, nach Kreta oder Mallorca."],
+        ["C", "Und wo übernachtest du?"],
+        ["T", "In einer Pension. Ein Hotel ist zu teuer."]
+      ],
+      "q": [
+        ["Wann macht Max Urlaub?", ["Im Juli.", "Im August.", "Im September."], 1],
+        ["Wohin würde Max gerne fahren?", ["Nach Norwegen.", "Nach Kreta.", "Nach Mallorca."], 0],
+        ["Was kann man in Norwegen machen?", ["Ski fahren und snowboarden.", "Wandern und segeln.", "Museen besichtigen."], 1],
+        ["Wo möchte die Frau übernachten?", ["In einem Hotel.", "In einer Jugendherberge.", "In einer Pension."], 2]
+      ]
+    },
+    {
+      "id": "L2", "title": "Wie war's in Hamburg?", "sub": "Dialogue · talking about the last holiday (Perfekt)",
+      "lines": [
+        ["J", "Hallo Anna! Du warst doch in Urlaub, oder?"],
+        ["I", "Ja, ich war eine Woche in Hamburg. Ich bin gestern gekommen."],
+        ["J", "Und wie war's?"],
+        ["I", "Super! Hamburg ist wirklich schön."],
+        ["J", "Und wie war das Wetter?"],
+        ["I", "Es geht. Ein bisschen kühl, aber es hat nicht viel geregnet."],
+        ["J", "Was hast du denn so gemacht?"],
+        ["I", "Ich habe Museen besichtigt und bin viel zu Fuß gegangen. Am Abend habe ich oft Fisch gegessen."],
+        ["J", "Und wo hast du übernachtet?"],
+        ["I", "In einer Jugendherberge am Hafen. Das war billig und sehr nett."]
+      ],
+      "q": [
+        ["Wie lange war Anna in Hamburg?", ["Ein Wochenende.", "Eine Woche.", "Zwei Wochen."], 1],
+        ["Wie war das Wetter?", ["Sehr warm und sonnig.", "Ein bisschen kühl.", "Es hat jeden Tag geregnet."], 1],
+        ["Was hat Anna am Abend gemacht?", ["Sie hat Fisch gegessen.", "Sie ist in einen Club gegangen.", "Sie hat geschlafen."], 0],
+        ["Wo hat Anna übernachtet?", ["In einem Hotel.", "In einer Pension.", "In einer Jugendherberge."], 2]
+      ]
+    },
+    {
+      "id": "L3", "title": "Welcher Jahreszeiten-Typ sind Sie?", "sub": "Radio survey · 3 speakers · exam style",
+      "lines": [
+        ["T", "Ich bin ein Wintertyp. Ich liebe Schnee! Im Februar fahre ich immer in die Berge und fahre Ski."],
+        ["C", "Ich mag den Herbst. Es ist nicht so warm, und der Wald ist sehr schön. Im Oktober mache ich gerne eine Wanderung."],
+        ["J", "Ich bin ein Sommertyp. Ich bin im Juli geboren und liebe die Sonne. Im Urlaub gehe ich jeden Tag an den Strand."]
+      ],
+      "statements": [
+        "Ich fahre gerne Ski.",
+        "Ich mag den Frühling.",
+        "Ich wandere im Herbst gerne.",
+        "Ich mag keinen Schnee.",
+        "Ich gehe im Urlaub oft an den Strand.",
+        "Ich übernachte gerne in einer Jugendherberge."
+      ],
+      "key": [0, 2, 4]
+    }
+  ],
+  "pron": {
+    "title": "Aussprache: sch, schp, scht",
+    "en": "German sch sounds like English sh: Schnee, Fisch. At the beginning of a word or syllable, sp and st also sound like 'shp' and 'sht': Strand, Sport, spät, Stadt. Inside or at the end of a word (Fenster) and before a vowel (Sonne, Insel) the s is a normal s sound. Listen: do you hear sch or s?",
+    "fa": "حرف‌های sch در آلمانی مثل «ش» تلفظ می‌شوند: Schnee، Fisch. در اول کلمه یا اول هجا sp و st هم مثل «شپ» و «شت» تلفظ می‌شوند: Strand، Sport، spät، Stadt. در میان یا آخر کلمه، مثل Fenster، و پیش از حرف صدادار، مثل Sonne و Insel، حرف s مثل «س» یا «ز» است. گوش کنید: «ش» می‌شنوید یا «س»؟",
+    "opts": ["wie sch", "wie s"],
+    "items": [
+      ["Strand", "wie sch"],
+      ["Sport", "wie sch"],
+      ["spät", "wie sch"],
+      ["Stadt", "wie sch"],
+      ["Schnee", "wie sch"],
+      ["Spanien", "wie sch"],
+      ["Fisch", "wie sch"],
+      ["Sonne", "wie s"],
+      ["Sommer", "wie s"],
+      ["Insel", "wie s"],
+      ["sehen", "wie s"],
+      ["Fenster", "wie s"]
+    ]
+  },
+  "dict": [
+    "Ich würde gerne mal nach Kanada fliegen.",
+    "Im Sommer waren wir auf Sylt.",
+    "Wir sind jeden Tag an den Strand gegangen.",
+    "Welche Jahreszeit ist ideal für Kreta?",
+    "Wir haben in einer Jugendherberge übernachtet.",
+    "Wie lange warst du in Spanien?"
+  ],
+  "writing": {
+    "task": "Sie sind im Urlaub. Schreiben Sie eine Karte an Ihre Freundin Maria (30–50 Wörter): Wo sind Sie? Wie ist das Wetter? Wo übernachten Sie? Was haben Sie schon gemacht? Was würden Sie noch gerne machen?",
+    "en": "You are on holiday. Write a postcard to your friend Maria (30–50 words): Where are you? What's the weather like? Where are you staying? What have you done so far? What would you still like to do?",
+    "fa": "شما در رخصتی هستید. یک کارت برای دوست خود ماریا بنویسید، 30 تا 50 کلمه: کجا هستید؟ هوا چطور است؟ کجا شب می‌مانید؟ تا حالا چه کارها کرده‌اید؟ دیگر دلتان می‌خواهد چه کار کنید؟",
+    "min": 30, "max": 50,
+    "model": "Liebe Maria, viele Grüße aus Rügen! Die Insel ist wunderschön. Das Wetter ist sonnig, aber ein bisschen kühl. Wir übernachten in einer Pension am Meer. Gestern sind wir an den Strand gegangen und haben Fisch gegessen. Morgen würde ich gerne segeln. Bis bald! Deine Nadia",
+    "checks": [
+      ["Where you are (aus / in / auf …)", "\\b(aus|in|auf) \\w+"],
+      ["The weather", "wetter|sonnig|warm|kalt|kühl|regnet|sonne"],
+      ["Where you stay (Hotel, Pension …)", "übernacht|hotel|pension|jugendherberge|appartement"],
+      ["Perfekt with sein (bin/sind … gegangen)", "\\b(bin|sind|ist|seid|bist)\\b[^.!?]*\\bge\\w+en\\b"],
+      ["Perfekt with haben (habe/haben … gegessen)", "\\b(habe|haben|hat|habt|hast)\\b[^.!?]*\\bge\\w+(en|t)\\b"],
+      ["A wish with würde", "\\bwürde"]
+    ]
+  },
+  "speaking": [
+    {
+      "task": "Urlaubswünsche: Welcher Jahreszeiten-Typ sind Sie? Wann machen Sie gerne Urlaub? Wo waren Sie noch nie? Wohin würden Sie gerne mal fahren und was würden Sie da machen?",
+      "en": "Holiday wishes: Which season type are you? When do you like to go on holiday? Where have you never been? Where would you like to go sometime and what would you do there?",
+      "fa": "آرزوهای رخصتی: شما آدم کدام فصل هستید؟ چه وقت خوش دارید رخصتی بروید؟ کجا هرگز نبوده‌اید؟ دلتان می‌خواهد یک بار به کجا بروید و آن‌جا چه کار کنید؟",
+      "redemittel": ["Ich bin ein Frühlingstyp / Sommertyp …", "Ich mache gerne im … Urlaub.", "In … war ich noch nie.", "Ich würde gerne mal nach … fahren / fliegen.", "Da würde ich gerne … besichtigen / segeln / wandern."],
+      "model": "Ich bin ein Frühlingstyp. Ich mache gerne im April oder im Mai Urlaub. Dann ist es nicht so heiß. In Japan war ich noch nie. Da würde ich gerne mal hinfliegen. Ich würde die Städte besichtigen und viel Sushi essen."
+    },
+    {
+      "task": "Erzählen Sie von Ihrem letzten Urlaub: Wo waren Sie? Wie lange? Wie war das Wetter? Wo haben Sie übernachtet? Was haben Sie gemacht?",
+      "en": "Talk about your last holiday: Where were you? For how long? What was the weather like? Where did you stay? What did you do?",
+      "fa": "دربارهٔ رخصتی گذشتهٔ خود بگویید: کجا بودید؟ چه مدت؟ هوا چطور بود؟ کجا شب ماندید؟ چه کارها کردید؟",
+      "redemittel": ["Ich war … Wochen in / auf …", "Das Wetter war sehr schön / es geht / schlecht.", "Ich habe in einem Hotel / in einer Pension übernachtet.", "Ich bin an den Strand gegangen / Rad gefahren.", "Ich habe viel gesehen / gegessen.", "Es war super!"],
+      "model": "Im Sommer war ich zwei Wochen in der Türkei, in Antalya. Das Wetter war super, sonnig und warm. Wir haben in einem Hotel am Meer übernachtet. Wir sind jeden Tag an den Strand gegangen und haben viel Fisch gegessen. Es war toll!"
+    }
+  ],
+  "contrast": [
+    {
+      "de": "Wir sind nach Kreta geflogen.",
+      "en": "We flew to Crete.",
+      "fa": "ما به کریت پرواز کردیم.",
+      "note": "German Perfekt has two parts: sein/haben in position 2 and the participle (geflogen) at the very end. For movement German uses sein, not haben. Dari puts one past verb at the end («پرواز کردیم») and has no choice between two helping verbs. English uses one simple past form (flew).",
+      "noteFa": "Perfekt در آلمانی دو بخش دارد: sein یا haben در جای دوم و Partizip، یعنی geflogen، در آخر جمله. برای حرکت آلمانی sein را به کار می‌برد، نه haben. در دری فقط یک فعل گذشته در آخر جمله می‌آید: «پرواز کردیم»."
+    },
+    {
+      "de": "Ich würde gerne nach Japan fahren.",
+      "en": "I would like to go to Japan.",
+      "fa": "دلم می‌خواهد به جاپان بروم.",
+      "note": "German wishes: würde in position 2 + gerne, the infinitive (fahren) at the end. Dari says «دلم می‌خواهد» + a subjunctive verb («بروم») at the end. English: would like to + verb, all together after the subject.",
+      "noteFa": "در آلمانی برای آرزو würde در جای دوم با gerne می‌آید و مصدر، یعنی fahren، در آخر جمله. در دری می‌گوییم «دلم می‌خواهد» و فعل التزامی «بروم» در آخر جمله می‌آید."
+    }
+  ],
+  "reading": [
+    {
+      "id": "R1", "type": "Blog",
+      "title": "Mein Urlaub auf Rügen",
+      "text": "Hallo, ich bin Samira und komme aus Kabul. Ich wohne jetzt in Leipzig. Im Juli war ich zwei Wochen in Urlaub. Ich war noch nie am Meer in Deutschland. Also bin ich mit dem Zug nach Rügen gefahren.\n\nRügen ist eine Insel in der Ostsee. Ich habe in einer Jugendherberge übernachtet. Das Zimmer war klein, aber billig: 30 Euro mit Frühstück.\n\nDas Wetter war schön, nur zwei Tage hat es geregnet. Ich bin jeden Tag an den Strand gegangen. Ich habe auch eine Wanderung gemacht und viel Fisch gegessen.\n\nIm Winter würde ich gerne nach Österreich fahren. Ich bin noch nie Ski gefahren!",
+      "gloss": [
+        ["am Meer", "at the seaside", "کنار بحر"],
+        ["Also", "so", "پس"],
+        ["Ostsee", "Baltic Sea", "بحیرهٔ بالتیک"],
+        ["übernachtet", "stayed overnight", "شب ماندم"],
+        ["billig", "cheap", "ارزان"],
+        ["geregnet", "rained", "باران بارید"],
+        ["Wanderung", "hike", "پیاده‌روی در طبیعت"],
+        ["Ski gefahren", "gone skiing", "اسکی کرده‌ام"]
+      ],
+      "tasks": [
+        {"kind": "tf", "items": [
+          ["Samira wohnt in Kabul.", false],
+          ["Samira ist mit dem Zug nach Rügen gefahren.", true],
+          ["Rügen liegt in der Nordsee.", false],
+          ["Die Übernachtung mit Frühstück hat 30 Euro gekostet.", true],
+          ["Es hat jeden Tag geregnet.", false]
+        ]},
+        {"kind": "mc", "items": [
+          ["Wo hat Samira übernachtet?", ["In einem Hotel.", "In einer Jugendherberge.", "In einer Pension."], 1],
+          ["Was würde Samira im Winter gerne machen?", ["Nach Österreich fahren.", "Auf Rügen wandern.", "Am Strand schwimmen."], 0]
+        ]},
+        {"kind": "find", "items": [
+          ["Wie lange war Samira in Urlaub?", "zwei Wochen/2 Wochen"],
+          ["In welchem Monat war Samira in Urlaub?", "Juli/im Juli"]
+        ]}
+      ]
+    },
+    {
+      "id": "R2", "type": "Anzeige",
+      "title": "Wo übernachten wir?",
+      "text": "Pension Seeblick, Bodensee\nKleine Pension direkt am See. Einzelzimmer ab 45 €, Doppelzimmer ab 70 € pro Nacht, mit Frühstück. Fahrräder gibt es gratis.\n\nJugendherberge Berlin-Mitte\nFür junge Leute und Familien! Übernachtung im Zimmer für 4 Personen: 28 € mit Frühstücksbuffet. Die Museen sind nur 10 Minuten zu Fuß.\n\nAppartement in Zell am See, Österreich\nFür 2–4 Personen, mit Küche und Terrasse. Im Winter: Ski fahren direkt vor der Tür! 95 € pro Nacht, ohne Frühstück.\n\nHotel Strandperle, Sylt\nHotel mit Suite, Sauna, Fitness-Studio und Bar. Doppelzimmer ab 160 €. Das Meer und der Strand sind nur 100 Meter weit.",
+      "gloss": [
+        ["direkt", "right, directly", "درست، مستقیم"],
+        ["pro Nacht", "per night", "برای هر شب"],
+        ["gratis", "free", "مفت"],
+        ["junge Leute", "young people", "جوانان"],
+        ["Küche", "kitchen", "آشپزخانه"],
+        ["vor der Tür", "outside the door", "پیش دروازه"],
+        ["ohne Frühstück", "without breakfast", "بدون صبحانه"],
+        ["Meter", "metres", "متر"]
+      ],
+      "tasks": [
+        {"kind": "tf", "items": [
+          ["In der Pension Seeblick ist das Frühstück im Preis.", true],
+          ["In der Jugendherberge kostet eine Übernachtung 45 €.", false],
+          ["Das Appartement hat eine Küche.", true],
+          ["Im Appartement gibt es Frühstück.", false],
+          ["Das Hotel Strandperle ist weit vom Strand.", false]
+        ]},
+        {"kind": "mc", "items": [
+          ["Sie fahren gerne Ski. Wo übernachten Sie?", ["In der Pension Seeblick.", "Im Appartement in Zell am See.", "Im Hotel Strandperle."], 1],
+          ["Wo gibt es Fahrräder gratis?", ["In der Pension Seeblick.", "In der Jugendherberge.", "Im Hotel Strandperle."], 0]
+        ]},
+        {"kind": "find", "items": [
+          ["Was kostet ein Doppelzimmer im Hotel Strandperle?", "160 €/160 Euro/ab 160 €/ab 160 Euro/160"],
+          ["Für wie viele Personen ist das Appartement?", "2–4/2-4/zwei bis vier/2 bis 4"]
+        ]}
+      ]
+    }
+  ],
+  "dialog": {
+    "title": "Wie war dein Urlaub?",
+    "scene": "Sie waren in Urlaub. Ihre Freundin Lena trifft Sie im Deutschkurs und fragt.",
+    "sceneEn": "You were on holiday. Your friend Lena meets you at your German course and asks you about it.",
+    "sceneFa": "شما در رخصتی بودید. دوست شما لینا شما را در کورس آلمانی می‌بیند و از شما سؤال می‌کند.",
+    "turns": [
+      {
+        "p": "Hallo! Du warst doch in Urlaub, oder? Wo warst du denn?", "voice": "T",
+        "task": "Say where you were (in + city/country or auf + island).",
+        "taskFa": "بگویید کجا بودید: in با شهر یا کشور، یا auf با جزیره.",
+        "model": "Ich war in Italien, in Rom.",
+        "need": [["ich war / wir waren", "\\b(war|waren)\\b"], ["in / auf + place", "\\b(in|auf) \\w+"]]
+      },
+      {
+        "p": "Toll! Und wie war's?", "voice": "T",
+        "task": "Say how it was.",
+        "taskFa": "بگویید چطور بود.",
+        "model": "Es war super!",
+        "need": [["An opinion (super, schön, toll, gut, na ja …)", "super|schön|toll|gut|cool|na ja|prima|wunderschön|es geht"]]
+      },
+      {
+        "p": "Und wie war das Wetter?", "voice": "T",
+        "task": "Describe the weather.",
+        "taskFa": "هوا را توصیف کنید.",
+        "model": "Das Wetter war sehr schön, sonnig und warm.",
+        "need": [["A weather word (sonnig, warm, kühl …)", "sonnig|warm|kalt|kühl|heiß|regn|sonne|schön|es geht|wind|schlecht"]]
+      },
+      {
+        "p": "Wo hast du übernachtet?", "voice": "T",
+        "task": "Say where you stayed (in einem Hotel / in einer Pension / in einer Jugendherberge …).",
+        "taskFa": "بگویید کجا شب ماندید: in einem Hotel، in einer Pension، in einer Jugendherberge.",
+        "model": "Ich habe in einem Hotel übernachtet.",
+        "need": [["in einem / in einer …", "in (einem|einer|der|dem)"]]
+      },
+      {
+        "p": "Und was hast du so gemacht?", "voice": "T",
+        "task": "Say two things you did – one with haben and one with sein (gegangen / gefahren).",
+        "taskFa": "دو کار را بگویید که کردید: یکی با haben و یکی با sein، مثل gegangen یا gefahren.",
+        "model": "Ich habe viele Museen besichtigt und ich bin viel zu Fuß gegangen.",
+        "need": [["Perfekt with haben", "\\b(habe|haben)\\b"], ["Perfekt with sein", "\\b(bin|sind)\\b[^.!?]*\\bge\\w+en\\b"]]
+      },
+      {
+        "p": "Klingt super! Wie lange warst du da?", "voice": "T",
+        "task": "Say how long you were there.",
+        "taskFa": "بگویید چه مدت آن‌جا بودید.",
+        "model": "Ich war eine Woche da.",
+        "need": [["A time span (Woche, Tage …)", "woche|tag|monat|wochenende"]]
+      }
+    ]
+  }
+}

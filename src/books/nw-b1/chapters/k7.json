@@ -1,0 +1,2502 @@
+{
+ "n": 7,
+ "title": "Zwischenmenschliches",
+ "titleEn": "Between people",
+ "titleFa": "روابط میان انسان‌ها",
+ "kb": [
+  80,
+  89
+ ],
+ "ub": [
+  78,
+  89
+ ],
+ "topics": [
+  "Wortschatz: Beziehungen | Freundschaft | Konflikte",
+  "Grammatik: Plusquamperfekt | temporale Nebensätze: bevor, bis, nachdem, seit/seitdem, während",
+  "Aussprache: Intonation bei Modalpartikeln",
+  "Strategie: Texte gut betonen",
+  "Landeskunde: Berühmte Paare",
+  "Film: Zusammenleben: WG 50+"
+ ],
+ "cando": [
+  [
+   "Ich kann zeitliche Abfolgen ausdrücken und Zeitangaben machen.",
+   "3, 4c, 5a–b, 6d–e, 7",
+   "3, 5, 6b–d, 7"
+  ],
+  [
+   "Ich kann Konfliktgespräche verstehen und führen.",
+   "6b–c, 9",
+   "9"
+  ],
+  [
+   "Ich kann ein Paar vorstellen.",
+   "11d",
+   "–"
+  ],
+  [
+   "Ich kann Chatnachrichten verstehen.",
+   "–",
+   "1a–c"
+  ],
+  [
+   "Ich kann wichtige Informationen in Alltagsgesprächen verstehen.",
+   "1c",
+   "11b"
+  ],
+  [
+   "Ich kann eine persönliche E-Mail schreiben und lesen.",
+   "–",
+   "1d, 8a"
+  ],
+  [
+   "Ich kann von Freundschaften erzählen.",
+   "2a, 5c",
+   "2b"
+  ],
+  [
+   "Ich kann Freundschaftsgeschichten verstehen.",
+   "2b–c",
+   "2a"
+  ],
+  [
+   "Ich kann gemeinsam etwas planen.",
+   "–",
+   "2c"
+  ],
+  [
+   "Ich kann über Konflikte sprechen.",
+   "6a, 8b",
+   "–"
+  ],
+  [
+   "Ich kann die eigene Meinung sagen.",
+   "–",
+   "8c–d"
+  ],
+  [
+   "Ich kann einen Artikel verstehen.",
+   "–",
+   "11a"
+  ],
+  [
+   "Ich kann kurzen Texten Informationen zuordnen.",
+   "11c",
+   "–"
+  ],
+  [
+   "Ich kann über Fabeln sprechen.",
+   "12",
+   "13a"
+  ],
+  [
+   "Ich kann einen Text lebendig vorlesen.",
+   "13",
+   "13b–c"
+  ]
+ ],
+ "cats": [
+  [
+   "fr",
+   "Freundschaft und Beziehungen",
+   "Friendship and relationships",
+   "دوستی و روابط"
+  ],
+  [
+   "ko",
+   "Konflikte",
+   "Conflicts",
+   "اختلاف‌ها و درگیری‌ها"
+  ],
+  [
+   "pe",
+   "Personen",
+   "People",
+   "افراد"
+  ],
+  [
+   "ti",
+   "Tiere",
+   "Animals",
+   "حیوانات"
+  ],
+  [
+   "ve",
+   "Auf einer Versammlung",
+   "At a meeting",
+   "در یک گردهمایی"
+  ],
+  [
+   "an",
+   "Andere wichtige Wörter und Wendungen",
+   "Other important words and phrases",
+   "واژه‌ها و عبارت‌های مهم دیگر"
+  ]
+ ],
+ "vocab": [
+  [
+   "fr",
+   "die Clique",
+   "-n",
+   "clique, group of friends",
+   "گروه دوستان",
+   "In der Schule gehörte ich zu einer lustigen Clique.",
+   "At school I belonged to a fun group of friends.",
+   "در مکتب عضو یک گروه دوستی شاد بودم."
+  ],
+  [
+   "fr",
+   "der Einfluss",
+   "¨-e",
+   "influence",
+   "تأثیر، نفوذ",
+   "Meine Freunde haben großen Einfluss auf mich.",
+   "My friends have a big influence on me.",
+   "دوستانم تأثیر زیادی بر من دارند."
+  ],
+  [
+   "fr",
+   "das Verständnis",
+   "Sg.",
+   "understanding",
+   "درک، فهم",
+   "Mein Chef hat viel Verständnis für meine Situation.",
+   "My boss has a lot of understanding for my situation.",
+   "رئیسم درک زیادی از وضعیت من دارد."
+  ],
+  [
+   "fr",
+   "sich verstehen (mit + D.)",
+   "versteht, verstand, hat verstanden",
+   "to get along (with)",
+   "با هم کنار آمدن",
+   "Ich verstehe mich gut mit meiner Nachbarin.",
+   "I get along well with my neighbour.",
+   "با همسایه‌ام بسیار خوب کنار می‌آیم."
+  ],
+  [
+   "fr",
+   "sich amüsieren (über + A.)",
+   "",
+   "to be amused (by)",
+   "سرگرم شدن، خندیدن (به)",
+   "Wir amüsieren uns oft über seine verrückten Ideen.",
+   "We are often amused by his crazy ideas.",
+   "اغلب به فکرهای دیوانه‌وارش می‌خندیم."
+  ],
+  [
+   "fr",
+   "schätzen",
+   "",
+   "to value, to appreciate",
+   "قدر دانستن، ارزش قائل شدن",
+   "Ich schätze es, wenn Freunde ehrlich sind.",
+   "I appreciate it when friends are honest.",
+   "وقتی دوستان صادق‌اند، قدرش را می‌دانم."
+  ],
+  [
+   "fr",
+   "schätzen (an + D.)",
+   "",
+   "to value (about someone)",
+   "(چیزی را در کسی) ارزشمند دانستن",
+   "An meinem Bruder schätze ich vor allem seine Geduld.",
+   "What I value most about my brother is his patience.",
+   "در برادرم بیش از همه صبرش را ارج می‌نهم."
+  ],
+  [
+   "fr",
+   "halten",
+   "hält, hielt, hat gehalten",
+   "to last, to hold",
+   "دوام آوردن، نگه داشتن",
+   "Unsere Freundschaft hält schon über zwanzig Jahre.",
+   "Our friendship has lasted for over twenty years.",
+   "دوستی ما بیش از بیست سال دوام آورده است."
+  ],
+  [
+   "fr",
+   "aus den Augen verlieren",
+   "verliert, verlor, hat verloren",
+   "to lose sight of, to lose touch with",
+   "ارتباط را از دست دادن",
+   "Nach dem Umzug haben wir uns aus den Augen verloren.",
+   "After the move we lost touch.",
+   "بعد از جابه‌جا شدن ارتباطمان قطع شد."
+  ],
+  [
+   "fr",
+   "alles beim Alten bleiben",
+   "bleibt, blieb, ist geblieben",
+   "everything stays the same",
+   "همه‌چیز مثل قبل ماندن",
+   "Trotz der neuen Stelle ist bei uns alles beim Alten geblieben.",
+   "Despite the new job, everything has stayed the same for us.",
+   "با وجود کار جدید، برای ما همه‌چیز مثل قبل مانده است."
+  ],
+  [
+   "fr",
+   "eingespannt sein",
+   "ist, war, ist gewesen",
+   "to be tied up, to be busy",
+   "سرش شلوغ بودن، گرفتار بودن",
+   "Zurzeit bin ich beruflich sehr eingespannt.",
+   "At the moment I am very tied up with work.",
+   "این روزها از نظر کاری بسیار گرفتارم."
+  ],
+  [
+   "fr",
+   "gehören (zu + D.)",
+   "",
+   "to belong (to)",
+   "تعلق داشتن (به)",
+   "Er gehört zu meinen besten Freunden.",
+   "He is one of my best friends.",
+   "او یکی از بهترین دوستان من است."
+  ],
+  [
+   "fr",
+   "ins Gespräch kommen (mit + D.)",
+   "kommt, kam, ist gekommen",
+   "to get talking (with)",
+   "به گفتگو پرداختن (با)",
+   "Beim Warten sind wir schnell miteinander ins Gespräch gekommen.",
+   "While waiting we quickly got talking to each other.",
+   "هنگام انتظار زود با هم به گفتگو پرداختیم."
+  ],
+  [
+   "fr",
+   "über den Weg laufen",
+   "läuft, lief, ist gelaufen",
+   "to run into, to bump into",
+   "اتفاقی به کسی برخوردن",
+   "Gestern ist mir mein alter Lehrer über den Weg gelaufen.",
+   "Yesterday I ran into my old teacher.",
+   "دیروز اتفاقی معلم قدیمی‌ام را دیدم."
+  ],
+  [
+   "ko",
+   "der Konflikt",
+   "-e",
+   "conflict",
+   "درگیری، تعارض",
+   "Im Team gab es einen Konflikt wegen der Urlaubsplanung.",
+   "There was a conflict in the team about holiday planning.",
+   "در تیم بر سر پلان رخصتی درگیری پیش آمد."
+  ],
+  [
+   "ko",
+   "der Streit",
+   "-e",
+   "argument, quarrel",
+   "دعوا، مشاجره",
+   "Der Streit begann wegen einer Kleinigkeit.",
+   "The argument started over a trifle.",
+   "دعوا بر سر یک موضوع کوچک شروع شد."
+  ],
+  [
+   "ko",
+   "die Kritik",
+   "-en",
+   "criticism",
+   "انتقاد",
+   "Seine Kritik war fair, aber sehr direkt.",
+   "His criticism was fair but very direct.",
+   "انتقادش منصفانه ولی بسیار رک بود."
+  ],
+  [
+   "ko",
+   "die Harmonie",
+   "Sg.",
+   "harmony",
+   "هماهنگی، آرامش",
+   "In unserer WG herrscht meistens Harmonie.",
+   "In our shared flat there is usually harmony.",
+   "در خانهٔ مشترک ما بیشتر وقت‌ها هماهنگی و آرامش حاکم است."
+  ],
+  [
+   "ko",
+   "die Mahnung",
+   "-en",
+   "reminder (to pay), warning",
+   "اخطار، یادآوری پرداخت",
+   "Ich habe eine Mahnung von der Bibliothek bekommen.",
+   "I got a reminder from the library.",
+   "از کتابخانه یک اخطار گرفتم."
+  ],
+  [
+   "ko",
+   "die Scheidung",
+   "-en",
+   "divorce",
+   "طلاق",
+   "Nach der Scheidung zog sie in eine kleinere Wohnung.",
+   "After the divorce she moved into a smaller flat.",
+   "بعد از طلاق به آپارتمان کوچک‌تری رفت."
+  ],
+  [
+   "ko",
+   "die Forderung",
+   "-en",
+   "demand",
+   "مطالبه، خواسته",
+   "Die Mitarbeiter stellten eine klare Forderung an die Firma.",
+   "The employees made a clear demand to the company.",
+   "کارمندان خواستهٔ روشنی از شرکت مطرح کردند."
+  ],
+  [
+   "ko",
+   "die Erwartung",
+   "-en",
+   "expectation",
+   "انتظار، توقع",
+   "Seine Erwartungen an die Freundschaft sind sehr hoch.",
+   "His expectations of friendship are very high.",
+   "توقعاتش از دوستی بسیار بالاست."
+  ],
+  [
+   "ko",
+   "vor Gericht gehen",
+   "geht, ging, ist gegangen",
+   "to go to court",
+   "به محکمه رفتن",
+   "Die Nachbarn sind wegen des Zauns vor Gericht gegangen.",
+   "The neighbours went to court over the fence.",
+   "همسایه‌ها بر سر حصار به محکمه رفتند."
+  ],
+  [
+   "ko",
+   "die Behauptung",
+   "-en",
+   "claim, assertion",
+   "ادعا",
+   "Für diese Behauptung gibt es keinen Beweis.",
+   "There is no proof for this claim.",
+   "برای این ادعا مدرکی وجود ندارد."
+  ],
+  [
+   "ko",
+   "behaupten",
+   "",
+   "to claim, to assert",
+   "ادعا کردن",
+   "Er behauptet, er habe nichts gewusst.",
+   "He claims he knew nothing.",
+   "او ادعا می‌کند چیزی نمی‌دانسته است."
+  ],
+  [
+   "ko",
+   "fest|stellen",
+   "",
+   "to notice, to establish",
+   "متوجه شدن، تشخیص دادن",
+   "Ich habe festgestellt, dass wir ähnliche Interessen haben.",
+   "I noticed that we have similar interests.",
+   "متوجه شدم که علایق مشابهی داریم."
+  ],
+  [
+   "ko",
+   "akzeptieren",
+   "",
+   "to accept",
+   "پذیرفتن",
+   "Man muss die Meinung anderer akzeptieren.",
+   "You have to accept other people's opinions.",
+   "باید نظر دیگران را پذیرفت."
+  ],
+  [
+   "ko",
+   "sich einigen (auf + A.)",
+   "",
+   "to agree (on)",
+   "به توافق رسیدن (بر سر)",
+   "Wir haben uns auf einen Termin geeinigt.",
+   "We agreed on a date.",
+   "بر سر یک تاریخ به توافق رسیدیم."
+  ],
+  [
+   "ko",
+   "klären",
+   "",
+   "to clear up, to settle",
+   "روشن کردن، حل کردن",
+   "Lass uns das Problem in Ruhe klären.",
+   "Let's settle the problem calmly.",
+   "بیا مشکل را با آرامش حل کنیم."
+  ],
+  [
+   "ko",
+   "erleichtern",
+   "",
+   "to make easier, to relieve",
+   "آسان‌تر کردن، سبک کردن",
+   "Ein ehrliches Gespräch kann viel erleichtern.",
+   "An honest conversation can make a lot easier.",
+   "یک گفتگوی صادقانه می‌تواند بسیاری چیزها را آسان‌تر کند."
+  ],
+  [
+   "ko",
+   "beweisen",
+   "beweist, bewies, hat bewiesen",
+   "to prove",
+   "اثبات کردن",
+   "Kannst du beweisen, dass du recht hast?",
+   "Can you prove that you are right?",
+   "می‌توانی ثابت کنی که حق با توست؟"
+  ],
+  [
+   "ko",
+   "sich auf|regen (über + A.)",
+   "",
+   "to get worked up (about)",
+   "عصبانی شدن، ناراحت شدن (از)",
+   "Reg dich doch nicht über jede Kleinigkeit auf!",
+   "Don't get worked up about every little thing!",
+   "از هر چیز کوچک ناراحت نشو!"
+  ],
+  [
+   "ko",
+   "hassen",
+   "",
+   "to hate",
+   "متنفر بودن",
+   "Ich hasse es, wenn man mich unterbricht.",
+   "I hate it when people interrupt me.",
+   "از این‌که حرفم را قطع کنند متنفرم."
+  ],
+  [
+   "ko",
+   "lügen",
+   "lügt, log, hat gelogen",
+   "to lie",
+   "دروغ گفتن",
+   "Sie hat gelogen, weil sie Angst vor dem Streit hatte.",
+   "She lied because she was afraid of the argument.",
+   "او دروغ گفت چون از دعوا می‌ترسید."
+  ],
+  [
+   "ko",
+   "schweigen",
+   "schweigt, schwieg, hat geschwiegen",
+   "to be silent",
+   "ساکت ماندن",
+   "Nach dem Streit schwiegen beide eine Stunde lang.",
+   "After the argument both stayed silent for an hour.",
+   "بعد از دعوا هر دو یک ساعت ساکت ماندند."
+  ],
+  [
+   "ko",
+   "stehlen",
+   "stiehlt, stahl, hat gestohlen",
+   "to steal",
+   "دزدیدن",
+   "Jemand hat mein Fahrrad vor dem Café gestohlen.",
+   "Someone stole my bike in front of the café.",
+   "کسی بایسکلم را جلوی کافه دزدید."
+  ],
+  [
+   "ko",
+   "übertreiben",
+   "übertreibt, übertrieb, hat übertrieben",
+   "to exaggerate",
+   "اغراق کردن",
+   "Du übertreibst, so schlimm war es doch nicht.",
+   "You're exaggerating, it wasn't that bad.",
+   "اغراق می‌کنی، آنقدرها هم بد نبود."
+  ],
+  [
+   "ko",
+   "verhindern",
+   "",
+   "to prevent",
+   "جلوگیری کردن",
+   "Ein offenes Gespräch kann einen Streit verhindern.",
+   "An open conversation can prevent an argument.",
+   "یک گفتگوی صریح می‌تواند از دعوا جلوگیری کند."
+  ],
+  [
+   "ko",
+   "sich verspäten",
+   "",
+   "to be late",
+   "تأخیر داشتن",
+   "Entschuldige, ich habe mich wegen des Staus verspätet.",
+   "Sorry, I'm late because of the traffic jam.",
+   "ببخش، به‌خاطر ترافیک دیر کردم."
+  ],
+  [
+   "ko",
+   "zusammen|stoßen",
+   "stößt zusammen, stieß zusammen, ist zusammengestoßen",
+   "to collide, to clash",
+   "برخورد کردن",
+   "An der Kreuzung sind zwei Fahrräder zusammengestoßen.",
+   "Two bikes collided at the crossing.",
+   "در چهارراه دو بایسکل با هم برخورد کردند."
+  ],
+  [
+   "ko",
+   "zwingen",
+   "zwingt, zwang, hat gezwungen",
+   "to force",
+   "مجبور کردن",
+   "Niemand kann dich zwingen, dort zu bleiben.",
+   "Nobody can force you to stay there.",
+   "هیچ‌کس نمی‌تواند تو را مجبور کند که آنجا بمانی."
+  ],
+  [
+   "ko",
+   "angeblich",
+   "",
+   "allegedly, supposedly",
+   "به‌ظاهر، به گفتهٔ بعضی‌ها",
+   "Er ist angeblich schon seit Jahren mit ihr befreundet.",
+   "Allegedly he has been friends with her for years.",
+   "به گفتهٔ خودش سال‌هاست با او دوست است."
+  ],
+  [
+   "ko",
+   "diplomatisch",
+   "",
+   "diplomatic",
+   "دیپلماتیک، با ملاحظه",
+   "Sie hat das Problem sehr diplomatisch angesprochen.",
+   "She brought up the problem very diplomatically.",
+   "او مشکل را بسیار با ملاحظه مطرح کرد."
+  ],
+  [
+   "pe",
+   "arm, ärmer, am ärmsten",
+   "",
+   "poor",
+   "فقیر",
+   "Früher waren wir arm, aber wir hatten viel Spaß.",
+   "We used to be poor, but we had a lot of fun.",
+   "قبلاً فقیر بودیم ولی بسیار خوش می‌گذشت."
+  ],
+  [
+   "pe",
+   "berufstätig",
+   "",
+   "employed, working",
+   "شاغل",
+   "Meine Eltern sind beide berufstätig.",
+   "My parents are both employed.",
+   "پدر و مادرم هر دو شاغل‌اند."
+  ],
+  [
+   "pe",
+   "bereit sein (zu + D.)",
+   "ist, war, ist gewesen",
+   "to be ready (for), to be willing (to)",
+   "آماده بودن (برای)",
+   "Bist du zu einem Kompromiss bereit?",
+   "Are you ready for a compromise?",
+   "آیا برای مصالحه آمادگی داری؟"
+  ],
+  [
+   "pe",
+   "erschöpft",
+   "",
+   "exhausted",
+   "خسته و کوفته",
+   "Nach dem langen Streit waren wir beide erschöpft.",
+   "After the long argument we were both exhausted.",
+   "بعد از آن دعوای طولانی هر دو خسته و کوفته بودیم."
+  ],
+  [
+   "pe",
+   "der Ehegatte",
+   "-n",
+   "husband, spouse",
+   "همسر (مرد)",
+   "Der Ehegatte der Direktorin hielt eine kurze Rede.",
+   "The director's husband gave a short speech.",
+   "همسر خانم مدیر یک سخنرانی کوتاه ایراد کرد."
+  ],
+  [
+   "pe",
+   "die Ehegattin",
+   "-nen",
+   "wife, spouse",
+   "همسر (زن)",
+   "Seine Ehegattin arbeitet als Ärztin.",
+   "His wife works as a doctor.",
+   "همسرش داکتر است."
+  ],
+  [
+   "pe",
+   "der Feind",
+   "-e",
+   "enemy",
+   "دشمن",
+   "Früher waren die beiden Nachbarn Feinde.",
+   "The two neighbours used to be enemies.",
+   "آن دو همسایه قبلاً دشمن بودند."
+  ],
+  [
+   "pe",
+   "die Feindin",
+   "-nen",
+   "female enemy",
+   "دشمن (زن)",
+   "Aus meiner besten Freundin wurde eine Feindin.",
+   "My best friend became an enemy.",
+   "بهترین دوستم دشمن من شد."
+  ],
+  [
+   "pe",
+   "loben",
+   "",
+   "to praise",
+   "تعریف کردن، تحسین کردن",
+   "Der Chef lobt seine Mitarbeiter oft.",
+   "The boss often praises his employees.",
+   "رئیس اغلب از کارمندانش تعریف می‌کند."
+  ],
+  [
+   "ti",
+   "beißen",
+   "beißt, biss, hat gebissen",
+   "to bite",
+   "گاز گرفتن",
+   "Der Hund hat den Briefträger gebissen.",
+   "The dog bit the postman.",
+   "سگ پوستچی را گاز گرفت."
+  ],
+  [
+   "ti",
+   "fressen",
+   "frisst, fraß, hat gefressen",
+   "to eat (of animals)",
+   "خوردن (حیوانات)",
+   "Die Schildkröte frisst am liebsten Salat.",
+   "The tortoise likes to eat lettuce best.",
+   "سنگ‌پشت بیشتر از همه کاهو می‌خورد."
+  ],
+  [
+   "ti",
+   "scharf, schärfer, am schärfsten",
+   "",
+   "sharp",
+   "تیز",
+   "Das Krokodil hat sehr scharfe Zähne.",
+   "The crocodile has very sharp teeth.",
+   "تمساح دندان‌های بسیار تیزی دارد."
+  ],
+  [
+   "ti",
+   "kräftig",
+   "",
+   "strong, powerful",
+   "قوی، نیرومند",
+   "Der Hirsch ist ein großes, kräftiges Tier.",
+   "The stag is a big, powerful animal.",
+   "گوزن نر حیوانی بزرگ و نیرومند است."
+  ],
+  [
+   "ti",
+   "die Beute",
+   "Sg.",
+   "prey, loot",
+   "شکار، غنیمت",
+   "Der Fuchs schleicht sich an seine Beute heran.",
+   "The fox sneaks up on its prey.",
+   "روباه آهسته به شکارش نزدیک می‌شود."
+  ],
+  [
+   "ti",
+   "die Ente",
+   "-n",
+   "duck",
+   "مرغابی",
+   "Im Park füttern die Kinder die Enten.",
+   "In the park the children feed the ducks.",
+   "در پارک بچه‌ها به مرغابی‌ها غذا می‌دهند."
+  ],
+  [
+   "ti",
+   "die Fliege",
+   "-n",
+   "fly",
+   "مگس",
+   "Eine Fliege summt die ganze Zeit durch die Küche.",
+   "A fly is buzzing around the kitchen the whole time.",
+   "یک مگس تمام وقت در آشپزخانه وزوز می‌کند."
+  ],
+  [
+   "ti",
+   "der Fuchs",
+   "¨-e",
+   "fox",
+   "روباه",
+   "In der Fabel ist der Fuchs besonders schlau.",
+   "In the fable the fox is especially clever.",
+   "در این افسانه روباه بسیار حیله‌گر است."
+  ],
+  [
+   "ti",
+   "die Giraffe",
+   "-n",
+   "giraffe",
+   "زرافه",
+   "Die Giraffe kann Blätter von hohen Bäumen fressen.",
+   "The giraffe can eat leaves from tall trees.",
+   "زرافه می‌تواند برگ درختان بلند را بخورد."
+  ],
+  [
+   "ti",
+   "der Hirsch",
+   "-e",
+   "stag, deer",
+   "گوزن",
+   "Im Wald haben wir einen Hirsch gesehen.",
+   "We saw a stag in the forest.",
+   "در جنگل یک گوزن دیدیم."
+  ],
+  [
+   "ti",
+   "das Krokodil",
+   "-e",
+   "crocodile",
+   "تمساح",
+   "Das Krokodil lag regungslos im Wasser.",
+   "The crocodile lay motionless in the water.",
+   "تمساح بی‌حرکت در آب خوابیده بود."
+  ],
+  [
+   "ti",
+   "die Mücke",
+   "-n",
+   "mosquito, gnat",
+   "پشه",
+   "Im Sommer stechen uns abends viele Mücken.",
+   "In summer many mosquitoes bite us in the evening.",
+   "تابستان‌ها شب‌ها پشه‌های زیادی ما را می‌گزند."
+  ],
+  [
+   "ti",
+   "der Pinguin",
+   "-e",
+   "penguin",
+   "پنگوئن",
+   "Im Zoo schwimmen die Pinguine um die Wette.",
+   "At the zoo the penguins race each other in the water.",
+   "در باغ‌وحش پنگوئن‌ها با هم مسابقهٔ شنا می‌دهند."
+  ],
+  [
+   "ti",
+   "der Rabe",
+   "-n",
+   "raven",
+   "کلاغ سیاه",
+   "Ein Rabe saß auf dem Dach und krächzte.",
+   "A raven sat on the roof and croaked.",
+   "یک کلاغ بالای بام نشسته بود و قارقار می‌کرد."
+  ],
+  [
+   "ti",
+   "die Schildkröte",
+   "-n",
+   "tortoise, turtle",
+   "سنگ‌پشت",
+   "Die Schildkröte ist langsam, aber sie gewinnt das Rennen.",
+   "The tortoise is slow, but it wins the race.",
+   "سنگ‌پشت آهسته است ولی مسابقه را می‌برد."
+  ],
+  [
+   "ve",
+   "die Versammlung",
+   "-en",
+   "meeting, assembly",
+   "گردهمایی، جلسه",
+   "Die Versammlung beginnt um 18 Uhr im Gemeindehaus.",
+   "The meeting starts at 6 p.m. in the community hall.",
+   "جلسه ساعت ۶ عصر در تالار ناحیه شروع می‌شود."
+  ],
+  [
+   "ve",
+   "die Teilnahme",
+   "Sg.",
+   "participation",
+   "شرکت (در)",
+   "Die Teilnahme an der Versammlung ist freiwillig.",
+   "Participation in the meeting is voluntary.",
+   "شرکت در جلسه اختیاری است."
+  ],
+  [
+   "ve",
+   "die Mehrheit",
+   "-en",
+   "majority",
+   "اکثریت",
+   "Die Mehrheit war für den Vorschlag.",
+   "The majority was in favour of the proposal.",
+   "اکثریت با پیشنهاد موافق بود."
+  ],
+  [
+   "ve",
+   "die Presse",
+   "Sg.",
+   "the press",
+   "مطبوعات",
+   "Die Presse berichtete ausführlich über den Streit.",
+   "The press reported at length on the dispute.",
+   "مطبوعات دربارهٔ این دعوا مفصل گزارش دادند."
+  ],
+  [
+   "ve",
+   "die Vorstellung",
+   "-en",
+   "introduction, performance, idea",
+   "معرفی، نمایش، تصور",
+   "Nach der Vorstellung der Kollegin gab es Kaffee.",
+   "After the introduction of the colleague there was coffee.",
+   "بعد از معرفی همکار جدید قهوه سرو شد."
+  ],
+  [
+   "ve",
+   "die Rede",
+   "-n",
+   "speech",
+   "سخنرانی",
+   "Der Bürgermeister hielt eine kurze Rede.",
+   "The mayor gave a short speech.",
+   "شاروال یک سخنرانی کوتاه ایراد کرد."
+  ],
+  [
+   "ve",
+   "die Erhöhung",
+   "-en",
+   "increase, raise",
+   "افزایش",
+   "Die Beschäftigten forderten eine Erhöhung des Lohns.",
+   "The employees demanded a pay increase.",
+   "کارمندان خواستار افزایش معاش شدند."
+  ],
+  [
+   "ve",
+   "beschließen",
+   "beschließt, beschloss, hat beschlossen",
+   "to decide, to resolve",
+   "تصمیم گرفتن، مصوب کردن",
+   "Der Verein hat beschlossen, ein Fest zu feiern.",
+   "The club decided to hold a party.",
+   "انجمن تصمیم گرفت جشنی برگزار کند."
+  ],
+  [
+   "ve",
+   "streiken",
+   "",
+   "to strike",
+   "اعتصاب کردن",
+   "Die Busfahrer streiken morgen den ganzen Tag.",
+   "The bus drivers are on strike all day tomorrow.",
+   "دریوران بس فردا تمام روز اعتصاب می‌کنند."
+  ],
+  [
+   "ve",
+   "geheim",
+   "",
+   "secret",
+   "مخفی، محرمانه",
+   "Die Abstimmung war geheim.",
+   "The vote was secret.",
+   "رأی‌دهی مخفی بود."
+  ],
+  [
+   "an",
+   "die Ausgabe",
+   "-n",
+   "issue, edition",
+   "شماره (نشریه)، چاپ",
+   "Die neue Ausgabe der Zeitschrift erscheint morgen.",
+   "The new issue of the magazine comes out tomorrow.",
+   "شمارهٔ جدید مجله فردا منتشر می‌شود."
+  ],
+  [
+   "an",
+   "die Schlagzeile",
+   "-n",
+   "headline",
+   "عنوان",
+   "Die Schlagzeile auf der ersten Seite war sehr dramatisch.",
+   "The headline on the front page was very dramatic.",
+   "عنوان صفحهٔ اول بسیار هیجان‌انگیز بود."
+  ],
+  [
+   "an",
+   "die Einzelheit",
+   "-en",
+   "detail",
+   "جزئیات",
+   "Er erzählte uns jede Einzelheit des Abends.",
+   "He told us every detail of the evening.",
+   "او تک‌تک جزئیات آن شب را برایمان تعریف کرد."
+  ],
+  [
+   "an",
+   "das Institut",
+   "-e",
+   "institute",
+   "مؤسسه، مرکز",
+   "Meine Freundin arbeitet an einem Institut für Psychologie.",
+   "My friend works at an institute for psychology.",
+   "دوستم در یک مؤسسهٔ روان‌شناسی کار می‌کند."
+  ],
+  [
+   "an",
+   "die Kabine",
+   "-n",
+   "cubicle, changing room",
+   "اتاقک، رختکن",
+   "Nach dem Training treffen wir uns vor der Kabine.",
+   "After training we meet in front of the changing room.",
+   "بعد از تمرین جلوی رختکن همدیگر را می‌بینیم."
+  ],
+  [
+   "an",
+   "fürchten",
+   "",
+   "to fear",
+   "ترسیدن، نگران بودن",
+   "Ich fürchte, dass wir uns länger nicht sehen.",
+   "I'm afraid that we won't see each other for a long time.",
+   "می‌ترسم مدتی طولانی همدیگر را نبینیم."
+  ],
+  [
+   "an",
+   "klicken (auf + A.)",
+   "",
+   "to click (on)",
+   "کلیک کردن (روی)",
+   "Klick bitte auf den Link in meiner Nachricht.",
+   "Please click on the link in my message.",
+   "لطفاً بالای لینک پیامم کلیک کن."
+  ],
+  [
+   "an",
+   "stecken (in + D.)",
+   "",
+   "to be stuck (in), to put",
+   "گیر کردن، جا داشتن (در)",
+   "Mein Schlüssel steckt noch in der Haustür.",
+   "My key is still in the front door.",
+   "کلیدم هنوز در ورودی خانه است."
+  ],
+  [
+   "an",
+   "eigen",
+   "",
+   "own",
+   "خود، شخصی",
+   "Er wünscht sich ein eigenes Zimmer in der WG.",
+   "He wants a room of his own in the shared flat.",
+   "او در خانهٔ مشترک یک اتاق شخصی می‌خواهد."
+  ],
+  [
+   "an",
+   "kommerziell",
+   "",
+   "commercial",
+   "تجاری",
+   "Das Fest ist nicht kommerziell, der Eintritt ist frei.",
+   "The party is not commercial, entry is free.",
+   "این جشن تجاری نیست و ورودی رایگان است."
+  ],
+  [
+   "an",
+   "erhalten sein",
+   "ist, war, ist gewesen",
+   "to be preserved",
+   "سالم مانده بودن",
+   "Die alten Fotos sind erstaunlich gut erhalten.",
+   "The old photos are surprisingly well preserved.",
+   "عکس‌های قدیمی به‌طرز شگفت‌انگیزی سالم مانده‌اند."
+  ],
+  [
+   "an",
+   "der Ersatz",
+   "Sg.",
+   "replacement, substitute",
+   "جایگزین",
+   "Für das kaputte Handy brauche ich schnell Ersatz.",
+   "I quickly need a replacement for the broken phone.",
+   "برای موبایل خراب زود یک جایگزین لازم دارم."
+  ],
+  [
+   "an",
+   "die Gegenwart",
+   "Sg.",
+   "present (time), presence",
+   "زمان حال، حضور",
+   "In deiner Gegenwart fühle ich mich immer wohl.",
+   "In your presence I always feel comfortable.",
+   "در حضور تو همیشه احساس راحتی می‌کنم."
+  ],
+  [
+   "an",
+   "die Gelegenheit",
+   "-en",
+   "opportunity, chance",
+   "فرصت",
+   "Bei der Feier hatte ich Gelegenheit, alle zu treffen.",
+   "At the party I had the chance to meet everyone.",
+   "در جشن فرصت داشتم همه را ببینم."
+  ],
+  [
+   "an",
+   "der Grill",
+   "-s",
+   "barbecue, grill",
+   "کباب‌پز، گریل",
+   "Am Samstag machen wir den Grill im Garten an.",
+   "On Saturday we'll fire up the barbecue in the garden.",
+   "شنبه در باغ کباب‌پز را روشن می‌کنیم."
+  ],
+  [
+   "an",
+   "die Konzentration",
+   "Sg.",
+   "concentration",
+   "تمرکز",
+   "Bei dem Lärm fehlt mir die Konzentration.",
+   "With this noise I lack concentration.",
+   "با این سروصدا تمرکز ندارم."
+  ],
+  [
+   "an",
+   "die Krankenkasse",
+   "-n",
+   "health insurance fund",
+   "بیمهٔ صحی",
+   "Ich muss die Rechnung an die Krankenkasse schicken.",
+   "I have to send the bill to the health insurance.",
+   "باید بل را برای بیمهٔ صحی بفرستم."
+  ],
+  [
+   "an",
+   "die Pflicht",
+   "-en",
+   "duty, obligation",
+   "وظیفه، تکلیف",
+   "Es ist meine Pflicht, pünktlich zu sein.",
+   "It is my duty to be on time.",
+   "وظیفهٔ من است که سر وقت بیایم."
+  ],
+  [
+   "an",
+   "selbe",
+   "",
+   "same",
+   "همان",
+   "Wir wohnen seit Jahren im selben Haus.",
+   "We have lived in the same house for years.",
+   "سال‌هاست در همان ساختمان زندگی می‌کنیم."
+  ],
+  [
+   "an",
+   "der Tod",
+   "-e",
+   "death",
+   "مرگ",
+   "Nach dem Tod ihres Mannes zog sie zu ihrer Tochter.",
+   "After her husband's death she moved in with her daughter.",
+   "بعد از مرگ همسرش پیش دخترش رفت."
+  ],
+  [
+   "an",
+   "entgegen (+ D.)",
+   "",
+   "contrary to, towards",
+   "برخلاف، به‌سوی",
+   "Entgegen unserer Erwartung kam er pünktlich.",
+   "Contrary to our expectation he arrived on time.",
+   "برخلاف انتظار ما او سر وقت آمد."
+  ],
+  [
+   "an",
+   "um (+ A.)",
+   "",
+   "around",
+   "دور تا دور، حوالی",
+   "Um den See herum gibt es viele Wanderwege.",
+   "There are many hiking trails around the lake.",
+   "دور تا دور دریاچه مسیرهای پیاده‌روی زیادی هست."
+  ],
+  [
+   "an",
+   "bevor",
+   "",
+   "before",
+   "قبل از این‌که",
+   "Ruf mich an, bevor du losfährst.",
+   "Call me before you set off.",
+   "قبل از این‌که راه بیفتی به من تیلفون کن."
+  ],
+  [
+   "an",
+   "nachdem",
+   "",
+   "after",
+   "بعد از این‌که",
+   "Nachdem wir gegessen hatten, sind wir spazieren gegangen.",
+   "After we had eaten, we went for a walk.",
+   "بعد از این‌که غذا خوردیم، به سیل رفتیم."
+  ],
+  [
+   "an",
+   "seit/seitdem",
+   "",
+   "since",
+   "از وقتی که، از آن زمان",
+   "Seitdem er in Berlin wohnt, sehen wir uns selten.",
+   "Since he has lived in Berlin we rarely see each other.",
+   "از وقتی او در برلین زندگی می‌کند، کم همدیگر را می‌بینیم."
+  ],
+  [
+   "an",
+   "während",
+   "",
+   "while, during",
+   "در حالی که، در طول",
+   "Während ich koche, deckst du bitte den Tisch.",
+   "While I cook, please set the table.",
+   "وقتی من آشپزی می‌کنم، لطفاً تو دسترخوان را بچین."
+  ]
+ ],
+ "families": [
+  {
+   "c": "die Freundschaft",
+   "w": [
+    "der Freund / die Freundin",
+    "befreundet sein",
+    "freundlich",
+    "der Freundeskreis",
+    "die Freundschaftsgeschichte"
+   ]
+  },
+  {
+   "c": "der Streit",
+   "w": [
+    "streiten",
+    "sich streiten",
+    "der Streit",
+    "die Streitigkeit",
+    "der Streitfall"
+   ]
+  },
+  {
+   "c": "die Behauptung",
+   "w": [
+    "behaupten",
+    "die Behauptung",
+    "beweisen",
+    "der Beweis",
+    "angeblich"
+   ]
+  },
+  {
+   "c": "die Erwartung",
+   "w": [
+    "erwarten",
+    "die Erwartung",
+    "erwartungsvoll",
+    "unerwartet",
+    "die Enttäuschung"
+   ]
+  },
+  {
+   "c": "die Versammlung",
+   "w": [
+    "sich versammeln",
+    "die Versammlung",
+    "teilnehmen",
+    "der Teilnehmer / die Teilnehmerin",
+    "die Teilnahme"
+   ]
+  },
+  {
+   "c": "der Konflikt",
+   "w": [
+    "der Konflikt",
+    "das Konfliktgespräch",
+    "lösen",
+    "die Lösung",
+    "klären"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "tag": "plusquamperfekt",
+   "title": "Plusquamperfekt: Vorvergangenheit",
+   "en": "The past perfect (Plusquamperfekt) describes something that happened before another event in the past. Form: haben or sein in the Präteritum (hatte / war) + Partizip II at the end. Use the same auxiliary as in the Perfekt. It is mostly used in narratives together with the Präteritum.",
+   "fa": "ماضی بعید یا Plusquamperfekt برای کاری است که پیش از یک رویداد گذشتهٔ دیگر اتفاق افتاده بود. ساختار: hatte یا war + Partizip II در آخر جمله. فعل کمکی همان فعلی است که در Perfekt می‌آید. مثل «رفته بود» و «دیده بود» در دری است و بیشتر در روایت‌ها همراه با Präteritum به کار می‌رود.",
+   "table": {
+    "head": [
+     "Infinitiv",
+     "Perfekt",
+     "Präteritum",
+     "Plusquamperfekt"
+    ],
+    "rows": [
+     [
+      "fahren",
+      "ist gefahren",
+      "fuhr",
+      "war gefahren"
+     ],
+     [
+      "treffen",
+      "hat getroffen",
+      "traf",
+      "hatte getroffen"
+     ],
+     [
+      "verlieren",
+      "hat verloren",
+      "verlor",
+      "hatte verloren"
+     ],
+     [
+      "kennenlernen",
+      "hat kennengelernt",
+      "lernte kennen",
+      "hatte kennengelernt"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Wir *hatten* uns lange nicht *gesehen*.",
+     "We had not seen each other for a long time.",
+     "مدت‌ها بود همدیگر را ندیده بودیم."
+    ],
+    [
+     "Als ich ankam, *war* sie schon nach Hause *gegangen*.",
+     "When I arrived, she had already gone home.",
+     "وقتی رسیدم، او قبلاً به خانه رفته بود."
+    ],
+    [
+     "Ich *hatte* meinen Schlüssel *vergessen*, deshalb musste ich klingeln.",
+     "I had forgotten my key, so I had to ring the bell.",
+     "کلیدم را فراموش کرده بودم، برای همین مجبور شدم تیلفون کنم."
+    ],
+    [
+     "Wir *waren* früher oft zusammen in den Urlaub *gefahren*.",
+     "In the past we had often gone on holiday together.",
+     "قبلاً اغلب با هم به رخصتی رفته بودیم."
+    ]
+   ],
+   "tip": "Two steps back in time: hatte/war + Partizip II. Take the same helper (haben/sein) as in the Perfekt.",
+   "tipFa": "دو گام به عقب در زمان: hatte/war + Partizip II. فعل کمکی همان است که در Perfekt استفاده می‌کنید."
+  },
+  {
+   "id": "g2",
+   "tag": "temporal",
+   "title": "Temporale Nebensätze: bevor, bis, nachdem, seit/seitdem, während",
+   "en": "Temporal clauses answer the question „When?“. The conjugated verb goes to the end of the subordinate clause. After nachdem, the tense in the subordinate clause is one step earlier than in the main clause: present → Perfekt, Präteritum → Plusquamperfekt. If the subordinate clause comes first, the main clause starts with the verb.",
+   "fa": "جمله‌های وابستهٔ زمانی به پرسش «کی؟» پاسخ می‌دهند. فعل صرف‌شده در آخر جملهٔ وابسته می‌رود. بعد از nachdem زمان جملهٔ وابسته یک مرحله جلوتر از جملهٔ اصلی است: حال ← Perfekt، گذشتهٔ ساده ← Plusquamperfekt. اگر جملهٔ وابسته اول بیاید، جملهٔ اصلی با فعل شروع می‌شود.",
+   "table": {
+    "head": [
+     "Konnektor",
+     "Bedeutung",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "bevor",
+      "davor (before)",
+      "Bevor ich esse, wasche ich die Hände."
+     ],
+     [
+      "bis",
+      "Endpunkt (until)",
+      "Ich warte, bis du kommst."
+     ],
+     [
+      "nachdem",
+      "danach (after)",
+      "Nachdem er gegessen hatte, ging er schlafen."
+     ],
+     [
+      "seit / seitdem",
+      "Beginn bis jetzt (since)",
+      "Seit er hier wohnt, ist er glücklich."
+     ],
+     [
+      "während",
+      "gleichzeitig (while)",
+      "Während ich koche, hörst du Musik."
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "*Bevor* wir ins Kino gehen, *essen* wir noch etwas.",
+     "Before we go to the cinema, we eat something.",
+     "قبل از این‌که به سینما برویم، چیزی می‌خوریم."
+    ],
+    [
+     "Ich bleibe hier, *bis* du *zurückkommst*.",
+     "I'll stay here until you come back.",
+     "همین‌جا می‌مانم تا تو برگردی."
+    ],
+    [
+     "*Nachdem* sie umgezogen *war*, *fühlte* sie sich oft einsam.",
+     "After she had moved, she often felt lonely.",
+     "بعد از این‌که جابه‌جا شده بود، اغلب احساس تنهایی می‌کرد."
+    ],
+    [
+     "*Seitdem* du den Job gewechselt *hast*, *bist* du entspannter.",
+     "Since you changed jobs you have been more relaxed.",
+     "از وقتی شغلت را عوض کرده‌ای، آرام‌تر هستی."
+    ],
+    [
+     "*Während* ich *aufräume*, *telefonierst* du.",
+     "While I tidy up, you make your phone calls.",
+     "وقتی من جمع‌وجور می‌کنم، تو تیلفون می‌کنی."
+    ]
+   ],
+   "tip": "nachdem = one tense earlier: Präsens → Perfekt, Präteritum → Plusquamperfekt. The verb sits at the end!",
+   "tipFa": "nachdem = یک زمان عقب‌تر: Präsens ← Perfekt، Präteritum ← Plusquamperfekt. فعل در آخر جمله می‌آید!"
+  },
+  {
+   "id": "g3",
+   "tag": "praeposition",
+   "title": "Zeitangaben: temporale Präpositionen",
+   "en": "Time can also be expressed with prepositions: am + day, um + clock time, in + period (from now), vor/nach + Dative, seit + Dative (since, still going on), bis (until), während + Genitive (during). Some words, such as seit, bis and während, can be a preposition or a conjunction.",
+   "fa": "زمان را می‌توان با حروف اضافه هم بیان کرد: am + روز، um + ساعت، in + مدت از حالا، vor/nach + حالت Dativ، seit + Dativ به معنای «از ... تا حالا»، bis به معنای «تا»، während + حالت Genitiv به معنای «در جریان». کلمه‌هایی مثل seit، bis و während هم حرف اضافه‌اند و هم حرف ربط.",
+   "table": {
+    "head": [
+     "Präposition",
+     "Frage",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "am",
+      "Wann? (Tag)",
+      "am Montag"
+     ],
+     [
+      "um",
+      "Wann? (Uhrzeit)",
+      "um 19 Uhr"
+     ],
+     [
+      "in",
+      "In welcher Zeit?",
+      "in einer Woche"
+     ],
+     [
+      "vor / nach",
+      "davor / danach",
+      "vor dem Essen / nach dem Kurs"
+     ],
+     [
+      "seit",
+      "seit wann?",
+      "seit zwei Jahren"
+     ],
+     [
+      "bis",
+      "bis wann?",
+      "bis Freitag"
+     ],
+     [
+      "während",
+      "wie lange?",
+      "während des Films"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Wir *treffen* uns *am* Samstag *um* 15 Uhr.",
+     "We are meeting on Saturday at 3 p.m.",
+     "شنبه ساعت ۱۵ همدیگر را می‌بینیم."
+    ],
+    [
+     "*Seit* einem Jahr *wohnt* sie in Hamburg.",
+     "She has lived in Hamburg for a year.",
+     "یک سال است که در هامبورگ زندگی می‌کند."
+    ],
+    [
+     "*Während* des Films *hat* niemand *gesprochen*.",
+     "Nobody spoke during the film.",
+     "در جریان فیلم هیچ‌کس حرف نزد."
+    ],
+    [
+     "*Nach* dem Streit *haben* wir lange *geschwiegen*.",
+     "After the argument we stayed silent for a long time.",
+     "بعد از دعوا مدتی طولانی ساکت ماندیم."
+    ]
+   ],
+   "tip": "seit/bis/während + noun = preposition; seit/bis/während + subject + verb at the end = conjunction.",
+   "tipFa": "seit/bis/während + اسم = حرف اضافه؛ seit/bis/während + فاعل + فعل در آخر = حرف ربط."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "ub": "2a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Freunde und was sie zusammen machen",
+   "h": "Ergänzen Sie die Verben in der richtigen Form.",
+   "en": "Fill in the verbs in the correct form (the infinitive is given).",
+   "fa": "فعل‌ها را به شکل درست بنویسید. مصدر داخل قوس آمده است.",
+   "rule": "Many friendship verbs are separable or reflexive; check the tense and the position of the verb.",
+   "ruleFa": "بسیاری از فعل‌های مربوط به دوستی جداشدنی یا بازتابی‌اند؛ زمان و جای فعل را بررسی کنید.",
+   "type": "gap",
+   "lines": true,
+   "text": "Wir haben uns im Sprachkurs {kennengelernt}. (kennenlernen, Perfekt)\nAm Wochenende {unternehmen} wir oft etwas zusammen. (unternehmen, wir)\nIch {schätze} an Lena besonders ihre Ehrlichkeit. (schätzen, ich)\nUnsere Freundschaft {hält} schon seit zehn Jahren. (halten, sie)\nMein Freund {erzählt} mir immer von seinen Problemen. (erzählen, er)\nIm Sommer {verbringen} wir viel Zeit am See. (verbringen, wir)"
+  },
+  {
+   "id": "e2",
+   "ub": "4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Welches Wort ist gemeint?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match each description to the right verb.",
+   "fa": "هر توضیح را به فعل درست وصل کنید.",
+   "rule": "Learn verbs together with a short definition or situation – it helps you remember them.",
+   "ruleFa": "فعل‌ها را همراه با یک تعریف یا موقعیت کوتاه یاد بگیرید؛ به یادماندن کمک می‌کند.",
+   "type": "match",
+   "pairs": [
+    [
+     "Man sagt nicht die Wahrheit.",
+     "lügen"
+    ],
+    [
+     "Man sagt gar nichts.",
+     "schweigen"
+    ],
+    [
+     "Man nimmt etwas, das einem nicht gehört.",
+     "stehlen"
+    ],
+    [
+     "Man sagt, dass etwas stimmt, aber hat keinen Beweis.",
+     "behaupten"
+    ],
+    [
+     "Man mag jemanden überhaupt nicht.",
+     "hassen"
+    ],
+    [
+     "Man macht etwas größer oder schlimmer, als es ist.",
+     "übertreiben"
+    ]
+   ],
+   "extra": [
+    "loben"
+   ]
+  },
+  {
+   "id": "e3",
+   "ub": "11a",
+   "sec": "Lesen",
+   "exam": "B1",
+   "tag": "lesen",
+   "t": "Kurze Meldungen",
+   "h": "Welche Überschrift passt zu welcher Meldung? Zwei Überschriften bleiben übrig.",
+   "en": "Match each news item to a headline. Two headlines are left over.",
+   "fa": "برای هر خبر عنوان مناسب را انتخاب کنید. دو عنوان اضافی است.",
+   "rule": "Look for the main topic, not for single words. Headlines often paraphrase the text.",
+   "ruleFa": "دنبال موضوع اصلی بگردید نه کلمه‌های تکی. عنوان‌ها معمولاً متن را با کلمات دیگر بازگو می‌کنند.",
+   "type": "match",
+   "long": true,
+   "pairs": [
+    [
+     "Seit Montag fahren in der Stadt keine Busse mehr. Die Fahrer wollen mehr Lohn und kürzere Arbeitszeiten. Die Firma sagt, dass sie die Forderungen prüfen wird.",
+     "Busfahrer im Streik"
+    ],
+    [
+     "Die beiden Nachbarn hatten jahrelang über die Hecke gestritten. Gestern haben sie sich endlich auf eine Lösung geeinigt: Die Hecke bleibt, aber sie wird niedriger.",
+     "Nachbarn beenden Streit"
+    ],
+    [
+     "Vier Freundinnen sind seit dem Kindergarten befreundet. Obwohl sie in verschiedenen Städten wohnen, treffen sie sich jedes Jahr zu einem gemeinsamen Wochenende.",
+     "Freundschaft fürs Leben"
+    ],
+    [
+     "Im Stadtpark wurde ein Fuchs gesehen. Er ist offenbar nicht scheu und sucht nachts Essensreste. Die Stadt bittet, keine Lebensmittel liegen zu lassen.",
+     "Wildtier im Park"
+    ]
+   ],
+   "extra": [
+    "Kino erhöht die Preise",
+    "Neue Krankenkasse startet"
+   ]
+  },
+  {
+   "id": "e4",
+   "ub": "3c · 3d",
+   "sec": "Grammatik",
+   "tag": "plusquamperfekt",
+   "t": "Was war vorher passiert?",
+   "h": "Ergänzen Sie das Plusquamperfekt.",
+   "en": "Fill in both parts of the past perfect (auxiliary + participle).",
+   "fa": "هر دو بخش ماضی بعید را بنویسید: فعل کمکی + Partizip II.",
+   "rule": "Plusquamperfekt = hatte/war + Partizip II. Verbs of movement and change of state take sein.",
+   "ruleFa": "Plusquamperfekt = hatte/war + Partizip II. فعل‌های حرکتی و تغییر حالت با sein می‌آیند.",
+   "type": "gap",
+   "lines": true,
+   "text": "Als ich im Café ankam, {war} Lina schon {gegangen}. (gehen)\nIch konnte nicht anrufen, weil ich mein Handy zu Hause {vergessen} {hatte}. (vergessen)\nWir {hatten} uns jahrelang nicht {gesehen}, deshalb war die Freude groß. (sehen)\nSie wusste nicht mehr, wo sie den Schlüssel {hingelegt} {hatte}. (hinlegen)\nMeine Schwester {war} schon nach Berlin {gezogen}, als ich sie besuchen wollte. (ziehen)\nIch {hatte} den Test gut {vorbereitet}, deshalb war ich ganz ruhig. (vorbereiten)"
+  },
+  {
+   "id": "e5",
+   "ub": "5a · 5b",
+   "sec": "Grammatik",
+   "tag": "temporal",
+   "t": "Nachdem: Perfekt oder Plusquamperfekt?",
+   "h": "Welche Form ist richtig? Wählen Sie.",
+   "en": "Choose the correct tense in the nachdem-clause.",
+   "fa": "شکل درست زمان را در جملهٔ وابستهٔ nachdem انتخاب کنید.",
+   "rule": "Main clause Präsens → nachdem + Perfekt. Main clause Präteritum → nachdem + Plusquamperfekt.",
+   "ruleFa": "جملهٔ اصلی Präsens ← nachdem + Perfekt. جملهٔ اصلی Präteritum ← nachdem + Plusquamperfekt.",
+   "type": "choice",
+   "lines": true,
+   "text": "Nachdem wir lange gestritten [haben*|hatten], vertragen wir uns wieder.\nNachdem er nach München [gezogen ist|gezogen war*], vermisste er seine Clique.\nNachdem sie die Prüfung [bestanden hat*|bestanden hatte], feiert sie mit ihren Freunden.\nNachdem ich den Brief [gelesen hatte*|gelesen habe], rief ich sofort an.\nNachdem wir uns jahrelang aus den Augen [verloren haben*|verloren hatten], treffen wir uns heute wieder.\nNachdem die Gäste [gegangen waren*|gegangen sind], räumten wir auf."
+  },
+  {
+   "id": "e6",
+   "ub": "6c · 6d",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "bevor, bis, nachdem, seit oder während?",
+   "h": "Ergänzen Sie den passenden Konnektor.",
+   "en": "Fill in the fitting temporal conjunction.",
+   "fa": "حرف ربط زمانی مناسب را بنویسید.",
+   "rule": "bevor = before, bis = until, nachdem = after, seit(dem) = since, während = at the same time.",
+   "ruleFa": "bevor = قبل از، bis = تا، nachdem = بعد از، seit(dem) = از وقتی، während = هم‌زمان با.",
+   "type": "gap",
+   "lines": true,
+   "text": "{Bevor} ich ins Bett gehe, putze ich mir die Zähne.\nIch warte hier, {bis} du mit der Arbeit fertig bist.\n{Nachdem} wir gegessen hatten, spülten wir das Geschirr.\n{Seit/Seitdem} ich in der WG wohne, koche ich öfter.\n{Während} die Kinder schlafen, lese ich ein Buch.\nRuf mich bitte an, {bevor} du losfährst."
+  },
+  {
+   "id": "e7",
+   "ub": "7",
+   "sec": "Grammatik",
+   "tag": "temporal",
+   "t": "Sätze mit Temporalsatz bauen",
+   "h": "Verbinden Sie die Sätze mit dem Konnektor. Tippen Sie die Wörter in der richtigen Reihenfolge an.",
+   "en": "Join the sentences with the conjunction. The verb of the subordinate clause goes to the end.",
+   "fa": "جمله‌ها را با حرف ربط وصل کنید. فعل جملهٔ وابسته به آخر می‌رود.",
+   "rule": "Subordinate clause first → the main clause starts with its verb (position 1 + verb).",
+   "ruleFa": "اگر جملهٔ وابسته اول بیاید، جملهٔ اصلی با فعل شروع می‌شود.",
+   "type": "build",
+   "items": [
+    [
+     "(Während) ich koche – du deckst den Tisch",
+     "Während ich koche deckst du den Tisch"
+    ],
+    [
+     "(Bevor) wir gehen ins Kino – wir essen noch eine Pizza",
+     "Bevor wir ins Kino gehen essen wir noch eine Pizza"
+    ],
+    [
+     "(Seit) ich wohne in Hamburg – ich habe viele neue Freunde",
+     "Seit ich in Hamburg wohne habe ich viele neue Freunde"
+    ],
+    [
+     "(Nachdem, Plusquamperfekt) er – seine Hausaufgaben machen – er – sich mit Freunden treffen (Präteritum)",
+     "Nachdem er seine Hausaufgaben gemacht hatte traf er sich mit Freunden"
+    ],
+    [
+     "Wir warten. (bis) der Bus kommt.",
+     "Wir warten bis der Bus kommt"
+    ]
+   ]
+  },
+  {
+   "id": "e8",
+   "ub": "6b",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wann? Temporale Präpositionen",
+   "h": "Ergänzen Sie die Präpositionen aus dem Kasten.",
+   "en": "Fill in the prepositions from the box.",
+   "fa": "حروف اضافه را از چوکات در جای خالی بنویسید.",
+   "rule": "am + day, um + clock time, in + period from now, vor/nach + Dative, seit + Dative, bis, während + Genitive.",
+   "ruleFa": "am + روز، um + ساعت، in + مدت، vor/nach + Dativ، seit + Dativ، bis، während + Genitiv.",
+   "type": "gap",
+   "bank": true,
+   "lines": true,
+   "text": "{Am} Samstag feiern wir Julias Geburtstag.\nDas Fest beginnt {um} 18 Uhr.\n{Während} des Essens haben alle viel gelacht.\n{Nach} dem Essen (= danach) haben wir getanzt.\n{Seit} zwei Jahren kennen wir uns schon.\n{Bis} Mitternacht blieben alle da.\n{In} einer Woche sehen wir uns wieder. (ab jetzt gerechnet)\n{Vor} dem Fest (= davor) muss ich noch einkaufen."
+  },
+  {
+   "id": "e9",
+   "ub": "12",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Welches Tier ist das?",
+   "h": "Welches Tier passt zur Beschreibung? Ordnen Sie zu.",
+   "en": "Which animal fits the description?",
+   "fa": "کدام حیوان با توضیح می‌خواند؟",
+   "rule": "Learn animals with their article and a typical feature.",
+   "ruleFa": "حیوانات را همراه با artikel و یک ویژگی شاخص یاد بگیرید.",
+   "type": "match",
+   "pairs": [
+    [
+     "Es ist sehr langsam und trägt sein Haus auf dem Rücken.",
+     "die Schildkröte"
+    ],
+    [
+     "Es hat einen sehr langen Hals und lebt in Afrika.",
+     "die Giraffe"
+    ],
+    [
+     "Es lebt im Wasser und hat große, scharfe Zähne.",
+     "das Krokodil"
+    ],
+    [
+     "Es kann nicht fliegen, schwimmt aber sehr gut und lebt im Eis.",
+     "der Pinguin"
+    ],
+    [
+     "Es ist ein kleines Insekt, das nachts summt und sticht.",
+     "die Mücke"
+    ],
+    [
+     "Es ist rotbraun, sehr schlau und jagt gern Hühner.",
+     "der Fuchs"
+    ]
+   ],
+   "extra": [
+    "die Ente"
+   ]
+  },
+  {
+   "id": "e10",
+   "ub": "8a",
+   "sec": "Lesen",
+   "exam": "B1",
+   "tag": "lesen",
+   "t": "E-Mail an einen Freund",
+   "h": "Lesen Sie den Text und wählen Sie für jede Lücke das richtige Wort.",
+   "en": "Read the text and choose the right word for each gap (exam style).",
+   "fa": "متن را بخوانید و برای هر جای خالی کلمهٔ درست را انتخاب کنید (سبک آزمون).",
+   "rule": "Check grammar around the gap: connector, case, verb form, then the meaning.",
+   "ruleFa": "دستور زبان اطراف جای خالی را بررسی کنید: حرف ربط، حالت، شکل فعل و بعد معنا.",
+   "type": "choice",
+   "text": "Hallo Tim, endlich finde ich Zeit, [dir*|dich|dein] zu schreiben. Ich bin nämlich sehr eingespannt, [bevor|seit*|während] ich die neue Stelle in der Bibliothek habe. Ich muss [mehr*|meist|viel] arbeiten, als ich gedacht hatte, aber die Arbeit macht [mich|mir*|sich] Spaß. Vor einer Woche [habe*|bin|hatte] ich zum ersten Mal einen Kurs für Kinder geleitet. Wir haben zusammen gebastelt [und*|dass|bis] gesungen, [während*|nachdem|seit] die Eltern Kaffee tranken. Nach der Veranstaltung [war|ist|waren*] alle Kinder müde, aber glücklich. [Wann|Wenn|Wie*] geht es dir? Hast du am Wochenende Zeit? Wir könnten wandern gehen, [wenn*|obwohl|damit] das Wetter schön ist. Liebe Grüße, Hanna"
+  },
+  {
+   "id": "e11",
+   "ub": "13a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Die Schildkröte und der Fuchs",
+   "h": "Bringen Sie die Fabel in die richtige Reihenfolge.",
+   "en": "Put the fable in the correct order.",
+   "fa": "افسانه را به ترتیب درست مرتب کنید.",
+   "rule": "Look for time words (zuerst, dann, plötzlich, am Ende) and pronouns that refer back.",
+   "ruleFa": "به کلمه‌های زمانی توجه کنید: zuerst، dann، plötzlich، am Ende. به ضمیرهایی هم توجه کنید که به جملهٔ قبل برمی‌گردند.",
+   "type": "order",
+   "items": [
+    "Ein Fuchs lachte über eine kleine Schildkröte: „Du bist so langsam, du kommst nirgends an!“",
+    "Die Schildkröte antwortete ruhig: „Wir können gern um die Wette laufen.“",
+    "Der Fuchs war sich sicher, dass er gewinnen würde, und legte sich zuerst in die Sonne.",
+    "Die Schildkröte lief dagegen ohne Pause immer weiter.",
+    "Als der Fuchs aufwachte, hatte die Schildkröte das Ziel schon erreicht.",
+    "Die Moral: Wer zu sicher ist, verliert manchmal gegen den, der nicht aufgibt."
+   ]
+  },
+  {
+   "id": "e12",
+   "ub": "9",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Ein Streit wird gelöst",
+   "h": "Bringen Sie das Gespräch in die richtige Reihenfolge.",
+   "en": "Put the conversation in the correct order.",
+   "fa": "گفتگو را به ترتیب درست مرتب کنید.",
+   "rule": "A diplomatic conflict talk: name the problem, show understanding, make a proposal.",
+   "ruleFa": "در گفتگوی دیپلماتیک: مشکل را بگو، درک خودت را نشان بده، پیشنهاد بده.",
+   "type": "order",
+   "items": [
+    "Du, ich muss mit dir reden. Du hast mich schon wieder eine halbe Stunde warten lassen.",
+    "Oh, das tut mir leid. Der Bus ist mir direkt vor der Nase weggefahren.",
+    "Ich kann dich ja gut verstehen, aber ich wünsche mir, dass du mir dann kurz Bescheid sagst.",
+    "Du hast recht, ich hätte anrufen sollen. Sei mir bitte nicht böse.",
+    "Schon gut, das ist ja nicht so schlimm. Wollen wir jetzt noch einen Kaffee trinken?",
+    "Gern, und ich lade dich ein, bevor wir ins Kino gehen."
+   ]
+  },
+  {
+   "id": "e13",
+   "ub": "8c",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Die eigene Meinung sagen",
+   "h": "Bilden Sie Sätze. Tippen Sie die Wörter in der richtigen Reihenfolge an.",
+   "en": "Build the opinion sentences. Tap the words in the right order.",
+   "fa": "جمله‌های بیان نظر را بسازید. کلمه‌ها را به ترتیب درست لمس کنید.",
+   "rule": "After „dass“ the verb goes to the end. „Meiner Meinung nach“ occupies position 1, so the verb follows directly.",
+   "ruleFa": "بعد از dass فعل به آخر می‌رود. «Meiner Meinung nach» جایگاه اول را پر می‌کند و فعل بلافاصله بعد از آن می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Ich bin der Meinung, (dass) Freundschaft ist wichtig",
+     "Ich bin der Meinung dass Freundschaft wichtig ist"
+    ],
+    [
+     "Meiner Meinung nach – man darf streiten",
+     "Meiner Meinung nach darf man streiten"
+    ],
+    [
+     "Ich bin überzeugt, (dass) Ehrlichkeit macht eine Freundschaft stark",
+     "Ich bin überzeugt dass Ehrlichkeit eine Freundschaft stark macht"
+    ],
+    [
+     "Ich bin sicher, (dass) du hast recht",
+     "Ich bin sicher dass du recht hast"
+    ],
+    [
+     "Mir scheint, (dass) viele Menschen haben zu wenig Zeit für Freunde",
+     "Mir scheint dass viele Menschen zu wenig Zeit für Freunde haben"
+    ]
+   ]
+  },
+  {
+   "id": "e14",
+   "ub": "WB",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Adjektive mit -ig und -lich",
+   "h": "Ergänzen Sie -ig oder -lich.",
+   "en": "Add the ending -ig or -lich.",
+   "fa": "پسوند -ig یا -lich را اضافه کنید.",
+   "rule": "Many adjectives are formed from nouns or verbs: Ehre → ehrlich, Ruhe → ruhig. Learn each adjective with its ending.",
+   "ruleFa": "بسیاری از صفت‌ها از اسم یا فعل ساخته می‌شوند: Ehre ← ehrlich، Ruhe ← ruhig. هر صفت را همراه با پسوندش یاد بگیرید.",
+   "type": "gap",
+   "lines": true,
+   "text": "Ein guter Freund ist ehr{lich}. (Ehre)\nNach dem Streit waren wir endlich ruh{ig}. (Ruhe)\nMeine Kollegin ist immer höf{lich}. (Hof)\nEr ist sehr mut{ig}. (Mut)\nWir treffen uns pünkt{lich} um acht. (Punkt)\nDas war ein wicht{ig}es Gespräch. (Gewicht)"
+  }
+ ],
+ "listen": [
+  {
+   "id": "L1",
+   "title": "Zu spät zum Kino",
+   "sub": "Dialogue · a conflict talk",
+   "lines": [
+    [
+     "T",
+     "Da bist du ja endlich! Ich stehe schon seit zwanzig Minuten vor dem Kino."
+    ],
+    [
+     "C",
+     "Tut mir leid. Bevor ich losgefahren bin, hat mein Chef noch angerufen."
+    ],
+    [
+     "T",
+     "Das ist jetzt schon das dritte Mal in diesem Monat!"
+    ],
+    [
+     "C",
+     "Ich kann dich ja gut verstehen. Aber ich bin im Moment sehr eingespannt."
+    ],
+    [
+     "T",
+     "Ich wünsche mir einfach, dass du kurz Bescheid sagst. Dann kann ich in Ruhe warten."
+    ],
+    [
+     "C",
+     "Du hast recht. Beim nächsten Mal schreibe ich dir sofort eine Nachricht."
+    ],
+    [
+     "T",
+     "Gut. Der Film hat leider schon angefangen. Wollen wir stattdessen etwas essen gehen?"
+    ],
+    [
+     "C",
+     "Gern. Nachdem wir gegessen haben, schauen wir uns die Spätvorstellung an."
+    ],
+    [
+     "T",
+     "Einverstanden. Aber du lädst mich ein!"
+    ]
+   ],
+   "q": [
+    [
+     "Wie lange wartet die Frau schon?",
+     [
+      "Zehn Minuten",
+      "Zwanzig Minuten",
+      "Eine Stunde"
+     ],
+     1
+    ],
+    [
+     "Warum kommt der Mann zu spät?",
+     [
+      "Der Bus war zu spät.",
+      "Sein Chef hat angerufen.",
+      "Er hat den Film vergessen."
+     ],
+     1
+    ],
+    [
+     "Was wünscht sich die Frau?",
+     [
+      "Dass er pünktlicher fährt.",
+      "Dass er Bescheid sagt.",
+      "Dass er den Job wechselt."
+     ],
+     1
+    ],
+    [
+     "Was machen die beiden zuerst?",
+     [
+      "Sie gehen essen.",
+      "Sie sehen den Film.",
+      "Sie fahren nach Hause."
+     ],
+     0
+    ],
+    [
+     "Wer bezahlt das Essen?",
+     [
+      "Die Frau",
+      "Der Mann",
+      "Jeder für sich"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "Die Hausversammlung",
+   "sub": "Dialogue · neighbours (Austrian voices)",
+   "lines": [
+    [
+     "I",
+     "Servus Stefan, hast du die Einladung zur Hausversammlung gelesen?"
+    ],
+    [
+     "J",
+     "Ja, sie findet am Donnerstag um 19 Uhr im Hof statt, oder?"
+    ],
+    [
+     "I",
+     "Genau. Es geht um den Streit wegen der Fahrräder im Hausflur. Nachdem sich drei Nachbarn beschwert hatten, hat die Verwaltung eingeladen."
+    ],
+    [
+     "J",
+     "Hm. Ich glaube, die Mehrheit will einen Fahrradraum im Keller."
+    ],
+    [
+     "I",
+     "Das wäre eine Lösung. Wir müssen nur klären, wer den Schlüssel bekommt. Und wer die Kosten übernimmt."
+    ],
+    [
+     "J",
+     "Ich bringe Kuchen mit, damit die Stimmung gut bleibt."
+    ],
+    [
+     "I",
+     "Gute Idee! Und bevor wir abstimmen, sollten wir alle ausreden lassen."
+    ],
+    [
+     "J",
+     "Einverstanden. Dann bis Donnerstag!"
+    ]
+   ],
+   "q": [
+    [
+     "Wann findet die Versammlung statt?",
+     [
+      "Mittwoch um 19 Uhr",
+      "Donnerstag um 19 Uhr",
+      "Donnerstag um 17 Uhr"
+     ],
+     1
+    ],
+    [
+     "Worum geht es?",
+     [
+      "Um Lärm in der Nacht",
+      "Um Fahrräder im Hausflur",
+      "Um Müll im Hof"
+     ],
+     1
+    ],
+    [
+     "Was will die Mehrheit vermutlich?",
+     [
+      "Einen Fahrradraum im Keller",
+      "Ein Fahrradverbot",
+      "Neue Haustüren"
+     ],
+     0
+    ],
+    [
+     "Was bringt Stefan mit?",
+     [
+      "Kuchen",
+      "Getränke",
+      "Stühle"
+     ],
+     0
+    ],
+    [
+     "Was soll vor der Abstimmung passieren?",
+     [
+      "Alle gehen nach Hause.",
+      "Alle dürfen ausreden.",
+      "Alle trinken Kaffee."
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "Umfrage: Was bedeutet Freundschaft?",
+   "sub": "Radio survey · 3 speakers · exam style",
+   "lines": [
+    [
+     "I",
+     "Ich heiße Katrin. Meine beste Freundin und ich kennen uns seit der Schule. Wir haben uns eine Zeit lang aus den Augen verloren, weil sie ins Ausland gezogen ist. Aber seit sie zurück ist, sehen wir uns jede Woche."
+    ],
+    [
+     "C",
+     "Ich bin Paul. Freunde sind mir wichtig, aber ich habe nur wenige. In meiner Clique sind wir zu viert. Bevor wir etwas planen, fragen wir immer alle nach ihrer Meinung. So gibt es selten Streit."
+    ],
+    [
+     "T",
+     "Mein Name ist Selma. Ich bin berufstätig und leider oft erschöpft. Meine Freundinnen haben dafür viel Verständnis. Wenn ich keine Zeit habe, schreiben wir uns einfach nachts eine lange Nachricht."
+    ]
+   ],
+   "statements": [
+    "Wir haben uns länger nicht gesehen, aber jetzt treffen wir uns wieder regelmäßig.",
+    "Ich plane nichts allein, sondern frage zuerst meine Freunde.",
+    "Meine Freundinnen akzeptieren, dass ich oft wenig Zeit habe.",
+    "Ich habe sehr viele Freunde und gehe jeden Abend aus.",
+    "Mit meiner Freundin gibt es oft Streit, weil sie lügt.",
+    "Wir sehen uns nur noch im Urlaub."
+   ],
+   "key": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "pron": {
+  "title": "Aussprache: Wortakzent",
+  "en": "In German, the stress usually falls on the stem, not on prefixes like be-, er-, ver-. Words ending in -ie, -ieren and many foreign words are stressed on the last or second-to-last syllable. Listen and choose the stressed syllable.",
+  "fa": "در آلمانی تکیه معمولاً روی ریشهٔ کلمه است نه روی پیشوندهایی مانند be-، er-، ver-. کلمه‌هایی که به -ie و -ieren ختم می‌شوند و بسیاری از واژه‌های خارجی روی هجای آخر یا یکی مانده به آخر تکیه دارند. گوش کنید و هجای تکیه‌دار را انتخاب کنید.",
+  "opts": [
+   "1. Silbe",
+   "2. Silbe",
+   "3. Silbe"
+  ],
+  "items": [
+   [
+    "Konflikt",
+    "2. Silbe"
+   ],
+   [
+    "Harmonie",
+    "3. Silbe"
+   ],
+   [
+    "Presse",
+    "1. Silbe"
+   ],
+   [
+    "Erwartung",
+    "2. Silbe"
+   ],
+   [
+    "Versammlung",
+    "2. Silbe"
+   ],
+   [
+    "Behauptung",
+    "2. Silbe"
+   ],
+   [
+    "Giraffe",
+    "2. Silbe"
+   ],
+   [
+    "Krokodil",
+    "3. Silbe"
+   ],
+   [
+    "Mücke",
+    "1. Silbe"
+   ],
+   [
+    "Mehrheit",
+    "1. Silbe"
+   ],
+   [
+    "beweisen",
+    "2. Silbe"
+   ],
+   [
+    "akzeptieren",
+    "3. Silbe"
+   ]
+  ]
+ },
+ "dict": [
+  "Nachdem wir uns gestritten hatten, haben wir lange nicht miteinander gesprochen.",
+  "Bevor er nach Wien zog, hatte er seine Clique oft getroffen.",
+  "Seit wir in einer WG wohnen, haben wir selten Streit.",
+  "Während der Versammlung hat niemand eine Rede gehalten.",
+  "Ich schätze an meiner Freundin vor allem ihre Ehrlichkeit.",
+  "Der Fuchs hat die Ente nicht erwischt, weil sie schneller war."
+ ],
+ "writing": {
+  "task": "Sie haben gestern zufällig einen alten Schulfreund / eine alte Schulfreundin getroffen. Schreiben Sie einer Freundin / einem Freund eine E-Mail: Wie ist das Treffen passiert? Was hatten Sie vorher gemacht oder gewusst? Machen Sie einen Vorschlag für ein gemeinsames Treffen. Schreiben Sie ca. 80 Wörter.",
+  "en": "Yesterday you met an old school friend by chance. Write an e-mail to a friend: How did the meeting happen? What had happened before? Suggest a get-together. About 80 words.",
+  "fa": "دیروز اتفاقی با یکی از دوستان قدیمی مکتب‌تان برخورد کردید. به یک دوست ایمیل بنویسید: این دیدار چطور اتفاق افتاد؟ پیش از آن چه شده بود؟ برای یک دیدار مشترک پیشنهاد بدهید. حدود ۸۰ کلمه.",
+  "min": 60,
+  "max": 100,
+  "model": "Liebe Nora,\nstell dir vor: Gestern habe ich in der Stadt meinen alten Schulfreund Tarek getroffen! Wir hatten uns fast zehn Jahre nicht gesehen, weil er nach Kanada gezogen war. Nachdem wir uns begrüßt hatten, sind wir sofort in ein Café gegangen. Während wir Kaffee getrunken haben, hat er mir von seiner Arbeit erzählt. Seit er wieder in Deutschland wohnt, sucht er neue Kontakte. Hast du am Samstag Zeit? Bevor wir ins Kino gehen, können wir zu dritt essen.\nLiebe Grüße\nMia",
+  "checks": [
+   [
+    "Greeting (Liebe/Lieber/Hallo)",
+    "\\b(Liebe|Lieber|Hallo)\\b"
+   ],
+   [
+    "Plusquamperfekt (hatte/war + Partizip II)",
+    "\\b(hatte|hatten|war|waren)\\b.{0,45}\\bge\\w+"
+   ],
+   [
+    "nachdem-clause",
+    "\\bnachdem\\b"
+   ],
+   [
+    "bevor / während / seit / bis",
+    "\\b(bevor|während|seit|seitdem|bis)\\b"
+   ],
+   [
+    "A reason with weil",
+    "\\bweil\\b"
+   ],
+   [
+    "Closing (Liebe/Viele Grüße)",
+    "(Liebe|Viele|Herzliche) Grüße"
+   ]
+  ]
+ },
+ "speaking": [
+  {
+   "task": "Was ist in einer Freundschaft besonders wichtig? Sagen Sie Ihre Meinung und begründen Sie sie. Sprechen Sie ca. eine Minute.",
+   "en": "What is especially important in a friendship? Give your opinion and justify it. Speak for about one minute.",
+   "fa": "در یک دوستی چه چیزی اهمیت ویژه دارد؟ نظرتان را بگویید و دلیل بیاورید. حدود یک دقیقه صحبت کنید.",
+   "redemittel": [
+    "Besonders wichtig ist für mich …, weil …",
+    "An meinen Freunden schätze ich vor allem …",
+    "Meiner Meinung nach …",
+    "Im Gegensatz zu … finde ich …"
+   ],
+   "model": "Besonders wichtig ist für mich Ehrlichkeit, weil man nur dann wirklich Vertrauen haben kann. An meiner besten Freundin schätze ich vor allem, dass sie mir auch unangenehme Dinge sagt. Meiner Meinung nach muss eine Freundschaft Streit aushalten. Im Gegensatz zu früher finde ich heute auch Zeit wichtig: Seit ich berufstätig bin, sehe ich meine Freunde seltener. Deshalb plane ich jetzt jeden Monat einen festen Abend mit ihnen."
+  },
+  {
+   "task": "Sie sind mit einem Freund / einer Freundin verabredet, aber er/sie kommt schon wieder zu spät. Führen Sie ein diplomatisches Konfliktgespräch zu zweit.",
+   "en": "You have arranged to meet a friend but he/she is late again. Hold a diplomatic conflict conversation with a partner.",
+   "fa": "با یکی از دوستانتان قرار دارید ولی او باز هم دیر آمده است. با هم‌صحبت‌تان یک گفتگوی دیپلماتیک برای حل اختلاف داشته باشید.",
+   "redemittel": [
+    "Sei mir nicht böse, aber …",
+    "Ich kann dich ja gut verstehen.",
+    "Ich wünsche mir, dass …",
+    "Wir finden bestimmt einen Kompromiss."
+   ],
+   "model": "Hallo Jonas, schön, dass du da bist. Sei mir bitte nicht böse, aber ich warte schon eine halbe Stunde. Ich kann dich ja gut verstehen, du hast viel zu tun. Trotzdem wünsche ich mir, dass du mir kurz Bescheid sagst, bevor du dich verspätest. Dann kann ich in Ruhe etwas anderes erledigen. Wir finden bestimmt einen Kompromiss: Nächstes Mal treffen wir uns eine Viertelstunde später, und du rufst an, wenn es doch länger dauert."
+  }
+ ],
+ "contrast": [
+  {
+   "de": "Als ich ankam, hatte sie schon gegessen.",
+   "en": "When I arrived, she had already eaten.",
+   "fa": "وقتی رسیدم، او قبلاً غذا خورده بود.",
+   "note": "Both languages have a past perfect: German hatte/war + Partizip II at the end of the clause; Persian uses the participle + بود. In German the auxiliary stays in position 2 and the participle goes to the end.",
+   "noteFa": "هر دو زبان ماضی بعید دارند: در آلمانی hatte/war در جایگاه دوم و Partizip II در آخر جمله می‌آید، در دری اسم مفعول + «بود». فرق در جای فعل کمکی است."
+  },
+  {
+   "de": "Nachdem ich gegessen hatte, ging ich spazieren.",
+   "en": "After I had eaten, I went for a walk.",
+   "fa": "بعد از این‌که غذا خورده بودم، به سیل رفتم.",
+   "note": "The verb of the nachdem-clause is at the end (hatte). After a subordinate clause that opens the sentence, the main clause begins with its verb: …, ging ich … (not …, ich ging …).",
+   "noteFa": "فعل جملهٔ وابستهٔ nachdem در آخر می‌آید: hatte. وقتی جملهٔ وابسته اول بیاید، جملهٔ اصلی با فعل شروع می‌شود: ging ich، و نه با فاعل. این برخلاف دری است که فعل همیشه آخر است."
+  }
+ ],
+ "redemittel": [
+  {
+   "t": "Etwas hervorheben",
+   "items": [
+    "Im Gegensatz zu … finde ich …",
+    "An … schätze ich vor allem …",
+    "Für mich spielt … eine große Rolle.",
+    "Besonders wichtig ist/sind für mich …, weil …",
+    "… finde ich am wichtigsten, denn …"
+   ]
+  },
+  {
+   "t": "Konfliktgespräche: diplomatisch",
+   "items": [
+    "Sei mir nicht böse, bitte.",
+    "Das ist ja nicht so schlimm.",
+    "Wir finden bestimmt einen Kompromiss.",
+    "Ich kann dich ja gut verstehen.",
+    "Ich wünsche mir, dass …"
+   ]
+  },
+  {
+   "t": "Konfliktgespräche: undiplomatisch",
+   "items": [
+    "Jetzt übertreibst du aber etwas!",
+    "Immer das Gleiche mit dir!",
+    "Das kann echt nicht wahr sein!",
+    "Reg dich doch nicht gleich so auf.",
+    "Das nervt mich wirklich."
+   ]
+  },
+  {
+   "t": "Zeitliche Abfolgen ausdrücken",
+   "items": [
+    "Bevor …, habe ich …",
+    "Nachdem ich … hatte, …",
+    "Seit/Seitdem …, …",
+    "Während …, …",
+    "Wir warteten, bis …"
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Blog",
+   "title": "Nach zwanzig Jahren wieder zusammen",
+   "text": "Letzten Samstag habe ich meine alte Clique aus der Schulzeit getroffen. Wir hatten uns fast zwanzig Jahre aus den Augen verloren, nachdem jeder in eine andere Stadt gezogen war. Bevor ich zum Treffen fuhr, war ich ziemlich nervös. Ich hatte Angst, dass wir uns nichts mehr zu sagen hätten.\n\nAber schon nach fünf Minuten waren wir wieder mitten im Gespräch. Tom, der früher immer zu spät kam, hatte sich kaum verändert. Er verspätete sich auch diesmal, weil sein Zug ausgefallen war. Lena hatte inzwischen drei Kinder bekommen und arbeitet als Ärztin. Sie war so erschöpft, dass sie zuerst nur zuhören wollte, aber bald lachte sie lauter als alle anderen.\n\nWährend wir auf der Terrasse grillten, erzählte jeder von seinem Leben. Wir amüsierten uns über alte Geschichten, zum Beispiel über den Streit wegen der Klassenfahrt. Seitdem ich wieder Kontakt zu ihnen habe, fühle ich mich weniger allein. Wir haben beschlossen, uns ab jetzt jedes Jahr zu treffen. Echte Freundschaft hält eben lange, auch wenn man sich nicht jeden Tag sieht.",
+   "gloss": [
+    [
+     "Clique",
+     "group of friends",
+     "گروه دوستان"
+    ],
+    [
+     "aus den Augen verloren",
+     "lost sight of",
+     "از نظر گم کرده بودیم، تماس‌مان قطع شده بود"
+    ],
+    [
+     "erschöpft",
+     "exhausted",
+     "خسته و بی‌حال"
+    ],
+    [
+     "verspätete",
+     "was late",
+     "دیر کرد"
+    ],
+    [
+     "amüsierten",
+     "enjoyed ourselves, laughed",
+     "سرگرم شدیم، خندیدیم"
+    ],
+    [
+     "Streit",
+     "argument",
+     "دعوا، جنجال"
+    ],
+    [
+     "beschlossen",
+     "decided",
+     "تصمیم گرفته‌ایم"
+    ],
+    [
+     "Terrasse",
+     "terrace",
+     "تراس"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Die Freunde hatten sich fast zwanzig Jahre lang nicht gesehen.",
+       true
+      ],
+      [
+       "Der Autor war vor dem Treffen völlig ruhig.",
+       false
+      ],
+      [
+       "Tom kam diesmal pünktlich.",
+       false
+      ],
+      [
+       "Lena hat inzwischen drei Kinder.",
+       true
+      ],
+      [
+       "Die Freunde wollen sich jeden Monat treffen.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Warum verspätete sich Tom?",
+       [
+        "Sein Zug war ausgefallen.",
+        "Er hatte verschlafen.",
+        "Er hatte kein Geld."
+       ],
+       0
+      ],
+      [
+       "Worüber lachten die Freunde?",
+       [
+        "über den Streit wegen der Klassenfahrt",
+        "über Lenas Arbeit",
+        "über Toms Zug"
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wo grillten die Freunde?",
+       "Terrasse/auf der Terrasse"
+      ],
+      [
+       "Wie viele Kinder hat Lena?",
+       "drei/3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Forum",
+   "title": "Streit in der WG: Was soll ich tun?",
+   "text": "Hallo zusammen, ich brauche euren Rat. Ich wohne seit einem Jahr in einer WG mit Jonas. Bis vor Kurzem hatten wir uns super verstanden. Dann hatte ich ihm erlaubt, meine Kaffeemaschine zu benutzen, und seitdem macht er sie nie sauber. Als ich ihn darauf ansprach, behauptete er, ich übertreibe. Danach haben wir zwei Tage lang geschwiegen.\n\nGestern bin ich sehr spät nach Hause gekommen, nachdem ich bis acht Uhr gearbeitet hatte. Die Küche sah schrecklich aus. Ich habe mich so aufgeregt, dass ich eine harte Nachricht geschrieben habe. Bevor ich sie abgeschickt habe, hätte ich besser nachdenken sollen. Jetzt ist die Stimmung schlecht. Wie kann ich den Konflikt klären, ohne die Harmonie ganz zu zerstören?\n\nAntwort von Mira: Sprich mit ihm, während ihr zusammen esst, und nicht zwischen Tür und Angel. Und einigt euch auf einen Putzplan. Kritik hilft nur, wenn man auch zuhört.",
+   "gloss": [
+    [
+     "verstanden",
+     "understood (sich verstehen: got along)",
+     "فهمیده بودیم (با هم کنار آمده بودیم)"
+    ],
+    [
+     "behauptete",
+     "claimed",
+     "ادعا کرد"
+    ],
+    [
+     "übertreibe",
+     "exaggerate",
+     "مبالغه می‌کنم"
+    ],
+    [
+     "geschwiegen",
+     "stayed silent",
+     "خاموش ماندیم"
+    ],
+    [
+     "aufgeregt",
+     "got upset",
+     "عصبانی شدم، آشفته شدم"
+    ],
+    [
+     "Konflikt",
+     "conflict",
+     "اختلاف، درگیری"
+    ],
+    [
+     "klären",
+     "to clear up, to settle",
+     "روشن کردن، حل کردن"
+    ],
+    [
+     "Harmonie",
+     "harmony",
+     "هماهنگی، آرامش"
+    ],
+    [
+     "einigt",
+     "agree",
+     "توافق کنید"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Der Verfasser wohnt seit einem Jahr mit Jonas zusammen.",
+       true
+      ],
+      [
+       "Jonas macht die Kaffeemaschine immer sauber.",
+       false
+      ],
+      [
+       "Der Verfasser hat gestern bis acht Uhr gearbeitet.",
+       true
+      ],
+      [
+       "Der Verfasser hat die harte Nachricht nicht abgeschickt.",
+       false
+      ],
+      [
+       "Mira meint, man soll Jonas nur eine Nachricht schreiben.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wie lange haben die beiden nach dem Streit geschwiegen?",
+       [
+        "einen Tag",
+        "zwei Tage",
+        "eine Woche"
+       ],
+       1
+      ],
+      [
+       "Was rät Mira?",
+       [
+        "auszuziehen",
+        "beim Essen zu reden und einen Putzplan zu machen",
+        "die Kaffeemaschine zu verstecken"
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie heißt der Mitbewohner?",
+       "Jonas"
+      ],
+      [
+       "Bis wann hat der Verfasser gestern gearbeitet?",
+       "acht Uhr/8 Uhr/20 Uhr/acht"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Ein Streit mit einer Freundin",
+  "scene": "Du bist gestern nicht zur Party deiner Freundin Anna gekommen. Jetzt triffst du sie und willst die Sache klären.",
+  "sceneEn": "You did not come to your friend Anna's party yesterday. Now you meet her and want to sort things out.",
+  "sceneFa": "تو دیروز به مهمانی دوستت آنا نرفتی. حالا او را می‌بینی و می‌خواهی موضوع را حل کنی.",
+  "turns": [
+   {
+    "p": "Hallo. Ich bin ziemlich sauer. Du bist gestern nicht zu meiner Party gekommen. Was war los?",
+    "voice": "T",
+    "task": "Apologize and give a reason (e.g. you had worked until late).",
+    "taskFa": "معذرت بخواه و دلیل بیاور، مثلاً تا دیر وقت کار کرده بودی.",
+    "model": "Es tut mir wirklich leid. Ich bin nicht gekommen, weil ich bis spät gearbeitet hatte.",
+    "need": [
+     [
+      "apology",
+      "(tut mir (so |wirklich |echt )?leid|entschuldig|verzeih)"
+     ],
+     [
+      "reason",
+      "(weil|da |denn|nachdem|hatte|war|musste)"
+     ]
+    ]
+   },
+   {
+    "p": "Du hättest wenigstens anrufen können. Warum hast du nicht Bescheid gesagt?",
+    "voice": "T",
+    "task": "Say that your phone battery was empty before you could call.",
+    "taskFa": "بگو پیش از آنکه بتوانی زنگ بزنی، بیتری موبایلت خالی شده بود.",
+    "model": "Bevor ich dich anrufen konnte, war mein Akku leer.",
+    "need": [
+     [
+      "time clause (bevor/als/nachdem...)",
+      "\\b(bevor|nachdem|als|während|bis)\\b"
+     ],
+     [
+      "phone / battery",
+      "(akku|handy|telefon|anruf|nachricht)"
+     ]
+    ]
+   },
+   {
+    "p": "Na gut. Du arbeitest in letzter Zeit wirklich viel. Seit wann geht das so?",
+    "voice": "T",
+    "task": "Say since when you have had a lot of work and how you feel.",
+    "taskFa": "بگو از کی کارت زیاد شده و چه احساسی داری.",
+    "model": "Seit zwei Monaten habe ich ein neues Projekt, und ich bin oft erschöpft.",
+    "need": [
+     [
+      "since (seit/seitdem)",
+      "\\bseit(dem)?\\b"
+     ],
+     [
+      "work or feeling",
+      "(erschöpft|müde|stress|viel|projekt|arbeit)"
+     ]
+    ]
+   },
+   {
+    "p": "Das verstehe ich. Wie können wir das wieder gutmachen?",
+    "voice": "T",
+    "task": "Suggest meeting or going out together this weekend.",
+    "taskFa": "پیشنهاد کن آخر هفته با هم بیرون بروید یا همدیگر را ببینید.",
+    "model": "Ich lade dich am Wochenende zum Essen ein, einverstanden?",
+    "need": [
+     [
+      "suggestion",
+      "(einladen|lade|treffen|essen|kino|zusammen|vorschlag|schlage|gehen)"
+     ],
+     [
+      "time",
+      "(wochenende|samstag|sonntag|morgen|abend|nächste|heute|woche)"
+     ]
+    ]
+   },
+   {
+    "p": "Gern! Aber bevor wir gehen, versprich mir etwas.",
+    "voice": "T",
+    "task": "Promise that next time you will tell her in time.",
+    "taskFa": "قول بده که دفعهٔ بعد به موقع به او خبر بدهی.",
+    "model": "Ich verspreche dir, dass ich das nächste Mal rechtzeitig Bescheid sage.",
+    "need": [
+     [
+      "promise",
+      "versprech"
+     ],
+     [
+      "next time / in time",
+      "(nächste|künftig|immer|rechtzeitig|bescheid|anrufe)"
+     ]
+    ]
+   }
+  ]
+ }
+}

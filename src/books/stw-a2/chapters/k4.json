@@ -1,0 +1,2223 @@
+{
+ "n": 4,
+ "title": "Die Ferienwohnung",
+ "titleEn": "The holiday apartment",
+ "titleFa": "آپارتمان رخصتی",
+ "kb": [
+  41,
+  52
+ ],
+ "ub": [
+  49,
+  66
+ ],
+ "lws": [
+  65,
+  66
+ ],
+ "gx": 50,
+ "topics": [
+  "Wortschatz: Wohnungsanzeige | Himmelsrichtungen | Lage, Größe etc. von Wohnungen | Mieten einer Wohnung | Wohnungseinrichtung | Dinge im Haushalt | Geschäfte",
+  "Grammatik: Verben mit Wechselpräpositionen: legen, liegen, stehen, stellen, hängen | Possessivartikel im Nominativ und Akkusativ: euer | Wechselpräpositionen: in, auf, über, unter, neben, zwischen, vor, hinter",
+  "Aussprache: Melodie bei Aufzählungen | Wortakzent | ä kurz oder lang | Knacklaut",
+  "A Wohnungstausch · B Die E-Mail · C Küche kunterbunt · D Stellst du sie …",
+  "Xtra Lesen: Geld im Haus"
+ ],
+ "cando": [
+  [
+   "Ich kann über Haustausch im Urlaub sprechen und meine Meinung sagen.",
+   "Starten wir! 1–2",
+   "Starten wir! 2"
+  ],
+  [
+   "Ich kann eine Anzeige für einen Haustausch verstehen und schreiben.",
+   "A 2–3",
+   "A 2–4"
+  ],
+  [
+   "Ich kann sagen, wo eine Stadt oder ein Stadtteil liegt (im Norden, im Süden …).",
+   "A 6–7",
+   "A 5–6"
+  ],
+  [
+   "Ich kann sagen, was vor oder hinter dem Haus ist.",
+   "A 9–12",
+   "A 9–12"
+  ],
+  [
+   "Ich kann sagen, in welchem Stock meine Wohnung ist.",
+   "B 1–2",
+   "B 1–2"
+  ],
+  [
+   "Ich kann Wohnungsanzeigen verstehen.",
+   "B 3",
+   "B 3"
+  ],
+  [
+   "Ich kann mit einem Vermieter telefonieren und nach Miete, Kosten und Termin fragen.",
+   "B 4–6",
+   "B 4–6"
+  ],
+  [
+   "Ich kann mich und meine Wohnung in einer E-Mail vorstellen (unser, euer).",
+   "B 8–10",
+   "B 9–13"
+  ],
+  [
+   "Ich kann sagen, wo Dinge stehen, liegen und hängen.",
+   "C 6–9",
+   "C 6–8"
+  ],
+  [
+   "Ich kann sagen, wohin ich Dinge stelle, lege oder hänge.",
+   "D 2–6",
+   "D 1–8"
+  ]
+ ],
+ "cats": [
+  [
+   "tausch",
+   "Haus und Wohnung tauschen",
+   "Swapping houses and flats",
+   "تبادلهٔ خانه و آپارتمان"
+  ],
+  [
+   "lage",
+   "Wo liegt …?",
+   "Where is …?",
+   "… کجا موقعیت دارد؟"
+  ],
+  [
+   "meinung",
+   "seine Meinung sagen",
+   "Giving your opinion",
+   "نظر خود را گفتن"
+  ],
+  [
+   "wohnung",
+   "Was gibt es in der Wohnung?",
+   "What is in the flat?",
+   "در آپارتمان چه چیزهایی است؟"
+  ],
+  [
+   "haus",
+   "Teile vom Haus",
+   "Parts of the house",
+   "بخش‌های خانه"
+  ],
+  [
+   "mieten",
+   "eine Wohnung mieten",
+   "Renting a flat",
+   "کرایه کردن آپارتمان"
+  ],
+  [
+   "weitere",
+   "weitere Wörter",
+   "More words",
+   "کلمه‌های دیگر"
+  ],
+  [
+   "kueche",
+   "in der Küche",
+   "In the kitchen",
+   "در آشپزخانه"
+  ],
+  [
+   "wowohin",
+   "Wo oder wohin?",
+   "Where or where to?",
+   "کجا یا به کجا؟"
+  ]
+ ],
+ "vocab": [
+  [
+   "tausch",
+   "der Haustausch",
+   "Sg.",
+   "house swap",
+   "تبادلهٔ خانه",
+   "Im Sommer machen wir einen Haustausch mit einer Familie aus Spanien.",
+   "In summer we are doing a house swap with a family from Spain.",
+   "در تابستان با یک فامیل از هسپانیه خانه‌های خود را تبادله می‌کنیم."
+  ],
+  [
+   "tausch",
+   "tauschen",
+   "",
+   "to swap, to exchange",
+   "تبادله کردن، عوض کردن",
+   "Wir tauschen unsere Wohnung für zwei Wochen.",
+   "We are swapping our flat for two weeks.",
+   "ما آپارتمان خود را برای دو هفته تبادله می‌کنیم."
+  ],
+  [
+   "tausch",
+   "die Ferien (Pl.)",
+   "Pl.",
+   "holidays, vacation",
+   "رخصتی‌ها",
+   "In den Ferien fahren wir an die Ostsee.",
+   "In the holidays we are going to the Baltic Sea.",
+   "در رخصتی‌ها به کنار بحیرهٔ بالتیک می‌رویم."
+  ],
+  [
+   "tausch",
+   "das Formular",
+   "-e",
+   "form",
+   "فورم",
+   "Für den Haustausch muss man ein Formular ausfüllen.",
+   "For the house swap you have to fill in a form.",
+   "برای تبادلهٔ خانه باید یک فورم را خانه‌پری کرد."
+  ],
+  [
+   "tausch",
+   "ausfüllen",
+   "füllt aus, hat ausgefüllt",
+   "to fill in (a form)",
+   "خانه‌پری کردن",
+   "Ich habe das Formular schon online ausgefüllt.",
+   "I have already filled in the form online.",
+   "من فورم را قبلاً آنلاین خانه‌پری کرده‌ام."
+  ],
+  [
+   "tausch",
+   "bieten",
+   "bot, hat geboten",
+   "to offer",
+   "پیشکش کردن، فراهم کردن",
+   "Unsere Stadt bietet viele Museen und Parks.",
+   "Our town offers many museums and parks.",
+   "شهر ما موزیم‌ها و پارک‌های زیادی دارد."
+  ],
+  [
+   "lage",
+   "die Bäckerei",
+   "-en",
+   "bakery",
+   "نانوایی",
+   "Die Bäckerei ist direkt neben unserem Haus.",
+   "The bakery is right next to our house.",
+   "نانوایی درست پهلوی خانهٔ ما است."
+  ],
+  [
+   "lage",
+   "der Gemüsehändler",
+   "-",
+   "greengrocer",
+   "سبزی‌فروش",
+   "Beim Gemüsehändler kaufe ich frische Tomaten.",
+   "I buy fresh tomatoes at the greengrocer's.",
+   "از سبزی‌فروش بادنجان رومی تازه می‌خرم."
+  ],
+  [
+   "lage",
+   "direkt",
+   "",
+   "directly, right (next to …)",
+   "مستقیم، درست",
+   "Die Haltestelle ist direkt vor dem Haus.",
+   "The stop is right in front of the house.",
+   "ایستگاه درست پیش روی خانه است."
+  ],
+  [
+   "lage",
+   "die U-Bahn-Station",
+   "-en",
+   "underground station",
+   "ایستگاه ریل زیرزمینی",
+   "Die nächste U-Bahn-Station ist nur fünf Minuten weit.",
+   "The next underground station is only five minutes away.",
+   "نزدیک‌ترین ایستگاه ریل زیرزمینی فقط پنج دقیقه فاصله دارد."
+  ],
+  [
+   "lage",
+   "die S-Bahn-Station",
+   "-en",
+   "suburban train station",
+   "ایستگاه ریل شهری",
+   "Von der S-Bahn-Station fährt man zehn Minuten ins Zentrum.",
+   "From the suburban train station it is ten minutes to the centre.",
+   "از ایستگاه ریل شهری تا مرکز شهر ده دقیقه راه است."
+  ],
+  [
+   "lage",
+   "liegen",
+   "lag, hat gelegen",
+   "to lie, to be located",
+   "قرار داشتن، واقع بودن",
+   "Unsere Wohnung liegt in einem ruhigen Stadtteil.",
+   "Our flat is in a quiet part of town.",
+   "آپارتمان ما در یک ناحیهٔ آرام شهر واقع است."
+  ],
+  [
+   "lage",
+   "im Süden",
+   "",
+   "in the south",
+   "در جنوب",
+   "München liegt im Süden von Deutschland.",
+   "Munich is in the south of Germany.",
+   "مونشن در جنوب آلمان واقع است."
+  ],
+  [
+   "lage",
+   "im Norden",
+   "",
+   "in the north",
+   "در شمال",
+   "Im Norden gibt es das Meer und viel Wind.",
+   "In the north there is the sea and a lot of wind.",
+   "در شمال بحیره و باد زیاد است."
+  ],
+  [
+   "lage",
+   "im Osten",
+   "",
+   "in the east",
+   "در شرق",
+   "Dresden liegt im Osten von Deutschland.",
+   "Dresden is in the east of Germany.",
+   "درسدن در شرق آلمان واقع است."
+  ],
+  [
+   "lage",
+   "im Westen",
+   "",
+   "in the west",
+   "در غرب",
+   "Meine Tante wohnt im Westen der Stadt.",
+   "My aunt lives in the west of the town.",
+   "عمه‌ام در غرب شهر زندگی می‌کند."
+  ],
+  [
+   "lage",
+   "in der Mitte",
+   "",
+   "in the middle, in the centre",
+   "در وسط، در مرکز",
+   "Der Marktplatz liegt genau in der Mitte der Stadt.",
+   "The market square is right in the middle of the town.",
+   "میدان بازار درست در وسط شهر است."
+  ],
+  [
+   "lage",
+   "der Stadtplan",
+   "¨-e",
+   "city map",
+   "نقشهٔ شهر",
+   "Mit dem Stadtplan finden wir die Kirche schnell.",
+   "With the city map we find the church quickly.",
+   "با نقشهٔ شهر کلیسا را زود پیدا می‌کنیم."
+  ],
+  [
+   "meinung",
+   "verrückt",
+   "",
+   "crazy",
+   "دیوانه‌وار، عجیب",
+   "Mit fremden Leuten die Wohnung tauschen? Das ist verrückt!",
+   "Swapping flats with strangers? That's crazy!",
+   "آپارتمان را با آدم‌های بیگانه تبادله کنی؟ این دیوانگی است!"
+  ],
+  [
+   "meinung",
+   "doof",
+   "",
+   "stupid, silly",
+   "احمقانه، بی‌مزه",
+   "Ich finde Ferien im Hotel ein bisschen doof.",
+   "I find holidays in a hotel a bit silly.",
+   "به نظرم رخصتی در هوتل کمی بی‌مزه است."
+  ],
+  [
+   "meinung",
+   "Das ist doch gefährlich / verrückt …",
+   "",
+   "But that's dangerous / crazy …",
+   "این که خطرناک / دیوانگی است …",
+   "Fremde Leute in meiner Wohnung? Das ist doch gefährlich!",
+   "Strangers in my flat? But that's dangerous!",
+   "آدم‌های بیگانه در آپارتمان من؟ این که خطرناک است!"
+  ],
+  [
+   "meinung",
+   "Ich finde die Idee gut / toll …",
+   "",
+   "I think the idea is good / great …",
+   "به نظرم این فکر خوب / عالی است …",
+   "Haustausch? Ich finde die Idee toll, das ist billig.",
+   "House swap? I think the idea is great, it's cheap.",
+   "تبادلهٔ خانه؟ به نظرم این فکر عالی است، ارزان است."
+  ],
+  [
+   "meinung",
+   "Das würde ich gerne machen …",
+   "",
+   "I would like to do that …",
+   "این کار را با کمال میل می‌کردم …",
+   "Ferien in Kanada? Das würde ich gerne machen!",
+   "A holiday in Canada? I would love to do that!",
+   "رخصتی در کانادا؟ این کار را با کمال میل می‌کردم!"
+  ],
+  [
+   "meinung",
+   "Ich glaube, …",
+   "",
+   "I think / believe …",
+   "فکر می‌کنم …",
+   "Ich glaube, die Wohnung ist zu klein für uns.",
+   "I think the flat is too small for us.",
+   "فکر می‌کنم آپارتمان برای ما بسیار کوچک است."
+  ],
+  [
+   "meinung",
+   "Also, ich denke, …",
+   "",
+   "Well, I think …",
+   "خوب، به نظر من …",
+   "Also, ich denke, die Wohnung passt gut zu euch.",
+   "Well, I think the flat suits you well.",
+   "خوب، به نظر من آپارتمان بسیار مناسب شما است."
+  ],
+  [
+   "wohnung",
+   "das Schlafsofa",
+   "-s",
+   "sofa bed",
+   "کوچی که تخت خواب می‌شود",
+   "Im Wohnzimmer steht ein Schlafsofa für Gäste.",
+   "There is a sofa bed for guests in the living room.",
+   "در اتاق نشیمن یک کوچ برای مهمان‌ها است که تخت خواب می‌شود."
+  ],
+  [
+   "wohnung",
+   "das Doppelbett",
+   "-en",
+   "double bed",
+   "تخت دونفره",
+   "Im Schlafzimmer gibt es ein großes Doppelbett.",
+   "There is a big double bed in the bedroom.",
+   "در اتاق خواب یک تخت دونفرهٔ کلان است."
+  ],
+  [
+   "wohnung",
+   "die Matratze",
+   "-n",
+   "mattress",
+   "توشک",
+   "Die Matratze ist neu und sehr bequem.",
+   "The mattress is new and very comfortable.",
+   "توشک نو و بسیار راحت است."
+  ],
+  [
+   "wohnung",
+   "die Heizung",
+   "-en",
+   "heating, radiator",
+   "بخاری، سیستم گرمی",
+   "Im Winter ist die Heizung den ganzen Tag an.",
+   "In winter the heating is on all day.",
+   "در زمستان بخاری تمام روز روشن است."
+  ],
+  [
+   "wohnung",
+   "die Waschmaschine",
+   "-n",
+   "washing machine",
+   "ماشین کالاشویی",
+   "Die Waschmaschine steht im Bad.",
+   "The washing machine is in the bathroom.",
+   "ماشین کالاشویی در تشناب است."
+  ],
+  [
+   "wohnung",
+   "das Sofa",
+   "-s",
+   "sofa",
+   "کوچ",
+   "Abends sitzen wir gern auf dem Sofa.",
+   "In the evening we like to sit on the sofa.",
+   "شب‌ها دوست داریم روی کوچ بنشینیم."
+  ],
+  [
+   "wohnung",
+   "der Teppich",
+   "-e",
+   "carpet, rug",
+   "قالین",
+   "Der Teppich kommt aus Afghanistan.",
+   "The carpet comes from Afghanistan.",
+   "این قالین از افغانستان است."
+  ],
+  [
+   "wohnung",
+   "die Pflanze",
+   "-n",
+   "plant",
+   "گیاه",
+   "Die Pflanze steht vor dem Fenster.",
+   "The plant is in front of the window.",
+   "گیاه پیش روی کلکین است."
+  ],
+  [
+   "haus",
+   "das Dach",
+   "¨-er",
+   "roof",
+   "بام",
+   "Unser Zimmer ist direkt unter dem Dach.",
+   "Our room is right under the roof.",
+   "اتاق ما درست زیر بام است."
+  ],
+  [
+   "haus",
+   "der Stock",
+   "Sg.",
+   "floor, storey",
+   "منزل، طبقه",
+   "Wir wohnen im dritten Stock.",
+   "We live on the third floor.",
+   "ما در منزل سوم زندگی می‌کنیم."
+  ],
+  [
+   "haus",
+   "das Erdgeschoss",
+   "Sg.",
+   "ground floor",
+   "منزل همکف",
+   "Im Erdgeschoss ist eine kleine Bäckerei.",
+   "There is a small bakery on the ground floor.",
+   "در منزل همکف یک نانوایی کوچک است."
+  ],
+  [
+   "haus",
+   "der Keller",
+   "-",
+   "cellar, basement",
+   "تهکاوی",
+   "Die Fahrräder stehen im Keller.",
+   "The bicycles are in the cellar.",
+   "بایسکل‌ها در تهکاوی هستند."
+  ],
+  [
+   "mieten",
+   "vermieten",
+   "",
+   "to rent out, to let",
+   "به کرایه دادن",
+   "Frau Kraus vermietet ihre Wohnung an Studenten.",
+   "Ms Kraus rents her flat out to students.",
+   "خانم کراوس آپارتمان خود را به محصلان کرایه می‌دهد."
+  ],
+  [
+   "mieten",
+   "Wie hoch ist die Miete?",
+   "",
+   "How high is the rent?",
+   "کرایه چقدر است؟",
+   "Die Wohnung ist schön. Wie hoch ist die Miete?",
+   "The flat is nice. How high is the rent?",
+   "آپارتمان مقبول است. کرایه چقدر است؟"
+  ],
+  [
+   "mieten",
+   "hoch",
+   "",
+   "high",
+   "بلند، زیاد",
+   "In der Stadtmitte ist die Miete sehr hoch.",
+   "In the town centre the rent is very high.",
+   "در مرکز شهر کرایه بسیار بلند است."
+  ],
+  [
+   "mieten",
+   "passen zu",
+   "",
+   "to suit, to go with",
+   "مناسب … بودن",
+   "Die kleine Wohnung passt gut zu uns.",
+   "The small flat suits us well.",
+   "آپارتمان کوچک بسیار مناسب ما است."
+  ],
+  [
+   "mieten",
+   "die Anzeige",
+   "-n",
+   "advertisement",
+   "اعلان",
+   "Ich habe eine interessante Anzeige im Internet gelesen.",
+   "I read an interesting advert on the internet.",
+   "من یک اعلان جالب را در انترنت خواندم."
+  ],
+  [
+   "mieten",
+   "die Kosten (Pl.)",
+   "Pl.",
+   "costs",
+   "مصارف",
+   "Die Kosten für Heizung und Wasser sind 120 Euro.",
+   "The costs for heating and water are 120 euros.",
+   "مصارف بخاری و آب ۱۲۰ یورو است."
+  ],
+  [
+   "mieten",
+   "der Quadratmeter",
+   "-",
+   "square metre",
+   "متر مربع",
+   "Die Wohnung hat 65 Quadratmeter.",
+   "The flat has 65 square metres.",
+   "آپارتمان ۶۵ متر مربع است."
+  ],
+  [
+   "mieten",
+   "frei",
+   "",
+   "free, available",
+   "خالی، آزاد",
+   "Die Wohnung ist ab dem ersten Mai frei.",
+   "The flat is available from the first of May.",
+   "آپارتمان از اول ماه می خالی است."
+  ],
+  [
+   "mieten",
+   "die Info",
+   "-s",
+   "info, information",
+   "معلومات",
+   "Hier sind noch ein paar Infos über unsere Familie.",
+   "Here is some more info about our family.",
+   "این هم کمی معلومات دیگر دربارهٔ فامیل ما."
+  ],
+  [
+   "mieten",
+   "die Tür",
+   "-en",
+   "door",
+   "دروازه",
+   "Bitte mach die Tür zu, es ist kalt.",
+   "Please close the door, it's cold.",
+   "لطفاً دروازه را ببند، هوا سرد است."
+  ],
+  [
+   "mieten",
+   "der Wohnungsschlüssel",
+   "-",
+   "flat key",
+   "کلید آپارتمان",
+   "Den Wohnungsschlüssel bekommt ihr von unserer Nachbarin.",
+   "You get the flat key from our neighbour.",
+   "کلید آپارتمان را از همسایهٔ ما می‌گیرید."
+  ],
+  [
+   "mieten",
+   "der Schlüssel",
+   "-",
+   "key",
+   "کلید",
+   "Ich finde meinen Schlüssel nicht!",
+   "I can't find my key!",
+   "کلیدم را پیدا نمی‌کنم!"
+  ],
+  [
+   "mieten",
+   "der Aufzug",
+   "¨-e",
+   "lift, elevator",
+   "لفت",
+   "Zum Glück hat das Haus einen Aufzug.",
+   "Luckily the house has a lift.",
+   "خوشبختانه این خانه لفت دارد."
+  ],
+  [
+   "mieten",
+   "Nein, tut mir leid.",
+   "",
+   "No, I'm sorry.",
+   "نخیر، متأسفم.",
+   "Ist die Wohnung noch frei? Nein, tut mir leid.",
+   "Is the flat still available? No, I'm sorry.",
+   "آیا آپارتمان هنوز خالی است؟ نخیر، متأسفم."
+  ],
+  [
+   "mieten",
+   "Auf Wiederhören.",
+   "",
+   "Goodbye (on the phone).",
+   "خدا حافظ (در تیلفون).",
+   "Vielen Dank für die Infos. Auf Wiederhören!",
+   "Thanks a lot for the info. Goodbye!",
+   "از معلومات تشکر. خدا حافظ!"
+  ],
+  [
+   "weitere",
+   "die Natur",
+   "Sg.",
+   "nature",
+   "طبیعت",
+   "Wir lieben die Natur und wandern gern.",
+   "We love nature and like hiking.",
+   "ما طبیعت را دوست داریم و به پیاده‌گردی علاقه داریم."
+  ],
+  [
+   "weitere",
+   "der Wagen",
+   "-",
+   "car",
+   "موتر",
+   "Ihr könnt gerne unseren Wagen benutzen.",
+   "You are welcome to use our car.",
+   "شما می‌توانید از موتر ما استفاده کنید."
+  ],
+  [
+   "weitere",
+   "das iPad",
+   "-s",
+   "iPad",
+   "آیپد",
+   "Das iPad liegt auf dem Tisch im Wohnzimmer.",
+   "The iPad is on the table in the living room.",
+   "آیپد روی میز اتاق نشیمن است."
+  ],
+  [
+   "kueche",
+   "der Löffel",
+   "-",
+   "spoon",
+   "قاشق",
+   "Für die Suppe brauchst du einen Löffel.",
+   "You need a spoon for the soup.",
+   "برای شوربا یک قاشق لازم داری."
+  ],
+  [
+   "kueche",
+   "die Gabel",
+   "-n",
+   "fork",
+   "پنجه",
+   "Die Gabeln liegen in der Schublade.",
+   "The forks are in the drawer.",
+   "پنجه‌ها در جعبهٔ میز است."
+  ],
+  [
+   "kueche",
+   "das Messer",
+   "-",
+   "knife",
+   "کارد",
+   "Mit diesem Messer schneide ich das Brot.",
+   "I cut the bread with this knife.",
+   "با این کارد نان را قطع می‌کنم."
+  ],
+  [
+   "kueche",
+   "die Tasse",
+   "-n",
+   "cup",
+   "پیاله",
+   "Möchtest du eine Tasse Tee?",
+   "Would you like a cup of tea?",
+   "یک پیاله چای می‌خواهی؟"
+  ],
+  [
+   "kueche",
+   "der Teller",
+   "-",
+   "plate",
+   "بشقاب",
+   "Stell bitte vier Teller auf den Tisch.",
+   "Please put four plates on the table.",
+   "لطفاً چهار بشقاب روی میز بگذار."
+  ],
+  [
+   "kueche",
+   "das Geschirr",
+   "Sg.",
+   "dishes, crockery",
+   "ظروف",
+   "Nach dem Essen spülen wir das Geschirr.",
+   "After the meal we wash the dishes.",
+   "بعد از نان ظروف را می‌شوییم."
+  ],
+  [
+   "kueche",
+   "der Küchenschrank",
+   "¨-e",
+   "kitchen cupboard",
+   "الماری آشپزخانه",
+   "Die Gläser stehen im Küchenschrank.",
+   "The glasses are in the kitchen cupboard.",
+   "گیلاس‌ها در الماری آشپزخانه هستند."
+  ],
+  [
+   "kueche",
+   "die Spülmaschine",
+   "-n",
+   "dishwasher",
+   "ماشین ظرف‌شویی",
+   "Die Spülmaschine steht neben dem Herd.",
+   "The dishwasher is next to the cooker.",
+   "ماشین ظرف‌شویی پهلوی اجاق است."
+  ],
+  [
+   "kueche",
+   "die Dose",
+   "-n",
+   "tin, can, box",
+   "قوطی",
+   "Die Kekse sind in der Dose im Schrank.",
+   "The biscuits are in the tin in the cupboard.",
+   "کلچه‌ها در قوطی داخل الماری هستند."
+  ],
+  [
+   "wowohin",
+   "stellen",
+   "",
+   "to put (upright), to place",
+   "ایستاده گذاشتن، گذاشتن",
+   "Ich stelle die Milch in den Kühlschrank.",
+   "I put the milk in the fridge.",
+   "شیر را در یخچال می‌گذارم."
+  ],
+  [
+   "wowohin",
+   "stehen",
+   "stand, hat gestanden",
+   "to stand, to be (upright)",
+   "ایستاده بودن، قرار داشتن",
+   "Die Milch steht im Kühlschrank.",
+   "The milk is in the fridge.",
+   "شیر در یخچال است."
+  ],
+  [
+   "wowohin",
+   "hängen (wohin?)",
+   "",
+   "to hang (something up)",
+   "آویزان کردن",
+   "Ich hänge das Bild an die Wand.",
+   "I hang the picture on the wall.",
+   "تصویر را به دیوار آویزان می‌کنم."
+  ],
+  [
+   "wowohin",
+   "hängen (wo?)",
+   "hing, hat gehangen",
+   "to hang, to be hanging",
+   "آویزان بودن",
+   "Das Bild hängt über dem Sofa.",
+   "The picture is hanging above the sofa.",
+   "تصویر بالای کوچ آویزان است."
+  ],
+  [
+   "wowohin",
+   "verstecken",
+   "",
+   "to hide",
+   "پنهان کردن",
+   "Wo versteckst du dein Geld?",
+   "Where do you hide your money?",
+   "پول خود را کجا پنهان می‌کنی؟"
+  ],
+  [
+   "wowohin",
+   "hinter",
+   "",
+   "behind",
+   "پشت",
+   "Die Garage ist hinter dem Haus.",
+   "The garage is behind the house.",
+   "گاراج پشت خانه است."
+  ],
+  [
+   "wowohin",
+   "vor",
+   "",
+   "in front of",
+   "پیش روی، جلوی",
+   "Das Taxi wartet vor dem Bahnhof.",
+   "The taxi is waiting in front of the station.",
+   "تکسی پیش روی ایستگاه ریل منتظر است."
+  ],
+  [
+   "wowohin",
+   "über",
+   "",
+   "above, over",
+   "بالای",
+   "Die Lampe hängt über dem Tisch.",
+   "The lamp is hanging above the table.",
+   "چراغ بالای میز آویزان است."
+  ],
+  [
+   "wowohin",
+   "unter",
+   "",
+   "under, below",
+   "زیر",
+   "Die Katze schläft unter dem Bett.",
+   "The cat is sleeping under the bed.",
+   "پشک زیر تخت خوابیده است."
+  ],
+  [
+   "wowohin",
+   "neben",
+   "",
+   "next to",
+   "پهلوی، کنار",
+   "Der Kühlschrank steht neben der Tür.",
+   "The fridge is next to the door.",
+   "یخچال پهلوی دروازه است."
+  ],
+  [
+   "wowohin",
+   "zwischen",
+   "",
+   "between",
+   "بین",
+   "Der Stuhl steht zwischen dem Tisch und dem Fenster.",
+   "The chair is between the table and the window.",
+   "چوکی بین میز و کلکین است."
+  ]
+ ],
+ "families": [
+  {
+   "c": "die Wohnung",
+   "w": [
+    "der Wohnungstausch",
+    "der Wohnungsschlüssel",
+    "die Ferienwohnung",
+    "die Wohnungsanzeige",
+    "das Wohnzimmer"
+   ]
+  },
+  {
+   "c": "die Miete",
+   "w": [
+    "mieten",
+    "vermieten",
+    "der Vermieter",
+    "die Vermieterin",
+    "die Kosten (Pl.)"
+   ]
+  },
+  {
+   "c": "die Küche",
+   "w": [
+    "der Küchenschrank",
+    "der Küchentisch",
+    "die Spülmaschine",
+    "das Geschirr",
+    "der Herd"
+   ]
+  },
+  {
+   "c": "Himmelsrichtungen",
+   "w": [
+    "im Norden",
+    "im Süden",
+    "im Osten",
+    "im Westen",
+    "in der Mitte"
+   ]
+  },
+  {
+   "c": "Wo? und Wohin?",
+   "w": [
+    "stehen – stellen",
+    "liegen – legen",
+    "hängen – hängen",
+    "sein – bringen"
+   ]
+  },
+  {
+   "c": "das Haus",
+   "w": [
+    "der Haustausch",
+    "das Dach",
+    "der Keller",
+    "das Erdgeschoss",
+    "der erste Stock",
+    "der Aufzug"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "tag": "praeposition",
+   "title": "Wechselpräpositionen: Wo? + Dativ",
+   "en": "The nine prepositions in, an, auf, über, unter, neben, zwischen, vor, hinter can take the dative or the accusative. Question Wo? (position, no movement) → dative: dem (m/n), der (f), den + -n (plural). in + dem = im.",
+   "fa": "نُه حرف اضافه، یعنی in، an، auf، über، unter، neben، zwischen، vor و hinter، گاهی با Dativ و گاهی با Akkusativ می‌آیند. سؤال Wo؟ یعنی «کجا؟» و جای ثابت بدون حرکت را نشان می‌دهد: Dativ. مذکر و خنثی: dem، مؤنث: der، جمع: den. in و dem با هم می‌شود im. در دری هم می‌گوییم «روی میز است» و حرکت در کار نیست.",
+   "table": {
+    "head": [
+     "",
+     "maskulin",
+     "neutral",
+     "feminin",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "Wo?",
+      "auf dem Tisch",
+      "im Haus",
+      "in der Küche",
+      "neben den Stühlen"
+     ],
+     [
+      "",
+      "vor dem Schrank",
+      "unter dem Bett",
+      "hinter der Tür",
+      "zwischen den Häusern"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Der Schlüssel *liegt* auf dem Tisch.",
+     "The key is on the table.",
+     "کلید روی میز است."
+    ],
+    [
+     "Die Garage *ist* hinter dem Haus.",
+     "The garage is behind the house.",
+     "گاراج پشت خانه است."
+    ],
+    [
+     "Die Gläser *stehen* im Küchenschrank.",
+     "The glasses are in the kitchen cupboard.",
+     "گیلاس‌ها در الماری آشپزخانه هستند."
+    ],
+    [
+     "Die U-Bahn-Station *ist* direkt vor der Bäckerei.",
+     "The underground station is right in front of the bakery.",
+     "ایستگاه ریل زیرزمینی درست پیش روی نانوایی است."
+    ]
+   ],
+   "tip": "Wo? = no movement = Dativ. Think: Wo-D (Wo → Dativ).",
+   "tipFa": "Wo؟ یعنی بدون حرکت، پس Dativ. به یاد بسپارید: Wo با D."
+  },
+  {
+   "id": "g2",
+   "tag": "praeposition",
+   "title": "Wechselpräpositionen: Wohin? + Akkusativ",
+   "en": "Question Wohin? (movement to a new place) → accusative: den (m), das (n), die (f/plural). in + das = ins. Only the masculine article changes from der to den.",
+   "fa": "سؤال Wohin؟ یعنی «به کجا؟» و حرکت به یک جای نو را نشان می‌دهد: Akkusativ. مذکر: den، خنثی: das، مؤنث و جمع: die. in و das با هم می‌شود ins. فقط حرف تعریف مذکر از der به den تغییر می‌کند.",
+   "table": {
+    "head": [
+     "",
+     "maskulin",
+     "neutral",
+     "feminin",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "Wohin?",
+      "auf den Tisch",
+      "ins Haus",
+      "in die Küche",
+      "neben die Stühle"
+     ],
+     [
+      "",
+      "vor den Schrank",
+      "unter das Bett",
+      "hinter die Tür",
+      "zwischen die Häuser"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *lege* den Schlüssel auf den Tisch.",
+     "I put the key on the table.",
+     "کلید را روی میز می‌گذارم."
+    ],
+    [
+     "Er *stellt* das Auto hinter das Haus.",
+     "He parks the car behind the house.",
+     "او موتر را پشت خانه می‌گذارد."
+    ],
+    [
+     "Wir *hängen* die Lampe über den Tisch.",
+     "We hang the lamp above the table.",
+     "ما چراغ را بالای میز آویزان می‌کنیم."
+    ],
+    [
+     "*Stellst* du die Milch bitte in den Kühlschrank?",
+     "Will you put the milk in the fridge, please?",
+     "لطفاً شیر را در یخچال می‌گذاری؟"
+    ]
+   ],
+   "tip": "Wohin? = movement = Akkusativ. Wohin ends in -n like den.",
+   "tipFa": "Wohin؟ یعنی حرکت، پس Akkusativ. Wohin مثل den با n تمام می‌شود."
+  },
+  {
+   "id": "g3",
+   "tag": "praeposition",
+   "title": "stehen/stellen, liegen/legen, hängen/hängen",
+   "en": "Position verbs (Wo? + dative): stehen (upright), liegen (flat), hängen. Action verbs (Wohin? + accusative): stellen, legen, hängen. In the Perfekt: hat gestanden, hat gelegen, hat gehangen – but hat gestellt, hat gelegt, hat gehängt.",
+   "fa": "فعل‌های حالت با Wo و Dativ: stehen برای چیزهای ایستاده، liegen برای چیزهای خوابیده، و hängen برای چیزهای آویزان. فعل‌های عمل با Wohin و Akkusativ: stellen، legen، hängen. در Perfekt: hat gestanden، hat gelegen، hat gehangen؛ اما hat gestellt، hat gelegt، hat gehängt.",
+   "table": {
+    "head": [
+     "Wo? (Dativ)",
+     "Perfekt",
+     "Wohin? (Akkusativ)",
+     "Perfekt"
+    ],
+    "rows": [
+     [
+      "stehen",
+      "hat gestanden",
+      "stellen",
+      "hat gestellt"
+     ],
+     [
+      "liegen",
+      "hat gelegen",
+      "legen",
+      "hat gelegt"
+     ],
+     [
+      "hängen",
+      "hat gehangen",
+      "hängen",
+      "hat gehängt"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *stelle* die Flasche auf den Tisch. Jetzt *steht* sie auf dem Tisch.",
+     "I put the bottle on the table. Now it is on the table.",
+     "بوتل را روی میز می‌گذارم. حالا روی میز است."
+    ],
+    [
+     "Sie *legt* das Buch aufs Bett. Das Buch *liegt* auf dem Bett.",
+     "She puts the book on the bed. The book is lying on the bed.",
+     "او کتاب را روی تخت می‌گذارد. کتاب روی تخت است."
+    ],
+    [
+     "Wir *haben* das Bild neben die Tür *gehängt*.",
+     "We hung the picture next to the door.",
+     "ما تصویر را پهلوی دروازه آویزان کردیم."
+    ],
+    [
+     "Die Jacke *hat* im Schrank *gehangen*.",
+     "The jacket was hanging in the wardrobe.",
+     "کرتی در الماری آویزان بود."
+    ]
+   ],
+   "tip": "The -e verbs (stehen, liegen) are 'being there'; the verbs with a person doing it (stellen, legen) take the accusative.",
+   "tipFa": "stehen و liegen یعنی «بودن در یک جا». stellen و legen یعنی کسی چیزی را جابه‌جا می‌کند و با Akkusativ می‌آیند."
+  },
+  {
+   "id": "g4",
+   "tag": "possessiv",
+   "title": "Possessivartikel unser und euer",
+   "en": "unser (our) and euer (your, plural 'ihr') have the same endings as mein. Careful: euer loses its e when there is an ending: eure Wohnung, euren Wagen (not euere).",
+   "fa": "unser یعنی «… ما» و euer یعنی «… شما» برای ihr. پایانه‌های آن‌ها مثل mein است. دقت کنید: وقتی euer پایانه می‌گیرد، e دوم حذف می‌شود: eure Wohnung، euren Wagen.",
+   "table": {
+    "head": [
+     "",
+     "maskulin",
+     "neutral",
+     "feminin",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "Nominativ",
+      "unser / euer Wagen",
+      "unser / euer Haus",
+      "unsere / eure Wohnung",
+      "unsere / eure Kinder"
+     ],
+     [
+      "Akkusativ",
+      "unseren / euren Wagen",
+      "unser / euer Haus",
+      "unsere / eure Wohnung",
+      "unsere / eure Kinder"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Wir *haben* eure Anzeige gelesen.",
+     "We have read your advert.",
+     "ما اعلان شما را خواندیم."
+    ],
+    [
+     "Unsere Wohnung *liegt* im ersten Stock.",
+     "Our flat is on the first floor.",
+     "آپارتمان ما در منزل اول است."
+    ],
+    [
+     "*Dürfen* wir euren Wagen benutzen?",
+     "May we use your car?",
+     "آیا اجازه داریم از موتر شما استفاده کنیم؟"
+    ],
+    [
+     "Euer Garten *ist* wirklich schön!",
+     "Your garden is really beautiful!",
+     "باغچهٔ شما واقعاً مقبول است!"
+    ]
+   ],
+   "tip": "euer + ending → drop the e: eure, euren, eurem.",
+   "tipFa": "euer همراه پایانه، e دوم را از دست می‌دهد: eure، euren."
+  }
+ ],
+ "redemittel": [
+  {
+   "t": "Meinung sagen",
+   "items": [
+    "Ich finde die Idee gut / toll.",
+    "Das ist cool. Das würde ich gerne machen.",
+    "Nein, das finde ich nicht gut.",
+    "Das ist doch gefährlich / verrückt.",
+    "Ich glaube, die Wohnung passt zu …",
+    "Also, ich denke, …"
+   ]
+  },
+  {
+   "t": "Die Lage beschreiben",
+   "items": [
+    "Die Wohnung liegt im Norden / im Süden / in der Mitte von …",
+    "Die U-Bahn-Station ist direkt vor dem Haus.",
+    "Eine Bäckerei ist ganz in der Nähe.",
+    "Wir wohnen im ersten Stock / im Erdgeschoss."
+   ]
+  },
+  {
+   "t": "Am Telefon mit dem Vermieter",
+   "items": [
+    "Ich habe Ihre Anzeige gelesen.",
+    "Ist die Wohnung noch frei?",
+    "Ab wann ist die Wohnung frei?",
+    "Wie hoch ist die Miete?",
+    "Wie hoch sind die Kosten?",
+    "Nein, tut mir leid.",
+    "Auf Wiederhören."
+   ]
+  },
+  {
+   "t": "Sagen, wo etwas ist / wohin etwas kommt",
+   "items": [
+    "Wo steht / liegt / hängt …?",
+    "Der Schlüssel liegt auf dem Tisch.",
+    "Wohin stellst / legst / hängst du …?",
+    "Ich stelle die Tassen in den Schrank."
+   ]
+  },
+  {
+   "t": "E-Mail an Tauschpartner",
+   "items": [
+    "Liebe Carla, lieber Bernd, …",
+    "Wir haben eure Anzeige gelesen.",
+    "Eure Wohnung gefällt uns sehr.",
+    "Hier noch ein paar Infos über uns: …",
+    "Viele Grüße"
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "ub": "Starten wir! 2b · 2f",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Haustausch? Ihre Meinung",
+   "h": "Positiv oder negativ? Wählen Sie die passende Reaktion.",
+   "en": "Choose the reaction that fits the speaker's opinion (in brackets: + positive, – negative).",
+   "fa": "واکنشی را انتخاب کنید که با نظر گوینده مناسب است. در قوس: + مثبت، – منفی.",
+   "rule": "Positive: Ich finde die Idee gut/toll, Das ist cool, Das würde ich gerne machen. Negative: Das ist doch gefährlich/verrückt, Das finde ich nicht gut, doof.",
+   "ruleFa": "مثبت: Ich finde die Idee gut، Das ist cool، Das würde ich gerne machen. منفی: Das ist doch gefährlich، Das finde ich nicht gut، doof.",
+   "type": "choice",
+   "lines": true,
+   "text": "Wir tauschen im Sommer unser Haus mit einer Familie aus Kanada. (+) – [Toll, das würde ich gerne machen!*|Das ist doch gefährlich!]\nFremde Menschen schlafen in meinem Bett? (–) – [Ich finde die Idee gut.|Nein, das finde ich nicht gut.*]\nIm Urlaub nur im Zelt schlafen, ohne Dusche? (–) – [Das ist doch verrückt!*|Das ist cool!]\nÜber Haustausch lernt man neue Leute kennen. (+) – [Das finde ich doof.|Ich finde die Idee toll.*]\nEin Haus am Meer und es kostet nichts? (+) – [Das ist cool!*|Das ist doch gefährlich!]\nDie Nachbarn haben keinen Schlüssel und niemand gießt die Pflanzen. (–) – [Das finde ich doof.*|Das würde ich gerne machen.]"
+  },
+  {
+   "id": "e2",
+   "ub": "A 3a · A 3c",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Rund um die Wohnung",
+   "h": "Was ist das? Ordnen Sie zu.",
+   "en": "Match each description to the word.",
+   "fa": "هر توضیح را به کلمهٔ مناسب وصل کنید.",
+   "rule": "Learn house and town words with their article: die Bäckerei, der Aufzug, die Waschmaschine, das Formular, das Schlafsofa, die Heizung, der Stadtplan.",
+   "ruleFa": "کلمه‌های خانه و شهر را همراه حرف تعریف یاد بگیرید: die Bäckerei، der Aufzug، die Waschmaschine، das Formular.",
+   "type": "match",
+   "pairs": [
+    [
+     "Hier kauft man Brot und Brötchen.",
+     "die Bäckerei"
+    ],
+    [
+     "Die Wohnung ist im fünften Stock. Man fährt mit dem …",
+     "der Aufzug"
+    ],
+    [
+     "Sie wäscht unsere Kleidung.",
+     "die Waschmaschine"
+    ],
+    [
+     "Man schreibt Name, Adresse und Telefonnummer hinein.",
+     "das Formular"
+    ],
+    [
+     "Am Tag sitzt man darauf, in der Nacht schläft man darauf.",
+     "das Schlafsofa"
+    ],
+    [
+     "Im Winter ist sie an, dann ist es warm.",
+     "die Heizung"
+    ],
+    [
+     "Damit findet man in einer fremden Stadt den Weg.",
+     "der Stadtplan"
+    ],
+    [
+     "Hier kauft man Tomaten, Kartoffeln und Salat.",
+     "der Gemüsehändler"
+    ]
+   ],
+   "extra": [
+    "der Teppich"
+   ]
+  },
+  {
+   "id": "e3",
+   "ub": "A 5 · A 6",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wo liegt die Stadt?",
+   "h": "Ergänzen Sie die Himmelsrichtung.",
+   "en": "Fill in the compass direction (word box).",
+   "fa": "جهت جغرافیایی را از کادر در جای خالی بنویسید.",
+   "rule": "Wo liegt …? – im Norden / im Süden / im Osten / im Westen / in der Mitte von … (im = in dem, dative).",
+   "ruleFa": "Wo liegt …؟ جواب: im Norden، im Süden، im Osten، im Westen، in der Mitte. im همان in dem است.",
+   "type": "gap",
+   "bank": true,
+   "lines": true,
+   "text": "Hamburg und Kiel liegen am Meer, ganz oben {im Norden} von Deutschland.\nMünchen liegt unten, {im Süden} von Deutschland.\nDresden liegt rechts, {im Osten} von Deutschland, nicht weit von Polen.\nKöln liegt links, {im Westen} von Deutschland.\nKassel liegt nicht im Norden und nicht im Süden. Es liegt {in der Mitte} von Deutschland."
+  },
+  {
+   "id": "e4",
+   "ub": "A 10 · A 11 · A 12",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Vor oder hinter dem Haus?",
+   "h": "Wählen Sie den richtigen Artikel im Dativ.",
+   "en": "Choose the correct dative article (Wo?).",
+   "fa": "حرف تعریف درست را در حالت Dativ انتخاب کنید. سؤال: Wo؟",
+   "rule": "vor/hinter + Dativ (Wo?): der Bahnhof → vor dem Bahnhof, das Haus → hinter dem Haus, die Bäckerei → vor der Bäckerei.",
+   "ruleFa": "vor و hinter با Dativ برای جای ثابت: der Bahnhof می‌شود vor dem Bahnhof، das Haus می‌شود hinter dem Haus، die Bäckerei می‌شود vor der Bäckerei.",
+   "type": "choice",
+   "lines": true,
+   "text": "Das Taxi wartet direkt vor [dem*|der] Bahnhof. (der Bahnhof)\nUnser Garten ist hinter [der|dem*] Haus. (das Haus)\nIch warte vor [der*|dem] Bäckerei auf dich. (die Bäckerei)\nDie Fahrräder stehen hinter [dem*|der] Supermarkt. (der Supermarkt)\nVor [der*|dem] U-Bahn-Station gibt es einen Kiosk. (die U-Bahn-Station)\nDer Spielplatz ist hinter [dem*|der] Kino. (das Kino)"
+  },
+  {
+   "id": "e5",
+   "ub": "B 1 · B 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wo im Haus?",
+   "h": "Wo ist das? Wählen Sie.",
+   "en": "Where in the house is it? Choose.",
+   "fa": "این در کجای خانه است؟ انتخاب کنید.",
+   "rule": "im Keller (under the ground), im Erdgeschoss (at street level), im ersten/zweiten Stock, unter dem Dach (at the top).",
+   "ruleFa": "im Keller زیر زمین است، im Erdgeschoss هم‌سطح سرک، im ersten Stock منزل اول، unter dem Dach بالاترین جای خانه.",
+   "type": "choice",
+   "lines": true,
+   "text": "Die Bäckerei ist ganz unten, direkt an der Straße: [im Erdgeschoss*|unter dem Dach].\nUnsere Fahrräder und alte Kisten sind unter der Erde: [im Keller*|im ersten Stock].\nGanz oben, wo das Dach ist, wohnt ein Student: [unter dem Dach*|im Keller].\nÜber dem Erdgeschoss liegt [der erste Stock*|der Keller].\nVom Erdgeschoss in den dritten Stock fährt man mit dem [Aufzug*|Teppich].\nWir wohnen über dem ersten Stock, also [im zweiten Stock*|im Erdgeschoss]."
+  },
+  {
+   "id": "e6",
+   "ub": "B 3c · B 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Eine Wohnung mieten",
+   "h": "Ergänzen Sie die Wörter.",
+   "en": "Fill in the words (word box).",
+   "fa": "کلمه‌ها را از کادر در جای خالی بنویسید.",
+   "rule": "mieten = you pay to live there; vermieten = you own it and get money. die Miete = the money per month; die Kosten = extra costs (heating, water); frei = nobody lives there now.",
+   "ruleFa": "mieten یعنی کرایه کردن و پول دادن. vermieten یعنی به کرایه دادن و پول گرفتن. die Miete پول ماهانه است. die Kosten مصارف اضافی مثل بخاری و آب است. frei یعنی کسی آن‌جا زندگی نمی‌کند.",
+   "type": "gap",
+   "bank": true,
+   "lines": true,
+   "text": "Herr Weber hat eine Wohnung, aber er wohnt nicht dort. Er möchte sie {vermieten}.\nWir möchten keine Wohnung kaufen, wir möchten eine Wohnung {mieten}.\nDie Wohnung kostet 750 Euro im Monat. Das ist die {Miete}.\nFür Heizung und Wasser zahlt man noch 150 Euro. Das sind die {Kosten}.\nIm Moment wohnt niemand in der Wohnung. Sie ist {frei}.\nDie Wohnung ist groß, sie hat 80 {Quadratmeter}."
+  },
+  {
+   "id": "e7",
+   "ub": "B 6",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Am Telefon mit der Vermieterin",
+   "h": "Bringen Sie das Telefongespräch in die richtige Reihenfolge.",
+   "en": "Put the phone call in the right order.",
+   "fa": "گفت‌وگوی تیلفونی را به ترتیب درست بچینید.",
+   "rule": "A phone call: name + greeting, reason for calling (Anzeige), questions (frei ab? Miete?), answers, end (Auf Wiederhören).",
+   "ruleFa": "تیلفون: نام و سلام، دلیل تماس یعنی اعلان، سؤال‌ها دربارهٔ تاریخ و کرایه، جواب‌ها، و در آخر Auf Wiederhören.",
+   "type": "order",
+   "items": [
+    "Schmidt, guten Tag.",
+    "Guten Tag, hier ist Amir Rahimi. Ich habe Ihre Anzeige gelesen. Ist die Wohnung noch frei?",
+    "Ja, die Wohnung ist noch frei.",
+    "Schön! Ab wann ist sie denn frei?",
+    "Ab dem ersten Juni.",
+    "Und wie hoch ist die Miete?",
+    "Die Miete ist 620 Euro, plus 90 Euro Kosten.",
+    "Gut, vielen Dank. Auf Wiederhören."
+   ]
+  },
+  {
+   "id": "e8",
+   "ub": "B 10b · B 11 · B 12",
+   "sec": "Grammatik",
+   "tag": "possessiv",
+   "t": "unser oder euer?",
+   "h": "Ergänzen Sie unser oder euer in der richtigen Form.",
+   "en": "Fill in unser or euer with the correct ending (cue in brackets).",
+   "fa": "unser یا euer را با پایانهٔ درست بنویسید. رهنما در قوس است.",
+   "rule": "unser/euer like mein: Nom. m/n no ending, f/Pl. -e; Akk. m -en. euer + ending drops e: eure, euren.",
+   "ruleFa": "unser و euer مثل mein هستند: در Nominativ مذکر و خنثی بدون پایانه، مؤنث و جمع با e؛ در Akkusativ مذکر با en. euer با پایانه e دوم را از دست می‌دهد: eure، euren.",
+   "type": "gap",
+   "lines": true,
+   "text": "Wir haben {eure} Anzeige gelesen. (ihr, die Anzeige)\n{Unsere} Wohnung liegt im zweiten Stock. (wir, die Wohnung)\nIst {euer} Garten groß? (ihr, der Garten)\nIhr dürft gerne {unseren} Wagen benutzen. (wir, der Wagen)\nKönnen wir {euren} Drucker benutzen? (ihr, der Drucker)\n{Unser} Bad ist klein, aber hell. (wir, das Bad)\nWo stehen {eure} Fahrräder? (ihr, die Fahrräder)"
+  },
+  {
+   "id": "e9",
+   "ub": "C 2 · C 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "In der Küche",
+   "h": "Was braucht man? Ordnen Sie zu.",
+   "en": "What do you need? Match.",
+   "fa": "چه چیزی لازم است؟ وصل کنید.",
+   "rule": "Kitchen words with article: der Löffel, die Gabel, das Messer, die Tasse, der Teller, die Dose, die Spülmaschine, der Küchenschrank.",
+   "ruleFa": "کلمه‌های آشپزخانه را با حرف تعریف یاد بگیرید: der Löffel، die Gabel، das Messer، die Tasse، der Teller.",
+   "type": "match",
+   "pairs": [
+    [
+     "Ich esse Suppe mit dem …",
+     "Löffel"
+    ],
+    [
+     "Ich schneide das Brot mit dem …",
+     "Messer"
+    ],
+    [
+     "Ich trinke Tee aus der …",
+     "Tasse"
+    ],
+    [
+     "Ich esse Salat mit der …",
+     "Gabel"
+    ],
+    [
+     "Die Pizza liegt auf dem …",
+     "Teller"
+    ],
+    [
+     "Die Kekse sind in der …",
+     "Dose"
+    ],
+    [
+     "Das schmutzige Geschirr kommt in die …",
+     "Spülmaschine"
+    ],
+    [
+     "Die Teller und Gläser stehen im …",
+     "Küchenschrank"
+    ]
+   ],
+   "extra": [
+    "Teppich"
+   ]
+  },
+  {
+   "id": "e10",
+   "ub": "C 6b · C 6c · C 6d",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "steht, liegt oder hängt?",
+   "h": "Wählen Sie das richtige Verb.",
+   "en": "Choose the right position verb.",
+   "fa": "فعل حالت درست را انتخاب کنید.",
+   "rule": "stehen = upright (glasses, cupboard, car), liegen = flat (key, book, cat, knife), hängen = on the wall or from above (picture, lamp, coat in the wardrobe).",
+   "ruleFa": "stehen برای چیزهای ایستاده مثل گیلاس، الماری و موتر. liegen برای چیزهای خوابیده مثل کلید، کتاب، پشک و کارد. hängen برای چیزهای آویزان مثل تصویر، چراغ و بالاپوش در الماری.",
+   "type": "choice",
+   "lines": true,
+   "text": "Die Gläser [stehen*|liegen] im Küchenschrank.\nDer Schlüssel [liegt*|hängt] auf dem Tisch.\nDas Bild [hängt*|steht] über dem Sofa.\nDie Katze [liegt*|steht] unter dem Bett und schläft.\nDas Auto [steht*|liegt] in der Garage.\nDer Mantel [hängt*|liegt] im Schrank.\nDas Messer [liegt*|steht] neben dem Teller."
+  },
+  {
+   "id": "e11",
+   "ub": "C 7 · C 8 · C 9e",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wo ist das? (Dativ)",
+   "h": "Ergänzen Sie Präposition und Artikel im Dativ.",
+   "en": "Write preposition + dative article (cue in brackets). Use im where possible.",
+   "fa": "حرف اضافه و حرف تعریف را در حالت Dativ بنویسید. هر جا ممکن است im بنویسید.",
+   "rule": "Wo? → Dativ: dem (m/n), der (f). in + dem = im. zwischen dem … und der …",
+   "ruleFa": "Wo؟ یعنی Dativ: مذکر و خنثی dem، مؤنث der. in و dem می‌شود im.",
+   "type": "gap",
+   "lines": true,
+   "text": "Die Lampe hängt {über dem} Tisch. (über, der Tisch)\nDie Schuhe stehen {unter dem} Bett. (unter, das Bett)\nDie Uhr hängt {neben der} Tür. (neben, die Tür)\nDie Milch steht {im} Kühlschrank. (in, der Kühlschrank)\nDer Stuhl steht {zwischen dem} Tisch und dem Fenster. (zwischen, der Tisch)\nDie Zeitung liegt {auf der} Couch. (auf, die Couch)"
+  },
+  {
+   "id": "e12",
+   "ub": "D 3c · D 5",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wohin stellt, legt, hängt sie das?",
+   "h": "Bilden Sie Sätze. Tippen Sie die Wörter in der richtigen Reihenfolge an.",
+   "en": "Build sentences with Wohin? + accusative. Tap the words in the right order.",
+   "fa": "با Wohin و Akkusativ جمله بسازید. کلمه‌ها را به ترتیب درست لمس کنید.",
+   "rule": "Subject + stellen/legen/hängen (position 2) + object + preposition + accusative (den/das/die). in + das = ins.",
+   "ruleFa": "فاعل، بعد فعل stellen، legen یا hängen در جایگاه دوم، بعد مفعول، و در آخر حرف اضافه با Akkusativ: den، das، die. in و das می‌شود ins.",
+   "type": "build",
+   "items": [
+    [
+     "Sie / stellen / die Milch / in / der Kühlschrank",
+     "Sie stellt die Milch in den Kühlschrank"
+    ],
+    [
+     "Er / legen / den Schlüssel / auf / der Schrank",
+     "Er legt den Schlüssel auf den Schrank"
+    ],
+    [
+     "Wir / hängen / das Bild / neben / die Tür",
+     "Wir hängen das Bild neben die Tür"
+    ],
+    [
+     "Ich / stellen / das Sofa / vor / das Fenster",
+     "Ich stelle das Sofa vor das Fenster"
+    ],
+    [
+     "Olivia / legen / die Gabeln / auf / der Tisch",
+     "Olivia legt die Gabeln auf den Tisch"
+    ],
+    [
+     "Er / hängen / den Mantel / in / der Schrank",
+     "Er hängt den Mantel in den Schrank"
+    ]
+   ]
+  },
+  {
+   "id": "e13",
+   "ub": "D 6 · D 7a · D 7b · D 8",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wo? oder Wohin?",
+   "h": "Dativ oder Akkusativ? Wählen Sie.",
+   "en": "Position (Wo? → dative) or movement (Wohin? → accusative)? Choose.",
+   "fa": "جای ثابت با Wo و Dativ یا حرکت با Wohin و Akkusativ؟ انتخاب کنید.",
+   "rule": "liegen/stehen/hängen (gehangen) → Wo? → Dativ. legen/stellen/hängen (gehängt) → Wohin? → Akkusativ.",
+   "ruleFa": "liegen، stehen و hängen در حالت بودن با Wo و Dativ. legen، stellen و hängen در حالت حرکت با Wohin و Akkusativ.",
+   "type": "choice",
+   "lines": true,
+   "text": "Das Handy liegt [auf dem*|auf den] Schrank.\nIch lege das Handy [auf den*|auf dem] Schrank.\nDer Stadtplan liegt [im*|ins] Auto.\nIch stelle die Schuhe [ins*|im] Bad.\nWir haben das Bild [über das*|über dem] Sofa gehängt.\nDas Bild hat lange [über dem*|über das] Sofa gehangen.\nDie Tassen haben [im*|in den] Küchenschrank gestanden.\nIch habe die Tassen [in den*|im] Küchenschrank gestellt."
+  },
+  {
+   "id": "e14",
+   "ub": "B 3a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "exam": "A2",
+   "t": "Wohnungsanzeigen",
+   "h": "Welche Anzeige passt zu welcher Person? Eine Anzeige bleibt übrig.",
+   "en": "Which advert fits which person? One advert is left over.",
+   "fa": "کدام اعلان برای کدام شخص مناسب است؟ یک اعلان اضافه است.",
+   "rule": "Read the wishes (size, price, place, Aufzug, Garten …) and find the advert with all of them. Small details decide.",
+   "ruleFa": "خواسته‌ها را بخوانید، مثل اندازه، قیمت، جای، لفت و باغچه، و اعلانی را پیدا کنید که همه را دارد. جزئیات کوچک مهم هستند.",
+   "type": "match",
+   "long": true,
+   "pairs": [
+    [
+     "Herr Ahmadi ist 78 Jahre alt. Er kann nicht gut Treppen steigen. Er sucht eine kleine Wohnung in der Stadt.",
+     "2-Zimmer-Wohnung, 4. Stock mit Aufzug, Zentrum, 48 m², 590 € + Kosten."
+    ],
+    [
+     "Familie Berger hat zwei Kinder und einen Hund. Sie möchten ein Haus mit Garten, gerne auf dem Land.",
+     "Haus mit Garten, 5 Zimmer, ruhiges Dorf, 30 Minuten bis zur Stadt, 1.100 €."
+    ],
+    [
+     "Lena ist Studentin und hat wenig Geld. Sie braucht nur ein Zimmer, nicht weit von der Uni.",
+     "Zimmer in WG, 15 m², 5 Minuten zur Uni, 320 € inklusive Kosten."
+    ],
+    [
+     "Tom und Mia suchen eine Ferienwohnung am Meer, nur für eine Woche im August.",
+     "Ferienwohnung an der Ostsee, 2 Personen, 100 m zum Strand, frei im August."
+    ]
+   ],
+   "extra": [
+    "Großes Büro, 120 m², Erdgeschoss, direkt an der S-Bahn-Station."
+   ]
+  }
+ ],
+ "listen": [
+  {
+   "id": "L1",
+   "title": "Anruf beim Vermieter",
+   "sub": "Dialogue · phone call about a holiday flat",
+   "lines": [
+    [
+     "C",
+     "Wagner, guten Tag."
+    ],
+    [
+     "T",
+     "Guten Tag, Herr Wagner. Hier ist Sara Hosseini. Ich habe Ihre Anzeige für die Ferienwohnung gelesen. Ist sie im Juli noch frei?"
+    ],
+    [
+     "C",
+     "Ja, im Juli ist sie noch frei. Ab dem dritten Juli."
+    ],
+    [
+     "T",
+     "Sehr gut. Wie groß ist die Wohnung denn?"
+    ],
+    [
+     "C",
+     "Sie hat 55 Quadratmeter, zwei Zimmer, eine Küche und ein Bad. Im Wohnzimmer steht auch ein Schlafsofa."
+    ],
+    [
+     "T",
+     "Und wie hoch ist die Miete?"
+    ],
+    [
+     "C",
+     "Die Miete ist 450 Euro pro Woche. Die Kosten sind schon dabei."
+    ],
+    [
+     "T",
+     "Gibt es einen Aufzug? Die Wohnung liegt im dritten Stock, oder?"
+    ],
+    [
+     "C",
+     "Ja, im dritten Stock, und ein Aufzug ist da. Die S-Bahn-Station ist direkt vor dem Haus."
+    ],
+    [
+     "T",
+     "Prima, dann schreibe ich Ihnen heute noch eine E-Mail. Auf Wiederhören!"
+    ]
+   ],
+   "q": [
+    [
+     "Ab wann ist die Wohnung frei?",
+     [
+      "Ab dem ersten Juli.",
+      "Ab dem dritten Juli.",
+      "Ab dem dritten Juni."
+     ],
+     1
+    ],
+    [
+     "Wie groß ist die Wohnung?",
+     [
+      "35 Quadratmeter",
+      "45 Quadratmeter",
+      "55 Quadratmeter"
+     ],
+     2
+    ],
+    [
+     "Wie hoch ist die Miete?",
+     [
+      "450 Euro pro Woche, mit Kosten.",
+      "450 Euro pro Monat.",
+      "450 Euro plus Kosten."
+     ],
+     0
+    ],
+    [
+     "Was ist direkt vor dem Haus?",
+     [
+      "Eine Bäckerei.",
+      "Die S-Bahn-Station.",
+      "Ein Parkplatz."
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "Wo ist denn alles?",
+   "sub": "Voicemail · house-swap partner explains the kitchen",
+   "lines": [
+    [
+     "I",
+     "Hallo Karim, hallo Nadia, hier ist Eva aus Wien. Willkommen in unserer Wohnung! Ich habe noch ein paar Infos für euch."
+    ],
+    [
+     "I",
+     "Der Wohnungsschlüssel für den Keller hängt neben der Tür in der Küche."
+    ],
+    [
+     "I",
+     "Das Geschirr steht im Küchenschrank: oben die Tassen und Gläser, unten die Teller."
+    ],
+    [
+     "I",
+     "Löffel, Gabeln und Messer liegen in der Schublade neben dem Herd."
+    ],
+    [
+     "I",
+     "Kaffee und Tee sind in den Dosen auf dem Kühlschrank. Bitte stellt das Geschirr nach dem Essen in die Spülmaschine."
+    ],
+    [
+     "I",
+     "Ein Stadtplan liegt auf dem Küchentisch. Viel Spaß in Wien! Tschüss!"
+    ]
+   ],
+   "q": [
+    [
+     "Wo hängt der Kellerschlüssel?",
+     [
+      "Neben der Tür in der Küche.",
+      "Im Küchenschrank.",
+      "Neben dem Herd."
+     ],
+     0
+    ],
+    [
+     "Wo sind die Teller?",
+     [
+      "Oben im Küchenschrank.",
+      "Unten im Küchenschrank.",
+      "In der Spülmaschine."
+     ],
+     1
+    ],
+    [
+     "Wo sind Kaffee und Tee?",
+     [
+      "Im Kühlschrank.",
+      "In der Schublade.",
+      "In Dosen auf dem Kühlschrank."
+     ],
+     2
+    ],
+    [
+     "Was liegt auf dem Küchentisch?",
+     [
+      "Ein Stadtplan.",
+      "Der Wohnungsschlüssel.",
+      "Das iPad."
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "Umfrage: Wo übernachten Sie im Urlaub?",
+   "sub": "Street survey · 3 speakers · exam style",
+   "lines": [
+    [
+     "T",
+     "Ich heiße Marie. Ich mache jedes Jahr einen Haustausch. Das ist billig, und wir wohnen wie die Leute dort. Ich finde die Idee super, das würde ich immer wieder machen."
+    ],
+    [
+     "J",
+     "Mein Name ist Lukas. Fremde Leute in meiner Wohnung? Nein, das finde ich nicht gut. Ich übernachte lieber im Hotel, da ist das Frühstück morgens schon fertig."
+    ],
+    [
+     "C",
+     "Ich bin Daniel. Wir haben drei Kinder. Wir mieten immer eine Ferienwohnung mit Küche, denn wir kochen gern selbst. Das ist billiger."
+    ]
+   ],
+   "statements": [
+    "Ich tausche gern meine Wohnung im Urlaub.",
+    "Ich schlafe im Urlaub am liebsten im Zelt.",
+    "Ich möchte morgens nicht selbst das Frühstück machen.",
+    "Ich wohne im Urlaub bei Freunden.",
+    "Wir brauchen eine Küche für die ganze Familie.",
+    "Ich finde Ferienwohnungen zu teuer."
+   ],
+   "key": [
+    0,
+    2,
+    4
+   ]
+  }
+ ],
+ "pron": {
+  "title": "Aussprache: ä kurz oder lang",
+  "en": "The letter ä can be short (like e in 'bed': Länder, hängen) or long (like 'air' without r: Käse, Nähe). Often ä is long before one consonant or before h, and short before two consonants. Listen and decide: short or long?",
+  "fa": "حرف ä می‌تواند کوتاه باشد، مثل Länder و hängen، یا دراز باشد، مثل Käse و Nähe. معمولاً پیش از یک حرف بی‌صدا یا پیش از h دراز است و پیش از دو حرف بی‌صدا کوتاه. گوش کنید و تشخیص دهید: کوتاه یا دراز؟",
+  "opts": [
+   "kurz",
+   "lang"
+  ],
+  "items": [
+   [
+    "Käse",
+    "lang"
+   ],
+   [
+    "Nähe",
+    "lang"
+   ],
+   [
+    "Gläser",
+    "lang"
+   ],
+   [
+    "Mädchen",
+    "lang"
+   ],
+   [
+    "spät",
+    "lang"
+   ],
+   [
+    "fährt",
+    "lang"
+   ],
+   [
+    "Länder",
+    "kurz"
+   ],
+   [
+    "hängen",
+    "kurz"
+   ],
+   [
+    "Bäckerei",
+    "kurz"
+   ],
+   [
+    "Gärten",
+    "kurz"
+   ],
+   [
+    "März",
+    "kurz"
+   ],
+   [
+    "Geschäft",
+    "kurz"
+   ]
+  ]
+ },
+ "dict": [
+  "Unsere Wohnung liegt im Süden der Stadt.",
+  "Die Bäckerei ist direkt neben unserem Haus.",
+  "Der Wohnungsschlüssel liegt auf dem Tisch in der Küche.",
+  "Bitte stellt die Tassen in den Küchenschrank.",
+  "Wir haben eure Anzeige gelesen und möchten gerne tauschen.",
+  "Ich habe das Bild über das Sofa gehängt."
+ ],
+ "writing": {
+  "task": "Sie möchten im Sommer Ihre Wohnung tauschen. Schreiben Sie eine E-Mail an Ihre Tauschpartner (40–70 Wörter): Wer sind Sie? Wie ist Ihre Wohnung und wo liegt sie? Was ist in der Nähe? Benutzen Sie unser/unsere und Präpositionen mit Dativ (vor, neben, im …).",
+  "en": "You want to swap your flat in summer. Write an e-mail to your swap partners (40–70 words): Who are you? What is your flat like and where is it? What is nearby? Use unser/unsere and prepositions with the dative (vor, neben, im …).",
+  "fa": "شما می‌خواهید در تابستان آپارتمان خود را تبادله کنید. به شریک تبادلهٔ خود یک ایمیل بنویسید، 40 تا 70 کلمه: شما کی هستید؟ آپارتمان شما چطور است و کجا موقعیت دارد؟ چه چیزهایی نزدیک آن است؟ از unser یا unsere و حرف‌های اضافه با Dativ مثل vor، neben و im استفاده کنید.",
+  "min": 40,
+  "max": 70,
+  "model": "Liebe Familie Novak,\n\nwir haben eure Anzeige gelesen und möchten gerne tauschen. Wir sind Ali und Mina und haben eine Tochter. Unsere Wohnung liegt im Westen von Köln, im zweiten Stock. Sie hat drei Zimmer, eine Küche und einen Balkon. Die U-Bahn-Station ist direkt vor dem Haus, und neben dem Haus ist eine Bäckerei.\n\nViele Grüße\nAli und Mina",
+  "checks": [
+   [
+    "Greeting with Liebe / Lieber / Hallo",
+    "^\\s*(liebe|lieber|hallo)\\b"
+   ],
+   [
+    "unser / unsere",
+    "\\bunser(e|en|em)?\\b"
+   ],
+   [
+    "Where the flat is (liegt …)",
+    "\\bliegt\\b"
+   ],
+   [
+    "A preposition with the dative (vor/neben/hinter/im/über/unter … dem/der)",
+    "\\b(vor|neben|hinter|über|unter|zwischen|auf|in) (dem|der)\\b|\\bim\\b"
+   ],
+   [
+    "Closing (Viele Grüße / Liebe Grüße)",
+    "\\b(viele|liebe|herzliche) grüße\\b"
+   ]
+  ]
+ },
+ "speaking": [
+  {
+   "task": "Beschreiben Sie Ihre Küche oder Ihr Wohnzimmer: Was steht, liegt und hängt wo?",
+   "en": "Describe your kitchen or living room: what is standing, lying and hanging where?",
+   "fa": "آشپزخانه یا اتاق نشیمن خود را توضیح دهید: چه چیزی کجا ایستاده، خوابیده یا آویزان است؟",
+   "redemittel": [
+    "In meiner Küche steht …",
+    "Neben dem Herd steht …",
+    "Über dem Tisch hängt …",
+    "Auf dem Tisch liegt …",
+    "Zwischen … und … steht …"
+   ],
+   "model": "Meine Küche ist klein, aber hell. Neben der Tür steht der Kühlschrank. Zwischen dem Kühlschrank und dem Fenster steht der Herd. Über dem Tisch hängt eine Lampe, und an der Wand hängt ein Bild von Kabul. Auf dem Tisch liegt immer ein Stadtplan. Die Tassen und Teller stehen im Küchenschrank."
+  },
+  {
+   "task": "Haustausch im Urlaub: Wie finden Sie die Idee? Sagen Sie Ihre Meinung und begründen Sie sie.",
+   "en": "House swap on holiday: what do you think of the idea? Give your opinion and a reason.",
+   "fa": "تبادلهٔ خانه در رخصتی: نظر شما دربارهٔ این فکر چیست؟ نظر خود را بگویید و دلیل بیاورید.",
+   "redemittel": [
+    "Ich finde die Idee gut / toll, weil …",
+    "Das ist doch gefährlich / verrückt.",
+    "Das würde ich gerne machen.",
+    "Ich glaube, …",
+    "Also, ich denke, …"
+   ],
+   "model": "Ich finde die Idee toll, weil Hotels oft sehr teuer sind. Mit einem Haustausch wohnt man wie die Leute dort und hat eine Küche. Aber ich glaube, man muss die Tauschpartner gut kennen. Fremde Leute in meiner Wohnung? Das ist ein bisschen gefährlich. Also, ich denke, mit Freunden würde ich gerne tauschen."
+  }
+ ],
+ "contrast": [
+  {
+   "de": "Ich lege das Buch auf den Tisch. – Das Buch liegt auf dem Tisch.",
+   "en": "I put the book on the table. – The book is on the table.",
+   "fa": "کتاب را روی میز می‌گذارم. – کتاب روی میز است.",
+   "note": "Dari uses the same «روی میز» for both sentences; German changes the article: movement (Wohin?) → den, position (Wo?) → dem. German also uses two different verbs: legen / liegen.",
+   "noteFa": "در دری برای هر دو جمله «روی میز» می‌گوییم. اما در آلمانی حرف تعریف تغییر می‌کند: برای حرکت با Wohin، den؛ برای جای ثابت با Wo، dem. فعل هم فرق دارد: legen و liegen."
+  },
+  {
+   "de": "Die Gläser stehen im Schrank, das Handy liegt auf dem Sofa, das Bild hängt an der Wand.",
+   "en": "The glasses are in the cupboard, the phone is on the sofa, the picture is on the wall.",
+   "fa": "گیلاس‌ها در الماری هستند، موبایل روی کوچ است، تصویر به دیوار است.",
+   "note": "Dari and English mostly say 'is' (است). German chooses a position verb: stehen (upright), liegen (flat), hängen (hanging).",
+   "noteFa": "در دری بیشتر فقط «است» می‌گوییم. در آلمانی باید فعل حالت را انتخاب کنیم: stehen برای چیزهای ایستاده، liegen برای خوابیده و hängen برای آویزان."
+  }
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Anzeige",
+   "title": "Haustausch – Angebote für die Sommerferien",
+   "text": "Wien, 3-Zimmer-Wohnung: Unsere Wohnung liegt im Westen von Wien, im zweiten Stock mit Aufzug. Sie hat 75 Quadratmeter, ein Doppelbett und ein Schlafsofa. Die U-Bahn-Station ist direkt vor dem Haus. Frei im Juli. Wir suchen eine Wohnung in Hamburg.\n\nHaus am See, Bayern: Wir bieten ein großes Haus mit Garten im Süden von Deutschland. Der See ist nur fünf Minuten weit. Ihr dürft auch unseren Wagen und unsere Fahrräder benutzen. Frei im August. Wir möchten gerne nach Spanien.\n\nBerlin Mitte, kleines Appartement: 35 Quadratmeter, Erdgeschoss, sehr ruhig. Eine Bäckerei und ein Gemüsehändler sind direkt neben dem Haus. Für zwei Personen, keine Haustiere. Frei ab dem 15. Juli.\n\nHamburg, Wohnung unter dem Dach: Drei Zimmer, Balkon, Waschmaschine und Spülmaschine. Leider gibt es keinen Aufzug, die Wohnung liegt im vierten Stock. Die S-Bahn-Station ist zehn Minuten weit. Frei im Juli.",
+   "gloss": [
+    [
+     "Aufzug",
+     "lift, elevator",
+     "لفت"
+    ],
+    [
+     "Quadratmeter",
+     "square metres",
+     "متر مربع"
+    ],
+    [
+     "Schlafsofa",
+     "sofa bed",
+     "کوچی که تخت خواب می‌شود"
+    ],
+    [
+     "bieten",
+     "offer",
+     "پیشکش می‌کنیم"
+    ],
+    [
+     "Wagen",
+     "car",
+     "موتر"
+    ],
+    [
+     "Erdgeschoss",
+     "ground floor",
+     "منزل همکف"
+    ],
+    [
+     "Gemüsehändler",
+     "greengrocer",
+     "سبزی‌فروش"
+    ],
+    [
+     "Haustiere",
+     "pets",
+     "حیوانات خانگی"
+    ],
+    [
+     "unter dem Dach",
+     "under the roof",
+     "زیر بام"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Die Wohnung in Wien hat einen Aufzug.",
+       true
+      ],
+      [
+       "Das Haus in Bayern ist im Juli frei.",
+       false
+      ],
+      [
+       "Im Appartement in Berlin dürfen Hunde und Katzen wohnen.",
+       false
+      ],
+      [
+       "Die Wohnung in Hamburg liegt im vierten Stock.",
+       true
+      ],
+      [
+       "Die Familie aus Bayern möchte nach Spanien fahren.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Frau Klein ist 80 und kann nicht gut Treppen steigen. Welche Wohnung passt?",
+       [
+        "Die Wohnung in Hamburg.",
+        "Die Wohnung in Wien.",
+        "Keine Wohnung."
+       ],
+       1
+      ],
+      [
+       "Wo kann man auch ein Auto benutzen?",
+       [
+        "In Bayern.",
+        "In Berlin.",
+        "In Hamburg."
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie viele Quadratmeter hat das Appartement in Berlin?",
+       "35"
+      ],
+      [
+       "Wohin möchten die Leute aus Wien tauschen?",
+       "Hamburg/nach Hamburg"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "E-Mail",
+   "title": "Willkommen in unserer Wohnung!",
+   "text": "Liebe Hanna, lieber Jonas,\n\nmorgen seid ihr schon in Kabul, und wir sind in eurer Wohnung in Leipzig. Toll! Hier noch ein paar wichtige Infos für euch.\n\nDen Wohnungsschlüssel bekommt ihr von unserem Nachbarn, Herrn Faizi. Er wohnt im Erdgeschoss, direkt neben der Tür. Unsere Wohnung liegt im ersten Stock.\n\nIn der Küche steht das Geschirr im Küchenschrank. Die Teller sind oben, die Tassen unten. Tee findet ihr in der grünen Dose neben dem Herd. Bitte stellt die Milch immer in den Kühlschrank, es ist im Sommer sehr warm.\n\nIm Schlafzimmer gibt es ein Doppelbett, im Wohnzimmer liegt ein schöner Teppich von meiner Großmutter. Bitte stellt keine Pflanzen auf den Teppich!\n\nEin Stadtplan liegt auf dem Tisch im Wohnzimmer. Der Basar ist nicht weit, nur zehn Minuten zu Fuß.\n\nWir wünschen euch schöne Ferien!\nViele Grüße\nZahra und Omid",
+   "gloss": [
+    [
+     "Wohnungsschlüssel",
+     "flat key",
+     "کلید آپارتمان"
+    ],
+    [
+     "Nachbarn",
+     "neighbour",
+     "همسایه"
+    ],
+    [
+     "Erdgeschoss",
+     "ground floor",
+     "منزل همکف"
+    ],
+    [
+     "Geschirr",
+     "dishes",
+     "ظروف"
+    ],
+    [
+     "Küchenschrank",
+     "kitchen cupboard",
+     "الماری آشپزخانه"
+    ],
+    [
+     "Dose",
+     "tin, box",
+     "قوطی"
+    ],
+    [
+     "Herd",
+     "cooker, stove",
+     "اجاق"
+    ],
+    [
+     "Teppich",
+     "carpet",
+     "قالین"
+    ],
+    [
+     "Stadtplan",
+     "city map",
+     "نقشهٔ شهر"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Zahra und Omid wohnen in den Ferien in Leipzig.",
+       true
+      ],
+      [
+       "Der Nachbar wohnt im ersten Stock.",
+       false
+      ],
+      [
+       "Die Tassen stehen oben im Küchenschrank.",
+       false
+      ],
+      [
+       "Der Teppich ist von Zahras Großmutter.",
+       true
+      ],
+      [
+       "Der Stadtplan liegt in der Küche.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wo ist der Tee?",
+       [
+        "Im Kühlschrank.",
+        "In einer Dose neben dem Herd.",
+        "Auf dem Tisch im Wohnzimmer."
+       ],
+       1
+      ],
+      [
+       "Was sollen Hanna und Jonas nicht machen?",
+       [
+        "Pflanzen auf den Teppich stellen.",
+        "Milch in den Kühlschrank stellen.",
+        "Zum Basar gehen."
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie heißt der Nachbar?",
+       "Herr Faizi/Faizi"
+      ],
+      [
+       "Wie viele Minuten geht man zum Basar?",
+       "10/zehn/zehn Minuten"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Am Telefon: Ist die Wohnung noch frei?",
+  "scene": "Sie haben eine Wohnungsanzeige gelesen und rufen die Vermieterin, Frau Lange, an. Sie möchten wissen, ab wann die Wohnung frei ist und wie hoch die Miete ist.",
+  "sceneEn": "You have read a flat advert and you call the landlady, Ms Lange. You want to know from when the flat is available and how high the rent is.",
+  "sceneFa": "شما یک اعلان آپارتمان را خوانده‌اید و به صاحب‌خانه، خانم لانگه، تیلفون می‌کنید. می‌خواهید بدانید آپارتمان از چه وقت خالی است و کرایه چقدر است.",
+  "turns": [
+   {
+    "p": "Lange, guten Tag.",
+    "voice": "T",
+    "task": "Greet her, say your name and that you have read her advert.",
+    "taskFa": "سلام کنید، نام خود را بگویید و بگویید که اعلان او را خوانده‌اید.",
+    "model": "Guten Tag, Frau Lange. Hier ist Ahmad Noori. Ich habe Ihre Anzeige gelesen.",
+    "need": [
+     [
+      "Greeting",
+      "guten tag|hallo|guten morgen"
+     ],
+     [
+      "Mention the advert (Anzeige)",
+      "anzeige"
+     ]
+    ]
+   },
+   {
+    "p": "Ah ja, die Zwei-Zimmer-Wohnung. Was möchten Sie denn wissen?",
+    "voice": "T",
+    "task": "Ask whether the flat is still available and from when.",
+    "taskFa": "بپرسید که آیا آپارتمان هنوز خالی است و از چه وقت.",
+    "model": "Ist die Wohnung noch frei? Ab wann ist sie frei?",
+    "need": [
+     [
+      "Ask about frei",
+      "frei"
+     ],
+     [
+      "Ask when (ab wann)",
+      "ab wann|wann"
+     ]
+    ]
+   },
+   {
+    "p": "Ja, sie ist ab dem ersten März frei.",
+    "voice": "T",
+    "task": "Ask how high the rent is.",
+    "taskFa": "بپرسید کرایه چقدر است.",
+    "model": "Gut. Wie hoch ist die Miete?",
+    "need": [
+     [
+      "Ask about the rent",
+      "miete|kostet"
+     ]
+    ]
+   },
+   {
+    "p": "Die Miete ist 580 Euro, plus 110 Euro Kosten. Die Wohnung hat 52 Quadratmeter.",
+    "voice": "T",
+    "task": "Ask where the flat is (in which floor) and whether there is a lift.",
+    "taskFa": "بپرسید آپارتمان در کدام منزل است و آیا لفت دارد.",
+    "model": "In welchem Stock liegt die Wohnung? Gibt es einen Aufzug?",
+    "need": [
+     [
+      "Ask about the floor (Stock)",
+      "stock|etage"
+     ],
+     [
+      "Ask about the lift",
+      "aufzug|lift"
+     ]
+    ]
+   },
+   {
+    "p": "Im dritten Stock, und ja, es gibt einen Aufzug. Möchten Sie die Wohnung sehen?",
+    "voice": "T",
+    "task": "Say yes, you would like to see it; then thank her and say goodbye on the phone.",
+    "taskFa": "بگویید بلی، می‌خواهید آن را ببینید؛ بعد تشکر کنید و به شکل تیلفونی خدا حافظی کنید.",
+    "model": "Ja, sehr gerne. Vielen Dank, Frau Lange. Auf Wiederhören!",
+    "need": [
+     [
+      "Say yes",
+      "\\bja\\b|gerne|gern"
+     ],
+     [
+      "Thank her",
+      "danke|dank"
+     ],
+     [
+      "Auf Wiederhören",
+      "wiederhören"
+     ]
+    ]
+   }
+  ]
+ }
+}

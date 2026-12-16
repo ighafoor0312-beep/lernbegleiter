@@ -1,0 +1,32 @@
+name: Validate content
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate every book's chapters (incl. reading and dialog)
+        run: |
+          for b in src/books/*/; do python3 src/validate.py --addon $b/chapters/k*.json || exit 1; done
+      - name: Global content is valid JSON
+        run: python3 -c "import json,glob; [json.load(open(p)) for p in ['src/books.json']+glob.glob('src/books/*/global.json')]"
+      - name: Generated files are up to date
+        run: |
+          python3 src/build.py
+          git diff --stat --exit-code -- books.js index.html 'books/*/data' || (echo "::error::generated files are out of date - run 'python3 src/build.py' and commit"; exit 1)
+      - name: Every audio sprite referenced exists
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, glob
+          missing = []
+          for ip in glob.glob("src/books/*/build/audio-index.json"):
+              b = ip.split("/")[2]
+              missing += [f"{b}/{k}" for k in json.load(open(ip)) if not os.path.exists(f"books/{b}/audio/{k}.mp3")]
+          print("missing:", missing); sys.exit(1 if missing else 0)
+          PY

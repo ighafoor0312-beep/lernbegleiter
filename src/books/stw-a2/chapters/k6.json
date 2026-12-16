@@ -1,0 +1,2662 @@
+{
+ "n": 6,
+ "title": "Trends & mehr",
+ "titleEn": "Trends & more",
+ "titleFa": "مُدها و چیزهای دیگر",
+ "kb": [
+  63,
+  74
+ ],
+ "ub": [
+  81,
+  98
+ ],
+ "lws": [
+  97,
+  98
+ ],
+ "gx": 72,
+ "topics": [
+  "Wortschatz: Reisen | Umwelt | Termine | Trends | Kunst | Gefühle | Kino und Filme | Poesie",
+  "Grammatik: Reflexive Verben | Verben mit präpositionaler Ergänzung im Akkusativ | Artikelwort dies- im Dativ | temporale Präpositionen: in, während | Wortbildung: Verb → Nomen",
+  "Aussprache: r am Wortende | z, tz und t vor -ion | e in der letzten Silbe | Vokale kurz oder lang",
+  "A Streetart · B Mit dem Rucksack · C Open-Air-Kino · D Poetry Slam",
+  "Xtra Lesen: Veranstaltungen"
+ ],
+ "cando": [
+  [
+   "Ich kann sagen, wie ich mich fühle (Ich freue mich, ich ärgere mich …).",
+   "A 1–5",
+   "A 1–5"
+  ],
+  [
+   "Ich kann sagen, was ich mir für meine Stadt oder mein Land wünsche.",
+   "A 9–11",
+   "A 8–12"
+  ],
+  [
+   "Ich kann über Trends sprechen und meine Meinung sagen.",
+   "A 12–13",
+   "Starten wir! 3"
+  ],
+  [
+   "Ich kann einen Text über eine Reise verstehen und über Reisen sprechen.",
+   "B 1–6",
+   "B 1–6"
+  ],
+  [
+   "Ich kann aus Verben Nomen bilden (senden → die Sendung, fahren → der Fahrer).",
+   "B 7–8",
+   "B 7–8"
+  ],
+  [
+   "Ich kann in einer E-Mail einen Termin verschieben und mich entschuldigen.",
+   "B 9–11",
+   "B 9–11"
+  ],
+  [
+   "Ich kann sagen, wann etwas passiert (in zehn Minuten, während des Films).",
+   "C 3–8",
+   "C 4–8"
+  ],
+  [
+   "Ich kann über meinen Lieblingsfilm schreiben und ihn präsentieren.",
+   "C 9–14",
+   "C 9–14"
+  ],
+  [
+   "Ich kann über Liebe und Gefühle sprechen (sich verlieben in, denken an, sich ärgern über).",
+   "D 1–5",
+   "D 1–5"
+  ],
+  [
+   "Ich kann sagen, was mir wichtig oder egal ist.",
+   "D 10–14",
+   "D 10–14"
+  ]
+ ],
+ "cats": [
+  [
+   "kunst",
+   "Kunst in der Stadt",
+   "Art in the city",
+   "هنر در شهر"
+  ],
+  [
+   "weitere",
+   "weitere Wörter",
+   "More words",
+   "کلمه‌های دیگر"
+  ],
+  [
+   "reisen",
+   "reisen",
+   "Travelling",
+   "سفر کردن"
+  ],
+  [
+   "umwelt",
+   "Umwelt und Klima",
+   "Environment and climate",
+   "محیط زیست و اقلیم"
+  ],
+  [
+   "termine",
+   "Termine",
+   "Appointments",
+   "وعده‌ها و ملاقات‌ها"
+  ],
+  [
+   "email",
+   "berufliche E-Mail",
+   "Work e-mail",
+   "ایمیل کاری"
+  ],
+  [
+   "filme",
+   "über Filme sprechen",
+   "Talking about films",
+   "در بارهٔ فلم‌ها گپ زدن"
+  ],
+  [
+   "liebe",
+   "Liebe und Gefühle",
+   "Love and feelings",
+   "عشق و احساسات"
+  ],
+  [
+   "meinung",
+   "seine Meinung sagen",
+   "Giving your opinion",
+   "نظر خود را گفتن"
+  ]
+ ],
+ "vocab": [
+  [
+   "kunst",
+   "die Kunst",
+   "Sg.",
+   "art",
+   "هنر",
+   "In unserer Stadt gibt es viel Kunst auf der Straße.",
+   "In our town there is a lot of art on the street.",
+   "در شهر ما در سرک‌ها هنر زیاد است."
+  ],
+  [
+   "kunst",
+   "das Graffiti",
+   "Graffitis",
+   "graffiti",
+   "گرافیتی، نقاشی دیواری",
+   "An der Wand beim Bahnhof sind viele Graffitis.",
+   "There are many graffiti on the wall at the station.",
+   "روی دیوار نزدیک ایستگاه ریل گرافیتی‌های زیادی است."
+  ],
+  [
+   "kunst",
+   "die Streetart",
+   "Sg.",
+   "street art",
+   "هنر سرکی",
+   "Berlin ist bekannt für seine Streetart.",
+   "Berlin is famous for its street art.",
+   "برلین به خاطر هنر سرکی خود مشهور است."
+  ],
+  [
+   "kunst",
+   "malen",
+   "",
+   "to paint",
+   "رنگ کردن، نقاشی کردن",
+   "Die Künstlerin malt ein Bild an die Mauer.",
+   "The artist paints a picture on the wall.",
+   "هنرمند یک تصویر روی دیوار نقاشی می‌کند."
+  ],
+  [
+   "kunst",
+   "sich beschweren (über + Akkusativ)",
+   "",
+   "to complain (about)",
+   "شکایت کردن (از)",
+   "Die Nachbarn beschweren sich über die Musik.",
+   "The neighbours complain about the music.",
+   "همسایه‌ها از موسیقی شکایت می‌کنند."
+  ],
+  [
+   "kunst",
+   "sich wünschen",
+   "",
+   "to wish for",
+   "آرزو کردن، خواستن",
+   "Ich wünsche mir mehr Parks in meiner Stadt.",
+   "I wish for more parks in my town.",
+   "من برای شهرم پارک‌های بیشتر آرزو می‌کنم."
+  ],
+  [
+   "kunst",
+   "sauber",
+   "",
+   "clean",
+   "پاک",
+   "Die Straßen in diesem Stadtteil sind sehr sauber.",
+   "The streets in this district are very clean.",
+   "سرک‌های این ناحیه بسیار پاک هستند."
+  ],
+  [
+   "kunst",
+   "schmutzig",
+   "",
+   "dirty",
+   "کثیف",
+   "Nach dem Fußballspiel ist mein T-Shirt schmutzig.",
+   "After the football game my T-shirt is dirty.",
+   "بعد از بازی فوتبال تی‌شرت من کثیف است."
+  ],
+  [
+   "kunst",
+   "kaputt",
+   "",
+   "broken",
+   "خراب، شکسته",
+   "Mein Fahrrad ist kaputt, ich gehe zu Fuß.",
+   "My bike is broken, I'm walking.",
+   "بایسکل من خراب است، پیاده می‌روم."
+  ],
+  [
+   "kunst",
+   "furchtbar",
+   "",
+   "terrible, awful",
+   "وحشتناک، بسیار بد",
+   "Das Wetter heute ist furchtbar: kalt und nass.",
+   "The weather today is awful: cold and wet.",
+   "هوای امروز بسیار بد است: سرد و تر."
+  ],
+  [
+   "kunst",
+   "der Protest",
+   "-e",
+   "protest",
+   "اعتراض",
+   "Viele Graffitis sind ein Protest gegen die Politik.",
+   "Many graffiti are a protest against politics.",
+   "بسیاری از گرافیتی‌ها یک اعتراض علیه سیاست هستند."
+  ],
+  [
+   "kunst",
+   "die Brücke",
+   "-n",
+   "bridge",
+   "پل",
+   "Auf der Brücke über den Fluss stehen viele Touristen.",
+   "Many tourists stand on the bridge over the river.",
+   "سیاحان زیادی روی پل بالای دریا ایستاده‌اند."
+  ],
+  [
+   "kunst",
+   "die Mauer",
+   "-n",
+   "wall",
+   "دیوار",
+   "Die Mauer hinter der Schule ist ganz bunt.",
+   "The wall behind the school is completely colourful.",
+   "دیوار پشت مکتب کاملاً رنگارنگ است."
+  ],
+  [
+   "kunst",
+   "der Trend",
+   "-s",
+   "trend",
+   "مُد، روند",
+   "Carsharing ist in vielen Städten ein Trend.",
+   "Car sharing is a trend in many cities.",
+   "استفادهٔ مشترک از موتر در بسیاری از شهرها یک مُد است."
+  ],
+  [
+   "kunst",
+   "die Kneipe",
+   "-n",
+   "pub, bar",
+   "کافه، میخانه",
+   "Am Abend treffen sich die Studenten in der Kneipe.",
+   "In the evening the students meet in the pub.",
+   "شام محصلان در کافه همدیگر را می‌بینند."
+  ],
+  [
+   "kunst",
+   "die Umfrage",
+   "-n",
+   "survey",
+   "نظرسنجی",
+   "Wir machen im Kurs eine Umfrage über Trends.",
+   "We are doing a survey about trends in class.",
+   "ما در صنف یک نظرسنجی در بارهٔ مُدها انجام می‌دهیم."
+  ],
+  [
+   "weitere",
+   "sich setzen",
+   "",
+   "to sit down",
+   "نشستن",
+   "Komm rein und setz dich doch!",
+   "Come in and sit down!",
+   "بیا داخل و بنشین!"
+  ],
+  [
+   "weitere",
+   "sich erinnern",
+   "",
+   "to remember",
+   "به یاد آوردن",
+   "Erinnerst du dich an unseren Lehrer?",
+   "Do you remember our teacher?",
+   "معلم ما را به یاد داری؟"
+  ],
+  [
+   "weitere",
+   "geschlossen",
+   "",
+   "closed",
+   "بسته",
+   "Am Sonntag ist das Fitness-Studio geschlossen.",
+   "On Sunday the gym is closed.",
+   "روز یکشنبه جمنازیوم بسته است."
+  ],
+  [
+   "reisen",
+   "die Reise",
+   "-n",
+   "journey, trip",
+   "سفر",
+   "Die Reise nach Spanien hat drei Wochen gedauert.",
+   "The trip to Spain took three weeks.",
+   "سفر به هسپانیه سه هفته طول کشید."
+  ],
+  [
+   "reisen",
+   "die Tour",
+   "-en",
+   "tour",
+   "گشت، تور",
+   "Wir machen eine Tour mit dem Fahrrad durch die Stadt.",
+   "We are doing a bike tour through the city.",
+   "ما با بایسکل یک گشت در شهر می‌زنیم."
+  ],
+  [
+   "reisen",
+   "europäisch",
+   "",
+   "European",
+   "اروپایی",
+   "Das Projekt ist europäisch: Teams aus zehn Ländern machen mit.",
+   "The project is European: teams from ten countries take part.",
+   "این پروژه اروپایی است: تیم‌هایی از ده کشور در آن شرکت می‌کنند."
+  ],
+  [
+   "reisen",
+   "der Rucksack",
+   "¨-e",
+   "rucksack, backpack",
+   "کوله‌پشتی",
+   "In meinem Rucksack sind Wasser und Brot.",
+   "There is water and bread in my backpack.",
+   "در کوله‌پشتی من آب و نان است."
+  ],
+  [
+   "reisen",
+   "das Ziel",
+   "-e",
+   "goal; destination",
+   "هدف؛ مقصد",
+   "Unser Ziel ist Gibraltar im Süden von Spanien.",
+   "Our destination is Gibraltar in the south of Spain.",
+   "مقصد ما جبل‌الطارق در جنوب هسپانیه است."
+  ],
+  [
+   "reisen",
+   "per Anhalter",
+   "",
+   "by hitchhiking",
+   "با سواری مجانی گرفتن از سر راه",
+   "Früher ist mein Vater oft per Anhalter gefahren.",
+   "In the past my father often hitchhiked.",
+   "پیش‌تر پدرم اکثراً با سواری مجانی از سر راه سفر می‌کرد."
+  ],
+  [
+   "reisen",
+   "die Sonne scheint",
+   "Sg.",
+   "the sun is shining",
+   "آفتاب می‌تابد",
+   "Heute scheint die Sonne, wir gehen in den Park.",
+   "Today the sun is shining, we're going to the park.",
+   "امروز آفتاب می‌تابد، ما به پارک می‌رویم."
+  ],
+  [
+   "umwelt",
+   "das Tempo",
+   "Sg.",
+   "speed, pace",
+   "سرعت",
+   "Wir gehen langsam, das Tempo ist nicht wichtig.",
+   "We walk slowly, the speed is not important.",
+   "ما آهسته می‌رویم، سرعت مهم نیست."
+  ],
+  [
+   "umwelt",
+   "die Emission",
+   "-en",
+   "emission",
+   "گازهای خروجی، آلایندگی",
+   "Die Emissionen von Flugzeugen sind sehr hoch.",
+   "The emissions from planes are very high.",
+   "گازهای خروجی طیاره‌ها بسیار زیاد است."
+  ],
+  [
+   "umwelt",
+   "das Klimakonto",
+   "-konten",
+   "climate account",
+   "حساب اقلیمی",
+   "Jedes Team hat ein Klimakonto mit 100 Punkten.",
+   "Every team has a climate account with 100 points.",
+   "هر تیم یک حساب اقلیمی با 100 امتیاز دارد."
+  ],
+  [
+   "umwelt",
+   "ausgeben",
+   "gibt aus, gab aus, hat ausgegeben",
+   "to spend",
+   "مصرف کردن، خرج کردن",
+   "Wir haben auf der Reise wenig Geld ausgegeben.",
+   "We spent little money on the trip.",
+   "ما در سفر پول کمی خرج کردیم."
+  ],
+  [
+   "umwelt",
+   "reinigen",
+   "",
+   "to clean",
+   "پاک کردن",
+   "Am Samstag reinigen wir die Solarpanels auf dem Dach.",
+   "On Saturday we clean the solar panels on the roof.",
+   "روز شنبه پنل‌های آفتابی روی بام را پاک می‌کنیم."
+  ],
+  [
+   "umwelt",
+   "die Reinigung",
+   "-en",
+   "cleaning; dry cleaner's",
+   "پاک‌کاری؛ لباس‌شویی",
+   "Die Reinigung von dem Park dauert zwei Stunden.",
+   "Cleaning the park takes two hours.",
+   "پاک‌کاری پارک دو ساعت طول می‌کشد."
+  ],
+  [
+   "umwelt",
+   "das Solarpanel",
+   "-s",
+   "solar panel",
+   "پنل آفتابی",
+   "Auf unserem Dach gibt es zehn Solarpanels.",
+   "There are ten solar panels on our roof.",
+   "روی بام ما ده پنل آفتابی است."
+  ],
+  [
+   "umwelt",
+   "das Klimaprojekt",
+   "-e",
+   "climate project",
+   "پروژهٔ اقلیمی",
+   "Die Jugendlichen helfen bei einem Klimaprojekt in Frankreich.",
+   "The young people help with a climate project in France.",
+   "جوانان در یک پروژهٔ اقلیمی در فرانسه کمک می‌کنند."
+  ],
+  [
+   "umwelt",
+   "der Bio-Garten",
+   "¨-",
+   "organic garden",
+   "باغچهٔ ارگانیک",
+   "Im Bio-Garten wachsen Tomaten und Kartoffeln.",
+   "Tomatoes and potatoes grow in the organic garden.",
+   "در باغچهٔ ارگانیک بادنجان رومی و کچالو می‌روید."
+  ],
+  [
+   "umwelt",
+   "das Bankkonto",
+   "-konten",
+   "bank account",
+   "حساب بانکی",
+   "Ich habe mein Geld auf dem Bankkonto.",
+   "I have my money in the bank account.",
+   "پولم در حساب بانکی است."
+  ],
+  [
+   "umwelt",
+   "gewinnen",
+   "gewann, hat gewonnen",
+   "to win",
+   "بُردن، برنده شدن",
+   "Welches Team gewinnt, die Frauen oder die Männer?",
+   "Which team wins, the women or the men?",
+   "کدام تیم می‌بَرد، زنان یا مردان؟"
+  ],
+  [
+   "umwelt",
+   "der Gewinner",
+   "-",
+   "winner",
+   "برنده",
+   "Der Gewinner bekommt eine Reise nach Wien.",
+   "The winner gets a trip to Vienna.",
+   "برنده یک سفر به ویانا می‌گیرد."
+  ],
+  [
+   "umwelt",
+   "der Helfer",
+   "-",
+   "helper",
+   "کمک‌کننده، یاور",
+   "Im Bio-Garten arbeiten fünf Helfer.",
+   "Five helpers work in the organic garden.",
+   "در باغچهٔ ارگانیک پنج یاور کار می‌کنند."
+  ],
+  [
+   "termine",
+   "pünktlich",
+   "",
+   "on time, punctual",
+   "سر وقت",
+   "Der Bus ist heute pünktlich gekommen.",
+   "The bus came on time today.",
+   "بس امروز سر وقت آمد."
+  ],
+  [
+   "termine",
+   "zu spät",
+   "",
+   "too late",
+   "دیر",
+   "Entschuldigung, ich komme zehn Minuten zu spät.",
+   "Sorry, I'm coming ten minutes late.",
+   "ببخشید، ده دقیقه دیر می‌آیم."
+  ],
+  [
+   "termine",
+   "endlich",
+   "",
+   "finally, at last",
+   "بالاخره",
+   "Endlich ist Wochenende!",
+   "At last it's the weekend!",
+   "بالاخره آخر هفته است!"
+  ],
+  [
+   "termine",
+   "Da bist du ja endlich.",
+   "",
+   "There you are at last.",
+   "بالاخره آمدی.",
+   "Da bist du ja endlich, der Film fängt gleich an!",
+   "There you are at last, the film starts soon!",
+   "بالاخره آمدی، فلم همین حالا شروع می‌شود!"
+  ],
+  [
+   "termine",
+   "leider",
+   "",
+   "unfortunately",
+   "متأسفانه",
+   "Ich kann leider nicht kommen, ich bin krank.",
+   "Unfortunately I can't come, I'm ill.",
+   "متأسفانه نمی‌توانم بیایم، مریض هستم."
+  ],
+  [
+   "termine",
+   "verschieben",
+   "verschob, hat verschoben",
+   "to postpone, to move",
+   "به تعویق انداختن، عقب انداختن",
+   "Wir verschieben das Treffen auf Freitag.",
+   "We are moving the meeting to Friday.",
+   "ما ملاقات را به روز جمعه عقب می‌اندازیم."
+  ],
+  [
+   "termine",
+   "einen / den Termin verschieben",
+   "",
+   "to reschedule an / the appointment",
+   "وعدهٔ ملاقات را تغییر دادن",
+   "Ich muss den Termin beim Arzt leider verschieben.",
+   "Unfortunately I have to reschedule the doctor's appointment.",
+   "متأسفانه باید وعدهٔ داکتر را تغییر بدهم."
+  ],
+  [
+   "termine",
+   "das Gespräch",
+   "-e",
+   "conversation, talk",
+   "گفتگو، صحبت",
+   "Das Gespräch mit der Chefin war sehr gut.",
+   "The talk with the boss was very good.",
+   "گفتگو با رئیس بسیار خوب بود."
+  ],
+  [
+   "termine",
+   "sich entschuldigen",
+   "",
+   "to apologise",
+   "معذرت خواستن",
+   "Er entschuldigt sich, denn er ist zu spät.",
+   "He apologises because he is late.",
+   "او معذرت می‌خواهد، چون دیر آمده است."
+  ],
+  [
+   "termine",
+   "die Uhrzeit",
+   "-en",
+   "time (of day)",
+   "وقت، ساعت",
+   "Bitte schreiben Sie mir Tag und Uhrzeit.",
+   "Please write me the day and time.",
+   "لطفاً روز و ساعت را برایم بنویسید."
+  ],
+  [
+   "termine",
+   "die Viertelstunde",
+   "-n",
+   "quarter of an hour",
+   "ربع ساعت",
+   "Das Taxi kommt in einer Viertelstunde.",
+   "The taxi is coming in a quarter of an hour.",
+   "تکسی تا یک ربع ساعت دیگر می‌آید."
+  ],
+  [
+   "termine",
+   "vorschlagen",
+   "schlägt vor, schlug vor, hat vorgeschlagen",
+   "to suggest",
+   "پیشنهاد کردن",
+   "Mein Freund schlägt einen Film im Open-Air-Kino vor.",
+   "My friend suggests a film at the open-air cinema.",
+   "دوستم یک فلم در سینمای روباز را پیشنهاد می‌کند."
+  ],
+  [
+   "termine",
+   "Was schlägst du vor?",
+   "",
+   "What do you suggest?",
+   "تو چه پیشنهاد می‌کنی؟",
+   "Ich habe heute Abend Zeit. Was schlägst du vor?",
+   "I have time tonight. What do you suggest?",
+   "امشب وقت دارم. تو چه پیشنهاد می‌کنی؟"
+  ],
+  [
+   "termine",
+   "stattfinden",
+   "fand statt, hat stattgefunden",
+   "to take place",
+   "برگزار شدن",
+   "Das Konzert findet am Samstag im Park statt.",
+   "The concert takes place in the park on Saturday.",
+   "کنسرت روز شنبه در پارک برگزار می‌شود."
+  ],
+  [
+   "termine",
+   "die Veranstaltung",
+   "-en",
+   "event",
+   "برنامه، رویداد",
+   "Am Wochenende gibt es viele Veranstaltungen in der Stadt.",
+   "At the weekend there are many events in the city.",
+   "در آخر هفته در شهر برنامه‌های زیادی است."
+  ],
+  [
+   "email",
+   "Sehr geehrte Frau …",
+   "",
+   "Dear Ms …",
+   "خانم محترم …",
+   "Sehr geehrte Frau Becker, leider komme ich zu spät.",
+   "Dear Ms Becker, unfortunately I'll be late.",
+   "خانم محترم بکر، متأسفانه دیر می‌آیم."
+  ],
+  [
+   "email",
+   "Sehr geehrter Herr …",
+   "",
+   "Dear Mr …",
+   "آقای محترم …",
+   "Sehr geehrter Herr Lehmann, ich muss den Termin verschieben.",
+   "Dear Mr Lehmann, I have to reschedule the appointment.",
+   "آقای محترم لیمان، باید وعدهٔ ملاقات را تغییر بدهم."
+  ],
+  [
+   "email",
+   "Mit freundlichen Grüßen",
+   "",
+   "Kind regards, Yours sincerely",
+   "با احترام",
+   "Mit freundlichen Grüßen, Ahmad Rahimi",
+   "Kind regards, Ahmad Rahimi",
+   "با احترام، احمد رحیمی"
+  ],
+  [
+   "email",
+   "die Projektleiterin",
+   "-nen",
+   "project manager (female)",
+   "رئیس پروژه (زن)",
+   "Die Projektleiterin plant das Treffen für Montag.",
+   "The project manager is planning the meeting for Monday.",
+   "رئیس پروژه ملاقات را برای دوشنبه پلان می‌کند."
+  ],
+  [
+   "weitere",
+   "halten",
+   "hält, hielt, hat gehalten",
+   "to stop; to hold",
+   "توقف کردن؛ نگه داشتن",
+   "Der Bus hält direkt vor dem Kino.",
+   "The bus stops right in front of the cinema.",
+   "بس درست پیش روی سینما توقف می‌کند."
+  ],
+  [
+   "weitere",
+   "nennen",
+   "nannte, hat genannt",
+   "to name, to call",
+   "نام بردن، گفتن",
+   "Bitte nennen Sie einen neuen Termin.",
+   "Please name a new appointment.",
+   "لطفاً یک وعدهٔ جدید بگویید."
+  ],
+  [
+   "weitere",
+   "das Sushi",
+   "-s",
+   "sushi",
+   "سوشی",
+   "Wir haben Sushi bestellt, es kommt in zehn Minuten.",
+   "We ordered sushi, it's coming in ten minutes.",
+   "ما سوشی فرمایش دادیم، تا ده دقیقهٔ دیگر می‌رسد."
+  ],
+  [
+   "weitere",
+   "einschlafen",
+   "schläft ein, schlief ein, ist eingeschlafen",
+   "to fall asleep",
+   "خواب بردن، به خواب رفتن",
+   "Ich bin während des Films eingeschlafen.",
+   "I fell asleep during the film.",
+   "در جریان فلم خوابم برد."
+  ],
+  [
+   "filme",
+   "der Liebesfilm",
+   "-e",
+   "romantic film",
+   "فلم عشقی",
+   "Meine Schwester sieht gern Liebesfilme.",
+   "My sister likes watching romantic films.",
+   "خواهرم فلم‌های عشقی را دوست دارد."
+  ],
+  [
+   "filme",
+   "der Thriller",
+   "-",
+   "thriller",
+   "فلم هیجانی",
+   "Der Thriller war so spannend, ich habe nicht geschlafen.",
+   "The thriller was so exciting, I didn't sleep.",
+   "فلم هیجانی آنقدر جالب بود که نخوابیدم."
+  ],
+  [
+   "filme",
+   "die Komödie",
+   "-n",
+   "comedy",
+   "فلم کمیدی",
+   "Die Komödie ist sehr lustig, wir lachen viel.",
+   "The comedy is very funny, we laugh a lot.",
+   "این کمیدی بسیار خنده‌دار است، ما زیاد می‌خندیم."
+  ],
+  [
+   "filme",
+   "die Geschichte",
+   "-n",
+   "story; history",
+   "داستان؛ تاریخ",
+   "Der Film erzählt die Geschichte von zwei Freunden.",
+   "The film tells the story of two friends.",
+   "فلم داستان دو دوست را حکایت می‌کند."
+  ],
+  [
+   "filme",
+   "der Filmtitel",
+   "-",
+   "film title",
+   "نام فلم",
+   "Ich habe den Filmtitel leider vergessen.",
+   "Unfortunately I've forgotten the film title.",
+   "متأسفانه نام فلم را فراموش کرده‌ام."
+  ],
+  [
+   "filme",
+   "das Open-Air-Kino",
+   "-s",
+   "open-air cinema",
+   "سینمای روباز",
+   "Im Sommer gehen wir gern ins Open-Air-Kino.",
+   "In summer we like going to the open-air cinema.",
+   "در تابستان با خوشی به سینمای روباز می‌رویم."
+  ],
+  [
+   "filme",
+   "zuletzt",
+   "",
+   "last (time)",
+   "آخرین بار",
+   "Welchen Film haben Sie zuletzt gesehen?",
+   "Which film did you see last?",
+   "آخرین بار کدام فلم را دیدید؟"
+  ],
+  [
+   "filme",
+   "mehrmals",
+   "",
+   "several times",
+   "چندین بار",
+   "Diesen Film habe ich schon mehrmals gesehen.",
+   "I have already seen this film several times.",
+   "این فلم را چندین بار دیده‌ام."
+  ],
+  [
+   "filme",
+   "während",
+   "",
+   "during",
+   "در جریانِ، در وقتِ",
+   "Während des Films darf man nicht telefonieren.",
+   "You're not allowed to make phone calls during the film.",
+   "در جریان فلم نباید تیلفون کرد."
+  ],
+  [
+   "filme",
+   "die Sendung",
+   "-en",
+   "programme, broadcast",
+   "برنامه (تلویزیون یا رادیو)",
+   "Die Sendung beginnt um 20 Uhr.",
+   "The programme starts at 8 pm.",
+   "برنامه ساعت 8 شب شروع می‌شود."
+  ],
+  [
+   "filme",
+   "romantisch",
+   "",
+   "romantic",
+   "عاشقانه، رمانتیک",
+   "Das Ende von dem Film ist sehr romantisch.",
+   "The end of the film is very romantic.",
+   "پایان فلم بسیار عاشقانه است."
+  ],
+  [
+   "filme",
+   "komisch",
+   "",
+   "funny; strange",
+   "خنده‌دار؛ عجیب",
+   "Der Schauspieler ist wirklich komisch.",
+   "The actor is really funny.",
+   "این بازیگر واقعاً خنده‌دار است."
+  ],
+  [
+   "filme",
+   "aufregend",
+   "",
+   "exciting",
+   "هیجان‌انگیز",
+   "Die Reise mit dem Rucksack war sehr aufregend.",
+   "The backpacking trip was very exciting.",
+   "سفر با کوله‌پشتی بسیار هیجان‌انگیز بود."
+  ],
+  [
+   "filme",
+   "fantastisch",
+   "",
+   "fantastic",
+   "عالی، فوق‌العاده",
+   "Die Musik in dem Film ist fantastisch.",
+   "The music in the film is fantastic.",
+   "موسیقی فلم فوق‌العاده است."
+  ],
+  [
+   "filme",
+   "witzig",
+   "",
+   "funny, witty",
+   "بامزه، شوخ",
+   "Meine Freundin ist sehr witzig.",
+   "My friend is very funny.",
+   "دوستم بسیار شوخ است."
+  ],
+  [
+   "filme",
+   "sich interessieren",
+   "",
+   "to be interested",
+   "علاقه داشتن",
+   "Ich interessiere mich für Filme aus Frankreich.",
+   "I'm interested in films from France.",
+   "من به فلم‌های فرانسوی علاقه دارم."
+  ],
+  [
+   "filme",
+   "sich informieren",
+   "",
+   "to get information, to find out",
+   "معلومات گرفتن",
+   "Ich möchte mich erst einmal über den Film informieren.",
+   "First I want to find out about the film.",
+   "اول می‌خواهم در بارهٔ فلم معلومات بگیرم."
+  ],
+  [
+   "weitere",
+   "die Situation",
+   "-en",
+   "situation",
+   "وضعیت، حالت",
+   "Die Situation im Büro ist gerade schwierig.",
+   "The situation in the office is difficult at the moment.",
+   "وضعیت در دفتر فعلاً مشکل است."
+  ],
+  [
+   "weitere",
+   "sportlich",
+   "",
+   "sporty, athletic",
+   "ورزشکار، ورزشی",
+   "Mein Bruder ist sehr sportlich, er joggt jeden Tag.",
+   "My brother is very sporty, he jogs every day.",
+   "برادرم بسیار ورزشکار است، هر روز می‌دود."
+  ],
+  [
+   "weitere",
+   "verschieden",
+   "",
+   "different, various",
+   "مختلف، گوناگون",
+   "Die Menschen im Kurs sind sehr verschieden.",
+   "The people in the class are very different.",
+   "مردم در صنف بسیار گوناگون هستند."
+  ],
+  [
+   "weitere",
+   "der Jugendliche",
+   "-n",
+   "young person, teenager",
+   "جوان، نوجوان",
+   "Viele Jugendliche treffen sich am Abend im Park.",
+   "Many young people meet in the park in the evening.",
+   "بسیاری از جوانان شام در پارک همدیگر را می‌بینند."
+  ],
+  [
+   "weitere",
+   "der Erwachsene",
+   "-n",
+   "adult",
+   "بزرگسال",
+   "Der Eintritt kostet für Erwachsene sechs Euro.",
+   "Entry costs six euros for adults.",
+   "تکت ورودی برای بزرگسالان شش یورو است."
+  ],
+  [
+   "liebe",
+   "das Liebespaar",
+   "-e",
+   "couple (in love)",
+   "زوج عاشق",
+   "Auf der Brücke steht ein Liebespaar.",
+   "A couple in love is standing on the bridge.",
+   "یک زوج عاشق روی پل ایستاده‌اند."
+  ],
+  [
+   "liebe",
+   "die Liebe",
+   "Sg.",
+   "love",
+   "عشق، محبت",
+   "Der Film ist eine Geschichte über die Liebe.",
+   "The film is a story about love.",
+   "این فلم داستانی در بارهٔ عشق است."
+  ],
+  [
+   "liebe",
+   "das Glück",
+   "Sg.",
+   "luck; happiness",
+   "بخت، خوشبختی",
+   "Viel Glück bei der Prüfung!",
+   "Good luck in the exam!",
+   "در امتحان موفق باشی!"
+  ],
+  [
+   "liebe",
+   "die beiden",
+   "Pl.",
+   "the two (of them), both",
+   "آن دو، هر دو",
+   "Ich glaube, die beiden lieben sich.",
+   "I think the two of them love each other.",
+   "فکر می‌کنم آن دو همدیگر را دوست دارند."
+  ],
+  [
+   "liebe",
+   "denken (an + Akkusativ)",
+   "dachte, hat gedacht",
+   "to think (of / about)",
+   "فکر کردن (به)",
+   "Sie denkt oft an ihre Familie in Kabul.",
+   "She often thinks of her family in Kabul.",
+   "او اکثراً به فامیلش در کابل فکر می‌کند."
+  ],
+  [
+   "liebe",
+   "sich verlieben (in + Akkusativ)",
+   "",
+   "to fall in love (with)",
+   "عاشق شدن (به)",
+   "Oliver hat sich in Jenny verliebt.",
+   "Oliver has fallen in love with Jenny.",
+   "اولیور عاشق جنی شده است."
+  ],
+  [
+   "liebe",
+   "verliebt sein",
+   "",
+   "to be in love",
+   "عاشق بودن",
+   "Er ist verliebt und denkt nur an sie.",
+   "He is in love and only thinks of her.",
+   "او عاشق است و فقط به او فکر می‌کند."
+  ],
+  [
+   "liebe",
+   "sich fühlen",
+   "",
+   "to feel",
+   "احساس کردن",
+   "Heute fühle ich mich schon viel besser.",
+   "Today I already feel much better.",
+   "امروز خود را بسیار بهتر احساس می‌کنم."
+  ],
+  [
+   "liebe",
+   "die Freundschaft",
+   "-en",
+   "friendship",
+   "دوستی",
+   "Unsere Freundschaft ist mir sehr wichtig.",
+   "Our friendship is very important to me.",
+   "دوستی ما برایم بسیار مهم است."
+  ],
+  [
+   "liebe",
+   "sich freuen",
+   "",
+   "to be happy, to be pleased",
+   "خوشحال شدن",
+   "Ich freue mich, denn heute scheint die Sonne.",
+   "I'm happy because the sun is shining today.",
+   "خوشحال هستم، چون امروز آفتاب می‌تابد."
+  ],
+  [
+   "liebe",
+   "sich streiten",
+   "stritt sich, hat sich gestritten",
+   "to argue, to quarrel",
+   "جنجال کردن، دعوا کردن",
+   "Die Kinder streiten sich oft über das Handy.",
+   "The children often argue about the mobile phone.",
+   "اطفال اکثراً بر سر موبایل جنجال می‌کنند."
+  ],
+  [
+   "liebe",
+   "sich ärgern (über + Akkusativ)",
+   "",
+   "to be annoyed (about)",
+   "قهر شدن، ناراحت شدن (از)",
+   "Ich ärgere mich über den Regen.",
+   "I'm annoyed about the rain.",
+   "من از باران ناراحت هستم."
+  ],
+  [
+   "liebe",
+   "hassen",
+   "",
+   "to hate",
+   "نفرت داشتن",
+   "Ich hasse Thriller, sie machen mir Angst.",
+   "I hate thrillers, they scare me.",
+   "از فلم‌های هیجانی نفرت دارم، مرا می‌ترسانند."
+  ],
+  [
+   "liebe",
+   "weinen",
+   "",
+   "to cry",
+   "گریه کردن",
+   "Am Ende von dem Film hat meine Mutter geweint.",
+   "At the end of the film my mother cried.",
+   "در آخر فلم مادرم گریه کرد."
+  ],
+  [
+   "liebe",
+   "die Angst",
+   "¨-e",
+   "fear",
+   "ترس",
+   "Hast du Angst vor Hunden?",
+   "Are you afraid of dogs?",
+   "از سگ‌ها می‌ترسی؟"
+  ],
+  [
+   "liebe",
+   "stark",
+   "",
+   "strong",
+   "قوی",
+   "Nach dem Training fühle ich mich stark.",
+   "After training I feel strong.",
+   "بعد از تمرین خود را قوی احساس می‌کنم."
+  ],
+  [
+   "liebe",
+   "schwach",
+   "",
+   "weak",
+   "ضعیف",
+   "Nach der Krankheit war er noch schwach.",
+   "After the illness he was still weak.",
+   "بعد از مریضی هنوز ضعیف بود."
+  ],
+  [
+   "weitere",
+   "erst einmal",
+   "",
+   "first (of all)",
+   "اول، فعلاً",
+   "Ich möchte mich erst einmal informieren.",
+   "First I want to get some information.",
+   "اول می‌خواهم معلومات بگیرم."
+  ],
+  [
+   "weitere",
+   "präsentieren",
+   "",
+   "to present",
+   "ارائه کردن، معرفی کردن",
+   "Jede Gruppe präsentiert ihren Lieblingsfilm im Kurs.",
+   "Each group presents its favourite film in class.",
+   "هر گروپ فلم دلخواه خود را در صنف معرفی می‌کند."
+  ],
+  [
+   "weitere",
+   "reich",
+   "",
+   "rich",
+   "پولدار، ثروتمند",
+   "Olivers Familie ist sehr reich.",
+   "Oliver's family is very rich.",
+   "فامیل اولیور بسیار پولدار است."
+  ],
+  [
+   "weitere",
+   "arm",
+   "",
+   "poor",
+   "غریب، فقیر",
+   "Jennys Familie ist arm, aber sehr nett.",
+   "Jenny's family is poor, but very nice.",
+   "فامیل جنی غریب است، اما بسیار مهربان."
+  ],
+  [
+   "meinung",
+   "egal",
+   "",
+   "doesn't matter, all the same",
+   "فرق نمی‌کند، مهم نیست",
+   "Pizza oder Sushi? Das ist egal.",
+   "Pizza or sushi? It doesn't matter.",
+   "پیتزا یا سوشی؟ فرق نمی‌کند."
+  ],
+  [
+   "meinung",
+   "Das ist mir egal.",
+   "",
+   "I don't care. / It's all the same to me.",
+   "برایم فرق نمی‌کند.",
+   "Viel Geld? Das ist mir egal.",
+   "Lots of money? I don't care.",
+   "پول زیاد؟ برایم فرق نمی‌کند."
+  ],
+  [
+   "meinung",
+   "Ach, dass ich nicht lache.",
+   "",
+   "Oh, don't make me laugh.",
+   "خنده‌ام نگیرد! / مسخره است!",
+   "Du hast keine Angst? Ach, dass ich nicht lache.",
+   "You're not afraid? Oh, don't make me laugh.",
+   "تو نمی‌ترسی؟ خنده‌ام نگیرد!"
+  ],
+  [
+   "meinung",
+   "typisch Mann",
+   "",
+   "typical man",
+   "کار مردانه، مثل همهٔ مردها",
+   "Er fragt nie nach dem Weg. Typisch Mann!",
+   "He never asks for directions. Typical man!",
+   "او هیچ وقت راه را نمی‌پرسد. مثل همهٔ مردها!"
+  ],
+  [
+   "meinung",
+   "wahrscheinlich",
+   "",
+   "probably",
+   "احتمالاً",
+   "Wahrscheinlich gewinnen die Frauen.",
+   "The women will probably win.",
+   "احتمالاً زنان می‌برند."
+  ]
+ ],
+ "families": [
+  {
+   "c": "die Reise",
+   "w": [
+    "reisen",
+    "das Reiseziel",
+    "die Tour",
+    "der Rucksack",
+    "per Anhalter",
+    "europäisch"
+   ]
+  },
+  {
+   "c": "das Klima",
+   "w": [
+    "das Klimakonto",
+    "das Klimaprojekt",
+    "die Emission",
+    "das Solarpanel",
+    "der Bio-Garten"
+   ]
+  },
+  {
+   "c": "der Film",
+   "w": [
+    "der Liebesfilm",
+    "der Thriller",
+    "die Komödie",
+    "der Filmtitel",
+    "das Open-Air-Kino",
+    "die Sendung"
+   ]
+  },
+  {
+   "c": "Gefühle",
+   "w": [
+    "sich freuen",
+    "sich ärgern",
+    "sich verlieben",
+    "weinen",
+    "hassen",
+    "die Angst"
+   ]
+  },
+  {
+   "c": "Verb → Nomen",
+   "w": [
+    "senden – die Sendung",
+    "wohnen – die Wohnung",
+    "reinigen – die Reinigung",
+    "gewinnen – der Gewinner",
+    "helfen – der Helfer",
+    "fahren – der Fahrer"
+   ]
+  },
+  {
+   "c": "der Termin",
+   "w": [
+    "pünktlich",
+    "zu spät",
+    "verschieben",
+    "die Uhrzeit",
+    "die Viertelstunde",
+    "sich entschuldigen"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "tag": "reflexiv",
+   "title": "Reflexive Verben: sich freuen, sich ärgern …",
+   "en": "Reflexive verbs need a reflexive pronoun that refers back to the subject: ich freue mich, du freust dich, er/sie/es freut sich, wir freuen uns, ihr freut euch, sie/Sie freuen sich. Only the 3rd person (and Sie) uses sich. In a main clause the pronoun comes right after the conjugated verb; in a question or after an inversion it comes after the subject pronoun: Freust du dich? Heute freue ich mich. Other reflexive verbs: sich ärgern, sich erinnern, sich fühlen, sich beschweren, sich setzen, sich interessieren, sich informieren, sich verlieben.",
+   "fa": "فعل‌های انعکاسی یک ضمیر انعکاسی لازم دارند که به فاعل برمی‌گردد: ich freue mich، du freust dich، er freut sich، wir freuen uns، ihr freut euch، sie freuen sich. فقط برای سوم شخص و Sie کلمهٔ sich می‌آید. در دری هم گاهی «خود» می‌گوییم، مثل «خود را خوب احساس می‌کنم». در آلمانی این ضمیر همیشه لازم است. فعل‌های دیگر: sich ärgern، sich erinnern، sich fühlen، sich beschweren، sich setzen، sich verlieben.",
+   "table": {
+    "head": [
+     "",
+     "sich freuen",
+     "Reflexivpronomen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "freue",
+      "mich"
+     ],
+     [
+      "du",
+      "freust",
+      "dich"
+     ],
+     [
+      "er / es / sie",
+      "freut",
+      "sich"
+     ],
+     [
+      "wir",
+      "freuen",
+      "uns"
+     ],
+     [
+      "ihr",
+      "freut",
+      "euch"
+     ],
+     [
+      "sie / Sie",
+      "freuen",
+      "sich"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *freue* mich, denn die Sonne scheint.",
+     "I'm happy because the sun is shining.",
+     "خوشحال هستم، چون آفتاب می‌تابد."
+    ],
+    [
+     "Er *fühlt* sich schon viel besser.",
+     "He already feels much better.",
+     "او خود را بسیار بهتر احساس می‌کند."
+    ],
+    [
+     "Warum *ärgerst* du dich?",
+     "Why are you annoyed?",
+     "چرا ناراحت هستی؟"
+    ],
+    [
+     "Komm, wir *setzen* uns in die Kneipe.",
+     "Come on, let's sit down in the pub.",
+     "بیا، در کافه بنشینیم."
+    ],
+    [
+     "*Erinnert* ihr euch an Anna?",
+     "Do you remember Anna?",
+     "آنا را به یاد دارید؟"
+    ]
+   ],
+   "tip": "The reflexive pronoun is the same as the accusative pronoun (mich, dich, uns, euch) – except er/sie/es/sie/Sie → sich.",
+   "tipFa": "ضمیر انعکاسی مثل ضمیر Akkusativ است: mich، dich، uns، euch. فقط برای er، sie، es، sie و Sie کلمهٔ sich می‌آید."
+  },
+  {
+   "id": "g2",
+   "tag": "praeposition",
+   "title": "Verben mit Präposition + Akkusativ",
+   "en": "Many verbs have a fixed preposition. You must learn the verb together with its preposition. After an, über and in with these verbs comes the accusative: sich ärgern über den Chef, sich beschweren über das Essen, sich verlieben in die Kollegin, denken an den Urlaub. Questions about people: Über wen? In wen? An wen?",
+   "fa": "بسیاری از فعل‌ها یک حرف اضافهٔ ثابت دارند. فعل را باید همراه حرف اضافه‌اش یاد بگیرید. بعد از an، über و in در این فعل‌ها Akkusativ می‌آید: sich ärgern über den Chef، sich verlieben in die Kollegin، denken an den Urlaub. حرف اضافه در دری اکثراً فرق می‌کند: «عاشق کسی شدن»، اما در آلمانی in می‌آید.",
+   "table": {
+    "head": [
+     "Verb",
+     "Präposition",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "sich beschweren",
+      "über + Akk.",
+      "Er beschwert sich über eine Kollegin."
+     ],
+     [
+      "sich ärgern",
+      "über + Akk.",
+      "Ich ärgere mich über den Film."
+     ],
+     [
+      "sich verlieben",
+      "in + Akk.",
+      "Sie verliebt sich in ihn."
+     ],
+     [
+      "denken",
+      "an + Akk.",
+      "Er denkt an seinen Freund."
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Sophie *denkt* nur an diesen Mann.",
+     "Sophie only thinks of this man.",
+     "سوفی فقط به این مرد فکر می‌کند."
+    ],
+    [
+     "Alle *beschweren* sich über die Kollegin.",
+     "Everyone complains about the colleague.",
+     "همه از همکار شکایت می‌کنند."
+    ],
+    [
+     "David *hat* sich in Nina *verliebt*.",
+     "David has fallen in love with Nina.",
+     "دیوید عاشق نینا شده است."
+    ],
+    [
+     "Wir *ärgern* uns über das Wetter.",
+     "We are annoyed about the weather.",
+     "ما از هوا ناراحت هستیم."
+    ]
+   ],
+   "tip": "Learn the whole chunk: sich ärgern über + Akk. Write it on one flashcard.",
+   "tipFa": "فعل را با حرف اضافه یکجا یاد بگیرید: sich ärgern über. آن را روی یک کارت بنویسید."
+  },
+  {
+   "id": "g3",
+   "tag": "artikel",
+   "title": "Artikelwort dies- im Dativ",
+   "en": "dies- (this) has the same endings as the definite article. In the dative after in, auf, an … (question Wo?): diesem (masculine and neuter), dieser (feminine), diesen + -n (plural). der Park → in diesem Park, das Haus → auf diesem Haus, die Stadt → in dieser Stadt, die Städte → in diesen Städten.",
+   "fa": "dies- یعنی «این». پسوندهای آن مثل حرف تعریف معین است. در Dativ بعد از in، auf و an، با سؤال Wo: برای مذکر و خنثی diesem، برای مؤنث dieser و برای جمع diesen، با n در آخر اسم. مثال: in diesem Park، in dieser Stadt، in diesen Städten.",
+   "table": {
+    "head": [
+     "",
+     "Nominativ",
+     "Dativ"
+    ],
+    "rows": [
+     [
+      "maskulin",
+      "der Park",
+      "in diesem Park"
+     ],
+     [
+      "neutral",
+      "das Haus",
+      "in diesem Haus"
+     ],
+     [
+      "feminin",
+      "die Stadt",
+      "in dieser Stadt"
+     ],
+     [
+      "Plural",
+      "die Städte",
+      "in diesen Städten"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Wir *wünschen* uns mehr Farbe in dieser Stadt.",
+     "We wish for more colour in this city.",
+     "ما برای این شهر رنگ بیشتر آرزو می‌کنیم."
+    ],
+    [
+     "In diesem Land *ist* alles grau.",
+     "In this country everything is grey.",
+     "در این کشور همه چیز خاکستری است."
+    ],
+    [
+     "Auf dieser Mauer *malen* viele Künstler.",
+     "Many artists paint on this wall.",
+     "هنرمندان زیادی روی این دیوار نقاشی می‌کنند."
+    ],
+    [
+     "In diesen Städten *gibt* es viel Streetart.",
+     "There is a lot of street art in these cities.",
+     "در این شهرها هنر سرکی زیاد است."
+    ]
+   ],
+   "tip": "dem → diesem, der → dieser, den → diesen: the last letter of the article is the ending of dies-.",
+   "tipFa": "dem می‌شود diesem، der می‌شود dieser و den می‌شود diesen. حرف آخر حرف تعریف، پسوند dies- است."
+  },
+  {
+   "id": "g4",
+   "tag": "temporal",
+   "title": "Temporale Präpositionen: in + Dativ, während + Genitiv",
+   "en": "in + dative answers Wann? for a time in the future: in einem Monat, in einem Jahr, in einer Stunde, in zehn Minuten (plural dative: + -n). während means 'during' and is used with the genitive: während des Films (m/n: des + -s/-es), während der Arbeit (f), während der Konzerte (plural).",
+   "fa": "in با Dativ به سؤال Wann جواب می‌دهد و وقتی را در آینده نشان می‌دهد: in einem Monat یعنی «تا یک ماه دیگر»، in einer Stunde، in zehn Minuten. während یعنی «در جریانِ» و با Genitiv می‌آید: برای مذکر و خنثی während des Films با s در آخر اسم، برای مؤنث و جمع während der Arbeit.",
+   "table": {
+    "head": [
+     "",
+     "in + Dativ",
+     "während + Genitiv"
+    ],
+    "rows": [
+     [
+      "maskulin",
+      "in einem Monat",
+      "während des Films"
+     ],
+     [
+      "neutral",
+      "in einem Jahr",
+      "während des Konzerts"
+     ],
+     [
+      "feminin",
+      "in einer Stunde",
+      "während der Arbeit"
+     ],
+     [
+      "Plural",
+      "in zehn Tagen",
+      "während der Ferien"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Das Sushi *kommt* in fünf Minuten.",
+     "The sushi is coming in five minutes.",
+     "سوشی تا پنج دقیقهٔ دیگر می‌رسد."
+    ],
+    [
+     "Der Film *beginnt* in einer Stunde.",
+     "The film starts in an hour.",
+     "فلم تا یک ساعت دیگر شروع می‌شود."
+    ],
+    [
+     "Ich *bin* während des Films *eingeschlafen*.",
+     "I fell asleep during the film.",
+     "در جریان فلم خوابم برد."
+    ],
+    [
+     "Während der Arbeit *darf* man nicht privat *telefonieren*.",
+     "You mustn't make private calls during work.",
+     "در وقت کار نباید تیلفون شخصی کرد."
+    ]
+   ],
+   "tip": "in + time = 'from now': in einer Stunde = one hour from now. während = the whole time something happens.",
+   "tipFa": "in با وقت یعنی «از حالا تا …»: in einer Stunde یعنی یک ساعت بعد از حالا. während یعنی در تمام وقتی که چیزی جریان دارد."
+  },
+  {
+   "id": "g5",
+   "tag": "wortbildung",
+   "title": "Wortbildung: Verb → Nomen (-ung, -er)",
+   "en": "You can make nouns from verbs. Verb stem + -ung → a feminine noun (die): senden → die Sendung, wohnen → die Wohnung, reinigen → die Reinigung, übernachten → die Übernachtung. Verb stem + -er → a masculine noun for a person (der): fahren → der Fahrer, gewinnen → der Gewinner, helfen → der Helfer, spielen → der Spieler.",
+   "fa": "از فعل می‌توان اسم ساخت. ریشهٔ فعل با پسوند ung یک اسم مؤنث با die می‌سازد: senden می‌شود die Sendung و wohnen می‌شود die Wohnung. ریشهٔ فعل با پسوند er یک اسم مذکر برای شخص با der می‌سازد: fahren می‌شود der Fahrer و gewinnen می‌شود der Gewinner.",
+   "table": {
+    "head": [
+     "Verb",
+     "+ -ung (die)",
+     "Verb",
+     "+ -er (der)"
+    ],
+    "rows": [
+     [
+      "senden",
+      "die Sendung",
+      "fahren",
+      "der Fahrer"
+     ],
+     [
+      "wohnen",
+      "die Wohnung",
+      "gewinnen",
+      "der Gewinner"
+     ],
+     [
+      "reinigen",
+      "die Reinigung",
+      "helfen",
+      "der Helfer"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Die Sendung *beginnt* um 21 Uhr.",
+     "The programme starts at 9 pm.",
+     "برنامه ساعت 9 شب شروع می‌شود."
+    ],
+    [
+     "Der Gewinner *bekommt* eine Reise.",
+     "The winner gets a trip.",
+     "برنده یک سفر می‌گیرد."
+    ],
+    [
+     "Er *hat* bei dem Projekt als Helfer *gearbeitet*.",
+     "He worked as a helper on the project.",
+     "او در این پروژه به حیث یاور کار کرد."
+    ]
+   ],
+   "tip": "-ung is always die, -er (person) is always der.",
+   "tipFa": "اسم‌هایی که با ung تمام می‌شوند همیشه die هستند. اسم شخص با er همیشه der است."
+  }
+ ],
+ "redemittel": [
+  {
+   "t": "Über Gefühle sprechen",
+   "items": [
+    "Und wie geht's? – Gut. Ich freue mich, denn …",
+    "Nicht so gut. Ich ärgere mich, denn …",
+    "Ich fühle mich gut / nicht gut.",
+    "Jetzt fühle ich mich schon besser.",
+    "Ich habe Angst vor …"
+   ]
+  },
+  {
+   "t": "Wünsche äußern",
+   "items": [
+    "Wir wünschen uns mehr … in dieser Stadt.",
+    "Ich wünsche mir weniger …, weil …",
+    "Ich glaube, … ist ein Trend.",
+    "Ja, stimmt. Und ich denke, …"
+   ]
+  },
+  {
+   "t": "Einen Termin verschieben (E-Mail)",
+   "items": [
+    "Sehr geehrte Frau … / Sehr geehrter Herr …",
+    "Leider komme ich zu spät.",
+    "Ich muss unseren Termin leider verschieben.",
+    "Das tut mir sehr leid.",
+    "Können wir uns um … Uhr im … treffen?",
+    "Mit freundlichen Grüßen"
+   ]
+  },
+  {
+   "t": "Etwas vorschlagen",
+   "items": [
+    "Was schlägst du vor?",
+    "Wollen wir … ?",
+    "Cool, gute Idee!",
+    "Ja, ich interessiere mich für den Film.",
+    "Den Film habe ich schon gesehen.",
+    "Ach, ich weiß nicht. Ich möchte mich erst einmal informieren."
+   ]
+  },
+  {
+   "t": "Vermutungen und Meinung",
+   "items": [
+    "Ich glaube, die beiden lieben sich.",
+    "Meinst du? Also, ich denke, …",
+    "Wahrscheinlich …",
+    "Das ist mir wichtig. / Das ist mir egal.",
+    "Ach, dass ich nicht lache!"
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "ub": "A 3 · D 10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Gegenteile",
+   "h": "Was ist das Gegenteil? Ordnen Sie zu.",
+   "en": "What is the opposite? Match.",
+   "fa": "متضاد هر کلمه چیست؟ وصل کنید.",
+   "rule": "Learn adjectives and verbs in pairs of opposites: sauber ↔ schmutzig, stark ↔ schwach, arm ↔ reich, hassen ↔ lieben, zu spät ↔ pünktlich, weinen ↔ lachen.",
+   "ruleFa": "صفت‌ها و فعل‌ها را به صورت جفت متضاد یاد بگیرید: sauber و schmutzig، stark و schwach، arm و reich، hassen و lieben.",
+   "type": "match",
+   "pairs": [
+    [
+     "sauber",
+     "schmutzig"
+    ],
+    [
+     "stark",
+     "schwach"
+    ],
+    [
+     "arm",
+     "reich"
+    ],
+    [
+     "hassen",
+     "lieben"
+    ],
+    [
+     "zu spät",
+     "pünktlich"
+    ],
+    [
+     "weinen",
+     "lachen"
+    ],
+    [
+     "sich ärgern",
+     "sich freuen"
+    ],
+    [
+     "zuletzt",
+     "zuerst"
+    ]
+   ],
+   "extra": [
+    "kaputt"
+   ]
+  },
+  {
+   "id": "e2",
+   "ub": "A 4b · A 4d · A 5b",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "mich, dich, sich …",
+   "h": "Ergänzen Sie das Reflexivpronomen.",
+   "en": "Fill in the reflexive pronoun.",
+   "fa": "ضمیر انعکاسی را بنویسید.",
+   "rule": "ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch, sie/Sie → sich. Look at the subject of the sentence.",
+   "ruleFa": "ich با mich، du با dich، er و sie و es با sich، wir با uns، ihr با euch، sie و Sie با sich. به فاعل جمله نگاه کنید.",
+   "type": "gap",
+   "lines": true,
+   "text": "Wie geht's? – Danke, ich fühle {mich} heute gut.\nKomm rein und setz {dich} doch!\nWir freuen {uns}, denn bald ist Wochenende.\nLena ärgert {sich} über den Regen.\nErinnert ihr {euch} an unseren Urlaub in Hamburg?\nDie Nachbarn beschweren {sich} über die Musik.\nHerr Kaya, bitte setzen Sie {sich}!"
+  },
+  {
+   "id": "e3",
+   "ub": "A 5c · A 5d · A 5e",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "Wo steht das Reflexivpronomen?",
+   "h": "Bilden Sie Sätze. Beginnen Sie mit dem Wort vor den Klammern.",
+   "en": "Build sentences. Start with the word before the brackets.",
+   "fa": "جمله بسازید. با کلمه‌ای که پیش از قوس است شروع کنید.",
+   "rule": "The verb is in position 2. After an inversion (Heute, Jeden Tag …) the subject pronoun comes after the verb and the reflexive pronoun follows: Heute freue ich mich. In questions: Erinnerst du dich …? Imperative: Setz dich!",
+   "ruleFa": "فعل در جای دوم است. وقتی جمله با کلمهٔ دیگری مثل Heute شروع شود، اول فعل، بعد ضمیر فاعلی و بعد ضمیر انعکاسی می‌آید: Heute freue ich mich.",
+   "type": "build",
+   "items": [
+    [
+     "Jeden Tag … (ich / sich ärgern / über den Bus)",
+     "Jeden Tag ärgere ich mich über den Bus"
+    ],
+    [
+     "Heute … (wir / sich freuen / über das Wetter)",
+     "Heute freuen wir uns über das Wetter"
+    ],
+    [
+     "Jetzt … (ich / sich fühlen / viel besser)",
+     "Jetzt fühle ich mich viel besser"
+    ],
+    [
+     "Oft … (sie / sich beschweren / über die Musik)",
+     "Oft beschweren sie sich über die Musik"
+    ],
+    [
+     "Frage: … (du / sich erinnern / an Anna)?",
+     "Erinnerst du dich an Anna"
+    ],
+    [
+     "Imperativ, du: … (sich setzen / doch)!",
+     "Setz dich doch"
+    ]
+   ]
+  },
+  {
+   "id": "e4",
+   "ub": "A 8 · A 9 · A 10",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "In diesem Park, in dieser Stadt",
+   "h": "Wählen Sie die richtige Form von dies-.",
+   "en": "Choose the correct form of dies- (dative).",
+   "fa": "شکل درست dies- را انتخاب کنید.",
+   "rule": "Dative after in/auf (Wo?): diesem for der- and das-words, dieser for die-words, diesen for plural.",
+   "ruleFa": "بعد از in و auf با سؤال Wo، Dativ می‌آید: برای der و das کلمهٔ diesem، برای die کلمهٔ dieser و برای جمع diesen.",
+   "type": "choice",
+   "lines": true,
+   "text": "Wir wünschen uns mehr Farbe in [dieser*|diesem|diesen] Stadt. (die Stadt)\nAuf [diesem*|dieser|diesen] Haus sieht man ein Graffiti. (das Haus)\nJoggst du oft in [diesem*|dieser|diesen] Park? (der Park)\nIn [diesen*|diesem|dieser] Städten gibt es viel Streetart. (die Städte)\nAuf [dieser*|diesem|diesen] Brücke stehen immer viele Touristen. (die Brücke)\nIn [diesem*|dieser|diesen] Land ist alles teuer. (das Land)\nAuf [dieser*|diesem|diesen] Mauer malen die Künstler. (die Mauer)"
+  },
+  {
+   "id": "e5",
+   "ub": "A 6 · A 7",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Streetart in unserer Stadt",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌ها را از کادر در جای خالی بنویسید.",
+   "rule": "Key words for art in the city: der Trend, der Künstler, die Mauer, die Brücke, der Protest, sich beschweren, schmutzig, furchtbar.",
+   "ruleFa": "کلمه‌های مهم برای هنر در شهر: der Trend، der Künstler، die Mauer، die Brücke، der Protest، sich beschweren، schmutzig، furchtbar.",
+   "type": "gap",
+   "bank": true,
+   "text": "In unserer Stadt ist Streetart ein {Trend}. {Künstler} aus der ganzen Welt kommen hierher. Sie malen Bilder auf Häuser, {Mauern} und {Brücken}. Manche Bilder sind ein {Protest} gegen die Politik. Viele Leute finden die Bilder toll, aber manche Nachbarn {beschweren} sich. Sie sagen: „Die Wände sind jetzt {schmutzig}!“ Ich finde das nicht. Ohne Farbe ist die Stadt grau und {furchtbar}."
+  },
+  {
+   "id": "e6",
+   "ub": "B 4a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "exam": "A2",
+   "t": "Mit dem Rad durch Europa",
+   "h": "Lesen Sie den Text. Richtig oder falsch?",
+   "en": "Read the text. True or false?",
+   "fa": "متن را بخوانید. درست است یا غلط؟",
+   "rule": "Compare each statement with the text: Amir and Lea travel by bike for four weeks, from Hamburg to Rome, they sleep in a tent or with friends, and they help in an organic garden.",
+   "ruleFa": "هر جمله را با متن مقایسه کنید: امیر و لیا چهار هفته با بایسکل از هامبورگ تا روم سفر می‌کنند، در خیمه یا نزد دوستان می‌خوابند و در یک باغچهٔ ارگانیک کمک می‌کنند.",
+   "type": "choice",
+   "lines": true,
+   "text": "Amir (23) und Lea (21) machen eine Klima-Tour durch Europa. Ihr Ziel ist Rom. Sie haben vier Wochen Zeit und fahren mit dem Fahrrad von Hamburg nach Italien. Ein Flugzeug nehmen sie nicht, denn die Emissionen sind zu hoch. Sie übernachten im Zelt oder bei Freunden. Hotels sind zu teuer. In Österreich arbeiten sie drei Tage als Helfer in einem Bio-Garten. „Das Tempo ist nicht so wichtig“, sagt Lea. „Wir lernen viele Menschen kennen, und das ist super.“\nAmir und Lea fahren mit dem Fahrrad nach Rom. [richtig*|falsch]\nDie Reise dauert drei Wochen. [richtig|falsch*]\nSie fliegen ein Stück, denn das ist schneller. [richtig|falsch*]\nSie schlafen oft im Hotel. [richtig|falsch*]\nIn Österreich helfen sie in einem Bio-Garten. [richtig*|falsch]\nFür Lea ist das Tempo sehr wichtig. [richtig|falsch*]"
+  },
+  {
+   "id": "e7",
+   "ub": "B 4b · B 4c · B 6",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Reise und Umwelt",
+   "h": "Was ist das? Ordnen Sie zu.",
+   "en": "What is it? Match each description to a word.",
+   "fa": "این چیست؟ هر توضیح را به کلمهٔ مناسب وصل کنید.",
+   "rule": "Learn the travel and climate words with their article: der Rucksack, das Ziel, das Solarpanel, der Bio-Garten, das Tempo, der Helfer, das Bankkonto; per Anhalter = hitchhiking.",
+   "ruleFa": "کلمه‌های سفر و اقلیم را همراه حرف تعریف یاد بگیرید: der Rucksack، das Ziel، das Solarpanel، der Bio-Garten، das Tempo، der Helfer.",
+   "type": "match",
+   "pairs": [
+    [
+     "Darin trägt man Wasser, Brot und Kleidung auf dem Rücken.",
+     "der Rucksack"
+    ],
+    [
+     "Man steht an der Straße und ein Auto nimmt einen mit.",
+     "per Anhalter"
+    ],
+    [
+     "Hier ist die Reise zu Ende.",
+     "das Ziel"
+    ],
+    [
+     "Es ist auf dem Dach und macht Strom mit der Sonne.",
+     "das Solarpanel"
+    ],
+    [
+     "Hier wachsen Obst und Gemüse ohne Chemie.",
+     "der Bio-Garten"
+    ],
+    [
+     "So schnell fährt das Auto: 120 Kilometer pro Stunde.",
+     "das Tempo"
+    ],
+    [
+     "Er arbeitet ohne Geld bei einem Projekt mit.",
+     "der Helfer"
+    ],
+    [
+     "Hier ist mein Geld bei der Bank.",
+     "das Bankkonto"
+    ]
+   ],
+   "extra": [
+    "die Kneipe"
+   ]
+  },
+  {
+   "id": "e8",
+   "ub": "B 7 · B 8a · B 8b",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Verb → Nomen",
+   "h": "Bilden Sie Nomen mit -ung oder -er.",
+   "en": "Make nouns with -ung or -er.",
+   "fa": "با پسوند ung یا er اسم بسازید.",
+   "rule": "Verb stem + -ung = die … (die Sendung, die Wohnung). Verb stem + -er = der … for a person (der Fahrer, der Gewinner). Note: gewinnen → der Gewinner (nn), helfen → der Helfer.",
+   "ruleFa": "ریشهٔ فعل با ung یک اسم با die می‌سازد، مثل die Sendung. ریشهٔ فعل با er یک شخص با der می‌سازد، مثل der Fahrer و der Gewinner.",
+   "type": "gap",
+   "lines": true,
+   "text": "wohnen → die {Wohnung}\nsenden → die {Sendung}\nreinigen → die {Reinigung}\nübernachten → die {Übernachtung}\nfahren → der {Fahrer}\ngewinnen → der {Gewinner}\nhelfen → der {Helfer}\nspielen → der {Spieler}"
+  },
+  {
+   "id": "e9",
+   "ub": "B 10 · B 11c · B 11d",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Eine E-Mail: Termin verschieben",
+   "h": "Bringen Sie die E-Mail in die richtige Reihenfolge.",
+   "en": "Put the e-mail in the correct order.",
+   "fa": "ایمیل را به ترتیب درست بچینید.",
+   "rule": "A semi-formal e-mail: greeting (Sehr geehrte Frau …,) – situation – problem with leider – apology – new time as a question – closing (Mit freundlichen Grüßen) – name.",
+   "ruleFa": "ترتیب ایمیل نیمه‌رسمی: خطاب، وضعیت، مشکل با leider، معذرت، وقت جدید به شکل سؤال، با احترام و نام.",
+   "type": "order",
+   "items": [
+    "Sehr geehrte Frau Becker,",
+    "ich bin mit dem Zug unterwegs zu unserem Gespräch.",
+    "Leider hat der Zug eine Stunde Verspätung.",
+    "Ich komme zu spät und muss unseren Termin leider verschieben.",
+    "Das tut mir sehr leid.",
+    "Können wir uns um 15 Uhr im Café neben dem Büro treffen?",
+    "Mit freundlichen Grüßen",
+    "Tarek Amiri"
+   ]
+  },
+  {
+   "id": "e10",
+   "ub": "C 4 · C 5 · C 7e · C 8",
+   "sec": "Grammatik",
+   "tag": "temporal",
+   "t": "in einer Stunde – während des Films",
+   "h": "Wählen Sie die richtige Form.",
+   "en": "Choose the correct form.",
+   "fa": "شکل درست را انتخاب کنید.",
+   "rule": "in + dative (future): in einem Monat/Jahr, in einer Stunde/Viertelstunde, in zehn Minuten. während + genitive: während des Films/Konzerts (m/n, + -s), während der Arbeit (f), während der Ferien (pl).",
+   "ruleFa": "in با Dativ برای آینده: in einem Monat، in einer Stunde، in zehn Minuten. während با Genitiv: während des Films برای مذکر و خنثی، während der Arbeit برای مؤنث و جمع.",
+   "type": "choice",
+   "lines": true,
+   "text": "Der Bus kommt [in einer*|in einem|in einen] Viertelstunde.\nWir fliegen [in einem*|in einer|in einen] Monat nach Spanien.\nMein Bruder kommt [in einem*|in einer|in einen] Jahr zurück.\nDas Sushi kommt [in zehn Minuten*|in zehn Minute|während zehn Minuten].\nIch bin [während des*|während der|während dem] Films eingeschlafen.\n[Während der*|Während des|Während dem] Arbeit darf man nicht privat telefonieren.\n[Während des*|Während der|Während dem] Konzerts hat er viele Fotos gemacht.\nSie haben [während der*|während des|während den] Ferien einen Deutschkurs besucht."
+  },
+  {
+   "id": "e11",
+   "ub": "C 3 · C 9 · C 10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Über Filme sprechen",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌ها را از کادر در جای خالی بنویسید.",
+   "rule": "Film genres: der Thriller (exciting, action), die Komödie (funny), der Liebesfilm (love). zuletzt = the last time, mehrmals = several times.",
+   "ruleFa": "انواع فلم: der Thriller فلم هیجانی، die Komödie فلم کمیدی، der Liebesfilm فلم عشقی. zuletzt یعنی آخرین بار و mehrmals یعنی چندین بار.",
+   "type": "gap",
+   "bank": true,
+   "lines": true,
+   "text": "Ich sehe gern Filme mit viel Action und Spannung. Am liebsten sehe ich einen {Thriller}.\nMeine Freundin lacht gern. Sie sieht am liebsten eine {Komödie}.\nIn einem {Liebesfilm} verlieben sich zwei Menschen.\nIm Sommer sehen wir Filme draußen im {Open-Air-Kino}.\nWelchen Film hast du {zuletzt} gesehen? – Titanic, letzte Woche.\nDen Film finde ich toll. Ich habe ihn schon {mehrmals} gesehen.\nWir haben viel gelacht, die Schauspieler sind sehr {witzig}."
+  },
+  {
+   "id": "e12",
+   "ub": "C 6 · C 12",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Gehen wir ins Kino?",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the dialogue in the correct order.",
+   "fa": "گفتگو را به ترتیب درست بچینید.",
+   "rule": "Making plans: greeting (Da bist du ja endlich!) – suggestion (Wollen wir …?) – reaction (Gute Idee! Was schlägst du vor?) – details (in einer Stunde) – asking for information – agreeing.",
+   "ruleFa": "پلان ساختن: سلام، پیشنهاد با Wollen wir، واکنش با Gute Idee و Was schlägst du vor، جزئیات، پرسیدن معلومات و موافقت.",
+   "type": "order",
+   "items": [
+    "Hallo Samira! Da bist du ja endlich.",
+    "Hallo Jonas! Entschuldige, mein Bus war zu spät.",
+    "Kein Problem. Wollen wir heute Abend ins Kino gehen?",
+    "Gute Idee! Was schlägst du vor?",
+    "Im Open-Air-Kino läuft eine Komödie, in einer Stunde.",
+    "Hm, ich möchte mich erst einmal informieren. Ist sie witzig?",
+    "Ja, meine Schwester hat sie gesehen. Sie findet sie fantastisch.",
+    "Super, dann gehen wir!"
+   ]
+  },
+  {
+   "id": "e13",
+   "ub": "D 4a · D 4b · D 5b · D 5d",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "an, über, in + Akkusativ",
+   "h": "Wählen Sie die richtige Präposition oder den richtigen Artikel.",
+   "en": "Choose the correct preposition or article.",
+   "fa": "حرف اضافه یا حرف تعریف درست را انتخاب کنید.",
+   "rule": "denken an, sich ärgern über, sich beschweren über, sich verlieben in – always with the accusative: den (m), das (n), die (f), ihren/seinen (m).",
+   "ruleFa": "denken an، sich ärgern über، sich beschweren über، sich verlieben in همیشه با Akkusativ می‌آیند: den برای مذکر، das برای خنثی، die برای مؤنث.",
+   "type": "choice",
+   "lines": true,
+   "text": "Ich denke oft [an*|über|in] meine Familie.\nDie Nachbarn beschweren sich [über*|an|in] die Musik.\nOliver hat sich [in*|an|über] Jenny verliebt.\nÄrgerst du dich [über*|in|an] den Regen?\nSie denkt nur an [ihren*|ihrem] Freund.\nWir ärgern uns über [den*|dem] Chef.\nEr hat sich in [die*|der] Kollegin verliebt.\nAlle beschweren sich über [das*|dem] Essen."
+  },
+  {
+   "id": "e14",
+   "ub": "D 12 · D 13 · D 14",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Was ist dir egal?",
+   "h": "Was passt? Ordnen Sie die Reaktionen zu.",
+   "en": "Which reaction fits? Match.",
+   "fa": "کدام واکنش مناسب است؟ وصل کنید.",
+   "rule": "Das ist mir egal = I don't care. Ach, dass ich nicht lache = you don't believe something. Typisch Mann! = a typical man's behaviour. Wahrscheinlich = a guess.",
+   "ruleFa": "Das ist mir egal یعنی برایم فرق نمی‌کند. Ach, dass ich nicht lache یعنی حرف کسی را باور ندارید. Wahrscheinlich برای حدس زدن است.",
+   "type": "match",
+   "pairs": [
+    [
+     "Möchtest du Tee oder Kaffee?",
+     "Das ist mir egal."
+    ],
+    [
+     "Ich habe nie Angst. Ich bin immer stark!",
+     "Ach, dass ich nicht lache."
+    ],
+    [
+     "Er fragt nie nach dem Weg. Er hat ja ein Handy.",
+     "Typisch Mann!"
+    ],
+    [
+     "Wer gewinnt heute das Spiel?",
+     "Wahrscheinlich die Frauen."
+    ],
+    [
+     "Wie findest du die Bilder an der Mauer?",
+     "Ich finde sie total cool."
+    ],
+    [
+     "Ich habe die Prüfung bestanden!",
+     "Super, ich freue mich für dich!"
+    ],
+    [
+     "Ist dir viel Geld wichtig?",
+     "Nein, Freundschaft ist mir wichtiger."
+    ]
+   ],
+   "extra": [
+    "Ich habe mich in sie verliebt."
+   ]
+  }
+ ],
+ "listen": [
+  {
+   "id": "L1",
+   "title": "Wollen wir ins Kino?",
+   "sub": "Dialogue · two friends plan a film evening",
+   "lines": [
+    [
+     "T",
+     "Hallo Felix! Da bist du ja endlich. Ich warte schon eine Viertelstunde."
+    ],
+    [
+     "C",
+     "Entschuldige, Nadia! Die U-Bahn war zu spät. Also, was machen wir heute Abend?"
+    ],
+    [
+     "T",
+     "Im Open-Air-Kino im Stadtpark läuft heute ein Thriller. Was meinst du?"
+    ],
+    [
+     "C",
+     "Ein Thriller? Hm, ich weiß nicht. Ich sehe lieber Komödien. Was schlägst du noch vor?"
+    ],
+    [
+     "T",
+     "Es gibt auch eine Komödie aus Italien. Sie beginnt in einer Stunde, um neun Uhr."
+    ],
+    [
+     "C",
+     "Cool, gute Idee! Ich interessiere mich für Filme aus Italien. Was kostet der Eintritt?"
+    ],
+    [
+     "T",
+     "Sieben Euro. Und wir können vorher noch Pizza essen."
+    ],
+    [
+     "C",
+     "Super! Aber bitte nicht einschlafen während des Films, so wie letztes Mal!"
+    ]
+   ],
+   "q": [
+    [
+     "Warum kommt Felix zu spät?",
+     [
+      "Die U-Bahn war zu spät.",
+      "Er hat geschlafen.",
+      "Er hat Pizza gegessen."
+     ],
+     0
+    ],
+    [
+     "Welchen Film sehen die beiden?",
+     [
+      "Einen Thriller.",
+      "Eine Komödie aus Italien.",
+      "Einen Liebesfilm."
+     ],
+     1
+    ],
+    [
+     "Wann beginnt der Film?",
+     [
+      "In einer Viertelstunde.",
+      "Um acht Uhr.",
+      "In einer Stunde."
+     ],
+     2
+    ],
+    [
+     "Was ist beim letzten Mal passiert?",
+     [
+      "Nadia ist während des Films eingeschlafen.",
+      "Felix hat seinen Rucksack vergessen.",
+      "Es hat geregnet."
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "Eine Nachricht für Frau Becker",
+   "sub": "Voicemail · rescheduling a work appointment",
+   "lines": [
+    [
+     "J",
+     "Guten Tag, Frau Becker, hier spricht Martin Wolf von der Firma Solartec."
+    ],
+    [
+     "J",
+     "Wir haben heute um elf Uhr einen Termin für das Klimaprojekt. Leider muss ich den Termin verschieben."
+    ],
+    [
+     "J",
+     "Ich bin noch in Salzburg, und mein Zug hat eine Stunde Verspätung. Das tut mir sehr leid."
+    ],
+    [
+     "J",
+     "Ich schlage vor, wir treffen uns um halb drei. Geht das bei Ihnen?"
+    ],
+    [
+     "J",
+     "Wir können uns im Café neben dem Bahnhof treffen. Bitte rufen Sie mich zurück. Meine Nummer ist 0662 45 18 30. Vielen Dank und auf Wiederhören!"
+    ]
+   ],
+   "q": [
+    [
+     "Wann ist der Termin eigentlich?",
+     [
+      "Um elf Uhr.",
+      "Um halb drei.",
+      "Um zehn Uhr."
+     ],
+     0
+    ],
+    [
+     "Warum muss Herr Wolf den Termin verschieben?",
+     [
+      "Er ist krank.",
+      "Sein Zug hat Verspätung.",
+      "Er hat kein Auto."
+     ],
+     1
+    ],
+    [
+     "Was schlägt Herr Wolf vor?",
+     [
+      "Ein Treffen im Büro.",
+      "Einen Termin am nächsten Tag.",
+      "Ein Treffen um halb drei im Café."
+     ],
+     2
+    ],
+    [
+     "Was soll Frau Becker machen?",
+     [
+      "Ihn zurückrufen.",
+      "Eine E-Mail schreiben.",
+      "Zum Bahnhof fahren."
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "Umfrage: Was ist Ihnen egal?",
+   "sub": "Street survey · 3 speakers · exam style",
+   "lines": [
+    [
+     "T",
+     "Ich heiße Julia. Ein Auto? Das ist mir egal. Ich fahre lieber Fahrrad, das ist gut für die Umwelt. Aber meine Freundschaften sind mir sehr wichtig. Ich treffe meine Freunde jede Woche in der Kneipe."
+    ],
+    [
+     "C",
+     "Mein Name ist Ali. Viel Geld ist mir nicht wichtig, ich muss nicht reich sein. Wichtig ist für mich mein Job. Ich bin Fahrer und arbeite gern. Und ich bin immer pünktlich!"
+    ],
+    [
+     "I",
+     "Ich bin Sabine. Mode und Trends sind mir total egal. Ich trage, was ich will. Aber ich reise sehr gern. Im Sommer mache ich eine Tour mit dem Rucksack durch Europa."
+    ]
+   ],
+   "statements": [
+    "Ich brauche kein Auto, aber meine Freunde sind mir wichtig.",
+    "Ich möchte gern viel Geld verdienen.",
+    "Meine Arbeit ist mir wichtig.",
+    "Ich interessiere mich sehr für Mode.",
+    "Ich reise gern und interessiere mich nicht für Trends.",
+    "Ich komme oft zu spät."
+   ],
+   "key": [
+    0,
+    2,
+    4
+   ]
+  }
+ ],
+ "pron": {
+  "title": "Aussprache: Vokale kurz oder lang",
+  "en": "German vowels can be short or long. A vowel is often long before h (nehmen), before one consonant (geben, Buch) and in ie. It is often short before two or more consonants (denken, Glück, Treppe). Listen and decide: short or long?",
+  "fa": "واول‌ها یا حرف‌های صدادار در آلمانی کوتاه یا دراز هستند. واول اکثراً پیش از h، پیش از یک حرف بی‌صدا و در ie دراز است، مثل nehmen و Buch. پیش از دو یا چند حرف بی‌صدا اکثراً کوتاه است، مثل denken و Glück. گوش کنید و تشخیص دهید: کوتاه یا دراز؟",
+  "opts": [
+   "kurz",
+   "lang"
+  ],
+  "items": [
+   [
+    "geben",
+    "lang"
+   ],
+   [
+    "denken",
+    "kurz"
+   ],
+   [
+    "Treppe",
+    "kurz"
+   ],
+   [
+    "nehmen",
+    "lang"
+   ],
+   [
+    "Buch",
+    "lang"
+   ],
+   [
+    "rund",
+    "kurz"
+   ],
+   [
+    "Kuchen",
+    "lang"
+   ],
+   [
+    "Glück",
+    "kurz"
+   ],
+   [
+    "Bücher",
+    "lang"
+   ],
+   [
+    "öffnen",
+    "kurz"
+   ],
+   [
+    "schön",
+    "lang"
+   ],
+   [
+    "Stück",
+    "kurz"
+   ]
+  ]
+ },
+ "dict": [
+  "Ich freue mich, denn heute scheint die Sonne.",
+  "Wir wünschen uns mehr Streetart in dieser Stadt.",
+  "Leider muss ich unseren Termin verschieben.",
+  "Der Film beginnt in einer Viertelstunde.",
+  "Während des Films ist mein Bruder eingeschlafen.",
+  "Sie hat sich in ihren Kollegen verliebt."
+ ],
+ "writing": {
+  "task": "Sie sind unterwegs zu einem Termin mit Ihrer Projektleiterin, Frau Neumann. Sie kommen zu spät. Schreiben Sie eine E-Mail (40–70 Wörter): Entschuldigen Sie sich. Schreiben Sie, warum Sie zu spät kommen. Nennen Sie einen neuen Treffpunkt und eine Uhrzeit.",
+  "en": "You are on your way to an appointment with your project manager, Ms Neumann. You are late. Write an e-mail (40–70 words): apologise, say why you are late, and suggest a new meeting place and time.",
+  "fa": "شما در راه یک ملاقات با رئیس پروژهٔ خود، خانم نویمان، هستید. دیر می‌رسید. یک ایمیل بنویسید، 40 تا 70 کلمه: معذرت بخواهید، بنویسید چرا دیر می‌آیید و یک جای ملاقات و ساعت جدید پیشنهاد کنید.",
+  "min": 40,
+  "max": 70,
+  "model": "Sehr geehrte Frau Neumann,\n\nleider komme ich heute zu spät zu unserem Gespräch. Der Bus ist kaputt und ich warte schon 30 Minuten. Das tut mir sehr leid. Ich muss unseren Termin leider verschieben. Können wir uns um 14:30 Uhr im Café neben dem Bahnhof treffen? Ich entschuldige mich noch einmal.\n\nMit freundlichen Grüßen\nSamir Haidari",
+  "checks": [
+   [
+    "Formal greeting (Sehr geehrte/r …)",
+    "sehr geehrte[r]?\\s+(frau|herr)"
+   ],
+   [
+    "Use leider",
+    "\\bleider\\b"
+   ],
+   [
+    "Apologise (tut mir leid / entschuldigen)",
+    "tut mir (sehr )?leid|entschuldig"
+   ],
+   [
+    "Postpone / new appointment (verschieben, treffen)",
+    "verschieb|treffen"
+   ],
+   [
+    "A time with Uhr",
+    "\\d{1,2}([:.]\\d{2})?\\s*uhr"
+   ],
+   [
+    "Formal closing (Mit freundlichen Grüßen)",
+    "mit freundlichen grüßen"
+   ]
+  ]
+ },
+ "speaking": [
+  {
+   "task": "Was wünschen Sie sich für Ihre Stadt oder Ihr Land? Sagen Sie auch, warum. Benutzen Sie sich wünschen und dies-.",
+   "en": "What do you wish for your town or your country? Also say why. Use sich wünschen and dies-.",
+   "fa": "برای شهر یا کشور خود چه آرزو دارید؟ بگویید چرا. از sich wünschen و dies- استفاده کنید.",
+   "redemittel": [
+    "Ich wünsche mir mehr … in dieser Stadt, weil …",
+    "Wir wünschen uns weniger …",
+    "In diesem Land gibt es …",
+    "Ich ärgere mich über …",
+    "Ich freue mich, denn …"
+   ],
+   "model": "Ich wohne in Leipzig. Ich wünsche mir mehr Parks in dieser Stadt, weil die Kinder draußen spielen möchten. Ich ärgere mich oft über den Verkehr. Ich wünsche mir auch mehr Streetart, denn viele Mauern sind grau und schmutzig. Aber ich freue mich, denn die Leute in diesem Stadtteil sind sehr nett."
+  },
+  {
+   "task": "Erzählen Sie von Ihrem Lieblingsfilm: Wie heißt er? Was für ein Film ist das? Worum geht es? Warum gefällt er Ihnen?",
+   "en": "Talk about your favourite film: What is it called? What kind of film is it? What is it about? Why do you like it?",
+   "fa": "در بارهٔ فلم دلخواه خود صحبت کنید: نامش چیست؟ چه نوع فلمی است؟ داستانش در بارهٔ چیست؟ چرا آن را دوست دارید؟",
+   "redemittel": [
+    "Mein Lieblingsfilm heißt …",
+    "Das ist eine Komödie / ein Thriller / ein Liebesfilm.",
+    "Der Film erzählt die Geschichte von …",
+    "Ich finde den Film romantisch / spannend / witzig.",
+    "Ich habe ihn schon mehrmals gesehen."
+   ],
+   "model": "Mein Lieblingsfilm heißt Titanic. Das ist ein Liebesfilm aus den USA. Der Film erzählt die Geschichte von Jack und Rose. Sie verlieben sich auf einem Schiff. Jack ist arm und Rose ist reich. Das Ende ist sehr traurig, ich habe geweint. Ich finde den Film romantisch und spannend. Ich habe ihn schon mehrmals gesehen."
+  }
+ ],
+ "contrast": [
+  {
+   "de": "Ich freue mich, denn die Sonne scheint.",
+   "en": "I'm happy because the sun is shining.",
+   "fa": "خوشحال هستم، چون آفتاب می‌تابد.",
+   "note": "Dari says simply «خوشحال هستم» (I am happy). German uses a reflexive verb: freuen + the pronoun mich. Without mich the sentence is wrong.",
+   "noteFa": "در دری فقط می‌گوییم «خوشحال هستم». در آلمانی یک فعل انعکاسی لازم است: freuen با ضمیر mich. بدون mich جمله غلط است."
+  },
+  {
+   "de": "Sie hat sich in ihn verliebt.",
+   "en": "She has fallen in love with him.",
+   "fa": "او عاشق او شده است.",
+   "note": "Dari says «عاشقِ کسی شدن» with no preposition. German needs a reflexive pronoun (sich) and the preposition in + accusative (ihn). Other fixed pairs: denken an, sich ärgern über.",
+   "noteFa": "در دری می‌گوییم «عاشقِ کسی شدن» و حرف اضافه نداریم. در آلمانی ضمیر sich و حرف اضافهٔ in با Akkusativ لازم است. همچنان: denken an و sich ärgern über."
+  }
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Blog",
+   "title": "Ein Abend im Open-Air-Kino",
+   "text": "Letzten Samstag war ich mit meiner Freundin Sara im Open-Air-Kino im Stadtpark. Das Kino findet jeden Sommer statt, von Juni bis August. Der Eintritt kostet acht Euro, für Jugendliche nur fünf Euro.\n\nWir waren pünktlich um 20:30 Uhr da, aber der Film hat erst um 21:30 Uhr begonnen, denn es war noch zu hell. Wir haben uns auf eine Decke gesetzt und Pizza gegessen. Es gab einen Liebesfilm aus Frankreich. Sara interessiert sich sehr für Liebesfilme, ich sehe lieber Komödien.\n\nDie Geschichte war romantisch, aber auch ein bisschen langweilig. Während des Films hat Sara geweint, und ich bin fast eingeschlafen! Dann hat es plötzlich geregnet, und alle sind nach Hause gelaufen.\n\nAber ich habe mich gefreut, denn der Abend war trotzdem schön. Nächsten Samstag gibt es eine Komödie. In einer Woche gehe ich also wieder hin, vielleicht mit meinem Bruder. Er findet Komödien auch witzig.",
+   "gloss": [
+    [
+     "findet jeden Sommer statt",
+     "takes place every summer",
+     "هر تابستان برگزار می‌شود"
+    ],
+    [
+     "Eintritt",
+     "admission, entry",
+     "تکت ورودی"
+    ],
+    [
+     "Jugendliche",
+     "young people",
+     "جوانان"
+    ],
+    [
+     "pünktlich",
+     "on time",
+     "سر وقت"
+    ],
+    [
+     "hell",
+     "light, bright",
+     "روشن"
+    ],
+    [
+     "Decke",
+     "blanket",
+     "کمپل"
+    ],
+    [
+     "Während des Films",
+     "during the film",
+     "در جریان فلم"
+    ],
+    [
+     "eingeschlafen",
+     "fallen asleep",
+     "خوابش برده"
+    ],
+    [
+     "plötzlich",
+     "suddenly",
+     "ناگهان"
+    ],
+    [
+     "trotzdem",
+     "anyway, nevertheless",
+     "با این هم"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Das Open-Air-Kino gibt es nur im Sommer.",
+       true
+      ],
+      [
+       "Für Jugendliche kostet der Eintritt acht Euro.",
+       false
+      ],
+      [
+       "Der Film hat um 20:30 Uhr begonnen.",
+       false
+      ],
+      [
+       "Sara sieht gern Liebesfilme.",
+       true
+      ],
+      [
+       "Am Ende hat es geregnet.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wie war der Film für die Autorin?",
+       [
+        "Sehr spannend.",
+        "Romantisch, aber ein bisschen langweilig.",
+        "Furchtbar."
+       ],
+       1
+      ],
+      [
+       "Was macht die Autorin in einer Woche?",
+       [
+        "Sie geht wieder ins Open-Air-Kino.",
+        "Sie fährt nach Frankreich.",
+        "Sie sieht einen Thriller zu Hause."
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Woher kommt der Liebesfilm?",
+       "Frankreich/aus Frankreich"
+      ],
+      [
+       "Was haben Sara und die Autorin im Kino gegessen?",
+       "Pizza"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Anzeige",
+   "title": "Veranstaltungen am Wochenende",
+   "text": "Poetry Slam im Café Mondo: Am ersten Freitag im Monat lesen junge Leute ihre Texte vor. Beginn: 20 Uhr. Eintritt: 5 Euro, für Studenten 3 Euro. Sie möchten selbst lesen? Rufen Sie uns an: 030 43 59 47 66.\n\nStreetart-Tour mit dem Fahrrad: Sehen Sie die Bilder an Mauern und Brücken in Kreuzberg. Die Tour dauert drei Stunden. Treffpunkt: Samstag, 11 Uhr, am Bahnhof. Nur 15 Euro, das Fahrrad bekommen Sie von uns.\n\nBio-Garten sucht Helfer: Sie möchten draußen arbeiten und alles über Obst und Gemüse lernen? Wir suchen Helfer für Samstag und Sonntag. Sie bekommen kein Geld, aber Gemüse für Ihre Küche und viel Spaß!\n\nMalkurs für Kinder und Erwachsene: In zwei Wochen beginnt unser Sommerkurs am See. Fünf Tage, jeden Tag von 10 bis 13 Uhr. Noch Plätze frei! Anmeldung bei der Volkshochschule, Telefon 089 73 41 26.",
+   "gloss": [
+    [
+     "Am ersten Freitag im Monat",
+     "on the first Friday of the month",
+     "در اولین جمعهٔ هر ماه"
+    ],
+    [
+     "Beginn",
+     "start",
+     "شروع"
+    ],
+    [
+     "Eintritt",
+     "admission",
+     "تکت ورودی"
+    ],
+    [
+     "Treffpunkt",
+     "meeting point",
+     "جای ملاقات"
+    ],
+    [
+     "Helfer",
+     "helpers",
+     "یاوران"
+    ],
+    [
+     "Gemüse",
+     "vegetables",
+     "سبزیجات"
+    ],
+    [
+     "Plätze frei",
+     "places available",
+     "جای خالی"
+    ],
+    [
+     "Anmeldung",
+     "registration",
+     "ثبت نام"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Der Poetry Slam ist jeden Freitag.",
+       false
+      ],
+      [
+       "Bei der Streetart-Tour braucht man kein eigenes Fahrrad.",
+       true
+      ],
+      [
+       "Die Helfer im Bio-Garten bekommen Geld.",
+       false
+      ],
+      [
+       "Im Malkurs gibt es noch Plätze.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wie lange dauert die Streetart-Tour?",
+       [
+        "Eine Stunde.",
+        "Drei Stunden.",
+        "Fünf Tage."
+       ],
+       1
+      ],
+      [
+       "Wann beginnt der Malkurs?",
+       [
+        "In zwei Wochen.",
+        "Am ersten Freitag im Monat.",
+        "Am Samstag um 11 Uhr."
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Was kostet der Poetry Slam für Studenten?",
+       "3 Euro/drei Euro"
+      ],
+      [
+       "Wo trifft man sich für die Streetart-Tour?",
+       "am Bahnhof/Bahnhof"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Am Telefon: Einen Termin verschieben",
+  "scene": "Sie haben in einer Stunde einen Termin mit Ihrer Projektleiterin, Frau Becker. Aber Sie kommen zu spät. Sie rufen Frau Becker an.",
+  "sceneEn": "You have an appointment with your project manager, Ms Becker, in an hour. But you are going to be late. You call Ms Becker.",
+  "sceneFa": "شما تا یک ساعت دیگر با رئیس پروژهٔ خود، خانم بکر، وعدهٔ ملاقات دارید. اما دیر می‌رسید. به خانم بکر تیلفون می‌کنید.",
+  "turns": [
+   {
+    "p": "Becker, guten Tag.",
+    "voice": "T",
+    "task": "Greet her and say your name.",
+    "taskFa": "سلام کنید و نام خود را بگویید.",
+    "model": "Guten Tag, Frau Becker. Hier ist Ali Karimi.",
+    "need": [
+     [
+      "Greeting",
+      "guten tag|hallo|guten morgen"
+     ],
+     [
+      "Say who you are (hier ist / ich bin / mein Name)",
+      "hier ist|ich bin|mein name|hier spricht"
+     ]
+    ]
+   },
+   {
+    "p": "Ah, Herr Karimi! Wir sehen uns doch in einer Stunde, oder?",
+    "voice": "T",
+    "task": "Say that unfortunately you will be late, and apologise.",
+    "taskFa": "بگویید که متأسفانه دیر می‌آیید و معذرت بخواهید.",
+    "model": "Leider komme ich zu spät. Das tut mir sehr leid.",
+    "need": [
+     [
+      "Use leider",
+      "leider"
+     ],
+     [
+      "Late (zu spät / später)",
+      "zu spät|später"
+     ],
+     [
+      "Apologise",
+      "tut mir (sehr )?leid|entschuldig"
+     ]
+    ]
+   },
+   {
+    "p": "Oh, was ist denn passiert?",
+    "voice": "T",
+    "task": "Give a reason with weil or denn (e.g. the bus is broken / the train is late).",
+    "taskFa": "با weil یا denn دلیل بگویید، مثلاً بس خراب است یا ریل دیر کرده است.",
+    "model": "Ich warte schon lange, denn der Bus ist kaputt.",
+    "need": [
+     [
+      "A reason with weil or denn",
+      "\\b(weil|denn)\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Das ist kein Problem. Wann können Sie denn kommen?",
+    "voice": "T",
+    "task": "Suggest a new time (e.g. in einer Stunde / um … Uhr).",
+    "taskFa": "یک وقت جدید پیشنهاد کنید، مثلاً in einer Stunde یا um … Uhr.",
+    "model": "Ich kann in zwei Stunden kommen, um 15 Uhr. Geht das?",
+    "need": [
+     [
+      "A time (um … Uhr / in …)",
+      "\\buhr\\b|\\bin (einer|einem|zwei|drei|vier|fünf|zehn|\\d+)\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Ja, das geht. Treffen wir uns im Café neben dem Büro?",
+    "voice": "T",
+    "task": "Agree, say thank you and say goodbye.",
+    "taskFa": "موافقت کنید، تشکر کنید و خداحافظی کنید.",
+    "model": "Ja, gerne. Vielen Dank, Frau Becker. Auf Wiederhören!",
+    "need": [
+     [
+      "Agree or thank",
+      "\\b(ja|gern|gerne|okay|gut|danke)\\b"
+     ],
+     [
+      "Say goodbye",
+      "wiederhören|wiedersehen|tschüss|bis (dann|später|gleich)"
+     ]
+    ]
+   }
+  ]
+ }
+}

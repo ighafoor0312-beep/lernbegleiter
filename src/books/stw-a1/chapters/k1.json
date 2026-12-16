@@ -1,0 +1,4901 @@
+{
+ "n": 1,
+ "title": "Super!",
+ "titleEn": "Super!",
+ "titleFa": "عالی!",
+ "kb": [
+  9,
+  20
+ ],
+ "ub": [
+  5,
+  22
+ ],
+ "lws": [
+  21,
+  22
+ ],
+ "gx": 18,
+ "topics": [
+  "Wortschatz: Namen und Vornamen | Begrüßungen | Alphabet | Internationalismen | Länder und Hauptstädte | Sprachen | Zahlen 0 bis 10 | Telefonnummern | E-Mail-Adressen",
+  "Grammatik: Verbkonjugation: regelmäßige Verben, möchten, sprechen, sein | Personalpronomen ich, du, er / sie, Sie | definiter Artikel im Nominativ der, das, die | Satz: Aussagesatz, W-Fragen, Ja-/Nein-Fragen | lokale Präpositionen aus, in",
+  "Aussprache: Akzent (Wie heißt du?) | ei = ai | Abkürzungen (BMW, ICE) | Satzmelodie: W-Frage und Aussage | th = t | ch nach i, e, ä, ö, ü und ch nach a, o, u",
+  "Starten wir! Super! · A Hallo! · B Deutsch global · C Ich komme aus ... · D Englisch, Spanisch ...",
+  "Xtra Lesen: Super! Das bin ich."
+ ],
+ "cando": [
+  [
+   "Ich kann nach dem Namen fragen und meinen Namen sagen (Wie heißt du? – Ich heiße …).",
+   "Starten wir! 1–2 · A 1–5",
+   "Starten wir! 1–4 · A 1–5"
+  ],
+  [
+   "Ich kann jemanden formell und informell begrüßen (Guten Tag, Frau … / Hallo, …).",
+   "A 6–8",
+   "A 2 · A 6–10"
+  ],
+  [
+   "Ich kann mich und andere vorstellen (Das ist …).",
+   "A 9–10",
+   "A 11–13"
+  ],
+  [
+   "Ich kann nachfragen, wenn ich etwas nicht verstehe (Wie bitte?), und meinen Namen buchstabieren.",
+   "B 2–5",
+   "B 2–5 · B 8–9"
+  ],
+  [
+   "Ich kann internationale Wörter mit Artikel nennen (der Kaffee, das Taxi, die Pizza).",
+   "B 6–10",
+   "B 10–14"
+  ],
+  [
+   "Ich kann sagen, woher ich komme und wo ich wohne.",
+   "C 1–8",
+   "C 1–4 · C 7–14"
+  ],
+  [
+   "Ich kann nach dem Namen und der Herkunft von anderen fragen (Wer ist das? Woher kommt er?).",
+   "C 9–12",
+   "C 5–6 · C 15"
+  ],
+  [
+   "Ich kann fragen und sagen, welche Sprachen jemand spricht.",
+   "D 1–6",
+   "D 1–9"
+  ],
+  [
+   "Ich kann Zahlen von 0 bis 10, Telefonnummern und E-Mail-Adressen verstehen und notieren.",
+   "D 7–8",
+   "D 10–12"
+  ],
+  [
+   "Ich kann eine Kursliste schreiben und ein kurzes Profil über mich schreiben.",
+   "D 9–11 · Xtra Lesen",
+   "D 13–14"
+  ]
+ ],
+ "cats": [
+  [
+   "vorstellen",
+   "sich vorstellen",
+   "Introducing yourself",
+   "معرفی کردن خود"
+  ],
+  [
+   "personen",
+   "ich, du, er, sie, Sie",
+   "Personal pronouns",
+   "ضمیرهای شخصی"
+  ],
+  [
+   "gruessen",
+   "sich begrüßen und sich verabschieden",
+   "Greeting and saying goodbye",
+   "سلام دادن و خداحافظی کردن"
+  ],
+  [
+   "hoeflich",
+   "Höflichkeit",
+   "Politeness",
+   "ادب و نزاکت"
+  ],
+  [
+   "international",
+   "internationale Wörter",
+   "International words",
+   "کلمه‌های بین‌المللی"
+  ],
+  [
+   "essen",
+   "Essen und Trinken",
+   "Food and drink",
+   "خوراک و نوشیدنی"
+  ],
+  [
+   "sprachen",
+   "Sprachen, Nationalitäten, Länder",
+   "Languages, nationalities, countries",
+   "زبان‌ها، ملیت‌ها، کشورها"
+  ],
+  [
+   "sport",
+   "Sport, Studium und mehr",
+   "Sport, studies and more",
+   "ورزش، تحصیل و دیگر کلمه‌ها"
+  ],
+  [
+   "zahlen",
+   "Zahlen",
+   "Numbers",
+   "عددها"
+  ]
+ ],
+ "vocab": [
+  [
+   "vorstellen",
+   "heißen",
+   "",
+   "to be called",
+   "نام داشتن",
+   "Ich heiße Farid. Und wie heißt du?",
+   "My name is Farid. And what's your name?",
+   "نام من فرید است. و نام تو چیست؟"
+  ],
+  [
+   "vorstellen",
+   "sein",
+   "ich bin, du bist, er ist",
+   "to be",
+   "بودن",
+   "Ich bin Nadia. Bist du Karim?",
+   "I'm Nadia. Are you Karim?",
+   "من نادیه هستم. تو کریم هستی؟"
+  ],
+  [
+   "vorstellen",
+   "buchstabieren",
+   "",
+   "to spell",
+   "هجی کردن",
+   "Mein Name ist Rahimi. Ich buchstabiere: R-A-H-I-M-I.",
+   "My name is Rahimi. I'll spell it: R-A-H-I-M-I.",
+   "نام من رحیمی است. هجی می‌کنم: R-A-H-I-M-I."
+  ],
+  [
+   "vorstellen",
+   "der Name",
+   "-n",
+   "name",
+   "نام",
+   "Mein Name ist Laila Ahmadi.",
+   "My name is Laila Ahmadi.",
+   "نام من لیلا احمدی است."
+  ],
+  [
+   "vorstellen",
+   "der Vorname",
+   "-n",
+   "first name",
+   "نام",
+   "Mein Vorname ist Jonas.",
+   "My first name is Jonas.",
+   "نام من یوناس است."
+  ],
+  [
+   "vorstellen",
+   "der Nachname",
+   "-n",
+   "surname, family name",
+   "تخلص",
+   "Wie ist der Nachname, bitte? – Wagner.",
+   "What is the surname, please? – Wagner.",
+   "تخلص چیست، لطفاً؟ – واگنر."
+  ],
+  [
+   "vorstellen",
+   "die Handynummer",
+   "-n",
+   "mobile number",
+   "نمبر موبایل",
+   "Möchtest du die Handynummer von Anna?",
+   "Would you like Anna's mobile number?",
+   "نمبر موبایل آنا را می‌خواهی؟"
+  ],
+  [
+   "vorstellen",
+   "die Telefonnummer",
+   "-n",
+   "telephone number",
+   "نمبر تیلفون",
+   "Die Telefonnummer ist null drei null, sieben, acht.",
+   "The telephone number is zero three zero, seven, eight.",
+   "نمبر تیلفون صفر سه صفر، هفت، هشت است."
+  ],
+  [
+   "vorstellen",
+   "die E-Mail-Adresse",
+   "-n",
+   "e-mail address",
+   "آدرس ایمیل",
+   "Und die E-Mail-Adresse, bitte?",
+   "And the e-mail address, please?",
+   "و آدرس ایمیل، لطفاً؟"
+  ],
+  [
+   "vorstellen",
+   "Frau",
+   "",
+   "Ms, Mrs (title for a woman)",
+   "خانم",
+   "Guten Tag, Frau Becker!",
+   "Good afternoon, Ms Becker!",
+   "روز بخیر، خانم بکر!"
+  ],
+  [
+   "vorstellen",
+   "Herr",
+   "",
+   "Mr (title for a man)",
+   "آقا",
+   "Das ist Herr Wagner.",
+   "This is Mr Wagner.",
+   "این آقای واگنر است."
+  ],
+  [
+   "vorstellen",
+   "Wer?",
+   "",
+   "Who?",
+   "کی؟",
+   "Wer ist das? – Das ist Farid.",
+   "Who is that? – That's Farid.",
+   "او کیست؟ – او فرید است."
+  ],
+  [
+   "vorstellen",
+   "Wie?",
+   "",
+   "How? What?",
+   "چطور؟ چه؟",
+   "Wie heißt die Frau? – Sie heißt Nadia.",
+   "What is the woman's name? – Her name is Nadia.",
+   "نام آن خانم چیست؟ – نام او نادیه است."
+  ],
+  [
+   "vorstellen",
+   "Wie heißen Sie?",
+   "",
+   "What is your name? (formal)",
+   "نام شما چیست؟",
+   "Guten Tag! Wie heißen Sie? – Karim Noori.",
+   "Good afternoon! What's your name? – Karim Noori.",
+   "روز بخیر! نام شما چیست؟ – کریم نوری."
+  ],
+  [
+   "vorstellen",
+   "Wie heißt du?",
+   "",
+   "What is your name? (informal)",
+   "نامت چیست؟",
+   "Hallo! Wie heißt du? – Ich heiße Laila.",
+   "Hello! What's your name? – My name is Laila.",
+   "سلام! نامت چیست؟ – نام من لیلا است."
+  ],
+  [
+   "vorstellen",
+   "Das ist …",
+   "",
+   "This is …",
+   "این … است.",
+   "Das ist Anna. Sie kommt aus Wien.",
+   "This is Anna. She comes from Vienna.",
+   "این آنا است. او از ویانا است."
+  ],
+  [
+   "vorstellen",
+   "Wo?",
+   "",
+   "Where?",
+   "کجا؟",
+   "Wo wohnst du? – In Hamburg.",
+   "Where do you live? – In Hamburg.",
+   "کجا زندگی می‌کنی؟ – در هامبورگ."
+  ],
+  [
+   "vorstellen",
+   "wohnen in",
+   "",
+   "to live in",
+   "زندگی کردن در",
+   "Ich wohne in Köln.",
+   "I live in Cologne.",
+   "من در کلن زندگی می‌کنم."
+  ],
+  [
+   "vorstellen",
+   "in",
+   "",
+   "in",
+   "در",
+   "Karim wohnt jetzt in Berlin.",
+   "Karim lives in Berlin now.",
+   "کریم حالا در برلین زندگی می‌کند."
+  ],
+  [
+   "vorstellen",
+   "Woher?",
+   "",
+   "Where from?",
+   "از کجا؟",
+   "Woher kommen Sie? – Aus Afghanistan.",
+   "Where are you from? – From Afghanistan.",
+   "شما از کجا هستید؟ – از افغانستان."
+  ],
+  [
+   "vorstellen",
+   "kommen aus",
+   "",
+   "to come from",
+   "از … بودن، از … آمدن",
+   "Ich komme aus Herat.",
+   "I come from Herat.",
+   "من از هرات هستم."
+  ],
+  [
+   "vorstellen",
+   "aus",
+   "",
+   "from",
+   "از",
+   "Laila kommt aus Kabul.",
+   "Laila comes from Kabul.",
+   "لیلا از کابل است."
+  ],
+  [
+   "personen",
+   "ich",
+   "",
+   "I",
+   "من",
+   "Ich heiße Farid und ich wohne in Bonn.",
+   "My name is Farid and I live in Bonn.",
+   "نام من فرید است و من در بن زندگی می‌کنم."
+  ],
+  [
+   "personen",
+   "mein-",
+   "",
+   "my",
+   "…ـم، مال من",
+   "Mein Name ist Nadia.",
+   "My name is Nadia.",
+   "نام من نادیه است."
+  ],
+  [
+   "personen",
+   "du",
+   "",
+   "you (informal, one person)",
+   "تو",
+   "Woher kommst du, Jonas?",
+   "Where are you from, Jonas?",
+   "یوناس، تو از کجا هستی؟"
+  ],
+  [
+   "personen",
+   "er",
+   "",
+   "he",
+   "او (مرد)",
+   "Das ist Karim. Er kommt aus Mazar.",
+   "This is Karim. He comes from Mazar.",
+   "این کریم است. او از مزار است."
+  ],
+  [
+   "personen",
+   "sie",
+   "",
+   "she",
+   "او (زن)",
+   "Das ist Anna. Sie wohnt in Wien.",
+   "This is Anna. She lives in Vienna.",
+   "این آنا است. او در ویانا زندگی می‌کند."
+  ],
+  [
+   "personen",
+   "Sie",
+   "",
+   "you (formal)",
+   "شما",
+   "Herr Wagner, sprechen Sie Englisch?",
+   "Mr Wagner, do you speak English?",
+   "آقای واگنر، شما انگلیسی گپ می‌زنید؟"
+  ],
+  [
+   "gruessen",
+   "Guten Morgen.",
+   "",
+   "Good morning.",
+   "صبح بخیر.",
+   "Guten Morgen, Frau Becker!",
+   "Good morning, Ms Becker!",
+   "صبح بخیر، خانم بکر!"
+  ],
+  [
+   "gruessen",
+   "Guten Tag.",
+   "",
+   "Hello. / Good afternoon. (formal)",
+   "روز بخیر. سلام.",
+   "Guten Tag, Herr Wagner. Das ist Frau Ahmadi.",
+   "Good afternoon, Mr Wagner. This is Ms Ahmadi.",
+   "روز بخیر، آقای واگنر. این خانم احمدی است."
+  ],
+  [
+   "gruessen",
+   "Guten Abend.",
+   "",
+   "Good evening.",
+   "شام بخیر.",
+   "Guten Abend, Laila! – Guten Abend, Karim!",
+   "Good evening, Laila! – Good evening, Karim!",
+   "شام بخیر، لیلا! – شام بخیر، کریم!"
+  ],
+  [
+   "gruessen",
+   "Hallo!",
+   "",
+   "Hello! Hi!",
+   "سلام!",
+   "Hallo, ich bin Jonas. Und du?",
+   "Hello, I'm Jonas. And you?",
+   "سلام، من یوناس هستم. و تو؟"
+  ],
+  [
+   "gruessen",
+   "Hi.",
+   "",
+   "Hi.",
+   "سلام.",
+   "Hi, Nadia! Wie heißt du?",
+   "Hi, Nadia! What's your name?",
+   "سلام، نادیه! نامت چیست؟"
+  ],
+  [
+   "gruessen",
+   "Tschüss.",
+   "",
+   "Bye.",
+   "خدا حافظ.",
+   "Danke, Anna. Tschüss!",
+   "Thanks, Anna. Bye!",
+   "تشکر، آنا. خدا حافظ!"
+  ],
+  [
+   "hoeflich",
+   "Entschuldigung.",
+   "",
+   "Excuse me. / Sorry.",
+   "ببخشید.",
+   "Entschuldigung, wie heißen Sie?",
+   "Excuse me, what is your name?",
+   "ببخشید، نام شما چیست؟"
+  ],
+  [
+   "hoeflich",
+   "Danke.",
+   "",
+   "Thank you.",
+   "تشکر.",
+   "Danke! – Bitte!",
+   "Thank you! – You're welcome!",
+   "تشکر! – خواهش می‌کنم!"
+  ],
+  [
+   "hoeflich",
+   "Bitte.",
+   "",
+   "Please. / You're welcome.",
+   "لطفاً. / خواهش می‌کنم.",
+   "Die Handynummer, bitte.",
+   "The mobile number, please.",
+   "نمبر موبایل، لطفاً."
+  ],
+  [
+   "hoeflich",
+   "Wie bitte?",
+   "",
+   "Pardon? Sorry, what did you say?",
+   "ببخشید، چه گفتید؟",
+   "Wie bitte? Wie heißen Sie?",
+   "Pardon? What is your name?",
+   "ببخشید، چه گفتید؟ نام شما چیست؟"
+  ],
+  [
+   "hoeflich",
+   "Und die …, bitte?",
+   "",
+   "And the …, please?",
+   "و …، لطفاً؟",
+   "Danke. Und die E-Mail-Adresse, bitte?",
+   "Thanks. And the e-mail address, please?",
+   "تشکر. و آدرس ایمیل، لطفاً؟"
+  ],
+  [
+   "international",
+   "der Deutschkurs",
+   "-e",
+   "German course",
+   "کورس آلمانی",
+   "Der Deutschkurs ist super!",
+   "The German course is great!",
+   "کورس آلمانی عالی است!"
+  ],
+  [
+   "international",
+   "die Bluse",
+   "-n",
+   "blouse",
+   "بلوز",
+   "Die Bluse ist super.",
+   "The blouse is great.",
+   "بلوز عالی است."
+  ],
+  [
+   "international",
+   "die Jeans",
+   "-",
+   "jeans",
+   "پطلون جین",
+   "Die Jeans ist aus Italien.",
+   "The jeans are from Italy.",
+   "این پطلون جین از ایتالیا است."
+  ],
+  [
+   "international",
+   "die Jacke",
+   "-n",
+   "jacket",
+   "جاکت",
+   "Wo ist die Jacke? – Hier!",
+   "Where is the jacket? – Here!",
+   "جاکت کجاست؟ – این‌جا!"
+  ],
+  [
+   "international",
+   "der Computer",
+   "-",
+   "computer",
+   "کمپیوتر",
+   "Der Computer ist hier.",
+   "The computer is here.",
+   "کمپیوتر این‌جا است."
+  ],
+  [
+   "international",
+   "das Auto",
+   "-s",
+   "car",
+   "موتر",
+   "Das Auto kommt aus Deutschland.",
+   "The car comes from Germany.",
+   "این موتر از آلمان است."
+  ],
+  [
+   "international",
+   "der Bus",
+   "-se",
+   "bus",
+   "بس",
+   "Der Bus ist da!",
+   "The bus is here!",
+   "بس آمد!"
+  ],
+  [
+   "international",
+   "das Taxi",
+   "-s",
+   "taxi",
+   "تکسی",
+   "Das Taxi ist da. Tschüss!",
+   "The taxi is here. Bye!",
+   "تکسی آمد. خدا حافظ!"
+  ],
+  [
+   "international",
+   "die Musik",
+   "Sg.",
+   "music",
+   "موسیقی",
+   "Ich liebe Musik.",
+   "I love music.",
+   "من موسیقی را بسیار دوست دارم."
+  ],
+  [
+   "international",
+   "hier",
+   "",
+   "here",
+   "این‌جا",
+   "Ich wohne hier in Leipzig.",
+   "I live here in Leipzig.",
+   "من این‌جا در لایپزیگ زندگی می‌کنم."
+  ],
+  [
+   "international",
+   "und",
+   "",
+   "and",
+   "و",
+   "Ich spreche Dari und Englisch.",
+   "I speak Dari and English.",
+   "من دری و انگلیسی گپ می‌زنم."
+  ],
+  [
+   "essen",
+   "der Kaffee",
+   "-s",
+   "coffee",
+   "قهوه",
+   "Der Kaffee ist super!",
+   "The coffee is great!",
+   "قهوه عالی است!"
+  ],
+  [
+   "essen",
+   "der Tee",
+   "-s",
+   "tea",
+   "چای",
+   "Möchtest du Tee? – Ja, bitte!",
+   "Would you like tea? – Yes, please!",
+   "چای می‌خواهی؟ – بلی، لطفاً!"
+  ],
+  [
+   "essen",
+   "das Bier",
+   "-e",
+   "beer",
+   "آبجو",
+   "Das Bier kommt aus München.",
+   "The beer comes from Munich.",
+   "این آبجو از مونشن است."
+  ],
+  [
+   "essen",
+   "das Müsli",
+   "-s",
+   "muesli",
+   "موسلی، غلهٔ صبحانه",
+   "Das Müsli kommt aus der Schweiz.",
+   "Muesli comes from Switzerland.",
+   "موسلی از سویس است."
+  ],
+  [
+   "essen",
+   "die Pizza",
+   "-s",
+   "pizza",
+   "پیتزا",
+   "Die Pizza kommt aus Italien.",
+   "Pizza comes from Italy.",
+   "پیتزا از ایتالیا است."
+  ],
+  [
+   "essen",
+   "die Tomate",
+   "-n",
+   "tomato",
+   "بادنجان رومی",
+   "Die Tomate ist aus Spanien.",
+   "The tomato is from Spain.",
+   "این بادنجان رومی از هسپانیه است."
+  ],
+  [
+   "sprachen",
+   "die Sprache",
+   "-n",
+   "language",
+   "زبان",
+   "Ich spreche zwei Sprachen: Dari und Deutsch.",
+   "I speak two languages: Dari and German.",
+   "من دو زبان گپ می‌زنم: دری و آلمانی."
+  ],
+  [
+   "sprachen",
+   "sprechen",
+   "du sprichst, er spricht",
+   "to speak",
+   "گپ زدن، صحبت کردن",
+   "Sprichst du Deutsch? – Ja, ein bisschen.",
+   "Do you speak German? – Yes, a little.",
+   "آلمانی گپ می‌زنی؟ – بلی، کمی."
+  ],
+  [
+   "sprachen",
+   "Deutschland",
+   "",
+   "Germany",
+   "آلمان",
+   "Ich wohne in Deutschland, in Bremen.",
+   "I live in Germany, in Bremen.",
+   "من در آلمان زندگی می‌کنم، در برمن."
+  ],
+  [
+   "sprachen",
+   "Österreich",
+   "",
+   "Austria",
+   "اتریش",
+   "Anna kommt aus Österreich, aus Wien.",
+   "Anna comes from Austria, from Vienna.",
+   "آنا از اتریش است، از ویانا."
+  ],
+  [
+   "sprachen",
+   "die Schweiz",
+   "Sg.",
+   "Switzerland",
+   "سویس",
+   "Er kommt aus der Schweiz.",
+   "He comes from Switzerland.",
+   "او از سویس است."
+  ],
+  [
+   "sprachen",
+   "Deutsch",
+   "",
+   "German (language)",
+   "آلمانی",
+   "Ich spreche ein bisschen Deutsch.",
+   "I speak a little German.",
+   "من کمی آلمانی گپ می‌زنم."
+  ],
+  [
+   "sprachen",
+   "Griechenland",
+   "",
+   "Greece",
+   "یونان",
+   "Nikos kommt aus Griechenland.",
+   "Nikos comes from Greece.",
+   "نیکوس از یونان است."
+  ],
+  [
+   "sprachen",
+   "Griechisch",
+   "",
+   "Greek (language)",
+   "یونانی",
+   "Nikos spricht Griechisch und Deutsch.",
+   "Nikos speaks Greek and German.",
+   "نیکوس یونانی و آلمانی گپ می‌زند."
+  ],
+  [
+   "sprachen",
+   "England",
+   "",
+   "England",
+   "انگلستان",
+   "Herr Gray kommt aus England.",
+   "Mr Gray comes from England.",
+   "آقای گری از انگلستان است."
+  ],
+  [
+   "sprachen",
+   "Englisch",
+   "",
+   "English (language)",
+   "انگلیسی",
+   "Sprechen Sie Englisch? – Ja, sehr gut.",
+   "Do you speak English? – Yes, very well.",
+   "شما انگلیسی گپ می‌زنید؟ – بلی، بسیار خوب."
+  ],
+  [
+   "sprachen",
+   "Italien",
+   "",
+   "Italy",
+   "ایتالیا",
+   "Marco wohnt in Italien, in Rom.",
+   "Marco lives in Italy, in Rome.",
+   "مارکو در ایتالیا زندگی می‌کند، در روم."
+  ],
+  [
+   "sprachen",
+   "Italienisch",
+   "",
+   "Italian (language)",
+   "ایتالیایی",
+   "Sprichst du Italienisch?",
+   "Do you speak Italian?",
+   "ایتالیایی گپ می‌زنی؟"
+  ],
+  [
+   "sprachen",
+   "Polen",
+   "",
+   "Poland",
+   "پولند",
+   "Ewa kommt aus Polen.",
+   "Ewa comes from Poland.",
+   "ایوا از پولند است."
+  ],
+  [
+   "sprachen",
+   "Polnisch",
+   "",
+   "Polish (language)",
+   "پولندی",
+   "Ewa spricht Polnisch und Englisch.",
+   "Ewa speaks Polish and English.",
+   "ایوا پولندی و انگلیسی گپ می‌زند."
+  ],
+  [
+   "sprachen",
+   "Spanien",
+   "",
+   "Spain",
+   "هسپانیه",
+   "Carmen wohnt in Spanien, in Madrid.",
+   "Carmen lives in Spain, in Madrid.",
+   "کارمن در هسپانیه زندگی می‌کند، در مادرید."
+  ],
+  [
+   "sprachen",
+   "Spanisch",
+   "",
+   "Spanish (language)",
+   "هسپانوی",
+   "Carmen spricht Spanisch.",
+   "Carmen speaks Spanish.",
+   "کارمن هسپانوی گپ می‌زند."
+  ],
+  [
+   "sport",
+   "der Sport",
+   "Sg.",
+   "sport",
+   "ورزش",
+   "Ich mache gerne Sport.",
+   "I like doing sport.",
+   "من ورزش کردن را خوش دارم."
+  ],
+  [
+   "sport",
+   "ein bisschen",
+   "",
+   "a little, a bit",
+   "کمی",
+   "Ich spreche ein bisschen Englisch.",
+   "I speak a little English.",
+   "من کمی انگلیسی گپ می‌زنم."
+  ],
+  [
+   "sport",
+   "gut",
+   "",
+   "good, well",
+   "خوب",
+   "Laila spricht gut Deutsch.",
+   "Laila speaks German well.",
+   "لیلا آلمانی را خوب گپ می‌زند."
+  ],
+  [
+   "sport",
+   "sehr gut",
+   "",
+   "very good, very well",
+   "بسیار خوب",
+   "Karim spricht sehr gut Englisch.",
+   "Karim speaks English very well.",
+   "کریم انگلیسی را بسیار خوب گپ می‌زند."
+  ],
+  [
+   "sport",
+   "gerne",
+   "",
+   "gladly, like doing",
+   "با خوشی، خوش داشتن",
+   "Ich jogge gerne.",
+   "I like jogging.",
+   "من دویدن را خوش دارم."
+  ],
+  [
+   "sport",
+   "da",
+   "",
+   "here, there (present)",
+   "این‌جا، حاضر",
+   "Hallo, hier ist Farid. Ist Laila da?",
+   "Hello, this is Farid. Is Laila there?",
+   "سلام، فرید هستم. لیلا آن‌جا است؟"
+  ],
+  [
+   "sport",
+   "Ja.",
+   "",
+   "Yes.",
+   "بلی.",
+   "Bist du Nadia? – Ja.",
+   "Are you Nadia? – Yes.",
+   "تو نادیه هستی؟ – بلی."
+  ],
+  [
+   "sport",
+   "Nein.",
+   "",
+   "No.",
+   "نه.",
+   "Kommst du aus Kabul? – Nein, aus Herat.",
+   "Are you from Kabul? – No, from Herat.",
+   "تو از کابل هستی؟ – نه، از هرات."
+  ],
+  [
+   "sport",
+   "möchten",
+   "du möchtest",
+   "would like (to)",
+   "خواستن، میل داشتن",
+   "Möchtest du die Telefonnummer?",
+   "Would you like the telephone number?",
+   "نمبر تیلفون را می‌خواهی؟"
+  ],
+  [
+   "sport",
+   "joggen",
+   "",
+   "to jog",
+   "آهسته دویدن",
+   "Er joggt gerne in Hamburg.",
+   "He likes jogging in Hamburg.",
+   "او دویدن در هامبورگ را خوش دارد."
+  ],
+  [
+   "sport",
+   "machen",
+   "",
+   "to do, to make",
+   "کردن، انجام دادن",
+   "Machst du gerne Yoga? – Ja, sehr gerne.",
+   "Do you like doing yoga? – Yes, very much.",
+   "یوگا را خوش داری؟ – بلی، بسیار."
+  ],
+  [
+   "sport",
+   "studieren",
+   "",
+   "to study (at university)",
+   "تحصیل کردن، در پوهنتون خواندن",
+   "Nadia studiert in Berlin.",
+   "Nadia studies in Berlin.",
+   "نادیه در برلین تحصیل می‌کند."
+  ],
+  [
+   "sport",
+   "die Medizin",
+   "Sg.",
+   "medicine",
+   "طب",
+   "Karim studiert Medizin in Wien.",
+   "Karim studies medicine in Vienna.",
+   "کریم در ویانا طب می‌خواند."
+  ],
+  [
+   "zahlen",
+   "null",
+   "",
+   "zero",
+   "صفر",
+   "Die Nummer ist null eins fünf.",
+   "The number is zero one five.",
+   "نمبر صفر یک پنج است."
+  ],
+  [
+   "zahlen",
+   "eins",
+   "",
+   "one",
+   "یک",
+   "Eins plus eins ist zwei.",
+   "One plus one is two.",
+   "یک جمع یک می‌شود دو."
+  ],
+  [
+   "zahlen",
+   "zwei",
+   "",
+   "two",
+   "دو",
+   "Der Bus Nummer zwei ist da.",
+   "Bus number two is here.",
+   "بس نمبر دو آمد."
+  ],
+  [
+   "zahlen",
+   "drei",
+   "",
+   "three",
+   "سه",
+   "Farid spricht drei Sprachen.",
+   "Farid speaks three languages.",
+   "فرید سه زبان گپ می‌زند."
+  ],
+  [
+   "zahlen",
+   "vier",
+   "",
+   "four",
+   "چهار",
+   "Die Handynummer ist vier, vier, zwei.",
+   "The mobile number is four, four, two.",
+   "نمبر موبایل چهار، چهار، دو است."
+  ],
+  [
+   "zahlen",
+   "fünf",
+   "",
+   "five",
+   "پنج",
+   "Laila spricht fünf Sprachen. Super!",
+   "Laila speaks five languages. Great!",
+   "لیلا پنج زبان گپ می‌زند. عالی!"
+  ],
+  [
+   "zahlen",
+   "sechs",
+   "",
+   "six",
+   "شش",
+   "Die Nummer ist sechs, null, sechs.",
+   "The number is six, zero, six.",
+   "نمبر شش، صفر، شش است."
+  ],
+  [
+   "zahlen",
+   "sieben",
+   "",
+   "seven",
+   "هفت",
+   "Sieben ist meine Lieblingszahl.",
+   "Seven is my favourite number.",
+   "هفت عدد دلخواه من است."
+  ],
+  [
+   "zahlen",
+   "acht",
+   "",
+   "eight",
+   "هشت",
+   "Die Telefonnummer ist acht, drei, eins.",
+   "The telephone number is eight, three, one.",
+   "نمبر تیلفون هشت، سه، یک است."
+  ],
+  [
+   "zahlen",
+   "neun",
+   "",
+   "nine",
+   "نه",
+   "Null, neun, neun? – Ja, danke!",
+   "Zero, nine, nine? – Yes, thanks!",
+   "صفر، نه، نه؟ – بلی، تشکر!"
+  ],
+  [
+   "zahlen",
+   "zehn",
+   "",
+   "ten",
+   "ده",
+   "Der Bus Nummer zehn kommt.",
+   "Bus number ten is coming.",
+   "بس نمبر ده می‌آید."
+  ]
+ ],
+ "families": [
+  {
+   "c": "Begrüßen und verabschieden",
+   "w": [
+    "Guten Morgen.",
+    "Guten Tag.",
+    "Guten Abend.",
+    "Hallo!",
+    "Hi.",
+    "Tschüss."
+   ]
+  },
+  {
+   "c": "der Name",
+   "w": [
+    "der Vorname",
+    "der Nachname",
+    "heißen",
+    "buchstabieren",
+    "Wie heißt du?",
+    "Mein Name ist …"
+   ]
+  },
+  {
+   "c": "Land und Sprache",
+   "w": [
+    "Deutschland – Deutsch",
+    "England – Englisch",
+    "Italien – Italienisch",
+    "Spanien – Spanisch",
+    "Polen – Polnisch",
+    "Griechenland – Griechisch"
+   ]
+  },
+  {
+   "c": "Land und Hauptstadt",
+   "w": [
+    "Deutschland – Berlin",
+    "Österreich – Wien",
+    "die Schweiz – Bern",
+    "Italien – Rom",
+    "Spanien – Madrid",
+    "Polen – Warschau",
+    "Griechenland – Athen"
+   ]
+  },
+  {
+   "c": "der, das, die",
+   "w": [
+    "der Kaffee",
+    "der Bus",
+    "der Computer",
+    "das Taxi",
+    "das Auto",
+    "die Pizza",
+    "die Jacke"
+   ]
+  },
+  {
+   "c": "die Nummer",
+   "w": [
+    "die Handynummer",
+    "die Telefonnummer",
+    "die E-Mail-Adresse",
+    "null",
+    "eins",
+    "zehn"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "tag": "praesens",
+   "title": "Verbkonjugation: regelmäßige Verben",
+   "en": "German verbs change their ending for each person. Take the stem (komm-en → komm-) and add the ending: ich -e, du -st, er/sie -t, Sie -en. The formal Sie has the same form as the infinitive. Verbs whose stem ends in -ß or -s add only -t for du: du heißt. So also: wohnen, buchstabieren, joggen, studieren, machen.",
+   "fa": "فعل‌های آلمانی برای هر شخص پسوند جداگانه دارند. ریشهٔ فعل را بگیرید، مثلاً komm از kommen، و پسوند را اضافه کنید: ich با e، du با st، er و sie با t، Sie با en. شکل Sie مثل مصدر است. اگر ریشه به ß یا s ختم شود، برای du فقط t می‌آید: du heißt. در دری هم فعل برای هر شخص تغییر می‌کند: می‌آیم، می‌آیی، می‌آید.",
+   "table": {
+    "head": [
+     "",
+     "kommen",
+     "wohnen",
+     "heißen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "komme",
+      "wohne",
+      "heiße"
+     ],
+     [
+      "du",
+      "kommst",
+      "wohnst",
+      "heißt"
+     ],
+     [
+      "er / sie",
+      "kommt",
+      "wohnt",
+      "heißt"
+     ],
+     [
+      "Sie",
+      "kommen",
+      "wohnen",
+      "heißen"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *komme* aus Afghanistan.",
+     "I come from Afghanistan.",
+     "من از افغانستان *هستم*."
+    ],
+    [
+     "Wo *wohnst* du?",
+     "Where do you live?",
+     "تو کجا زندگی *می‌کنی*؟"
+    ],
+    [
+     "Nadia *studiert* Medizin.",
+     "Nadia studies medicine.",
+     "نادیه طب *می‌خواند*."
+    ],
+    [
+     "Wie *heißen* Sie?",
+     "What is your name?",
+     "نام شما چیست؟"
+    ],
+    [
+     "Er *joggt* gerne.",
+     "He likes jogging.",
+     "او دویدن را خوش *دارد*."
+    ]
+   ],
+   "tip": "Remember the pattern e – st – t – en: ich komme, du kommst, er kommt, Sie kommen.",
+   "tipFa": "این ترتیب را حفظ کنید: e، st، t، en. مثلاً ich komme، du kommst، er kommt، Sie kommen."
+  },
+  {
+   "id": "g2",
+   "tag": "praesens",
+   "title": "sein, sprechen, möchten",
+   "en": "sein (to be) is irregular: ich bin, du bist, er/sie ist, Sie sind. sprechen changes its vowel e → i for du and er/sie: du sprichst, er spricht. möchten (would like) has no -t for er/sie: er möchte. Learn these forms by heart.",
+   "fa": "فعل sein یعنی «بودن» بی‌قاعده است: ich bin، du bist، er و sie ist، Sie sind. در فعل sprechen برای du و er/sie حرف e به i تبدیل می‌شود: du sprichst، er spricht. فعل möchten یعنی «می‌خواهم» برای er و sie پسوند t ندارد: er möchte. این شکل‌ها را حفظ کنید.",
+   "table": {
+    "head": [
+     "",
+     "sein",
+     "sprechen",
+     "möchten"
+    ],
+    "rows": [
+     [
+      "ich",
+      "bin",
+      "spreche",
+      "möchte"
+     ],
+     [
+      "du",
+      "bist",
+      "sprichst",
+      "möchtest"
+     ],
+     [
+      "er / sie",
+      "ist",
+      "spricht",
+      "möchte"
+     ],
+     [
+      "Sie",
+      "sind",
+      "sprechen",
+      "möchten"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *bin* Karim.",
+     "I'm Karim.",
+     "من کریم *هستم*."
+    ],
+    [
+     "*Bist* du aus Kabul?",
+     "Are you from Kabul?",
+     "تو از کابل *هستی*؟"
+    ],
+    [
+     "Laila *spricht* Dari und Deutsch.",
+     "Laila speaks Dari and German.",
+     "لیلا دری و آلمانی گپ *می‌زند*."
+    ],
+    [
+     "*Sprichst* du Englisch?",
+     "Do you speak English?",
+     "انگلیسی گپ *می‌زنی*؟"
+    ],
+    [
+     "*Möchtest* du die Handynummer?",
+     "Would you like the mobile number?",
+     "نمبر موبایل را *می‌خواهی*؟"
+    ]
+   ],
+   "tip": "sprechen: only du and er/sie get the i – sprichst, spricht. ich spreche and Sie sprechen keep the e.",
+   "tipFa": "در sprechen فقط du و er/sie حرف i می‌گیرند: sprichst، spricht. ich spreche و Sie sprechen همان e را دارند."
+  },
+  {
+   "id": "g3",
+   "tag": "pronomen",
+   "title": "Personalpronomen: ich, du, er, sie, Sie",
+   "en": "ich = I, du = you (a friend, family, child, classmate), er = he (Fabio, Herr Kopp), sie = she (Laura, Frau Becker), Sie = you (formal: Herr …, Frau …, people you don't know). Sie (formal) always has a capital S. du is informal, Sie is formal.",
+   "fa": "ich یعنی «من»، du یعنی «تو» برای دوست، فامیل، طفل و هم‌صنفی، er یعنی «او» برای مرد، sie یعنی «او» برای زن، و Sie یعنی «شما» برای احترام، مثلاً با آقا یا خانم یا آدم ناشناس. Sie همیشه با حرف بزرگ نوشته می‌شود. در دری هم برای احترام «شما» می‌گوییم نه «تو». در دری برای مرد و زن هر دو «او» گفته می‌شود، اما آلمانی er و sie را جدا می‌کند.",
+   "table": {
+    "head": [
+     "Person",
+     "Pronomen",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "ich",
+      "ich",
+      "Ich heiße Farid."
+     ],
+     [
+      "du (informell)",
+      "du",
+      "Woher kommst du?"
+     ],
+     [
+      "Fabio, Herr Kopp",
+      "er",
+      "Er wohnt in Bonn."
+     ],
+     [
+      "Laura, Frau Becker",
+      "sie",
+      "Sie kommt aus Wien."
+     ],
+     [
+      "Sie (formell)",
+      "Sie",
+      "Wie heißen Sie?"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Das ist Farid. Er *kommt* aus Herat.",
+     "This is Farid. He comes from Herat.",
+     "این فرید است. او از هرات *است*."
+    ],
+    [
+     "Das ist Anna. Sie *wohnt* in Wien.",
+     "This is Anna. She lives in Vienna.",
+     "این آنا است. او در ویانا زندگی *می‌کند*."
+    ],
+    [
+     "Frau Becker, *sprechen* Sie Dari?",
+     "Ms Becker, do you speak Dari?",
+     "خانم بکر، شما دری گپ *می‌زنید*؟"
+    ],
+    [
+     "Jonas, *wohnst* du in Köln?",
+     "Jonas, do you live in Cologne?",
+     "یوناس، تو در کلن زندگی *می‌کنی*؟"
+    ]
+   ],
+   "tip": "Man → er, woman → sie. Capital Sie in the middle of a sentence = polite 'you'.",
+   "tipFa": "مرد ← er، زن ← sie. اگر Sie در وسط جمله با حرف بزرگ باشد، یعنی «شما»."
+  },
+  {
+   "id": "g4",
+   "tag": "verbpos",
+   "title": "Satz: Aussagesatz, W-Frage, Ja-/Nein-Frage",
+   "en": "In a statement and in a W-question (wer, wie, wo, woher) the verb is in position 2. In a yes/no question the verb is in position 1 and the answer is Ja or Nein. The voice goes down at the end of W-questions and statements and up at the end of yes/no questions.",
+   "fa": "در جملهٔ خبری و در سؤال با کلمه‌های پرسشی مثل wer، wie، wo و woher، فعل در جای دوم می‌آید. در سؤالی که جوابش بلی یا نه است، فعل در جای اول می‌آید و جواب Ja یا Nein است. در دری فعل در آخر جمله می‌آید، اما در آلمانی نه.",
+   "table": {
+    "head": [
+     "Position 1",
+     "Position 2",
+     "Rest"
+    ],
+    "rows": [
+     [
+      "Ich",
+      "heiße",
+      "Laila."
+     ],
+     [
+      "Mein Name",
+      "ist",
+      "Farid."
+     ],
+     [
+      "Woher",
+      "kommst",
+      "du?"
+     ],
+     [
+      "Wo",
+      "wohnen",
+      "Sie?"
+     ],
+     [
+      "—",
+      "Sprichst",
+      "du Deutsch?"
+     ],
+     [
+      "—",
+      "Bist",
+      "du aus Kabul?"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *wohne* in Hamburg.",
+     "I live in Hamburg.",
+     "من در هامبورگ زندگی *می‌کنم*."
+    ],
+    [
+     "Woher *kommen* Sie?",
+     "Where are you from?",
+     "شما از کجا *هستید*؟"
+    ],
+    [
+     "Wer *ist* das?",
+     "Who is that?",
+     "او کیست؟"
+    ],
+    [
+     "*Sprichst* du Deutsch? – Ja, ein bisschen.",
+     "Do you speak German? – Yes, a little.",
+     "آلمانی گپ *می‌زنی*؟ – بلی، کمی."
+    ],
+    [
+     "*Bist* du aus Mazar? – Nein, aus Kabul.",
+     "Are you from Mazar? – No, from Kabul.",
+     "تو از مزار *هستی*؟ – نه، از کابل."
+    ]
+   ],
+   "tip": "W-question: W-word + verb. Yes/no question: verb first.",
+   "tipFa": "سؤال با کلمهٔ پرسشی: اول کلمهٔ پرسشی، بعد فعل. سؤال بلی یا نه: اول فعل."
+  },
+  {
+   "id": "g5",
+   "tag": "artikel",
+   "title": "Definiter Artikel im Nominativ: der, das, die",
+   "en": "Every German noun has an article: der (masculine), das (neuter), die (feminine). Nouns are always written with a capital letter. The article often does not follow logic, so always learn a new noun together with its article: der Kaffee, das Taxi, die Pizza.",
+   "fa": "هر اسم در آلمانی یک حرف تعریف دارد: der برای مذکر، das برای خنثی و die برای مؤنث. اسم‌ها همیشه با حرف بزرگ نوشته می‌شوند. در دری اسم حرف تعریف ندارد، بنابراین هر کلمهٔ نو را همیشه با حرف تعریفش حفظ کنید: der Kaffee، das Taxi، die Pizza.",
+   "table": {
+    "head": [
+     "der (maskulin)",
+     "das (neutral)",
+     "die (feminin)"
+    ],
+    "rows": [
+     [
+      "der Kaffee",
+      "das Taxi",
+      "die Pizza"
+     ],
+     [
+      "der Tee",
+      "das Auto",
+      "die Jacke"
+     ],
+     [
+      "der Bus",
+      "das Bier",
+      "die Bluse"
+     ],
+     [
+      "der Computer",
+      "das Müsli",
+      "die Tomate"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Der Kaffee *ist* super!",
+     "The coffee is great!",
+     "قهوه عالی *است*!"
+    ],
+    [
+     "Das Taxi *ist* da.",
+     "The taxi is here.",
+     "تکسی *آمد*."
+    ],
+    [
+     "Die Pizza *kommt* aus Italien.",
+     "Pizza comes from Italy.",
+     "پیتزا از ایتالیا *است*."
+    ],
+    [
+     "Der Bus *kommt*.",
+     "The bus is coming.",
+     "بس *می‌آید*."
+    ]
+   ],
+   "tip": "Use colours on your flashcards: blue for der, green for das, red for die.",
+   "tipFa": "در کارت‌های لغت رنگ استفاده کنید: آبی برای der، سبز برای das، سرخ برای die."
+  },
+  {
+   "id": "g6",
+   "tag": "praeposition",
+   "title": "Lokale Präpositionen: aus, in",
+   "en": "Woher? → aus: Ich komme aus Italien, aus Rom. Wo? → in: Ich wohne in Berlin. Most countries and cities have no article. But: die Schweiz → aus der Schweiz, in der Schweiz.",
+   "fa": "برای سؤال Woher یعنی «از کجا» از aus استفاده کنید: Ich komme aus Italien. برای سؤال Wo یعنی «کجا» از in استفاده کنید: Ich wohne in Berlin. بیشتر کشورها و شهرها حرف تعریف ندارند. اما die Schweiz یعنی سویس حرف تعریف دارد: aus der Schweiz، in der Schweiz.",
+   "table": {
+    "head": [
+     "Frage",
+     "Präposition",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "Woher?",
+      "aus",
+      "aus Afghanistan, aus Kabul"
+     ],
+     [
+      "Wo?",
+      "in",
+      "in Deutschland, in Köln"
+     ],
+     [
+      "Woher? (die Schweiz)",
+      "aus der",
+      "aus der Schweiz"
+     ],
+     [
+      "Wo? (die Schweiz)",
+      "in der",
+      "in der Schweiz"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Ich *komme* aus Afghanistan, aus Herat.",
+     "I come from Afghanistan, from Herat.",
+     "من از افغانستان *هستم*، از هرات."
+    ],
+    [
+     "Ich *wohne* in Deutschland, in Bonn.",
+     "I live in Germany, in Bonn.",
+     "من در آلمان زندگی *می‌کنم*، در بن."
+    ],
+    [
+     "Daniel *kommt* aus der Schweiz.",
+     "Daniel comes from Switzerland.",
+     "دانیل از سویس *است*."
+    ],
+    [
+     "Ewa *wohnt* in Polen.",
+     "Ewa lives in Poland.",
+     "ایوا در پولند زندگی *می‌کند*."
+    ]
+   ],
+   "tip": "aus = از (origin), in = در (place). The Swiss exception: aus der / in der Schweiz.",
+   "tipFa": "aus یعنی «از» و in یعنی «در». استثنا: سویس با der می‌آید: aus der Schweiz."
+  }
+ ],
+ "redemittel": [
+  {
+   "t": "Sich vorstellen",
+   "items": [
+    "Wie heißt du? / Wie heißen Sie?",
+    "Ich heiße … / Ich bin …",
+    "Mein Name ist …",
+    "Das ist …",
+    "Und du?"
+   ]
+  },
+  {
+   "t": "Begrüßen und verabschieden",
+   "items": [
+    "Guten Morgen. / Guten Tag. / Guten Abend.",
+    "Hallo! / Hi.",
+    "Guten Tag, Frau … / Herr …",
+    "Tschüss."
+   ]
+  },
+  {
+   "t": "Nachfragen und buchstabieren",
+   "items": [
+    "Entschuldigung, wie heißen Sie?",
+    "Wie bitte?",
+    "Ich buchstabiere: …",
+    "Danke. – Bitte."
+   ]
+  },
+  {
+   "t": "Herkunft und Wohnort",
+   "items": [
+    "Woher kommst du / kommen Sie?",
+    "Ich komme aus … / Aus …",
+    "Wo wohnst du / wohnen Sie?",
+    "Ich wohne in … / In …",
+    "Wer ist das? Woher kommt er / sie?"
+   ]
+  },
+  {
+   "t": "Sprachen, Telefonnummer, E-Mail",
+   "items": [
+    "Sprichst du / Sprechen Sie …?",
+    "Ja, ein bisschen. / Ja, (sehr) gut. / Nein.",
+    "Ist … da?",
+    "Möchtest du die Handynummer?",
+    "Und die E-Mail-Adresse, bitte?"
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "ub": "Starten wir! 4 · A 1 · A 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wie heißt du?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the beginnings and the endings.",
+   "fa": "اول و آخر جمله‌ها را با هم وصل کنید.",
+   "rule": "Fixed phrases: Wie heißt du? · Ich heiße … · Mein Name ist … · Das ist … Learn them as whole phrases.",
+   "ruleFa": "این‌ها جمله‌های ثابت هستند: Wie heißt du، Ich heiße، Mein Name ist، Das ist. آن‌ها را مکمل حفظ کنید.",
+   "type": "match",
+   "pairs": [
+    [
+     "Hallo! Wie heißt",
+     "du?"
+    ],
+    [
+     "Ich heiße",
+     "Farid."
+    ],
+    [
+     "Mein Name",
+     "ist Nadia Rahimi."
+    ],
+    [
+     "Guten Tag, wie heißen",
+     "Sie?"
+    ],
+    [
+     "Das ist",
+     "Herr Wagner."
+    ],
+    [
+     "Ich bin Laila. Und",
+     "wer bist du?"
+    ]
+   ],
+   "extra": [
+    "heißt Sie?"
+   ]
+  },
+  {
+   "id": "e2",
+   "ub": "A 2 · A 6 · A 8–10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Guten Morgen oder Guten Abend?",
+   "h": "Welcher Gruß passt? Wählen Sie.",
+   "en": "Which greeting fits the situation? Choose.",
+   "fa": "کدام سلام با موقعیت مناسب است؟ انتخاب کنید.",
+   "rule": "Guten Morgen = in the morning, Guten Tag = during the day (formal), Guten Abend = in the evening. Hallo / Hi = informal, with friends. Tschüss = goodbye (informal).",
+   "ruleFa": "Guten Morgen برای صبح، Guten Tag برای روز و رسمی، Guten Abend برای شام. Hallo و Hi غیر رسمی و با دوستان. Tschüss یعنی خدا حافظ.",
+   "type": "choice",
+   "lines": true,
+   "text": "08:00 Uhr, im Deutschkurs: „[Guten Morgen*|Guten Abend|Tschüss], Frau Becker!“\n14:00 Uhr, im Büro: „[Guten Tag*|Hi|Guten Morgen], Herr Wagner.“\n21:00 Uhr: „[Guten Abend*|Guten Morgen|Guten Tag], Laila!“\nFarid und Jonas, im Kurs: „[Hallo*|Guten Abend|Tschüss], Jonas!“ – „Hi, Farid!“\nDanke, Anna. [Tschüss*|Guten Morgen|Hallo]!\nIm Bus, informell: „[Hi*|Guten Tag, Herr|Danke], Karim!“"
+  },
+  {
+   "id": "e3",
+   "ub": "A 4 · A 5 · B 3b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "du oder Sie?",
+   "h": "Formell oder informell? Wählen Sie die richtige Form.",
+   "en": "Formal or informal? Choose the correct form.",
+   "fa": "رسمی یا غیر رسمی؟ شکل درست را انتخاب کنید.",
+   "rule": "du (informal) + -st/-t: Wie heißt du? Sie (formal) + -en: Wie heißen Sie? Use Sie with Herr … / Frau … and with people you don't know.",
+   "ruleFa": "با du فعل st یا t می‌گیرد: Wie heißt du. با Sie فعل en می‌گیرد: Wie heißen Sie. با آقا، خانم و آدم ناشناس Sie بگویید.",
+   "type": "choice",
+   "lines": true,
+   "text": "Hallo! Wie [heißt*|heißen] du? – Ich heiße Jonas.\nGuten Tag, Frau Becker. Woher [kommen*|kommst] Sie?\nHi, Laila! Wo [wohnst*|wohnen] du?\nEntschuldigung, wie [heißen*|heißt] Sie?\nHerr Wagner, [sprechen*|sprichst] Sie Englisch?\nNadia, [kommst*|kommen] du aus Kabul?\nGuten Abend! [Wie heißen Sie*|Wie heißt du], bitte? – Mein Name ist Noori."
+  },
+  {
+   "id": "e4",
+   "ub": "A 11 · A 12 · A 13",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Das ist Herr Wagner.",
+   "h": "Sortieren Sie das Gespräch.",
+   "en": "Put the conversation in the correct order.",
+   "fa": "گفتگو را به ترتیب درست بچینید.",
+   "rule": "Greet first, then introduce someone with Das ist …, then the others greet each other with the name.",
+   "ruleFa": "اول سلام بدهید، بعد با Das ist کسی را معرفی کنید، بعد دیگران با نام به همدیگر سلام می‌دهند.",
+   "type": "order",
+   "items": [
+    "Guten Morgen, Frau Becker!",
+    "Guten Morgen, Herr Noori!",
+    "Frau Becker, das ist Herr Wagner.",
+    "Guten Morgen, Herr Wagner.",
+    "Guten Morgen, Frau Becker. Woher kommen Sie?",
+    "Ich komme aus Österreich, aus Wien. Und Sie?",
+    "Aus Deutschland. Ich wohne hier in Bonn."
+   ]
+  },
+  {
+   "id": "e5",
+   "ub": "B 2 · B 3a · B 4",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Wie bitte?",
+   "h": "Ergänzen Sie das Gespräch.",
+   "en": "Complete the conversation with the words from the box.",
+   "fa": "گفتگو را با کلمه‌های داخل جعبه تکمیل کنید.",
+   "rule": "Entschuldigung = to start politely. Wie bitte? = you didn't understand. Ich buchstabiere: … = spell. Danke. – Bitte.",
+   "ruleFa": "Entschuldigung برای شروع مؤدبانه است. Wie bitte یعنی نفهمیدم. Ich buchstabiere یعنی هجی می‌کنم. Danke یعنی تشکر و جوابش Bitte است.",
+   "type": "gap",
+   "bank": true,
+   "lines": true,
+   "text": "{Entschuldigung}, wie heißen Sie?\nMein Name ist Ahmadi.\nWie {bitte}?\nAhmadi. Ich {buchstabiere}: A-H-M-A-D-I.\n{Danke}, Frau Ahmadi.\n{Bitte}."
+  },
+  {
+   "id": "e6",
+   "ub": "B 10 · B 11 · B 12 · B 13b · B 14",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "der, das oder die?",
+   "h": "Wählen Sie den richtigen Artikel.",
+   "en": "Choose the correct article.",
+   "fa": "حرف تعریف درست را انتخاب کنید.",
+   "rule": "der: Kaffee, Tee, Bus, Computer, Deutschkurs · das: Taxi, Auto, Bier, Müsli · die: Pizza, Tomate, Jacke, Bluse, Jeans. Always learn nouns with their article.",
+   "ruleFa": "der برای Kaffee، Tee، Bus، Computer، Deutschkurs. das برای Taxi، Auto، Bier، Müsli. die برای Pizza، Tomate، Jacke، Bluse، Jeans. اسم را همیشه با حرف تعریف حفظ کنید.",
+   "type": "choice",
+   "lines": true,
+   "text": "[Der*|Das|Die] Kaffee ist super.\n[Das*|Der|Die] Taxi ist da.\n[Die*|Der|Das] Pizza kommt aus Italien.\n[Der*|Das|Die] Bus kommt.\n[Die*|Der|Das] Jacke ist hier.\n[Das*|Der|Die] Auto kommt aus Deutschland.\n[Der*|Das|Die] Computer ist hier.\n[Die*|Der|Das] Tomate ist aus Spanien."
+  },
+  {
+   "id": "e7",
+   "ub": "C 2 · C 4a · D 3 · D 5",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Land und Sprache",
+   "h": "Welche Sprache spricht man da? Ordnen Sie zu.",
+   "en": "Match each country with its language.",
+   "fa": "هر کشور را با زبانش وصل کنید.",
+   "rule": "Many languages end in -isch: Spanien → Spanisch, Polen → Polnisch. Countries take no article, except die Schweiz.",
+   "ruleFa": "نام بسیاری از زبان‌ها با isch تمام می‌شود: Spanien و Spanisch، Polen و Polnisch. کشورها حرف تعریف ندارند، به جز die Schweiz.",
+   "type": "match",
+   "pairs": [
+    [
+     "Deutschland",
+     "Deutsch"
+    ],
+    [
+     "England",
+     "Englisch"
+    ],
+    [
+     "Italien",
+     "Italienisch"
+    ],
+    [
+     "Spanien",
+     "Spanisch"
+    ],
+    [
+     "Polen",
+     "Polnisch"
+    ],
+    [
+     "Griechenland",
+     "Griechisch"
+    ],
+    [
+     "Afghanistan",
+     "Dari und Paschto"
+    ]
+   ],
+   "extra": [
+    "Österreichisch"
+   ]
+  },
+  {
+   "id": "e8",
+   "ub": "C 3a · C 7 · C 10",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "aus, aus der oder in?",
+   "h": "Ergänzen Sie aus, aus der oder in.",
+   "en": "Fill in aus, aus der or in.",
+   "fa": "aus، aus der یا in را بنویسید.",
+   "rule": "Woher? → aus (+ der with die Schweiz). Wo? → in.",
+   "ruleFa": "برای Woher از aus استفاده کنید، با سویس aus der. برای Wo از in استفاده کنید.",
+   "type": "gap",
+   "lines": true,
+   "text": "Ich komme {aus} Afghanistan, {aus} Herat.\nAber ich wohne {in} Deutschland, {in} Bonn.\nDaniel kommt {aus der} Schweiz.\nAnna wohnt {in} Wien.\nWoher kommst du? – {Aus} Polen.\nWo wohnen Sie? – {In} Hamburg."
+  },
+  {
+   "id": "e9",
+   "ub": "C 5 · C 6",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "er oder sie?",
+   "h": "Wählen Sie das richtige Pronomen.",
+   "en": "Choose the correct pronoun.",
+   "fa": "ضمیر درست را انتخاب کنید.",
+   "rule": "A man (Farid, Herr Wagner) → er. A woman (Laila, Frau Becker) → sie. Talking to someone formally → Sie, informally → du.",
+   "ruleFa": "برای مرد مثل فرید یا آقای واگنر er. برای زن مثل لیلا یا خانم بکر sie. با احترام Sie، دوستانه du.",
+   "type": "choice",
+   "lines": true,
+   "text": "Das ist Farid. [Er*|Sie|Du] kommt aus Herat.\nDas ist Frau Becker. [Sie*|Er|Ich] wohnt in Bonn.\nLaila kommt aus Kabul. Und [sie*|er|du] wohnt in Köln.\nHerr Wagner spricht Englisch. Und [er*|sie|ich] spricht Spanisch.\nJonas, woher kommst [du*|er|Sie]?\nFrau Ahmadi, wo wohnen [Sie*|du|er]?\nHallo, [ich*|er|sie] heiße Karim."
+  },
+  {
+   "id": "e10",
+   "ub": "C 9b · C 12 · C 13a · D 6a",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Verben: die richtige Form",
+   "h": "Ergänzen Sie die Verben in der richtigen Form.",
+   "en": "Fill in the verbs in the correct form (the infinitive is in brackets).",
+   "fa": "فعل‌ها را با شکل درست بنویسید. مصدر در قوس داده شده است.",
+   "rule": "ich -e, du -st, er/sie -t, Sie -en. Irregular: sein (bin, bist, ist, sind), sprechen (spreche, sprichst, spricht, sprechen).",
+   "ruleFa": "ich با e، du با st، er و sie با t، Sie با en. بی‌قاعده: sein با bin، bist، ist، sind و sprechen با spreche، sprichst، spricht، sprechen.",
+   "type": "gap",
+   "lines": true,
+   "text": "Hallo, ich {heiße} Nadia. (heißen)\nIch {komme} aus Afghanistan. (kommen)\nWo {wohnst} du? (wohnen)\nLaila {studiert} Medizin. (studieren)\nDas {ist} Herr Wagner. (sein)\n{Sprichst} du Englisch? (sprechen)\nFarid {spricht} Dari und Deutsch. (sprechen)\nWoher {kommen} Sie, Frau Becker? (kommen)\n{Bist} du Jonas? (sein)"
+  },
+  {
+   "id": "e11",
+   "ub": "C 8 · C 14 · C 15a",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "W-Fragen",
+   "h": "Bilden Sie Fragen. Das Verb steht auf Position 2.",
+   "en": "Build the questions. The verb is in position 2.",
+   "fa": "سؤال بسازید. فعل در جای دوم می‌آید.",
+   "rule": "W-question: W-word (Wer, Wie, Wo, Woher) + verb + subject.",
+   "ruleFa": "سؤال با کلمهٔ پرسشی: اول کلمهٔ پرسشی مثل Wer، Wie، Wo، Woher، بعد فعل، بعد فاعل.",
+   "type": "build",
+   "items": [
+    [
+     "Woher? (du / kommen)",
+     "Woher kommst du"
+    ],
+    [
+     "Wo? (Sie / wohnen)",
+     "Wo wohnen Sie"
+    ],
+    [
+     "Wie? (du / heißen)",
+     "Wie heißt du"
+    ],
+    [
+     "Wer? (das / sein)",
+     "Wer ist das"
+    ],
+    [
+     "Woher? (er / kommen)",
+     "Woher kommt er"
+    ],
+    [
+     "Wo? (Laila / wohnen)",
+     "Wo wohnt Laila"
+    ]
+   ]
+  },
+  {
+   "id": "e12",
+   "ub": "D 6c · D 7a · D 7b",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Ja-/Nein-Fragen",
+   "h": "Bilden Sie Ja-/Nein-Fragen. Das Verb steht auf Position 1.",
+   "en": "Build yes/no questions. The verb is in position 1.",
+   "fa": "سؤال بلی یا نه بسازید. فعل در جای اول می‌آید.",
+   "rule": "Yes/no question: verb + subject + rest. The answer starts with Ja or Nein.",
+   "ruleFa": "سؤال بلی یا نه: اول فعل، بعد فاعل، بعد باقی جمله. جواب با Ja یا Nein شروع می‌شود.",
+   "type": "build",
+   "items": [
+    [
+     "du / sprechen / Deutsch",
+     "Sprichst du Deutsch"
+    ],
+    [
+     "du / sein / aus Kabul",
+     "Bist du aus Kabul"
+    ],
+    [
+     "Sie / wohnen / in Berlin",
+     "Wohnen Sie in Berlin"
+    ],
+    [
+     "er / kommen / aus Polen",
+     "Kommt er aus Polen"
+    ],
+    [
+     "du / möchten / die Handynummer",
+     "Möchtest du die Handynummer"
+    ],
+    [
+     "sie / studieren / Medizin",
+     "Studiert sie Medizin"
+    ]
+   ]
+  },
+  {
+   "id": "e13",
+   "ub": "D 10a · D 11a · D 11b · D 12",
+   "sec": "Wortschatz",
+   "tag": "zahlen",
+   "t": "Zahlen von 0 bis 10",
+   "h": "Ordnen Sie die Zahlen zu.",
+   "en": "Match the numbers with the words.",
+   "fa": "عددها را با کلمه‌ها وصل کنید.",
+   "rule": "0 null, 1 eins, 2 zwei, 3 drei, 4 vier, 5 fünf, 6 sechs, 7 sieben, 8 acht, 9 neun, 10 zehn. In phone numbers, say each digit: 0 1 7 = null eins sieben.",
+   "ruleFa": "0 null، 1 eins، 2 zwei، 3 drei، 4 vier، 5 fünf، 6 sechs، 7 sieben، 8 acht، 9 neun، 10 zehn. در نمبر تیلفون هر عدد را جدا بگویید.",
+   "type": "match",
+   "pairs": [
+    [
+     "0",
+     "null"
+    ],
+    [
+     "2",
+     "zwei"
+    ],
+    [
+     "3",
+     "drei"
+    ],
+    [
+     "5",
+     "fünf"
+    ],
+    [
+     "6",
+     "sechs"
+    ],
+    [
+     "7",
+     "sieben"
+    ],
+    [
+     "9",
+     "neun"
+    ],
+    [
+     "10",
+     "zehn"
+    ]
+   ],
+   "extra": [
+    "zwölf",
+    "acht"
+   ]
+  },
+  {
+   "id": "e14",
+   "ub": "D 13 · D 14a · Xtra Lesen",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "exam": "A1",
+   "t": "Ein Profil im Kurs-Forum",
+   "h": "Lesen Sie den Text. Richtig oder falsch?",
+   "en": "Read the profile. True (richtig) or false (falsch)?",
+   "fa": "متن را بخوانید. درست یا غلط؟",
+   "rule": "Read each sentence and find the information in the text: name, country, city, languages, study, sport.",
+   "ruleFa": "هر جمله را بخوانید و معلومات را در متن پیدا کنید: نام، کشور، شهر، زبان‌ها، تحصیل و ورزش.",
+   "type": "choice",
+   "lines": true,
+   "text": "Profil: Hallo, ich heiße Omid Karimi. Ich komme aus Afghanistan, aus Mazar. Ich wohne jetzt in Leipzig. Ich studiere Medizin. Ich spreche Dari, Englisch und ein bisschen Deutsch. Ich mache gerne Sport: Ich jogge und ich mache Yoga. Die Handynummer: 0176 5 39 82 40.\n1. Omid kommt aus Kabul. [falsch*|richtig]\n2. Omid wohnt in Leipzig. [richtig*|falsch]\n3. Er studiert Medizin. [richtig*|falsch]\n4. Er spricht sehr gut Deutsch. [falsch*|richtig]\n5. Er macht gerne Sport. [richtig*|falsch]"
+  }
+ ],
+ "listen": [
+  {
+   "id": "L1",
+   "title": "Der erste Tag im Deutschkurs",
+   "sub": "Dialogue · a teacher and a new student (formal)",
+   "lines": [
+    [
+     "T",
+     "Guten Morgen! Ich heiße Anna Becker. Und wie heißen Sie?"
+    ],
+    [
+     "C",
+     "Guten Morgen, Frau Becker. Mein Name ist Rahimi, Farid Rahimi."
+    ],
+    [
+     "T",
+     "Entschuldigung, wie bitte?"
+    ],
+    [
+     "C",
+     "Rahimi. Ich buchstabiere: R-A-H-I-M-I."
+    ],
+    [
+     "T",
+     "Danke, Herr Rahimi. Woher kommen Sie?"
+    ],
+    [
+     "C",
+     "Ich komme aus Afghanistan, aus Herat. Ich wohne jetzt hier in Köln."
+    ],
+    [
+     "T",
+     "Und sprechen Sie Englisch?"
+    ],
+    [
+     "C",
+     "Ja, sehr gut. Und ich spreche ein bisschen Deutsch."
+    ],
+    [
+     "T",
+     "Super! Herzlich willkommen im Deutschkurs!"
+    ]
+   ],
+   "q": [
+    [
+     "Wie heißt der Mann mit Nachnamen?",
+     [
+      "Becker",
+      "Rahimi",
+      "Herat"
+     ],
+     1
+    ],
+    [
+     "Woher kommt Farid?",
+     [
+      "Aus Köln.",
+      "Aus Afghanistan.",
+      "Aus Österreich."
+     ],
+     1
+    ],
+    [
+     "Wo wohnt Farid?",
+     [
+      "In Köln.",
+      "In Herat.",
+      "In Berlin."
+     ],
+     0
+    ],
+    [
+     "Wie spricht Farid Englisch?",
+     [
+      "Ein bisschen.",
+      "Gut.",
+      "Sehr gut."
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "Party im Deutschkurs",
+   "sub": "Dialogue · three students meet (informal)",
+   "lines": [
+    [
+     "I",
+     "Hallo, Jonas! Du, das ist Laila."
+    ],
+    [
+     "J",
+     "Hallo, Laila! Woher kommst du?"
+    ],
+    [
+     "T",
+     "Hi, Jonas. Ich komme aus Afghanistan, aus Kabul. Und du?"
+    ],
+    [
+     "J",
+     "Ich komme aus Österreich, aus Wien. Aber ich wohne in Hamburg."
+    ],
+    [
+     "T",
+     "Ich wohne auch in Hamburg! Sprichst du Englisch?"
+    ],
+    [
+     "J",
+     "Ja, ein bisschen. Und ich spreche gut Spanisch. Und du?"
+    ],
+    [
+     "T",
+     "Ich spreche Dari, Englisch und ein bisschen Deutsch. Und ich studiere Medizin."
+    ],
+    [
+     "J",
+     "Medizin? Super!"
+    ]
+   ],
+   "q": [
+    [
+     "Woher kommt Laila?",
+     [
+      "Aus Kabul.",
+      "Aus Wien.",
+      "Aus Hamburg."
+     ],
+     0
+    ],
+    [
+     "Woher kommt Jonas?",
+     [
+      "Aus Deutschland.",
+      "Aus Österreich.",
+      "Aus Spanien."
+     ],
+     1
+    ],
+    [
+     "Wo wohnen Jonas und Laila?",
+     [
+      "In Wien.",
+      "In Kabul.",
+      "In Hamburg."
+     ],
+     2
+    ],
+    [
+     "Was studiert Laila?",
+     [
+      "Medizin.",
+      "Spanisch.",
+      "Englisch."
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "Ist Nadia da?",
+   "sub": "Phone call · a mobile number and an e-mail address",
+   "lines": [
+    [
+     "C",
+     "Hallo, hier ist Karim. Ist Nadia da?"
+    ],
+    [
+     "T",
+     "Hallo, Karim. Nein, Nadia ist in Berlin. Möchtest du die Handynummer?"
+    ],
+    [
+     "C",
+     "Ja, bitte."
+    ],
+    [
+     "T",
+     "Das ist die null eins sieben sechs, drei acht, fünf null, neun zwei."
+    ],
+    [
+     "C",
+     "Null eins sieben sechs, drei acht, fünf null, neun zwei. Danke! Und die E-Mail-Adresse?"
+    ],
+    [
+     "T",
+     "nadia ät web Punkt de. Ich buchstabiere: N-A-D-I-A."
+    ],
+    [
+     "C",
+     "Danke. Tschüss!"
+    ],
+    [
+     "T",
+     "Bitte. Tschüss, Karim!"
+    ]
+   ],
+   "q": [
+    [
+     "Wer ist am Telefon?",
+     [
+      "Nadia.",
+      "Karim.",
+      "Frau Becker."
+     ],
+     1
+    ],
+    [
+     "Ist Nadia da?",
+     [
+      "Ja.",
+      "Nein."
+     ],
+     1
+    ],
+    [
+     "Wie ist die Handynummer?",
+     [
+      "0176 38 50 92",
+      "0167 38 15 92",
+      "0176 83 50 29"
+     ],
+     0
+    ],
+    [
+     "Wie ist die E-Mail-Adresse?",
+     [
+      "nadia@web.de",
+      "nadia@web.at",
+      "karim@web.de"
+     ],
+     0
+    ]
+   ]
+  }
+ ],
+ "pron": {
+  "title": "Aussprache: ch nach i, e, ä, ö, ü und ch nach a, o, u",
+  "en": "German ch has two sounds. After i, e, ä, ö, ü, after consonants and in -ch at the end of words like ich, it is soft, like a cat hissing [ç]: ich, sprechen, möchte, Österreich. After a, o, u (and au) it is hard, from the back of the throat, like the Dari «خ» [x]: acht, machen, auch, buchstabieren. Listen: soft or hard?",
+  "fa": "حرف‌های ch در آلمانی دو صدا دارند. بعد از i، e، ä، ö، ü صدای نرم دارند، مثل صدای پشک وقتی پف می‌کند: ich، sprechen، möchte، Österreich. بعد از a، o، u و au صدای سخت دارند، مثل حرف «خ» در دری: acht، machen، auch، buchstabieren. گوش کنید: نرم یا سخت؟",
+  "opts": [
+   "[ç] wie ich",
+   "[x] wie acht"
+  ],
+  "items": [
+   [
+    "ich",
+    "[ç] wie ich"
+   ],
+   [
+    "sprechen",
+    "[ç] wie ich"
+   ],
+   [
+    "möchte",
+    "[ç] wie ich"
+   ],
+   [
+    "Österreich",
+    "[ç] wie ich"
+   ],
+   [
+    "Griechenland",
+    "[ç] wie ich"
+   ],
+   [
+    "ein bisschen",
+    "[ç] wie ich"
+   ],
+   [
+    "Zürich",
+    "[ç] wie ich"
+   ],
+   [
+    "acht",
+    "[x] wie acht"
+   ],
+   [
+    "machen",
+    "[x] wie acht"
+   ],
+   [
+    "auch",
+    "[x] wie acht"
+   ],
+   [
+    "buchstabieren",
+    "[x] wie acht"
+   ],
+   [
+    "Nachname",
+    "[x] wie acht"
+   ]
+  ]
+ },
+ "dict": [
+  "Guten Tag, mein Name ist Farid.",
+  "Woher kommen Sie, Frau Becker?",
+  "Ich komme aus Afghanistan, aus Herat.",
+  "Laila wohnt jetzt in Hamburg.",
+  "Sprichst du Deutsch? – Ja, ein bisschen.",
+  "Er spricht sehr gut Englisch."
+ ],
+ "writing": {
+  "task": "Schreiben Sie Ihr Profil für die Internetseite „Deutschkurs A1“ (30–50 Wörter): Wie heißen Sie? Woher kommen Sie? Wo wohnen Sie? Welche Sprachen sprechen Sie? Was machen Sie gerne?",
+  "en": "Write your profile for the website 'Deutschkurs A1' (30–50 words): What's your name? Where are you from? Where do you live? Which languages do you speak? What do you like doing?",
+  "fa": "پروفایل خود را برای ویب‌سایت «Deutschkurs A1» بنویسید، 30 تا 50 کلمه: نام شما چیست؟ از کجا هستید؟ کجا زندگی می‌کنید؟ کدام زبان‌ها را گپ می‌زنید؟ چه کاری را خوش دارید؟",
+  "min": 30,
+  "max": 50,
+  "model": "Hallo, ich heiße Nadia Rahimi. Ich komme aus Afghanistan, aus Kabul. Ich wohne jetzt in Deutschland, in Bremen. Ich spreche Dari, sehr gut Englisch und ein bisschen Deutsch. Ich studiere Medizin. Ich mache gerne Sport: Ich jogge und ich mache Yoga. Tschüss!",
+  "checks": [
+   [
+    "Greeting (Hallo / Guten Tag)",
+    "\\b(hallo|hi|guten tag|guten morgen|guten abend)\\b"
+   ],
+   [
+    "Your name (ich heiße / mein Name ist / ich bin)",
+    "\\b(ich hei(ß|ss)e|mein name ist|ich bin)\\b"
+   ],
+   [
+    "Where you come from (komme aus)",
+    "\\bkomme aus\\b"
+   ],
+   [
+    "Where you live (wohne in)",
+    "\\bwohne\\b[^.!?]*\\bin\\b"
+   ],
+   [
+    "Languages (spreche …)",
+    "\\bspreche\\b"
+   ],
+   [
+    "Something you like doing (gerne)",
+    "\\bgerne?\\b"
+   ]
+  ]
+ },
+ "speaking": [
+  {
+   "task": "Stellen Sie sich im Kurs vor: Name, Herkunft, Wohnort, Sprachen, Hobby (gerne).",
+   "en": "Introduce yourself in the course: name, origin, where you live, languages, something you like doing (gerne).",
+   "fa": "خود را در کورس معرفی کنید: نام، اصلیت، جای زندگی، زبان‌ها و کاری که خوش دارید.",
+   "redemittel": [
+    "Hallo! / Guten Tag!",
+    "Ich heiße … / Mein Name ist …",
+    "Ich komme aus …, aus …",
+    "Ich wohne in …",
+    "Ich spreche … und ein bisschen …",
+    "Ich mache gerne …"
+   ],
+   "model": "Guten Tag! Mein Name ist Karim Noori. Ich komme aus Afghanistan, aus Mazar. Ich wohne jetzt in Deutschland, in Leipzig. Ich spreche Dari und Paschto, gut Englisch und ein bisschen Deutsch. Ich mache gerne Sport. Ich jogge gerne."
+  },
+  {
+   "task": "Stellen Sie eine Person aus Ihrem Kurs vor: Wie heißt sie / er? Woher kommt sie / er? Wo wohnt sie / er? Welche Sprachen spricht sie / er?",
+   "en": "Introduce a person from your course: What's her/his name? Where is she/he from? Where does she/he live? Which languages does she/he speak?",
+   "fa": "یک نفر از کورس خود را معرفی کنید: نام او چیست؟ از کجا است؟ کجا زندگی می‌کند؟ کدام زبان‌ها را گپ می‌زند؟",
+   "redemittel": [
+    "Das ist …",
+    "Sie / Er kommt aus …",
+    "Sie / Er wohnt in …",
+    "Sie / Er spricht …",
+    "Sie / Er studiert … / macht gerne …"
+   ],
+   "model": "Das ist Laila. Sie kommt aus Afghanistan, aus Kabul. Sie wohnt jetzt in Hamburg. Sie spricht Dari, Englisch und ein bisschen Deutsch. Sie studiert Medizin. Und das ist Jonas. Er kommt aus Österreich. Er spricht gut Spanisch."
+  }
+ ],
+ "contrast": [
+  {
+   "de": "Woher kommst du?",
+   "en": "Where are you from?",
+   "fa": "تو از کجا هستی؟",
+   "note": "In Dari the verb comes at the end (… هستی؟). In a German W-question the verb is in position 2, directly after the question word: Woher kommst du? English also needs the verb early (Where are you …).",
+   "noteFa": "در دری فعل در آخر جمله می‌آید: «تو از کجا هستی؟». در سؤال آلمانی فعل در جای دوم، درست بعد از کلمهٔ پرسشی می‌آید: Woher kommst du؟"
+  },
+  {
+   "de": "Sprechen Sie Englisch?",
+   "en": "Do you speak English?",
+   "fa": "شما انگلیسی گپ می‌زنید؟",
+   "note": "Dari makes a yes/no question only with the voice going up; the word order stays the same. German puts the verb in position 1: Sprechen Sie …? English needs the helper verb do. Like Dari «شما», the German Sie is the polite form.",
+   "noteFa": "در دری سؤال بلی یا نه فقط با بلند شدن صدا ساخته می‌شود و ترتیب کلمه‌ها تغییر نمی‌کند. در آلمانی فعل به جای اول می‌رود: Sprechen Sie Englisch؟ مثل «شما» در دری، Sie در آلمانی برای احترام است."
+  }
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Blog",
+   "title": "Hallo, das bin ich!",
+   "text": "Hallo, ich heiße Mina Hashimi. Ich komme aus Afghanistan, aus Herat. Ich wohne jetzt in Deutschland, in Frankfurt.\n\nIch studiere Medizin. Ich spreche Dari, Englisch und ein bisschen Deutsch. Deutsch ist super!\n\nIch mache gerne Sport. Ich jogge, und ich mache Yoga. Und ich liebe Musik.\n\nDas ist Sara. Sie kommt aus Spanien, aus Madrid, und wohnt auch in Frankfurt. Sie spricht Spanisch, Englisch und sehr gut Deutsch.\n\nUnd das ist Tom. Er kommt aus England, aus London. Er wohnt in Berlin und studiert Musik. Er spricht Englisch und gut Deutsch.",
+   "gloss": [
+    [
+     "jetzt",
+     "now",
+     "حالا"
+    ],
+    [
+     "studiere",
+     "I study",
+     "تحصیل می‌کنم"
+    ],
+    [
+     "ein bisschen",
+     "a little",
+     "کمی"
+    ],
+    [
+     "jogge",
+     "I jog",
+     "می‌دوم"
+    ],
+    [
+     "liebe",
+     "I love",
+     "بسیار دوست دارم"
+    ],
+    [
+     "auch",
+     "also, too",
+     "هم"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Mina kommt aus Herat.",
+       true
+      ],
+      [
+       "Mina wohnt in Berlin.",
+       false
+      ],
+      [
+       "Mina spricht ein bisschen Deutsch.",
+       true
+      ],
+      [
+       "Sara kommt aus Italien.",
+       false
+      ],
+      [
+       "Tom studiert Musik.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was macht Mina gerne?",
+       [
+        "Sie spielt Fußball.",
+        "Sie joggt und macht Yoga.",
+        "Sie studiert Musik."
+       ],
+       1
+      ],
+      [
+       "Wer spricht sehr gut Deutsch?",
+       [
+        "Mina.",
+        "Sara.",
+        "Tom."
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wo wohnt Sara?",
+       "in Frankfurt/Frankfurt"
+      ],
+      [
+       "Woher kommt Tom?",
+       "aus England/England/aus London/London"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Forum",
+   "title": "Deutschkurs A1: Wer ist neu?",
+   "text": "Kursleiterin Frau Weber: Hallo und herzlich willkommen im Deutschkurs A1! Wer ist neu? Bitte schreiben Sie: Wie heißen Sie? Woher kommen Sie? Welche Sprachen sprechen Sie?\n\nAhmad: Guten Tag, Frau Weber! Ich heiße Ahmad Sultani. Ich komme aus Afghanistan, aus Kandahar. Ich spreche Paschto, Dari und ein bisschen Englisch. Ich wohne in Mainz. Die Handynummer: 0157 3 88 41 06.\n\nElena: Hallo! Mein Name ist Elena Papadopoulos. Ich komme aus Griechenland, aus Athen. Ich spreche Griechisch und sehr gut Englisch. Ich wohne auch in Mainz. E-Mail: elena.p@web.de\n\nMarek: Hi! Ich bin Marek. Ich komme aus Polen und wohne in Wiesbaden. Ich spreche Polnisch und gut Deutsch. Ich mache gerne Sport. Tschüss!",
+   "gloss": [
+    [
+     "Kursleiterin",
+     "course teacher (female)",
+     "استاد کورس"
+    ],
+    [
+     "herzlich willkommen",
+     "a warm welcome",
+     "خوش آمدید"
+    ],
+    [
+     "neu",
+     "new",
+     "نو"
+    ],
+    [
+     "Welche",
+     "which",
+     "کدام"
+    ],
+    [
+     "schreiben Sie",
+     "write (formal)",
+     "بنویسید"
+    ],
+    [
+     "auch",
+     "also, too",
+     "هم"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Ahmad kommt aus Kandahar.",
+       true
+      ],
+      [
+       "Ahmad spricht sehr gut Englisch.",
+       false
+      ],
+      [
+       "Elena wohnt in Mainz.",
+       true
+      ],
+      [
+       "Marek kommt aus Griechenland.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wer spricht gut Deutsch?",
+       [
+        "Ahmad.",
+        "Elena.",
+        "Marek."
+       ],
+       2
+      ],
+      [
+       "Welche Sprachen spricht Elena?",
+       [
+        "Griechisch und Englisch.",
+        "Polnisch und Deutsch.",
+        "Paschto und Dari."
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wo wohnt Marek?",
+       "in Wiesbaden/Wiesbaden"
+      ],
+      [
+       "Wie heißt Ahmad mit Nachnamen?",
+       "Sultani"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Neu im Deutschkurs",
+  "scene": "Sie sind neu im Deutschkurs. Die Kursleiterin, Frau Becker, spricht mit Ihnen.",
+  "sceneEn": "You are new in the German course. The teacher, Ms Becker, talks to you.",
+  "sceneFa": "شما در کورس آلمانی نو هستید. استاد کورس، خانم بکر، با شما گپ می‌زند.",
+  "turns": [
+   {
+    "p": "Guten Morgen! Ich heiße Anna Becker. Und wie heißen Sie?",
+    "voice": "T",
+    "task": "Greet her and tell her your name.",
+    "taskFa": "سلام بدهید و نام خود را بگویید.",
+    "model": "Guten Morgen, Frau Becker! Mein Name ist Farid Rahimi.",
+    "need": [
+     [
+      "Greeting",
+      "hallo|guten (tag|morgen|abend)"
+     ],
+     [
+      "Your name",
+      "ich hei(ß|ss)e|mein name ist|ich bin"
+     ]
+    ]
+   },
+   {
+    "p": "Entschuldigung, wie bitte?",
+    "voice": "T",
+    "task": "Spell your surname.",
+    "taskFa": "تخلص خود را هجی کنید.",
+    "model": "Ich buchstabiere: R-A-H-I-M-I.",
+    "need": [
+     [
+      "Spelling (Ich buchstabiere / letters)",
+      "buchstabiere|[a-zäöü]\\s*-\\s*[a-zäöü]"
+     ]
+    ]
+   },
+   {
+    "p": "Danke. Woher kommen Sie?",
+    "voice": "T",
+    "task": "Say where you come from (country and city).",
+    "taskFa": "بگویید از کجا هستید، کشور و شهر.",
+    "model": "Ich komme aus Afghanistan, aus Herat.",
+    "need": [
+     [
+      "Origin (komme aus …)",
+      "komme aus|bin aus|^\\s*aus\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Und wo wohnen Sie jetzt?",
+    "voice": "T",
+    "task": "Say where you live now.",
+    "taskFa": "بگویید حالا کجا زندگی می‌کنید.",
+    "model": "Ich wohne jetzt in Köln.",
+    "need": [
+     [
+      "Where you live (wohne in / in …)",
+      "wohne|\\bin [A-ZÄÖÜa-zäöü]"
+     ]
+    ]
+   },
+   {
+    "p": "Sprechen Sie Englisch?",
+    "voice": "T",
+    "task": "Answer with ja or nein and say how well you speak it (ein bisschen, gut, sehr gut).",
+    "taskFa": "با بلی یا نه جواب دهید و بگویید چقدر خوب گپ می‌زنید: کمی، خوب، بسیار خوب.",
+    "model": "Ja, ich spreche gut Englisch. Und ich spreche ein bisschen Deutsch.",
+    "need": [
+     [
+      "Ja or Nein",
+      "\\b(ja|nein)\\b"
+     ],
+     [
+      "How well (ein bisschen / gut / sehr gut)",
+      "bisschen|gut"
+     ]
+    ]
+   },
+   {
+    "p": "Super! Und die Handynummer, bitte?",
+    "voice": "T",
+    "task": "Give your mobile number (say the digits).",
+    "taskFa": "نمبر موبایل خود را بگویید، عدد به عدد.",
+    "model": "Die Handynummer ist null eins sieben sechs, drei, fünf, acht, zwei.",
+    "need": [
+     [
+      "Digits",
+      "null|eins|zwei|drei|vier|fünf|sechs|sieben|acht|neun|\\d"
+     ]
+    ]
+   }
+  ]
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Hallo!"
+  ],
+  [
+   "B",
+   "Deutsch global"
+  ],
+  [
+   "C",
+   "Ich komme aus …"
+  ],
+  [
+   "D",
+   "Englisch, Spanisch …"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1",
+   "ub": "Starten wir! 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Mann oder Frau?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Many first names show if a person is a man (♂) or a woman (♀). Names ending in -a are often female.",
+   "ruleFa": "بسیاری از نام‌ها نشان می‌دهند که شخص مرد ♂ است یا زن ♀. نام‌هایی که به a ختم می‌شوند، اکثراً زنانه هستند.",
+   "type": "choice",
+   "text": "Tom: [♂ Mann*|♀ Frau]\nSara: [♀ Frau*|♂ Mann]\nJonas: [♂ Mann*|♀ Frau]\nMina: [♀ Frau*|♂ Mann]\nOmid: [♂ Mann*|♀ Frau]\nLena: [♀ Frau*|♂ Mann]",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2",
+   "ub": "Starten wir! 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Namen mit Zahlen",
+   "h": "Schreiben Sie die Namen richtig. 4 = a, 1 = i, 0 = o, 3 = e",
+   "en": "Write the names correctly. 4 = a, 1 = i, 0 = o, 3 = e.",
+   "fa": "نام‌ها را درست بنویسید. 4 یعنی a، 1 یعنی i، 0 یعنی o، 3 یعنی e.",
+   "rule": "Names always start with a capital letter.",
+   "ruleFa": "نام‌ها همیشه با حرف کلان شروع می‌شوند.",
+   "type": "gap",
+   "text": "S4r4 → {Sara}\nJ0n4s → {Jonas}\nF4r1d → {Farid}\nM1n4 → {Mina}\nL3n4 → {Lena}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW3",
+   "ub": "Starten wir! 3",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Mein Vorname",
+   "h": "Schreiben Sie Ihren Vornamen in einem Satz: Ich heiße …",
+   "en": "Write your first name in a sentence: Ich heiße …",
+   "fa": "نام خود را در یک جمله بنویسید: Ich heiße …",
+   "rule": "Ich heiße + first name. The verb heißen is written with ß.",
+   "ruleFa": "Ich heiße و بعد نام. فعل heißen با ß نوشته می‌شود.",
+   "type": "write",
+   "model": "Ich heiße Mina.",
+   "min": 2,
+   "max": 10,
+   "checks": [
+    [
+     "Ich heiße …",
+     "\\bich hei(ß|ss)e\\s+\\S+"
+    ]
+   ]
+  },
+  {
+   "id": "ab-SW4a",
+   "ub": "Starten wir! 4a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter im Buchstabensalat",
+   "h": "Finden Sie sechs Wörter. Schreiben Sie sie der Reihe nach.",
+   "en": "Find six words in the letter chain. Write them in order.",
+   "fa": "شش کلمه را در این زنجیرهٔ حروف پیدا کنید و به ترتیب بنویسید.",
+   "rule": "Look for short words you know: hallo, ich, du, wie, Name, heißen.",
+   "ruleFa": "دنبال کلمه‌های کوتاهی بگردید که می‌شناسید: hallo، ich، du، wie، Name، heißen.",
+   "type": "gap",
+   "text": "pxhallotzrichvbmdukqwiexlnameopheißenrt\n1 {hallo} 2 {ich} 3 {du} 4 {wie} 5 {name/Name} 6 {heißen}"
+  },
+  {
+   "id": "ab-SW4b",
+   "ub": "Starten wir! 4b",
+   "sec": "Wortschatz",
+   "tag": "pronomen",
+   "t": "ich, du, Name",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Wie heißt du? – Ich heiße … – Mein Name ist …",
+   "ruleFa": "Wie heißt du؟ یعنی نامت چیست؟ جواب: Ich heiße … یا Mein Name ist …",
+   "type": "gap",
+   "text": "Hallo! Wie heißt {du}?\n{Ich} heiße Farid.\nMein {Name} ist Sara.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A1",
+   "ub": "A 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Buchstaben fehlen",
+   "h": "Ergänzen Sie die Buchstaben.",
+   "en": "Fill in the missing letters.",
+   "fa": "حرف‌های جاافتاده را بنویسید.",
+   "rule": "Wie heißt du? · Ich heiße … · Mein Name ist …: learn the spelling: ei in heißen and mein.",
+   "ruleFa": "املای این جمله‌ها را یاد بگیرید: Wie heißt du، Ich heiße، Mein Name ist. در heißen و mein حرف‌های ei می‌آیند.",
+   "type": "gap",
+   "text": "◆ W{ie} h{ei}ßt d{u}?\n○ {I}ch h{ei}ße Omid.\n◆ H{a}llo! W{ie} h{ei}ßt d{u}?\n○ M{ei}n N{a}m{e} {i}st Lena.",
+   "lines": true
+  },
+  {
+   "id": "ab-A2",
+   "ub": "A 2",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Hallo oder Guten Tag?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Guten Tag is formal (Sie, Frau/Herr + surname). Hallo is informal (du, friends).",
+   "ruleFa": "Guten Tag رسمی است: با Sie و Frau یا Herr. کلمهٔ Hallo غیررسمی است: با du و دوستان.",
+   "type": "choice",
+   "text": "[Guten Tag*|Hallo], Herr Wolf. Wie heißen Sie?\n[Hallo*|Guten Tag], ich bin Tom. Und du?\n[Guten Tag*|Hallo], Frau Bauer!\n[Hallo*|Guten Tag], wie heißt du?\n[Guten Tag*|Hallo], mein Name ist Haidari. Und wie heißen Sie?",
+   "lines": true
+  },
+  {
+   "id": "ab-A3a",
+   "ub": "A 3a",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Fragen und Antworten bauen",
+   "h": "Sortieren Sie die Wörter.",
+   "en": "Put the words in the right order.",
+   "fa": "کلمه‌ها را به ترتیب درست بچینید.",
+   "rule": "In a statement the verb is in position 2: Ich heiße … / Mein Name ist … In a W-question the W-word comes first, then the verb.",
+   "ruleFa": "در جملهٔ خبری فعل در جای دوم است. در سوال با کلمهٔ W، اول کلمهٔ سوالی و بعد فعل می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Frage nach dem Namen (du): Wie …?",
+     "Wie heißt du"
+    ],
+    [
+     "Antwort: Ich …",
+     "Ich heiße Omid"
+    ],
+    [
+     "Antwort: Mein …",
+     "Mein Name ist Lena"
+    ],
+    [
+     "Frage nach dem Namen (Sie): Wie …?",
+     "Wie heißen Sie"
+    ],
+    [
+     "Antwort: Ich …",
+     "Ich bin Sara"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A3b",
+   "ub": "A 3b",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Akzent: Wie heißt du?",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "The stress falls on the important word: in the question on the verb (heißt), in the answer on the name.",
+   "ruleFa": "تکیه روی کلمهٔ مهم است: در سوال روی فعل heißt و در جواب روی نام.",
+   "type": "repeat",
+   "items": [
+    "Wie heißt du?",
+    "Ich heiße Farid.",
+    "Wie heißen Sie?",
+    "Mein Name ist Sara Ahmadi."
+   ]
+  },
+  {
+   "id": "ab-A4a",
+   "ub": "A 4a",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "ist oder heiße?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Mein Name ist … but Ich heiße …. Never: Ich ist / Mein Name heiße.",
+   "ruleFa": "می‌گوییم Mein Name ist … و Ich heiße …. هیچ وقت نگویید Ich ist.",
+   "type": "choice",
+   "text": "Hallo, mein Name [ist*|heiße] Omid.\nGuten Tag, ich [heiße*|ist] Leila Ahmadi.\nHallo, ich [heiße*|ist] Jonas.\nGuten Tag, mein Name [ist*|heiße] Keller, Anna Keller.\nIch [heiße*|ist] Tom. Und du?",
+   "lines": true
+  },
+  {
+   "id": "ab-A4b",
+   "ub": "A 4b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "heißen: ich, du, Sie",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "heißen: ich heiße, du heißt, Sie heißen. The ending changes with the person.",
+   "ruleFa": "صرف heißen: ich heiße، du heißt، Sie heißen. آخر فعل با شخص تغییر می‌کند.",
+   "type": "gap",
+   "text": "ich {heiße}\ndu {heißt}\nSie {heißen}\nLena, wie {heißt} du?\nHerr Wolf, wie {heißen} Sie?",
+   "lines": true
+  },
+  {
+   "id": "ab-A4c",
+   "ub": "A 4c",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "-e, -t oder -en?",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the verb endings.",
+   "fa": "آخر فعل‌ها را بنویسید.",
+   "rule": "ich → -e, du → -t (heiß-t), Sie → -en.",
+   "ruleFa": "برای ich آخر فعل e، برای du آخر فعل t و برای Sie آخر فعل en است.",
+   "type": "gap",
+   "text": "◆ Wie heiß{en} Sie? ○ Wolf, Peter Wolf.\n◆ Wie heiß{t} du? ○ Ich heiß{e} Mina.\n◆ Guten Tag, wie heiß{en} Sie? ○ Ich heiß{e} Anna Keller.",
+   "lines": true
+  },
+  {
+   "id": "ab-A5a",
+   "ub": "A 5a",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "ich, du oder Sie?",
+   "h": "Wer spricht mit wem? Wählen Sie.",
+   "en": "Who is speaking to whom? Choose ich, du or Sie.",
+   "fa": "چه کسی با چه کسی گپ می‌زند؟ ich، du یا Sie را انتخاب کنید.",
+   "rule": "ich = I. du = you (friend, family, child). Sie = you (formal: teacher, boss, strangers).",
+   "ruleFa": "ich یعنی من. du برای دوست، فامیل و طفل است. Sie برای رسمی است: معلم، رئیس و آدم‌های ناآشنا.",
+   "type": "choice",
+   "text": "Ich spreche über mich: [ich*|du|Sie]\nIch spreche mit Tom, mein Freund: [du*|Sie|ich]\nIch spreche mit Frau Bauer, die Lehrerin: [Sie*|du|ich]\nIch spreche mit Mina aus dem Kurs: [du*|Sie|ich]\nIch spreche mit Herrn Wolf, der Chef: [Sie*|du|ich]",
+   "lines": true
+  },
+  {
+   "id": "ab-A5b",
+   "ub": "A 5b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Und wie heißen Sie?",
+   "h": "Schreiben Sie zwei Sätze: Ich heiße … / Mein Name ist …",
+   "en": "Write two sentences about your name: Ich heiße … / Mein Name ist …",
+   "fa": "دو جمله دربارهٔ نام خود بنویسید: Ich heiße … و Mein Name ist …",
+   "rule": "Ich heiße + first name. Mein Name ist + first name and surname.",
+   "ruleFa": "Ich heiße و نام. Mein Name ist و نام و تخلص.",
+   "type": "write",
+   "model": "Ich heiße Omid. Mein Name ist Omid Haidari.",
+   "min": 4,
+   "max": 20,
+   "checks": [
+    [
+     "Ich heiße …",
+     "\\bich hei(ß|ss)e\\s+\\S+"
+    ],
+    [
+     "Mein Name ist …",
+     "\\bmein name ist\\s+\\S+"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A5c",
+   "ub": "A 5c",
+   "sec": "Sprechen",
+   "tag": "fragen",
+   "t": "Die passende Frage",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Look at the answer: Und du? → informal (Wie heißt du?). Surname first or Und Sie? → formal (Wie heißen Sie?).",
+   "ruleFa": "به جواب نگاه کنید: اگر Und du باشد غیررسمی است. اگر اول تخلص بیاید یا Und Sie باشد، رسمی است.",
+   "type": "choice",
+   "text": "◆ [Wie heißen Sie?*|Wie heißt du?] ○ Wolf, Peter Wolf.\n◆ [Wie heißt du?*|Wie heißen Sie?] ○ Lena. Und du?\n◆ [Wie heißen Sie?*|Wie heißt du?] ○ Mein Name ist Keller. Und Sie?\n◆ [Wie heißt du?*|Wie heißen Sie?] ○ Ich bin Omid. Und du?",
+   "lines": true
+  },
+  {
+   "id": "ab-A5d",
+   "ub": "A 5d",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Vorname oder Nachname?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Vorname = first name (Lena). Nachname = surname / family name (Keller).",
+   "ruleFa": "Vorname یعنی نام، مثلاً Lena. Nachname یعنی تخلص، مثلاً Keller.",
+   "type": "choice",
+   "text": "Lena: [Vorname*|Nachname]\nKeller: [Nachname*|Vorname]\nOmid: [Vorname*|Nachname]\nWolf: [Nachname*|Vorname]\nHaidari: [Nachname*|Vorname]\nSara: [Vorname*|Nachname]\nBauer: [Nachname*|Vorname]\nJonas: [Vorname*|Nachname]",
+   "lines": true
+  },
+  {
+   "id": "ab-A6",
+   "ub": "A 6",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Formell oder informell?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Sie, Herr/Frau, Guten Tag → formell. du, Hallo, first names → informell.",
+   "ruleFa": "Sie، Herr، Frau و Guten Tag رسمی هستند. du، Hallo و نام کوچک غیررسمی هستند.",
+   "type": "choice",
+   "text": "Wie heißen Sie? [formell*|informell]\nHallo, ich bin Tom. [informell*|formell]\nGuten Tag, Herr Wolf. [formell*|informell]\nUnd du? [informell*|formell]\nMein Name ist Keller. Und Sie? [formell*|informell]\nWie heißt du? [informell*|formell]",
+   "lines": true
+  },
+  {
+   "id": "ab-A7",
+   "ub": "A 7",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "ei oder ie?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "ei sounds like [ai] (mein, drei). ie is a long [i:] (wie, vier).",
+   "ruleFa": "حروف ei مثل «ای» با آ خوانده می‌شود: mein، drei. حروف ie یک «ی» دراز است: wie، vier.",
+   "type": "choice",
+   "text": "m[ei*|ie]n\nw[ie*|ei]\nh[ei*|ie]ßen\nW[ie*|ei]n\ndr[ei*|ie]\nS[ie*|ei]\nzw[ei*|ie]\nv[ie*|ei]r",
+   "lines": true,
+   "say": [
+    [
+     "C",
+     "mein"
+    ],
+    [
+     "C",
+     "wie"
+    ],
+    [
+     "C",
+     "heißen"
+    ],
+    [
+     "C",
+     "Wien"
+    ],
+    [
+     "C",
+     "drei"
+    ],
+    [
+     "C",
+     "Sie"
+    ],
+    [
+     "C",
+     "zwei"
+    ],
+    [
+     "C",
+     "vier"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A8",
+   "ub": "A 8",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Buchstabensalat: Grüße",
+   "h": "Ordnen Sie die Buchstaben und schreiben Sie das Wort.",
+   "en": "Put the letters in order and write the word.",
+   "fa": "حروف را مرتب کنید و کلمه را بنویسید.",
+   "rule": "Greeting words: Hallo, Guten Morgen, Guten Tag, Guten Abend. Nouns start with a capital letter.",
+   "ruleFa": "کلمه‌های سلام: Hallo، Guten Morgen، Guten Tag، Guten Abend. اسم‌ها با حرف کلان شروع می‌شوند.",
+   "type": "gap",
+   "text": "n e t G u → {Guten}\ng T a → {Tag}\no l l a H → {Hallo}\nn e d b A → {Abend}\ne g o r n M → {Morgen}",
+   "lines": true
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Morgen, Tag oder Abend?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Guten Morgen: until about 10 or 11 o'clock. Guten Tag: during the day. Guten Abend: from about 6 pm.",
+   "ruleFa": "Guten Morgen تا حدود ساعت ۱۰ یا ۱۱ صبح. Guten Tag در طول روز. Guten Abend از حدود ساعت ۶ شام.",
+   "type": "choice",
+   "text": "🌅 7 Uhr: Guten [Morgen*|Tag|Abend]!\n☀️ 13 Uhr: Guten [Tag*|Morgen|Abend]!\n🌙 20 Uhr: Guten [Abend*|Morgen|Tag]!\n🌅 8 Uhr: Guten [Morgen*|Tag|Abend]!\n☀️ 15 Uhr: Guten [Tag*|Morgen|Abend]!\n🌙 21 Uhr: Guten [Abend*|Tag|Morgen]!",
+   "lines": true
+  },
+  {
+   "id": "ab-A10",
+   "ub": "A 10",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Wer sagt was?",
+   "h": "Ergänzen Sie den passenden Gruß.",
+   "en": "Write the right greeting for each situation.",
+   "fa": "برای هر موقعیت سلام مناسب را بنویسید.",
+   "rule": "Friends: Hallo. Formal: Guten Morgen / Guten Tag / Guten Abend, depending on the time.",
+   "ruleFa": "دوستان Hallo می‌گویند. در موقعیت رسمی، نظر به وقت Guten Morgen یا Guten Tag یا Guten Abend می‌گوییم.",
+   "type": "gap",
+   "text": "Zwei Freunde, 16 Uhr: {Hallo}!\nHerr Wolf und Frau Keller, 8 Uhr: {Guten Morgen}!\nFrau Bauer und Herr Haidari, 20 Uhr: {Guten Abend}!\nZwei Kollegen, 14 Uhr: {Guten Tag}!",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A11",
+   "ub": "A 11",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Frau oder Herr?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Frau + surname for a woman, Herr + surname for a man.",
+   "ruleFa": "برای زن Frau و تخلص، برای مرد Herr و تخلص.",
+   "type": "choice",
+   "text": "♀ [Frau*|Herr] Keller\n♂ [Herr*|Frau] Wolf\n♀ [Frau*|Herr] Ahmadi\n♂ [Herr*|Frau] Haidari\n♀ [Frau*|Herr] Bauer",
+   "lines": true
+  },
+  {
+   "id": "ab-A12a",
+   "ub": "A 12a",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Das ist …",
+   "h": "Stellen Sie die Person vor: Das ist …",
+   "en": "Introduce the person: Das ist …",
+   "fa": "شخص را معرفی کنید: Das ist …",
+   "rule": "To introduce someone: Das ist + name. Formal: Das ist Frau/Herr + surname.",
+   "ruleFa": "برای معرفی کسی می‌گوییم Das ist و نام. رسمی: Das ist Frau یا Herr و تخلص.",
+   "type": "build",
+   "items": [
+    [
+     "Guten Tag, Herr Wolf. … (Frau Bauer)",
+     "Das ist Frau Bauer"
+    ],
+    [
+     "Hallo, Lena. … (Omid)",
+     "Das ist Omid"
+    ],
+    [
+     "Guten Abend, Frau Keller. … (Herr Haidari)",
+     "Das ist Herr Haidari"
+    ],
+    [
+     "Hallo, Tom. … (Sara)",
+     "Das ist Sara"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A12b",
+   "ub": "A 12b",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Kleine Dialoge",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Answer a greeting with the same greeting + name. Answer Wie heißt du? with Ich heiße …",
+   "ruleFa": "جواب سلام را با همان سلام و نام بدهید. جواب Wie heißt du می‌شود Ich heiße …",
+   "type": "match",
+   "pairs": [
+    [
+     "Guten Abend, ich heiße Anna Keller.",
+     "Guten Abend, Frau Keller."
+    ],
+    [
+     "Wie heißt du?",
+     "Ich heiße Omid."
+    ],
+    [
+     "Das ist Jonas.",
+     "Hallo, Jonas."
+    ],
+    [
+     "Hallo, ich bin Mina.",
+     "Hallo, Mina. Ich bin Tom."
+    ],
+    [
+     "Guten Tag, das ist Herr Wolf.",
+     "Guten Tag, Herr Wolf."
+    ]
+   ]
+  },
+  {
+   "id": "ab-A13a",
+   "ub": "A 13a",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Dialoge bauen",
+   "h": "Sortieren Sie die Wörter.",
+   "en": "Put the words in the right order.",
+   "fa": "کلمه‌ها را به ترتیب درست بچینید.",
+   "rule": "Verb in position 2 in statements; W-word + verb at the start of a W-question.",
+   "ruleFa": "در جملهٔ خبری فعل در جای دوم است. در سوال، اول کلمهٔ W و بعد فعل می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "◆ Wie …?",
+     "Wie heißen Sie"
+    ],
+    [
+     "○ Mein …",
+     "Mein Name ist Peter Wolf"
+    ],
+    [
+     "◆ Hallo …",
+     "Hallo wie heißt du"
+    ],
+    [
+     "○ Ich …",
+     "Ich heiße Aylin"
+    ],
+    [
+     "◆ Guten Abend …",
+     "Guten Abend wie heißen Sie"
+    ],
+    [
+     "○ Guten Abend …",
+     "Guten Abend ich heiße Keller"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A13b",
+   "ub": "A 13b",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Wo ist der Akzent?",
+   "h": "Hören Sie. Welches Wort hat den Akzent?",
+   "en": "Listen. Which word is stressed?",
+   "fa": "گوش کنید. کدام کلمه تکیه دارد؟",
+   "rule": "New, important information is stressed: the name, the greeting word (Abend, Morgen), the verb in Wie heißt du?",
+   "ruleFa": "معلومات نو و مهم تکیه دارد: نام، کلمهٔ سلام مثل Abend و Morgen، و فعل در Wie heißt du.",
+   "type": "choice",
+   "text": "Guten Abend, Frau Bauer. → [Abend*|Guten|Frau]\nMein Name ist Keller. → [Keller*|Mein|ist]\nWie heißt du? → [heißt*|Wie|du]\nDas ist Omid. → [Omid*|Das|ist]\nGuten Morgen. → [Morgen*|Guten]\nIch heiße Sara. → [Sara*|Ich|heiße]",
+   "lines": true,
+   "say": [
+    [
+     "T",
+     "Guten Abend, Frau Bauer."
+    ],
+    [
+     "C",
+     "Mein Name ist Keller."
+    ],
+    [
+     "T",
+     "Wie heißt du?"
+    ],
+    [
+     "C",
+     "Das ist Omid."
+    ],
+    [
+     "T",
+     "Guten Morgen."
+    ],
+    [
+     "C",
+     "Ich heiße Sara."
+    ]
+   ]
+  },
+  {
+   "id": "ab-B1",
+   "ub": "B 1",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Hören: Grüße",
+   "h": "Hören Sie und ergänzen Sie.",
+   "en": "Listen and fill in the gaps.",
+   "fa": "گوش کنید و جاهای خالی را پر کنید.",
+   "rule": "Guten Tag / Guten Morgen / Hallo: listen for the vowels u, e, a, o.",
+   "ruleFa": "به حرف‌های صدادار گوش کنید: u، e، a، o در Guten Tag، Guten Morgen و Hallo.",
+   "type": "gap",
+   "text": "◆ G{u}t{e}n T{a}g, Herr Haidari.\n○ G{u}t{e}n T{a}g, Frau Bauer.\n◆ H{a}ll{o}, Lena!\n○ H{a}ll{o}, Tom.\n◆ G{u}t{e}n M{o}rg{e}n, Frau Keller.",
+   "lines": true,
+   "say": [
+    [
+     "C",
+     "Guten Tag, Herr Haidari."
+    ],
+    [
+     "T",
+     "Guten Tag, Frau Bauer."
+    ],
+    [
+     "C",
+     "Hallo, Lena!"
+    ],
+    [
+     "T",
+     "Hallo, Tom."
+    ],
+    [
+     "C",
+     "Guten Morgen, Frau Keller."
+    ]
+   ]
+  },
+  {
+   "id": "ab-B2",
+   "ub": "B 2",
+   "sec": "Sprechen",
+   "tag": "praesens",
+   "t": "Wie bitte?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Wie heißen Sie? – Mein Name ist … – Ich buchstabiere: …",
+   "ruleFa": "Wie heißen Sie؟ جواب: Mein Name ist …. برای هجی کردن: Ich buchstabiere.",
+   "type": "gap",
+   "text": "◆ Entschuldigung, wie {heißen} Sie?\n○ Haidari. Mein Name {ist} Omid Haidari.\n◆ Wie bitte?\n○ Haidari. Ich {buchstabiere}: H-A-I-D-A-R-I.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B3a",
+   "ub": "B 3a",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Entschuldigung, danke, bitte",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Entschuldigung = excuse me (before a question). Danke = thank you. Bitte = you're welcome. Wie bitte? = Pardon?",
+   "ruleFa": "Entschuldigung یعنی ببخشید، پیش از سوال. Danke یعنی تشکر. Bitte جواب تشکر است. Wie bitte یعنی ببخشید، چه گفتید؟",
+   "type": "choice",
+   "text": "◆ [Entschuldigung*|Danke], wie heißen Sie? ○ Keller, Anna Keller.\n◆ Ich buchstabiere: K-E-L-L-E-R. ○ [Danke*|Bitte].\n◆ Mein Name ist Haidari. ○ Wie [bitte*|danke]?\n◆ [Entschuldigung*|Bitte], wie heißt du? ○ Mina.\n◆ Danke! ○ [Bitte*|Entschuldigung].",
+   "lines": true
+  },
+  {
+   "id": "ab-B3b",
+   "ub": "B 3b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "heißt oder heißen?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "du heißt, Sie heißen.",
+   "ruleFa": "با du فعل heißt و با Sie فعل heißen می‌آید.",
+   "type": "choice",
+   "text": "Hallo, wie [heißt*|heißen] du?\nEntschuldigung, wie [heißen*|heißt] Sie?\nUnd du? Wie [heißt*|heißen] du?\nGuten Abend, wie [heißen*|heißt] Sie?\nHi, wie [heißt*|heißen] du?",
+   "lines": true
+  },
+  {
+   "id": "ab-B4",
+   "ub": "B 4",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Meinen Namen buchstabieren",
+   "h": "Schreiben Sie: Mein Name ist … Ich buchstabiere: … Sagen Sie es dann laut oder nehmen Sie es mit dem Handy auf.",
+   "en": "Write: Mein Name ist … Ich buchstabiere: … Then say it aloud or record it on your phone.",
+   "fa": "بنویسید: Mein Name ist … Ich buchstabiere: … بعد آن را بلند بگویید یا با موبایل ثبت کنید.",
+   "rule": "Spell with hyphens between the letters: H-A-I-D-A-R-I.",
+   "ruleFa": "حروف را با خط فاصله بنویسید: H-A-I-D-A-R-I.",
+   "type": "write",
+   "model": "Mein Name ist Haidari. Ich buchstabiere: H-A-I-D-A-R-I.",
+   "min": 5,
+   "max": 20,
+   "checks": [
+    [
+     "Mein Name ist …",
+     "\\bmein name ist\\s+\\S+"
+    ],
+    [
+     "Ich buchstabiere",
+     "\\bich buchstabiere\\b"
+    ],
+    [
+     "Letters with hyphens",
+     "[A-Za-zÄÖÜäöü](\\s*-\\s*[A-Za-zÄÖÜäöüß]){2,}"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B5",
+   "ub": "B 5",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Hören: Namen buchstabiert",
+   "h": "Hören Sie die Buchstaben und schreiben Sie den Namen.",
+   "en": "Listen to the letters and write the name.",
+   "fa": "به حروف گوش کنید و نام را بنویسید.",
+   "rule": "German letter names: A = a, E = e, I = i, U = u, W = we, V = fau, Z = zett.",
+   "ruleFa": "نام حروف در آلمانی: A آ، E ای، I ای، U او، W وِه، V فاو، Z تِسِت.",
+   "type": "gap",
+   "text": "1 {Bauer}\n2 {Wolf}\n3 {Haidari}\n4 {Keller}",
+   "lines": true,
+   "say": [
+    [
+     "T",
+     "B. A. U. E. R."
+    ],
+    [
+     "C",
+     "W. O. L. F."
+    ],
+    [
+     "T",
+     "H. A. I. D. A. R. I."
+    ],
+    [
+     "C",
+     "K. E. L. L. E. R."
+    ]
+   ]
+  },
+  {
+   "id": "ab-B6",
+   "ub": "B 6",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Abkürzungen finden",
+   "h": "Finden Sie fünf Abkürzungen. Schreiben Sie sie der Reihe nach.",
+   "en": "Find five abbreviations in the chain. Write them in order.",
+   "fa": "پنج مخفف را در این زنجیره پیدا کنید و به ترتیب بنویسید.",
+   "rule": "Abbreviations are written in capital letters: VW, OK, USA, SMS, DB.",
+   "ruleFa": "مخفف‌ها با حروف کلان نوشته می‌شوند: VW، OK، USA، SMS، DB.",
+   "type": "gap",
+   "text": "VWOKUSASMSDB\n1 {VW} 2 {OK} 3 {USA} 4 {SMS} 5 {DB}"
+  },
+  {
+   "id": "ab-B7",
+   "ub": "B 7",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Hören: Abkürzungen",
+   "h": "Hören Sie und schreiben Sie die Abkürzung. Dann sprechen Sie nach.",
+   "en": "Listen and write the abbreviation. Then say it after the speaker.",
+   "fa": "گوش کنید و مخفف را بنویسید. بعد آن را تکرار کنید.",
+   "rule": "Abbreviations are spoken letter by letter: ZDF = zett-de-ef, WC = we-ze.",
+   "ruleFa": "مخفف‌ها حرف به حرف خوانده می‌شوند.",
+   "type": "gap",
+   "text": "1 {ZDF}\n2 {LKW}\n3 {WC}\n4 {EU}",
+   "lines": true,
+   "say": [
+    [
+     "C",
+     "ZDF"
+    ],
+    [
+     "T",
+     "LKW"
+    ],
+    [
+     "C",
+     "WC"
+    ],
+    [
+     "T",
+     "EU"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B8a",
+   "ub": "B 8a",
+   "sec": "Wortschatz",
+   "tag": "other",
+   "t": "Groß oder klein?",
+   "h": "Schreiben Sie den ersten Buchstaben: groß oder klein?",
+   "en": "Write the first letter: capital or small?",
+   "fa": "حرف اول را بنویسید: کلان یا خورد؟",
+   "rule": "Capital letters: the first word of a sentence, names and nouns (Name, Morgen, Herr, Frau). Small letters: ich, ist, heiße inside a sentence.",
+   "ruleFa": "حرف کلان: کلمهٔ اول جمله، نام‌ها و اسم‌ها مثل Name، Morgen، Herr، Frau. در وسط جمله، فعل‌ها و ich با حرف خورد نوشته می‌شوند.",
+   "type": "gap",
+   "text": "◆ {M}ein {N}ame {i}st {O}mid {H}aidari.\n○ {G}uten {M}orgen, {H}err {H}aidari. {I}ch {h}eiße {A}nna {K}eller.",
+   "lines": true
+  },
+  {
+   "id": "ab-B8b",
+   "ub": "B 8b",
+   "sec": "Wortschatz",
+   "tag": "other",
+   "t": "Welche Buchstaben fehlen?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Special German letters: ß (heißt), ö (hören), ch (ich, Sprache), sch (Deutsch), ei (heißen), ie (wie).",
+   "ruleFa": "حروف خاص آلمانی: ß، ö، ch، sch، ei و ie.",
+   "type": "choice",
+   "text": "Deut[sch*|ch|sh]\ni[ch*|sch|sh]\nh[ei*|ie|ai]ßen\nw[ie*|ei|i]\nh[ö*|o|ü]ren\nhei[ß*|s|z]t\nSpra[ch*|sch|k]e",
+   "lines": true
+  },
+  {
+   "id": "ab-B9",
+   "ub": "B 9",
+   "sec": "Wortschatz",
+   "tag": "other",
+   "t": "Das Alphabet: Vornamen",
+   "h": "Bringen Sie die Vornamen in die alphabetische Reihenfolge.",
+   "en": "Put the first names in alphabetical order.",
+   "fa": "نام‌ها را به ترتیب الفبا بچینید.",
+   "rule": "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z.",
+   "ruleFa": "ترتیب الفبای آلمانی: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z.",
+   "type": "order",
+   "items": [
+    "Aylin",
+    "Ben",
+    "Farid",
+    "Jonas",
+    "Lena",
+    "Mina",
+    "Omid",
+    "Sara"
+   ]
+  },
+  {
+   "id": "ab-B10",
+   "ub": "B 10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Internationale Wörter",
+   "h": "Ordnen Sie die Buchstaben und schreiben Sie das Wort.",
+   "en": "Put the letters in order and write the word.",
+   "fa": "حروف را مرتب کنید و کلمه را بنویسید.",
+   "rule": "Many German words are international: Auto, Bus, Tee, Tomate, Jacke.",
+   "ruleFa": "بسیاری از کلمه‌های آلمانی بین‌المللی هستند: Auto، Bus، Tee، Tomate، Jacke.",
+   "type": "gap",
+   "text": "t o A u → {Auto}\ns u B → {Bus}\ne T e → {Tee}\na t m T o e → {Tomate}\nk c a J e → {Jacke}",
+   "lines": true
+  },
+  {
+   "id": "ab-B11",
+   "ub": "B 11",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "der, das oder die?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Learn every noun with its article: der Tee, das Auto, die Jacke.",
+   "ruleFa": "هر اسم را همراه با حرف تعریفش یاد بگیرید: der Tee، das Auto، die Jacke.",
+   "type": "choice",
+   "text": "[der*|das|die] Tee\n[das*|der|die] Auto\n[die*|der|das] Jacke\n[der*|das|die] Bus\n[das*|der|die] Müsli\n[die*|der|das] Tomate",
+   "lines": true
+  },
+  {
+   "id": "ab-B12",
+   "ub": "B 12",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Welches Wort passt zum Artikel?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "der Computer, der Kaffee · das Bier, das Taxi · die Bluse, die Pizza.",
+   "ruleFa": "der Computer، der Kaffee · das Bier، das Taxi · die Bluse، die Pizza.",
+   "type": "choice",
+   "text": "der [Computer*|Pizza|Taxi]\ndas [Bier*|Bluse|Bus]\ndie [Bluse*|Tee|Auto]\nder [Kaffee*|Jeans|Müsli]\ndas [Taxi*|Jacke|Computer]\ndie [Pizza*|Bus|Bier]",
+   "lines": true
+  },
+  {
+   "id": "ab-B13a",
+   "ub": "B 13a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter ergänzen",
+   "h": "Ergänzen Sie die Buchstaben.",
+   "en": "Fill in the missing letters.",
+   "fa": "حرف‌های جاافتاده را بنویسید.",
+   "rule": "Bluse, Tomate, Jeans, Bier, Jacke, Tee, Bus, Auto.",
+   "ruleFa": "Bluse، Tomate، Jeans، Bier، Jacke، Tee، Bus، Auto.",
+   "type": "gap",
+   "text": "Bl{us}e · To{ma}te · Je{an}s · Bi{er}\nJa{ck}e · T{e}e · Bu{s} · Au{t}o",
+   "lines": true
+  },
+  {
+   "id": "ab-B13b",
+   "ub": "B 13b",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Artikel schreiben",
+   "h": "Schreiben Sie den Artikel: der, das oder die.",
+   "en": "Write the article: der, das or die.",
+   "fa": "حرف تعریف را بنویسید: der، das یا die.",
+   "rule": "der: Kaffee, Computer, Tee, Bus · das: Auto, Taxi, Müsli, Bier · die: Bluse, Tomate, Jacke, Pizza, Jeans (plural).",
+   "ruleFa": "der: Kaffee، Computer، Tee، Bus · das: Auto، Taxi، Müsli، Bier · die: Bluse، Tomate، Jacke، Pizza، Jeans.",
+   "type": "gap",
+   "text": "{der} Computer · {die} Bluse · {das} Bier\n{die} Pizza · {der} Kaffee · {das} Taxi\n{die} Jeans · {das} Müsli · {der} Bus",
+   "lines": true
+  },
+  {
+   "id": "ab-B14",
+   "ub": "B 14",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Was passt nicht?",
+   "h": "Was passt nicht? Wählen Sie das Wort mit dem anderen Artikel.",
+   "en": "Which one doesn't fit? Choose the word with a different article.",
+   "fa": "کدام جور نمی‌آید؟ کلمه‌ای را انتخاب کنید که حرف تعریف دیگری دارد.",
+   "rule": "Three words share one article; one has a different article.",
+   "ruleFa": "سه کلمه یک حرف تعریف دارند و یکی حرف تعریف دیگری دارد.",
+   "type": "choice",
+   "text": "[die Jacke|die Bluse|der Computer*|die Jeans]\n[der Kaffee|das Müsli*|der Tee|der Bus]\n[das Taxi|die Pizza*|das Bier|das Auto]\n[die Tomate|der Tee*|die Pizza|die Jacke]",
+   "lines": true
+  },
+  {
+   "id": "ab-C1",
+   "ub": "C 1",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "das oder das ist?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Das ist + person (Das ist Sara). das + neuter noun (das Auto).",
+   "ruleFa": "برای معرفی شخص: Das ist و نام. برای اسم خنثی: das و اسم، مثل das Auto.",
+   "type": "choice",
+   "text": "[Das ist*|Das] Frau Bauer.\n[das*|das ist] Auto\nHallo, Tom, [das ist*|das] Mina.\n[Das ist*|Das] Herr Haidari.\n[das*|das ist] Müsli",
+   "lines": true
+  },
+  {
+   "id": "ab-C2",
+   "ub": "C 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Länder",
+   "h": "Ergänzen Sie die Buchstaben.",
+   "en": "Fill in the missing letters.",
+   "fa": "حرف‌های جاافتاده را بنویسید.",
+   "rule": "Most countries have no article. die Schweiz has one.",
+   "ruleFa": "بیشتر کشورها حرف تعریف ندارند. اما die Schweiz حرف تعریف دارد.",
+   "type": "gap",
+   "text": "Ö{s}terr{ei}ch · D{eu}tschl{a}nd · Sp{a}n{ie}n · {I}tal{ie}n\ndie Schw{ei}z · Gr{ie}chenl{a}nd · P{o}l{e}n · Afgh{a}n{i}stan",
+   "lines": true
+  },
+  {
+   "id": "ab-C3a",
+   "ub": "C 3a",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "in oder aus?",
+   "h": "Ergänzen Sie in oder aus.",
+   "en": "Fill in in or aus.",
+   "fa": "در جاهای خالی in یا aus بنویسید.",
+   "rule": "kommen aus + country (where you are from). wohnen in + city (where you live).",
+   "ruleFa": "kommen aus و نام کشور: از کجا هستید. wohnen in و نام شهر: کجا زندگی می‌کنید.",
+   "type": "gap",
+   "text": "◆ Hallo, ich bin Omid. Ich komme {aus} Afghanistan. Aber ich wohne {in} Hamburg.\n○ Hallo, ich bin Lena. Ich wohne auch {in} Hamburg. Ich komme {aus} Polen.\n◆ Und das ist Pedro. Er kommt {aus} Spanien.",
+   "lines": true
+  },
+  {
+   "id": "ab-C3b",
+   "ub": "C 3b",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Was hören Sie?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Three ways to say your name: Ich bin … · Ich heiße … · Mein Name ist …",
+   "ruleFa": "سه راه برای گفتن نام: Ich bin، Ich heiße و Mein Name ist.",
+   "type": "choice",
+   "text": "1 [Ich bin …*|Ich heiße …|Mein Name ist …]\n2 [Mein Name ist …*|Ich bin …|Ich heiße …]\n3 [Ich heiße …*|Ich bin …|Mein Name ist …]\n4 [Ich bin …*|Ich heiße …|Mein Name ist …]",
+   "lines": true,
+   "say": [
+    [
+     "C",
+     "Hallo, ich bin Jonas."
+    ],
+    [
+     "T",
+     "Guten Tag, mein Name ist Keller."
+    ],
+    [
+     "C",
+     "Ich heiße Omid. Und du?"
+    ],
+    [
+     "T",
+     "Hi, ich bin Sara."
+    ]
+   ]
+  },
+  {
+   "id": "ab-C4a",
+   "ub": "C 4a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Land und Hauptstadt",
+   "h": "Welche Stadt passt zu welchem Land? Ordnen Sie zu.",
+   "en": "Which city belongs to which country? Match.",
+   "fa": "کدام شهر مربوط به کدام کشور است؟ وصل کنید.",
+   "rule": "Land = country, Stadt = city. Hauptstadt = capital.",
+   "ruleFa": "Land یعنی کشور، Stadt یعنی شهر.",
+   "type": "match",
+   "pairs": [
+    [
+     "Deutschland",
+     "Berlin"
+    ],
+    [
+     "Österreich",
+     "Wien"
+    ],
+    [
+     "die Schweiz",
+     "Bern"
+    ],
+    [
+     "Polen",
+     "Warschau"
+    ],
+    [
+     "Spanien",
+     "Madrid"
+    ],
+    [
+     "Italien",
+     "Rom"
+    ],
+    [
+     "Afghanistan",
+     "Kabul"
+    ],
+    [
+     "Griechenland",
+     "Athen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C4b",
+   "ub": "C 4b",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Noch mehr Länder und Städte",
+   "h": "Schreiben Sie drei Länder und drei Städte. Land: … Stadt: …",
+   "en": "Write three more countries and three more cities. Land: … Stadt: …",
+   "fa": "سه کشور و سه شهر دیگر بنویسید. Land: … Stadt: …",
+   "rule": "Countries and cities start with a capital letter.",
+   "ruleFa": "نام کشورها و شهرها با حرف کلان شروع می‌شود.",
+   "type": "write",
+   "model": "Land: Iran, Frankreich, England. Stadt: Herat, Paris, London.",
+   "min": 4,
+   "max": 30,
+   "checks": [
+    [
+     "Land: …",
+     "land\\s*:\\s*\\S+"
+    ],
+    [
+     "Stadt: …",
+     "stadt\\s*:\\s*\\S+"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C4c",
+   "ub": "C 4c",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Städte: Wo ist der Akzent?",
+   "h": "Hören Sie. Welche Silbe hat den Akzent?",
+   "en": "Listen. Which syllable is stressed?",
+   "fa": "گوش کنید. کدام هجا تکیه دارد؟",
+   "rule": "Capital letters show the stressed syllable. th in Athen sounds like t.",
+   "ruleFa": "حروف کلان هجای دارای تکیه را نشان می‌دهند. th در Athen مثل t خوانده می‌شود.",
+   "type": "choice",
+   "text": "Berlin: [Ber-LIN*|BER-lin]\nHamburg: [HAM-burg*|Ham-BURG]\nMadrid: [Ma-DRID*|MA-drid]\nAthen: [A-THEN*|A-then]\nWarschau: [WAR-schau*|War-SCHAU]\nZürich: [ZÜ-rich*|Zü-RICH]\nLondon: [LON-don*|Lon-DON]",
+   "lines": true,
+   "say": [
+    [
+     "T",
+     "Berlin"
+    ],
+    [
+     "T",
+     "Hamburg"
+    ],
+    [
+     "T",
+     "Madrid"
+    ],
+    [
+     "T",
+     "Athen"
+    ],
+    [
+     "T",
+     "Warschau"
+    ],
+    [
+     "T",
+     "Zürich"
+    ],
+    [
+     "T",
+     "London"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C5a",
+   "ub": "C 5a",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "ich, du, er, sie, Sie",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Talking ABOUT a man: er. ABOUT a woman: sie. Talking TO a friend: du, TO a stranger: Sie.",
+   "ruleFa": "وقتی دربارهٔ یک مرد گپ می‌زنیم er، دربارهٔ یک زن sie. با دوست du و با آدم ناآشنا Sie.",
+   "type": "choice",
+   "text": "Ich spreche über mich: [ich*|du|er]\nIch spreche über Tom: [er*|sie|du]\nIch spreche über Mina: [sie*|er|Sie]\nIch spreche mit Lena, meine Freundin: [du*|Sie|sie]\nIch spreche mit Frau Bauer: [Sie*|du|sie]",
+   "lines": true
+  },
+  {
+   "id": "ab-C5b",
+   "ub": "C 5b",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "er oder sie?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Man → er, woman → sie.",
+   "ruleFa": "مرد → er، زن → sie.",
+   "type": "choice",
+   "text": "Omid → [er*|sie]\nSara → [sie*|er]\nHerr Wolf → [er*|sie]\nFrau Keller → [sie*|er]\nJonas → [er*|sie]\nAylin → [sie*|er]",
+   "lines": true
+  },
+  {
+   "id": "ab-C6",
+   "ub": "C 6",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "er oder sie im Dialog",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Use er for a man and sie for a woman you have just named.",
+   "ruleFa": "برای مردی که نامش را گفتیم er و برای زن sie به کار می‌بریم.",
+   "type": "choice",
+   "text": "◆ Aylin kommt aus Österreich. ○ Ja, und [sie*|er] wohnt in Hamburg.\n◆ Pedro kommt aus Spanien. ○ Ja, aber [er*|sie] wohnt in Wien.\n◆ Und Frau Keller? ○ [Sie*|Er] kommt aus der Schweiz.\n◆ Wohnt Omid in Köln? ○ Nein, [er*|sie] wohnt in Hamburg.\n◆ Und Mina? ○ [Sie*|Er] kommt aus Kabul.",
+   "lines": true
+  },
+  {
+   "id": "ab-C7",
+   "ub": "C 7",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Ich komme aus … und wohne in …",
+   "h": "Sortieren Sie die Wörter.",
+   "en": "Put the words in the right order.",
+   "fa": "کلمه‌ها را به ترتیب درست بچینید.",
+   "rule": "kommen aus + country, wohnen in + city. With und you don't repeat ich.",
+   "ruleFa": "kommen aus و کشور، wohnen in و شهر. بعد از und لازم نیست ich را تکرار کنید.",
+   "type": "build",
+   "items": [
+    [
+     "Polen / Wien: Ich … und …",
+     "Ich komme aus Polen und wohne in Wien"
+    ],
+    [
+     "Afghanistan / Hamburg: Ich … und …",
+     "Ich komme aus Afghanistan und wohne in Hamburg"
+    ],
+    [
+     "Spanien / Bern: Ich … und …",
+     "Ich komme aus Spanien und wohne in Bern"
+    ],
+    [
+     "Italien / Berlin: Ich … und …",
+     "Ich komme aus Italien und wohne in Berlin"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C8",
+   "ub": "C 8",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Wie, Wo oder Woher?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Wie? → name. Wo? → place where you live (in …). Woher? → origin (aus …).",
+   "ruleFa": "Wie برای نام. Wo برای جای زندگی: in. Woher برای اصل و کشور: aus.",
+   "type": "choice",
+   "text": "[Woher*|Wo|Wie] kommst du? – Aus Spanien.\n[Wo*|Woher|Wie] wohnen Sie? – In Köln.\n[Wie*|Wo|Woher] heißt du? – Omid.\n[Woher*|Wo|Wie] kommen Sie? – Aus der Schweiz.\n[Wo*|Woher|Wie] wohnst du? – In Wien.\n[Wie*|Wo|Woher] bitte?",
+   "lines": true
+  },
+  {
+   "id": "ab-C9a",
+   "ub": "C 9a",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Ein Dialog im Kurs",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the dialogue in the right order.",
+   "fa": "گفتگو را به ترتیب درست بچینید.",
+   "rule": "A first meeting: name → origin → place where you live. Und du? passes the question back.",
+   "ruleFa": "اولین ملاقات: نام، بعد کشور، بعد جای زندگی. با Und du همان سوال را از طرف مقابل می‌پرسیم.",
+   "type": "order",
+   "items": [
+    "Hallo, wie heißt du?",
+    "Omid. Und du?",
+    "Ich heiße Lena. Woher kommst du, Omid?",
+    "Aus Afghanistan, aus Herat. Und du?",
+    "Aus Polen. Wo wohnst du?",
+    "In Hamburg. Und du?",
+    "Ich wohne auch in Hamburg."
+   ]
+  },
+  {
+   "id": "ab-C9b",
+   "ub": "C 9b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Verben: kommen, wohnen, heißen, buchstabieren",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "ich -e · du -st · er/sie -t · Sie -en. heißen: du heißt (not heißst).",
+   "ruleFa": "ich با e، du با st، er و sie با t، Sie با en. در heißen: du heißt.",
+   "type": "gap",
+   "text": "ich: {komme} · {wohne} · {heiße} · {buchstabiere}\ndu: {kommst} · {wohnst} · {heißt} · {buchstabierst}\ner/sie: {kommt} · {wohnt} · {heißt} · {buchstabiert}\nSie: {kommen} · {wohnen} · {heißen} · {buchstabieren}",
+   "lines": true
+  },
+  {
+   "id": "ab-C10",
+   "ub": "C 10",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "aus oder aus der?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Most countries: aus (aus Deutschland). Countries with die: aus der (aus der Schweiz, aus der Türkei).",
+   "ruleFa": "بیشتر کشورها: aus. کشورهایی که die دارند: aus der، مثل aus der Schweiz و aus der Türkei.",
+   "type": "choice",
+   "text": "Jonas kommt [aus*|aus der] Deutschland.\nSara kommt [aus der*|aus] Schweiz.\nOmid kommt [aus*|aus der] Afghanistan.\nAylin kommt [aus der*|aus] Türkei.\nFrau Keller kommt [aus*|aus der] Österreich.",
+   "lines": true
+  },
+  {
+   "id": "ab-C11",
+   "ub": "C 11",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Mein Profil",
+   "h": "Schreiben Sie Ihr Profil: Ich heiße … Ich komme aus … Ich wohne in …",
+   "en": "Write your profile: Ich heiße … Ich komme aus … Ich wohne in …",
+   "fa": "پروفایل خود را بنویسید: Ich heiße … Ich komme aus … Ich wohne in …",
+   "rule": "Three sentences, verb in position 2: Ich heiße / komme aus / wohne in.",
+   "ruleFa": "سه جمله، فعل در جای دوم: Ich heiße، Ich komme aus، Ich wohne in.",
+   "type": "write",
+   "model": "Ich heiße Mina Rahimi. Ich komme aus Afghanistan, aus Kabul. Ich wohne in Köln.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "Ich heiße …",
+     "\\bich hei(ß|ss)e\\s+\\S+"
+    ],
+    [
+     "Ich komme aus …",
+     "\\bich komme aus\\s+\\S+"
+    ],
+    [
+     "Ich wohne in …",
+     "\\bich wohne in\\s+\\S+"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C12",
+   "ub": "C 12",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Die richtige Endung",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the verb endings.",
+   "fa": "آخر فعل‌ها را بنویسید.",
+   "rule": "ich -e, du -st (heißt: only -t), er/sie -t, Sie -en.",
+   "ruleFa": "ich با e، du با st، در heißt فقط t. er و sie با t، Sie با en.",
+   "type": "gap",
+   "text": "◆ Woher komm{st} du? ○ Ich komm{e} aus Afghanistan.\n◆ Und wo wohn{st} du? ○ Ich wohn{e} in Köln.\n◆ Wie heiß{t} du? ○ Farid. Ich buchstabier{e}: F-A-R-I-D.\n◆ Wo wohn{en} Sie? ○ Ich wohn{e} in Wien.\n◆ Woher komm{t} sie? ○ Sie komm{t} aus Polen.",
+   "lines": true
+  },
+  {
+   "id": "ab-C13a",
+   "ub": "C 13a",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Verben in der richtigen Form",
+   "h": "Ergänzen Sie die Verben in der richtigen Form.",
+   "en": "Write the verbs in the correct form.",
+   "fa": "فعل‌ها را به شکل درست بنویسید.",
+   "rule": "sein: ich bin, du bist, er/sie ist, Sie sind. Regular verbs: ich -e, du -st, er/sie -t, Sie -en.",
+   "ruleFa": "sein: ich bin، du bist، er و sie ist، Sie sind. فعل‌های باقاعده: ich با e، du با st، er و sie با t، Sie با en.",
+   "type": "gap",
+   "text": "Omid: Lena, das {ist} Jonas. (sein)\nLena: Hallo, Jonas. Woher {kommst} du? (kommen)\nJonas: Aus Österreich. Ich {wohne} in Hamburg. Und du? (wohnen)\nLena: Ich {komme} aus Polen. (kommen)\nFrau Bauer: Woher {kommen} Sie, Herr Haidari? (kommen)\nHerr Haidari: Aus Afghanistan.\nFrau Bauer: Und wo {wohnen} Sie? (wohnen)",
+   "lines": true
+  },
+  {
+   "id": "ab-C13b",
+   "ub": "C 13b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Über Personen schreiben",
+   "h": "Schreiben Sie über Omid (Afghanistan, Hamburg) und Sara (Spanien, Wien).",
+   "en": "Write about Omid (Afghanistan, Hamburg) and Sara (Spain, Vienna).",
+   "fa": "دربارهٔ Omid از افغانستان، ساکن هامبورگ، و Sara از اسپانیا، ساکن وین بنویسید.",
+   "rule": "Er heißt … / Sie heißt … · kommt aus … · wohnt in …",
+   "ruleFa": "Er heißt یا Sie heißt، بعد kommt aus و wohnt in.",
+   "type": "write",
+   "model": "Er heißt Omid. Er kommt aus Afghanistan. Er wohnt in Hamburg. Sie heißt Sara. Sie kommt aus Spanien. Sie wohnt in Wien.",
+   "min": 12,
+   "max": 50,
+   "checks": [
+    [
+     "Er heißt Omid",
+     "\\ber hei(ß|ss)t omid"
+    ],
+    [
+     "kommt aus Afghanistan",
+     "kommt aus afghanistan"
+    ],
+    [
+     "wohnt in Hamburg",
+     "wohnt in hamburg"
+    ],
+    [
+     "Sie heißt Sara",
+     "\\bsie hei(ß|ss)t sara"
+    ],
+    [
+     "kommt aus Spanien",
+     "kommt aus spanien"
+    ],
+    [
+     "wohnt in Wien",
+     "wohnt in wien"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C14",
+   "ub": "C 14",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Fragen und Antworten bauen",
+   "h": "Sortieren Sie die Wörter.",
+   "en": "Put the words in the right order.",
+   "fa": "کلمه‌ها را به ترتیب درست بچینید.",
+   "rule": "W-question: W-word – verb – subject. Answer: subject – verb – rest.",
+   "ruleFa": "سوال W: کلمهٔ سوالی، فعل، فاعل. جواب: فاعل، فعل، باقی جمله.",
+   "type": "build",
+   "items": [
+    [
+     "◆ Woher …?",
+     "Woher kommen Sie"
+    ],
+    [
+     "○ Ich … (Türkei)",
+     "Ich komme aus der Türkei"
+    ],
+    [
+     "◆ Und wo …?",
+     "Und wo wohnen Sie"
+    ],
+    [
+     "○ Ich … (Berlin)",
+     "Ich wohne in Berlin"
+    ],
+    [
+     "◆ Woher …? (du)",
+     "Woher kommst du"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C15a",
+   "ub": "C 15a",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Wer ist das?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Wer? asks about a person. Woher? asks about the origin.",
+   "ruleFa": "Wer دربارهٔ شخص می‌پرسد. Woher دربارهٔ اصل و کشور می‌پرسد.",
+   "type": "gap",
+   "text": "◆ {Wer} ist das? ○ Das ist Albert Einstein.\n◆ {Woher} kommt er? ○ Er {kommt} aus Deutschland.\n◆ Und {wer} ist das? ○ Das {ist} Wolfgang Amadeus Mozart.\n◆ {Woher} kommt er? ○ Aus Österreich.",
+   "lines": true
+  },
+  {
+   "id": "ab-C15b",
+   "ub": "C 15b",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Satzmelodie",
+   "h": "Hören und wiederholen Sie. Achten Sie auf die Melodie.",
+   "en": "Listen and repeat. Pay attention to the melody.",
+   "fa": "گوش کنید و تکرار کنید. به آهنگ جمله دقت کنید.",
+   "rule": "W-questions and statements go down at the end (↘). Stress the important word.",
+   "ruleFa": "در سوال W و جملهٔ خبری، صدا در آخر پایین می‌رود. کلمهٔ مهم را با تکیه بگویید.",
+   "type": "repeat",
+   "items": [
+    "Wie heißen Sie?",
+    "Mein Name ist Peter Wolf.",
+    "Woher kommst du?",
+    "Aus Afghanistan.",
+    "Und wo wohnst du?",
+    "In Hamburg."
+   ]
+  },
+  {
+   "id": "ab-D1",
+   "ub": "D 1",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Zwei Stars",
+   "h": "Schreiben Sie über zwei Stars: Wer ist das? Woher kommt er/sie? Wo wohnt er/sie?",
+   "en": "Write about two famous people: Who is it? Where is he/she from? Where does he/she live?",
+   "fa": "دربارهٔ دو شخص مشهور بنویسید: کیست؟ از کجاست؟ کجا زندگی می‌کند؟",
+   "rule": "Das ist … Er/Sie kommt aus … Er/Sie wohnt in …",
+   "ruleFa": "Das ist …، بعد Er یا Sie kommt aus … و Er یا Sie wohnt in …",
+   "type": "write",
+   "model": "Das ist Lionel Messi. Er kommt aus Argentinien. Er wohnt in Miami. Das ist Shakira. Sie kommt aus Kolumbien. Sie wohnt in Miami.",
+   "min": 12,
+   "max": 50,
+   "checks": [
+    [
+     "Das ist …",
+     "\\bdas ist\\s+\\S+"
+    ],
+    [
+     "er/sie kommt aus … (2×)",
+     "(er|sie) kommt aus[\\s\\S]*(er|sie) kommt aus"
+    ],
+    [
+     "wohnt in …",
+     "\\bwohnt in\\s+\\S+"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D2",
+   "ub": "D 2",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Satzteile verbinden",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Yes/no questions start with the verb: Sprichst du …? Bist du …? Wohnst du …?",
+   "ruleFa": "سوال بلی و نخیر با فعل شروع می‌شود: Sprichst du؟ Bist du؟ Wohnst du؟",
+   "type": "match",
+   "pairs": [
+    [
+     "Ich bin Lehrerin in Hamburg",
+     "und spreche Deutsch und Dari."
+    ],
+    [
+     "Sprichst",
+     "du Englisch?"
+    ],
+    [
+     "Bist",
+     "du Studentin?"
+    ],
+    [
+     "Wohnst",
+     "du in Berlin?"
+    ],
+    [
+     "Ich komme aus Spanien,",
+     "aber ich wohne in Wien."
+    ]
+   ]
+  },
+  {
+   "id": "ab-D3",
+   "ub": "D 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Sprachen auf Deutsch",
+   "h": "Wie heißen die Sprachen auf Deutsch?",
+   "en": "What are these languages called in German?",
+   "fa": "نام این زبان‌ها به آلمانی چیست؟",
+   "rule": "Many languages end in -isch: Italienisch, Türkisch, Arabisch, Russisch. Exception: Deutsch, Dari.",
+   "ruleFa": "نام بسیاری از زبان‌ها به isch ختم می‌شود: Italienisch، Türkisch، Arabisch، Russisch. اما Deutsch و Dari نه.",
+   "type": "gap",
+   "text": "Italian → {Italienisch}\nFrench → {Französisch}\nPersian → {Persisch}\nTurkish → {Türkisch}\nArabic → {Arabisch}\nRussian → {Russisch}",
+   "lines": true
+  },
+  {
+   "id": "ab-D4",
+   "ub": "D 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Sprachen suchen",
+   "h": "Finden Sie fünf Sprachen. Schreiben Sie sie der Reihe nach.",
+   "en": "Find five languages in the chain. Write them in order.",
+   "fa": "پنج زبان را در این زنجیره پیدا کنید و به ترتیب بنویسید.",
+   "rule": "Languages start with a capital letter: Dari, Englisch, Polnisch …",
+   "ruleFa": "نام زبان‌ها با حرف کلان شروع می‌شود.",
+   "type": "gap",
+   "text": "XDARIQENGLISCHMPOLNISCHZRUSSISCHKTÜRKISCHW\n1 {Dari} 2 {Englisch} 3 {Polnisch} 4 {Russisch} 5 {Türkisch}"
+  },
+  {
+   "id": "ab-D5",
+   "ub": "D 5",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Land und Sprache",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Afghanistan → Dari, Polen → Polnisch, Spanien → Spanisch, Griechenland → Griechisch, Italien → Italienisch.",
+   "ruleFa": "افغانستان → Dari، پولند → Polnisch، هسپانیه → Spanisch، یونان → Griechisch، ایتالیا → Italienisch.",
+   "type": "gap",
+   "text": "◆ Sprechen Sie Dari? ○ Ja, ich komme aus {Afghanistan}.\n◆ Sprechen Sie Polnisch? ○ Ja, ich komme aus {Polen}.\n◆ Sprichst du {Spanisch}? ○ Ja, ich komme aus Spanien.\n◆ Sprichst du {Griechisch}? ○ Ja, ich komme aus Griechenland.\n◆ Sprechen Sie {Italienisch}? ○ Ja, ich komme aus Italien.",
+   "lines": true
+  },
+  {
+   "id": "ab-D6a",
+   "ub": "D 6a",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "kommen, sprechen, sein",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "sprechen changes e → i with du and er/sie: du sprichst, er spricht. sein is irregular: bin, bist, ist, sind.",
+   "ruleFa": "در sprechen با du و er حرف e به i تبدیل می‌شود: du sprichst، er spricht. فعل sein بی‌قاعده است: bin، bist، ist، sind.",
+   "type": "gap",
+   "text": "ich: {komme} · {spreche} · {bin}\ndu: {kommst} · {sprichst} · {bist}\ner/sie: {kommt} · {spricht} · {ist}\nSie: {kommen} · {sprechen} · {sind}",
+   "lines": true
+  },
+  {
+   "id": "ab-D6b",
+   "ub": "D 6b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "e oder i?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "sprechen: ich spreche, du sprichst, er/sie spricht, Sie sprechen.",
+   "ruleFa": "sprechen: ich spreche، du sprichst، er و sie spricht، Sie sprechen.",
+   "type": "choice",
+   "text": "Spr[e*|i]chen Sie Dari?\nEr spr[i*|e]cht Englisch.\nSpr[i*|e]chst du Türkisch?\nSpr[i*|e]cht sie Griechisch?\nIch spr[e*|i]che Polnisch.\nSpr[e*|i]chen Sie Russisch?",
+   "lines": true,
+   "say": [
+    [
+     "T",
+     "Sprechen Sie Dari?"
+    ],
+    [
+     "C",
+     "Er spricht Englisch."
+    ],
+    [
+     "T",
+     "Sprichst du Türkisch?"
+    ],
+    [
+     "C",
+     "Spricht sie Griechisch?"
+    ],
+    [
+     "T",
+     "Ich spreche Polnisch."
+    ],
+    [
+     "C",
+     "Sprechen Sie Russisch?"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D6c",
+   "ub": "D 6c",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Fragen mit der richtigen Verbform",
+   "h": "Bauen Sie Fragen. Das Verb steht schon in der richtigen Form.",
+   "en": "Build questions. The verb is already in the right form.",
+   "fa": "سوال بسازید. فعل به شکل درست داده شده است.",
+   "rule": "Yes/no question: verb first. W-question: W-word, then verb.",
+   "ruleFa": "سوال بلی و نخیر: اول فعل. سوال W: اول کلمهٔ سوالی، بعد فعل.",
+   "type": "build",
+   "items": [
+    [
+     "sein / aus Wien / du?",
+     "Bist du aus Wien"
+    ],
+    [
+     "kommen / aus der Türkei / Sie?",
+     "Kommen Sie aus der Türkei"
+    ],
+    [
+     "sprechen / sie / Dari?",
+     "Spricht sie Dari"
+    ],
+    [
+     "wohnen / Wo / du?",
+     "Wo wohnst du"
+    ],
+    [
+     "kommen / Woher / er?",
+     "Woher kommt er"
+    ],
+    [
+     "sein / Lehrerin / Sie?",
+     "Sind Sie Lehrerin"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D6d",
+   "ub": "D 6d",
+   "sec": "Hören",
+   "tag": "praesens",
+   "t": "spreche, spricht oder sprichst?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "spreche [ç-e], spricht [ç-t], sprichst [ç-st]: listen to the end of the word.",
+   "ruleFa": "به آخر کلمه گوش کنید: spreche، spricht، sprichst.",
+   "type": "choice",
+   "text": "1 [sprichst*|spricht|spreche]\n2 [spreche*|spricht|sprichst]\n3 [spricht*|sprichst|spreche]\n4 [sprichst*|spreche|spricht]\n5 [spricht*|spreche|sprichst]",
+   "lines": true,
+   "say": [
+    [
+     "C",
+     "sprichst"
+    ],
+    [
+     "C",
+     "spreche"
+    ],
+    [
+     "C",
+     "spricht"
+    ],
+    [
+     "C",
+     "sprichst"
+    ],
+    [
+     "C",
+     "spricht"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D7a",
+   "ub": "D 7a",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Ja-/Nein-Fragen",
+   "h": "Bauen Sie die Frage zur Antwort.",
+   "en": "Build the question for the answer.",
+   "fa": "برای جواب، سوال بسازید.",
+   "rule": "Yes/no questions start with the verb: Bist du …? Sprichst du …?",
+   "ruleFa": "سوال بلی و نخیر با فعل شروع می‌شود.",
+   "type": "build",
+   "items": [
+    [
+     "? – Ja, ich bin Lehrer.",
+     "Bist du Lehrer"
+    ],
+    [
+     "? – Ja, ich spreche Dari.",
+     "Sprichst du Dari"
+    ],
+    [
+     "? – Ja, ich bin aus Polen. (Sie)",
+     "Sind Sie aus Polen"
+    ],
+    [
+     "? – Ja, ich komme aus Wien. (Sie)",
+     "Kommen Sie aus Wien"
+    ],
+    [
+     "? – Ja, sie wohnt in Köln.",
+     "Wohnt sie in Köln"
+    ],
+    [
+     "? – Ja, er heißt Jonas.",
+     "Heißt er Jonas"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D7b",
+   "ub": "D 7b",
+   "sec": "Grammatik",
+   "tag": "negation",
+   "t": "Antworten mit nein",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Nein, + new information. The verb form matches the person: ich bin, ich spreche, sie wohnt.",
+   "ruleFa": "Nein و بعد معلومات نو. شکل فعل مطابق شخص است: ich bin، ich spreche، sie wohnt.",
+   "type": "gap",
+   "text": "◆ Bist du Lehrer? ○ Nein, ich {bin} Student.\n◆ Sprichst du Dari? ○ Nein, ich {spreche} Paschtu.\n◆ Kommen Sie aus Wien? ○ Nein, ich {komme} aus Graz.\n◆ Wohnt sie in Köln? ○ Nein, sie {wohnt} in Bonn.\n◆ Heißt er Jonas? ○ Nein, er {heißt} Tim.",
+   "lines": true
+  },
+  {
+   "id": "ab-D8",
+   "ub": "D 8",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wie gut?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "ein bisschen 🙂 < gut 🙂🙂 < sehr gut 🙂🙂🙂",
+   "ruleFa": "ein bisschen یعنی کمی، gut یعنی خوب، sehr gut یعنی بسیار خوب.",
+   "type": "choice",
+   "text": "Ich spreche 🙂🙂🙂 [sehr gut*|gut|ein bisschen] Deutsch.\nIch spreche 🙂 [ein bisschen*|gut|sehr gut] Deutsch.\nIch spreche 🙂🙂 [gut*|ein bisschen|sehr gut] Deutsch.",
+   "lines": true
+  },
+  {
+   "id": "ab-D9a",
+   "ub": "D 9a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "ein bisschen, gut oder sehr gut?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "ein bisschen 🙂 · gut 🙂🙂 · sehr gut 🙂🙂🙂",
+   "ruleFa": "ein bisschen، gut و sehr gut.",
+   "type": "choice",
+   "text": "Omid spricht 🙂🙂🙂 [sehr gut*|gut|ein bisschen] Dari.\nLena spricht 🙂 [ein bisschen*|gut|sehr gut] Englisch.\nPedro spricht 🙂🙂 [gut*|sehr gut|ein bisschen] Deutsch.\nAylin spricht 🙂🙂🙂 [sehr gut*|ein bisschen|gut] Türkisch.\nTom spricht 🙂 [ein bisschen*|sehr gut|gut] Spanisch.\nMina spricht 🙂🙂 [gut*|ein bisschen|sehr gut] Englisch.",
+   "lines": true
+  },
+  {
+   "id": "ab-D9b",
+   "ub": "D 9b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Über mich",
+   "h": "Schreiben Sie für die Kurs-Website: heißen, kommen, wohnen, sprechen.",
+   "en": "Write for the course website: name, origin, where you live, languages.",
+   "fa": "برای ویب‌سایت کورس بنویسید: نام، کشور، جای زندگی و زبان‌ها.",
+   "rule": "Ich heiße … Ich komme aus … Ich wohne in … Ich spreche …",
+   "ruleFa": "Ich heiße، Ich komme aus، Ich wohne in، Ich spreche.",
+   "type": "write",
+   "model": "Ich heiße Farid. Ich komme aus Afghanistan. Ich wohne in Köln. Ich spreche Dari, Paschtu und ein bisschen Deutsch.",
+   "min": 12,
+   "max": 50,
+   "checks": [
+    [
+     "Ich heiße …",
+     "\\bich hei(ß|ss)e\\s+\\S+"
+    ],
+    [
+     "Ich komme aus …",
+     "\\bich komme aus\\s+\\S+"
+    ],
+    [
+     "Ich wohne in …",
+     "\\bich wohne in\\s+\\S+"
+    ],
+    [
+     "Ich spreche …",
+     "\\bich spreche\\s+\\S+"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D9c",
+   "ub": "D 9c",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Nein, aber …",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Nein, aber + other person + verb with -t: Nein, aber Omid wohnt in Bonn.",
+   "ruleFa": "Nein, aber و نام شخص دیگر و فعل با t.",
+   "type": "gap",
+   "text": "◆ Wohnst du in Bonn? (Omid) ○ Nein, aber {Omid} {wohnt} in Bonn.\n◆ Sprichst du Türkisch? (Aylin) ○ Nein, aber {Aylin} {spricht} Türkisch.\n◆ Kommst du aus Polen? (Lena) ○ Nein, aber {Lena} {kommt} aus Polen.\n◆ Bist du Lehrer? (Herr Wolf) ○ Nein, aber {Herr Wolf} {ist} Lehrer.",
+   "lines": true
+  },
+  {
+   "id": "ab-D9d",
+   "ub": "D 9d",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Mein Freund / meine Freundin",
+   "h": "Schreiben Sie über einen Freund oder eine Freundin: heißen, kommen, wohnen, sprechen.",
+   "en": "Write about a friend: name, origin, where he/she lives, languages.",
+   "fa": "دربارهٔ یک دوست بنویسید: نام، کشور، جای زندگی و زبان‌ها.",
+   "rule": "Er/Sie heißt … kommt aus … wohnt in … spricht …",
+   "ruleFa": "Er یا Sie و بعد heißt، kommt aus، wohnt in، spricht.",
+   "type": "write",
+   "model": "Sie heißt Aylin. Sie kommt aus der Türkei. Sie wohnt in Köln. Sie spricht Türkisch, Deutsch und Englisch.",
+   "min": 12,
+   "max": 50,
+   "checks": [
+    [
+     "… heißt …",
+     "\\b(er|sie) hei(ß|ss)t\\s+\\S+"
+    ],
+    [
+     "… kommt aus …",
+     "\\b(er|sie) kommt aus\\s+\\S+"
+    ],
+    [
+     "… wohnt in …",
+     "\\b(er|sie) wohnt in\\s+\\S+"
+    ],
+    [
+     "… spricht …",
+     "\\b(er|sie) spricht\\s+\\S+"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D10a",
+   "ub": "D 10a",
+   "sec": "Wortschatz",
+   "tag": "zahlen",
+   "t": "Zahlen suchen",
+   "h": "Finden Sie die Zahlen von eins bis zehn.",
+   "en": "Find the numbers from one to ten.",
+   "fa": "عددهای یک تا ده را پیدا کنید.",
+   "rule": "eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn.",
+   "ruleFa": "eins، zwei، drei، vier، fünf، sechs، sieben، acht، neun، zehn.",
+   "type": "gap",
+   "text": "QEINSXZWEIDREIKVIERFÜNFPSECHSSIEBENTACHTNEUNYZEHN\n{eins} · {zwei} · {drei} · {vier} · {fünf} · {sechs} · {sieben} · {acht} · {neun} · {zehn}"
+  },
+  {
+   "id": "ab-D10b",
+   "ub": "D 10b",
+   "sec": "Hören",
+   "tag": "zahlen",
+   "t": "Fußball: Ergebnisse",
+   "h": "Hören Sie die Ergebnisse und schreiben Sie die Zahlen.",
+   "en": "Listen to the football results and write the numbers.",
+   "fa": "به نتیجه‌های فوتبال گوش کنید و عددها را بنویسید.",
+   "rule": "3 : 1 is read drei zu eins.",
+   "ruleFa": "نتیجهٔ ۳ : ۱ خوانده می‌شود drei zu eins.",
+   "type": "gap",
+   "text": "Köln {3/drei} : {1/eins} Bremen\nStuttgart {0/null} : {2/zwei} Freiburg\nFrankfurt {4/vier} : {4/vier} Leipzig\nBerlin {5/fünf} : {0/null} Mainz",
+   "lines": true,
+   "say": [
+    [
+     "C",
+     "Köln gegen Bremen: drei zu eins."
+    ],
+    [
+     "C",
+     "Stuttgart gegen Freiburg: null zu zwei."
+    ],
+    [
+     "C",
+     "Frankfurt gegen Leipzig: vier zu vier."
+    ],
+    [
+     "C",
+     "Berlin gegen Mainz: fünf zu null."
+    ]
+   ]
+  },
+  {
+   "id": "ab-D11a",
+   "ub": "D 11a",
+   "sec": "Wortschatz",
+   "tag": "zahlen",
+   "t": "Zahl und Wort",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "0 null · 1 eins · 2 zwei · 3 drei · 4 vier · 5 fünf · 6 sechs · 7 sieben · 8 acht · 9 neun · 10 zehn.",
+   "ruleFa": "۰ null، ۱ eins، ۲ zwei، ۳ drei، ۴ vier، ۵ fünf، ۶ sechs، ۷ sieben، ۸ acht، ۹ neun، ۱۰ zehn.",
+   "type": "match",
+   "pairs": [
+    [
+     "sieben",
+     "7"
+    ],
+    [
+     "null",
+     "0"
+    ],
+    [
+     "neun",
+     "9"
+    ],
+    [
+     "zwei",
+     "2"
+    ],
+    [
+     "sechs",
+     "6"
+    ],
+    [
+     "zehn",
+     "10"
+    ],
+    [
+     "vier",
+     "4"
+    ],
+    [
+     "acht",
+     "8"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D11b",
+   "ub": "D 11b",
+   "sec": "Wortschatz",
+   "tag": "zahlen",
+   "t": "Zahlen ergänzen",
+   "h": "Ergänzen Sie die Buchstaben.",
+   "en": "Fill in the missing letters.",
+   "fa": "حرف‌های جاافتاده را بنویسید.",
+   "rule": "ei: eins, zwei, drei · ie: vier, sieben · eu: neun · ü: fünf.",
+   "ruleFa": "ei در eins، zwei، drei · ie در vier، sieben · eu در neun · ü در fünf.",
+   "type": "gap",
+   "text": "1 {ei}ns · 2 zw{ei} · 3 dr{ei} · 4 v{ie}r · 5 f{ü}nf\n6 s{e}chs · 7 s{ie}ben · 8 {a}cht · 9 n{eu}n · 10 z{e}hn",
+   "lines": true
+  },
+  {
+   "id": "ab-D12a",
+   "ub": "D 12a",
+   "sec": "Hören",
+   "tag": "zahlen",
+   "t": "Hören: Telefonnummern",
+   "h": "Hören Sie und schreiben Sie die Telefonnummer (ohne Leerzeichen).",
+   "en": "Listen and write the phone number (no spaces).",
+   "fa": "گوش کنید و شمارهٔ تیلفون را بدون فاصله بنویسید.",
+   "rule": "Phone numbers are read digit by digit: null, eins, sieben …",
+   "ruleFa": "شمارهٔ تیلفون عدد به عدد خوانده می‌شود.",
+   "type": "gap",
+   "text": "1 {0176523}\n2 {0302918}\n3 {0699405}",
+   "lines": true,
+   "say": [
+    [
+     "T",
+     "Meine Nummer ist: null, eins, sieben, sechs, fünf, zwei, drei."
+    ],
+    [
+     "C",
+     "Die Nummer ist: null, drei, null, zwei, neun, eins, acht."
+    ],
+    [
+     "T",
+     "Die Telefonnummer ist: null, sechs, neun, neun, vier, null, fünf."
+    ]
+   ]
+  },
+  {
+   "id": "ab-D12b",
+   "ub": "D 12b",
+   "sec": "Hören",
+   "tag": "zahlen",
+   "t": "Hören: Zahlen",
+   "h": "Hören Sie und schreiben Sie die Zahlen.",
+   "en": "Listen and write the numbers.",
+   "fa": "گوش کنید و عددها را بنویسید.",
+   "rule": "Listen carefully: zwei / drei, sechs / sieben.",
+   "ruleFa": "دقت کنید: zwei و drei، sechs و sieben.",
+   "type": "gap",
+   "text": "{4} · {7} · {2} · {0} · {9} · {1} · {6} · {3}",
+   "say": [
+    [
+     "C",
+     "vier. sieben. zwei. null. neun. eins. sechs. drei."
+    ]
+   ]
+  },
+  {
+   "id": "ab-D12c",
+   "ub": "D 12c",
+   "sec": "Hören",
+   "tag": "zahlen",
+   "t": "Hören: E-Mail-Adressen",
+   "h": "Hören Sie und schreiben Sie die E-Mail-Adresse.",
+   "en": "Listen and write the e-mail address.",
+   "fa": "گوش کنید و آدرس ایمیل را بنویسید.",
+   "rule": "@ = at, . = Punkt, - = Bindestrich.",
+   "ruleFa": "@ خوانده می‌شود at، نقطه خوانده می‌شود Punkt.",
+   "type": "gap",
+   "text": "1 {omid.haidari@web.de}\n2 {lena-k@gmx.at}\n3 {farid7@posteo.de}",
+   "lines": true,
+   "say": [
+    [
+     "C",
+     "omid Punkt haidari at web Punkt de"
+    ],
+    [
+     "T",
+     "lena Bindestrich k at gmx Punkt at"
+    ],
+    [
+     "C",
+     "farid sieben at posteo Punkt de"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D12d",
+   "ub": "D 12d",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Am Telefon",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the phone call in the right order.",
+   "fa": "گفتگوی تیلفونی را به ترتیب درست بچینید.",
+   "rule": "On the phone: Hier ist … (your name). Ist … da? At the end: Auf Wiederhören.",
+   "ruleFa": "در تیلفون می‌گوییم Hier ist و نام خود. Ist … da یعنی آیا … آنجاست؟ در آخر: Auf Wiederhören.",
+   "type": "order",
+   "items": [
+    "Guten Tag, hier ist Peter Wolf. Ist Frau Keller da?",
+    "Nein. Möchten Sie die Handynummer?",
+    "Ja, gerne.",
+    "Die Nummer ist 0171 43 65 209.",
+    "Danke. Und die E-Mail-Adresse, bitte?",
+    "anna.keller@web.de",
+    "Vielen Dank. Auf Wiederhören."
+   ]
+  },
+  {
+   "id": "ab-D12e",
+   "ub": "D 12e",
+   "sec": "Grammatik",
+   "tag": "verbpos",
+   "t": "Möchtest du …?",
+   "h": "Sortieren Sie die Wörter.",
+   "en": "Put the words in the right order.",
+   "fa": "کلمه‌ها را به ترتیب درست بچینید.",
+   "rule": "möchten: du möchtest, Sie möchten. In a yes/no question the verb is first.",
+   "ruleFa": "möchten: du möchtest، Sie möchten. در سوال بلی و نخیر فعل اول است.",
+   "type": "build",
+   "items": [
+    [
+     "Möchten … (Sie, die E-Mail-Adresse)?",
+     "Möchten Sie die E-Mail-Adresse"
+    ],
+    [
+     "Möchtest … (du, die Telefonnummer)?",
+     "Möchtest du die Telefonnummer"
+    ],
+    [
+     "Und … (Sie, die Handynummer)?",
+     "Und möchten Sie die Handynummer"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D13",
+   "ub": "D 13",
+   "sec": "Lesen",
+   "tag": "praesens",
+   "t": "Farid stellt sich vor",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "ich + verb with -e: ich heiße, komme, wohne, studiere, spreche, mache, jogge.",
+   "ruleFa": "با ich فعل با e تمام می‌شود: heiße، komme، wohne، studiere، spreche، mache، jogge.",
+   "type": "gap",
+   "text": "Hallo, ich {heiße} Farid. Ich {komme} aus Afghanistan und {wohne} jetzt in Köln. Ich {studiere} Informatik. Ich {spreche} Dari und Paschtu und ein bisschen Deutsch. Ich {mache} gerne Sport: Ich {jogge} und spiele Fußball.",
+   "bank": true
+  },
+  {
+   "id": "ab-D14a",
+   "ub": "D 14a",
+   "sec": "Lesen",
+   "tag": "verbpos",
+   "t": "Was passt zusammen?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Ich komme aus … · Ich studiere + subject · Ich spreche + language · Ich mache gerne Sport.",
+   "ruleFa": "Ich komme aus، Ich studiere و رشته، Ich spreche و زبان، Ich mache gerne Sport.",
+   "type": "match",
+   "pairs": [
+    [
+     "Ich heiße",
+     "Farid Rahimi."
+    ],
+    [
+     "Ich komme",
+     "aus Afghanistan und wohne in Köln."
+    ],
+    [
+     "Ich studiere",
+     "Informatik."
+    ],
+    [
+     "Ich spreche",
+     "Dari und Paschtu."
+    ],
+    [
+     "Ich mache",
+     "gerne Sport."
+    ]
+   ]
+  },
+  {
+   "id": "ab-D14b",
+   "ub": "D 14b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Verben im Dialog",
+   "h": "Ergänzen Sie die Verben in der richtigen Form.",
+   "en": "Write the verbs in the correct form.",
+   "fa": "فعل‌ها را به شکل درست بنویسید.",
+   "rule": "Sie -en (Sie sprechen), du -st (du sprichst, du möchtest), sein: ist.",
+   "ruleFa": "با Sie فعل با en، با du فعل با st. sein با er و sie می‌شود ist.",
+   "type": "gap",
+   "text": "◆ Woher {kommen} Sie? (kommen) ○ Aus der Türkei.\n◆ {Sprechen} Sie Deutsch? (sprechen) ○ Ja, ein bisschen.\n◆ {Ist} Omid da? (sein) ○ Nein. {Möchtest} du die Handynummer? (möchten)\n◆ {Sprichst} du Englisch? (sprechen) ○ Ja, sehr gut.\n◆ Wie {heißt} der Kurs? (heißen) ○ Deutsch A1.",
+   "lines": true
+  },
+  {
+   "id": "ab-D14c",
+   "ub": "D 14c",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "ich oder sie: die Endung",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the verb endings.",
+   "fa": "آخر فعل‌ها را بنویسید.",
+   "rule": "ich -e (ich wohne), er/sie -t (sie wohnt).",
+   "ruleFa": "با ich آخر فعل e و با er و sie آخر فعل t است.",
+   "type": "gap",
+   "text": "Hallo, das bin ich. Ich wohn{e} in Graz. Ich mach{e} gerne Sport. Ich studier{e} Musik.\nUnd das ist Aylin. Sie wohn{t} in Linz. Sie mach{t} gerne Yoga. Sie studier{t} Deutsch.",
+   "lines": true
+  },
+  {
+   "id": "ab-D14d",
+   "ub": "D 14d",
+   "sec": "Hören",
+   "tag": "schreiben",
+   "t": "Diktat",
+   "h": "Hören Sie und schreiben Sie die Sätze.",
+   "en": "Listen and write the sentences.",
+   "fa": "گوش کنید و جمله‌ها را بنویسید.",
+   "rule": "Check capital letters on names and nouns, ß in heiße, and the verb endings.",
+   "ruleFa": "به حرف کلان در نام‌ها و اسم‌ها، به ß در heiße و به آخر فعل‌ها دقت کنید.",
+   "type": "dict",
+   "items": [
+    "Hallo, ich heiße Lena.",
+    "Ich komme aus Polen und wohne in Köln.",
+    "Ich studiere Medizin.",
+    "Ich spreche Polnisch und sehr gut Deutsch."
+   ]
+  },
+  {
+   "id": "ab-D15a",
+   "ub": "D 15a",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Wörter mit ch",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "After i, e, ä, ö, ü the ch is soft (ich). After a, o, u it is hard, from the throat (acht).",
+   "ruleFa": "بعد از i، e، ä، ö، ü حرف ch نرم است، مثل ich. بعد از a، o، u سخت و از گلو است، مثل acht.",
+   "type": "repeat",
+   "items": [
+    "ich",
+    "sprechen",
+    "Österreich",
+    "möchte",
+    "Griechisch",
+    "ein bisschen",
+    "buchstabieren",
+    "auch",
+    "acht",
+    "machen",
+    "Sprache",
+    "Nachname"
+   ]
+  },
+  {
+   "id": "ab-D15b",
+   "ub": "D 15b",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "ch wie in ich oder wie in ach?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "ch after i, e, ö, ü = soft sound (ich). ch after a, o, u = hard sound (ach).",
+   "ruleFa": "ch بعد از i، e، ö، ü نرم است مثل ich. ch بعد از a، o، u سخت است مثل ach.",
+   "type": "choice",
+   "text": "ich → [wie in ich*|wie in ach]\nSprache → [wie in ach*|wie in ich]\nmöchte → [wie in ich*|wie in ach]\nNachname → [wie in ach*|wie in ich]\nGriechisch → [wie in ich*|wie in ach]\nKuchen → [wie in ach*|wie in ich]\nsprichst → [wie in ich*|wie in ach]\nTochter → [wie in ach*|wie in ich]",
+   "lines": true,
+   "say": [
+    [
+     "C",
+     "ich"
+    ],
+    [
+     "C",
+     "Sprache"
+    ],
+    [
+     "C",
+     "möchte"
+    ],
+    [
+     "C",
+     "Nachname"
+    ],
+    [
+     "C",
+     "Griechisch"
+    ],
+    [
+     "C",
+     "Kuchen"
+    ],
+    [
+     "C",
+     "sprichst"
+    ],
+    [
+     "C",
+     "Tochter"
+    ]
+   ]
+  }
+ ]
+}
