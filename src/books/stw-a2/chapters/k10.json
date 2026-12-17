@@ -2402,5 +2402,1717 @@
     ]
    }
   ]
- }
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Sympathisch und höflich"
+  ],
+  [
+   "B",
+   "Komplimente machen"
+  ],
+  [
+   "C",
+   "Partnersuche"
+  ],
+  [
+   "D",
+   "Schenken"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1a",
+   "ub": "Starten wir! 1a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Im Einkaufszentrum",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "das Einkaufszentrum, die Tiefgarage, der Eingang, der Ausgang, das Reisebüro.",
+   "ruleFa": "das Einkaufszentrum، die Tiefgarage، der Eingang، der Ausgang، das Reisebüro.",
+   "type": "gap",
+   "text": "Hier kauft man viele Dinge: das Einkaufs{zentrum}\nHier steht das Auto unten: die Tief{garage}\nHier geht man hinein: der Ein{gang}\nHier geht man hinaus: der Aus{gang}\nHier plant man den Urlaub: das Reise{büro}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW1b",
+   "ub": "Starten wir! 1b",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Wörter mit -mode",
+   "h": "Schreiben Sie Wörter mit -mode.",
+   "en": "Write words with -mode.",
+   "fa": "کلمه‌هایی با mode- بنویسید.",
+   "rule": "Nomen + Nomen: das letzte Wort bestimmt den Artikel: die Mode → die Wintermode.",
+   "ruleFa": "اسم + اسم: کلمهٔ آخر حرف تعریف را مشخص می‌کند: die Mode ← die Wintermode.",
+   "type": "build",
+   "items": [
+    [
+     "Winter / Mode",
+     "die Wintermode"
+    ],
+    [
+     "Damen / Mode",
+     "die Damenmode"
+    ],
+    [
+     "Kinder / Mode",
+     "die Kindermode"
+    ],
+    [
+     "Herbst / Mode",
+     "die Herbstmode"
+    ]
+   ]
+  },
+  {
+   "id": "ab-SW2a",
+   "ub": "Starten wir! 2a",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Wörter mit -schuhe",
+   "h": "Schreiben Sie Wörter mit -schuhe.",
+   "en": "Write words with -schuhe.",
+   "fa": "کلمه‌هایی با schuhe- بنویسید.",
+   "rule": "die Schuhe (Plural) → die Sportschuhe.",
+   "ruleFa": "die Schuhe جمع است ← die Sportschuhe.",
+   "type": "build",
+   "items": [
+    [
+     "Sport / Schuhe",
+     "die Sportschuhe"
+    ],
+    [
+     "Jogging / Schuhe",
+     "die Joggingschuhe"
+    ],
+    [
+     "Ski / Schuhe",
+     "die Skischuhe"
+    ],
+    [
+     "Herren / Schuhe",
+     "die Herrenschuhe"
+    ]
+   ]
+  },
+  {
+   "id": "ab-SW2b",
+   "ub": "Starten wir! 2b",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Wo finde ich das?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "im Untergeschoss, im Erdgeschoss, im ersten Stock, im zweiten Stock.",
+   "ruleFa": "im Untergeschoss، im Erdgeschoss، im ersten Stock، im zweiten Stock.",
+   "type": "choice",
+   "text": "Plan: Untergeschoss: Lebensmittel, Schuhe. Erdgeschoss: Kosmetik, Taschen. 1. Stock: Computer, Sport. 2. Stock: Möbel, Café.\nOmid braucht eine neue Handtasche. [Untergeschoss|Erdgeschoss*|1. Stock|2. Stock]\nLena möchte Brot und Milch kaufen. [Untergeschoss*|Erdgeschoss|1. Stock|2. Stock]\nTom sucht einen Tisch für sein Wohnzimmer. [Untergeschoss|Erdgeschoss|1. Stock|2. Stock*]\nMia will einen Laptop kaufen. [Untergeschoss|Erdgeschoss|1. Stock*|2. Stock]",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2c",
+   "ub": "Starten wir! 2c",
+   "sec": "Schreiben",
+   "tag": "sprechen",
+   "t": "Nach dem Weg fragen",
+   "h": "Schreiben Sie einen Dialog: Sie suchen die Toiletten im Untergeschoss.",
+   "en": "Write a dialogue: you look for the toilets in the basement.",
+   "fa": "یک گفتگو بنویسید: شما توالت‌ها را در زیرزمین می‌جویید.",
+   "rule": "Entschuldigung, ich suche … – Gehen Sie bitte in den …",
+   "ruleFa": "Entschuldigung, ich suche … – Gehen Sie bitte in den …",
+   "type": "write",
+   "model": "Entschuldigung, ich suche die Toiletten. Gehen Sie bitte ins Untergeschoss.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "suche",
+     "suche"
+    ],
+    [
+     "bitte",
+     "bitte"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A1a",
+   "ub": "A 1a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Ding, Farbe, Material",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "das Ding, die Farbe, das Material.",
+   "ruleFa": "das Ding، die Farbe، das Material.",
+   "type": "gap",
+   "text": "Was ist das für ein {Ding}? Ich kenne es nicht.\nWelche {Farbe} hat deine Jacke? – Sie ist grün.\nDer Tisch ist aus Holz. Holz ist ein gutes {Material}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A1b",
+   "ub": "A 1b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Verb und Nomen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "den Weg beschreiben, ein Wort erklären, die Antwort ankreuzen, den Chef kennen.",
+   "ruleFa": "den Weg beschreiben، ein Wort erklären، die Antwort ankreuzen، den Chef kennen.",
+   "type": "match",
+   "pairs": [
+    [
+     "den Weg",
+     "beschreiben"
+    ],
+    [
+     "ein Wort",
+     "erklären"
+    ],
+    [
+     "die richtige Antwort",
+     "ankreuzen"
+    ],
+    [
+     "den neuen Chef",
+     "kennen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A1c",
+   "ub": "A 1c",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "oft, viel, nichts mehr, immer",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "oft, immer, viel, nichts mehr.",
+   "ruleFa": "oft، immer، viel، nichts mehr.",
+   "type": "gap",
+   "text": "Ich fahre {immer} mit dem Bus zur Arbeit.\nSie isst gern Obst und kauft {viel} davon.\nDie Milch ist leer, es ist {nichts mehr} da.\nWir gehen {oft} ins Kino, fast jede Woche.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A2a",
+   "ub": "A 2a",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Adjektive für Formen",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "rund, eckig, lang, kurz.",
+   "ruleFa": "rund، eckig، lang، kurz.",
+   "type": "choice",
+   "text": "Ein Ball ist [rund*|eckig|kurz].\nEine Schachtel ist oft [rund|eckig*|warm].\nEin Zug mit vielen Wagen ist [lang*|rund|klein].\nEine Sommerhose ist oft [kurz*|eckig|schwer].",
+   "lines": true
+  },
+  {
+   "id": "ab-A2b",
+   "ub": "A 2b",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Was ist rund, eckig, lang oder kurz?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "rund, eckig, lang, kurz.",
+   "ruleFa": "rund، eckig، lang، kurz.",
+   "type": "match",
+   "pairs": [
+    [
+     "Eine Kugel ist",
+     "rund"
+    ],
+    [
+     "Ein Karton ist",
+     "eckig"
+    ],
+    [
+     "Eine Straße ohne Ende ist",
+     "lang"
+    ],
+    [
+     "Eine Shorts ist",
+     "kurz"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A3",
+   "ub": "A 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Materialien",
+   "h": "Schreiben Sie die Wörter richtig.",
+   "en": "Write the words correctly.",
+   "fa": "کلمه‌ها را درست بنویسید.",
+   "rule": "Holz, Glas, Papier, Plastik, Leder.",
+   "ruleFa": "Holz، Glas، Papier، Plastik، Leder.",
+   "type": "gap",
+   "text": "ztHlo = {Holz}\nsGal = {Glas}\nrPaiep = {Papier}\ntasikPl = {Plastik}\nrLeed = {Leder}",
+   "lines": true
+  },
+  {
+   "id": "ab-A4",
+   "ub": "A 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Aus welchem Material?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "aus Holz, aus Glas, aus Papier, aus Plastik.",
+   "ruleFa": "aus Holz، aus Glas، aus Papier، aus Plastik.",
+   "type": "gap",
+   "text": "Ein Buch ist {aus Papier}.\nEin Tisch im Garten ist oft {aus Holz}.\nDas Fenster ist {aus Glas}.\nEine Wasserflasche zum Wegwerfen ist oft {aus Plastik}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A5a",
+   "ub": "A 5a",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Höflich oder unhöflich?",
+   "h": "Welcher Satz ist höflich? Wählen Sie.",
+   "en": "Which sentence is polite? Choose.",
+   "fa": "کدام جمله مؤدبانه است؟ انتخاب کنید.",
+   "rule": "Höflich: bitte, ich hätte gern, Könnten Sie …?",
+   "ruleFa": "مؤدبانه: bitte، ich hätte gern، Könnten Sie …؟",
+   "type": "choice",
+   "text": "[Eine Suppe!|Ich hätte gern eine Suppe, bitte.*]\n[Wasser!|Ein Wasser, bitte.*]\n[Könnten Sie mir bitte helfen?*|Hilf mir!]\n[Gib mir die Speisekarte!|Könnte ich bitte die Speisekarte haben?*]",
+   "lines": true
+  },
+  {
+   "id": "ab-A5b",
+   "ub": "A 5b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Welches Verb passt?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "ein Schild malen, einen Kaffee bestellen, eine Bestellung ausdrucken.",
+   "ruleFa": "ein Schild malen، einen Kaffee bestellen، eine Bestellung ausdrucken.",
+   "type": "choice",
+   "text": "ein Schild [malen*|trinken|laufen]\neinen Kaffee [bestellen*|ankreuzen|feiern]\neine Bestellung [ausdrucken*|essen|spielen]\neine E-Mail [schicken*|bezahlen|waschen]",
+   "lines": true
+  },
+  {
+   "id": "ab-A6",
+   "ub": "A 6",
+   "sec": "Schreiben",
+   "tag": "sprechen",
+   "t": "Ein höfliches Schild",
+   "h": "Schreiben Sie eine höfliche Bestellung für ein Restaurant.",
+   "en": "Write a polite order for a restaurant.",
+   "fa": "یک سفارش مؤدبانه برای رستوران بنویسید.",
+   "rule": "Guten Tag. Ich hätte gern …, bitte.",
+   "ruleFa": "Guten Tag. Ich hätte gern …, bitte.",
+   "type": "write",
+   "model": "Guten Tag. Ich hätte gern eine Suppe und ein Wasser, bitte.",
+   "min": 6,
+   "max": 30,
+   "checks": [
+    [
+     "hätte gern",
+     "hätte gern"
+    ],
+    [
+     "bitte",
+     "bitte"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A7",
+   "ub": "A 7",
+   "sec": "Schreiben",
+   "tag": "adjektiv",
+   "t": "Gute Verkäufer",
+   "h": "Wie sollten Verkäufer sein? Schreiben Sie drei Adjektive.",
+   "en": "How should salespeople be? Write three adjectives.",
+   "fa": "فروشنده‌ها چگونه باید باشند؟ سه صفت بنویسید.",
+   "rule": "Verkäufer sollten freundlich … sein.",
+   "ruleFa": "Verkäufer sollten freundlich … sein.",
+   "type": "write",
+   "model": "Verkäufer sollten freundlich, höflich und geduldig sein.",
+   "min": 4,
+   "max": 25,
+   "checks": [
+    [
+     "Adjektiv",
+     "freundlich|höflich|nett|geduldig|hilfsbereit|sympathisch"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A8",
+   "ub": "A 8",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Kleidung und Mode",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "die Wolle, ändern, der Verkaufstrainer, das Handtuch.",
+   "ruleFa": "die Wolle، ändern، der Verkaufstrainer، das Handtuch.",
+   "type": "gap",
+   "text": "Ein Pullover aus {Wolle} ist im Winter schön warm.\nDie Hose ist zu lang. Ich lasse sie beim Schneider {ändern}.\nEr zeigt Verkäufern, wie man gut berät: Er ist {Verkaufstrainer}.\nNach dem Duschen trocknet man sich mit einem {Handtuch} ab.",
+   "lines": true
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Im Geschäft",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Aber ja. / Im Moment leider nicht. / Ja, sehr gerne.",
+   "ruleFa": "Aber ja. / Im Moment leider nicht. / Ja, sehr gerne.",
+   "type": "choice",
+   "text": "Haben Sie die Jacke eine Nummer größer? – [Aber ja, hier hinten.*|Ich hätte gern einen Tee.|Gute Nacht.]\nKönnen Sie die Hose bitte kürzen? – [Ja, sehr gerne. Bis Freitag?*|Nein, ich bin Lehrer.|Das Wetter ist schön.]\nHaben Sie die Schuhe in Rot? Es gibt sie nur in Schwarz. – [Im Moment leider nicht.*|Danke, gut.|Ich komme aus Berlin.]",
+   "lines": true
+  },
+  {
+   "id": "ab-A10",
+   "ub": "A 10",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Höflich antworten",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Höfliche Absage: Im Moment leider nicht. Höfliche Zusage: Ja, sehr gerne.",
+   "ruleFa": "رد مؤدبانه: Im Moment leider nicht. قبول مؤدبانه: Ja, sehr gerne.",
+   "type": "choice",
+   "text": "Hätten Sie das Kleid auch in Grün? Es ist ausverkauft. Sie sagen höflich nein: [Im Moment leider nicht.*|Aber ja, hier vorne.|Ja, sehr gerne.]\nKönnten Sie die Hose bis morgen ändern? Das geht. Sie sagen höflich ja: [Im Moment leider nicht.|Ja, sehr gerne.*|Nein, überhaupt nicht.]\nHaben Sie den Mantel eine Nummer kleiner? Er steht dort. Sie sagen höflich ja: [Aber ja, hier vorne.*|Leider nicht.|Keine Ahnung.]",
+   "lines": true
+  },
+  {
+   "id": "ab-A11",
+   "ub": "A 11",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Genitiv: der oder des?",
+   "h": "Was ist richtig? Wählen Sie.",
+   "en": "What is correct? Choose.",
+   "fa": "کدام درست است؟ انتخاب کنید.",
+   "rule": "Genitiv: m und n: des + -s/-es; f und Plural: der.",
+   "ruleFa": "Genitiv: مذکر و خنثی: des + s یا es؛ مؤنث و جمع: der.",
+   "type": "choice",
+   "text": "der Rock → die Farbe [des*|der] Rocks\ndas Handy → der Preis [des*|der] Handys\ndie Hose → die Größe [des|der*] Hose\ndie Schuhe → die Farbe [des|der*] Schuhe",
+   "lines": true
+  },
+  {
+   "id": "ab-A12a",
+   "ub": "A 12a",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Genitiv bilden",
+   "h": "Bilden Sie den Genitiv.",
+   "en": "Form the genitive.",
+   "fa": "حالت اضافی را بسازید.",
+   "rule": "die Größe des Anzugs; die Farbe der Schuhe.",
+   "ruleFa": "die Größe des Anzugs؛ die Farbe der Schuhe.",
+   "type": "build",
+   "items": [
+    [
+     "Größe / der Anzug",
+     "die Größe des Anzugs"
+    ],
+    [
+     "Qualität / das Material",
+     "die Qualität des Materials"
+    ],
+    [
+     "Farbe / die Schuhe",
+     "die Farbe der Schuhe"
+    ],
+    [
+     "Mitarbeiter / der Monat",
+     "der Mitarbeiter des Monats"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A12b",
+   "ub": "A 12b",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Genitiv mit -s oder -es",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the verb endings.",
+   "fa": "آخر فعل‌ها را بنویسید.",
+   "rule": "des Bades, des Autos, des Arztes, des Jahres.",
+   "ruleFa": "des Bades، des Autos، des Arztes، des Jahres.",
+   "type": "gap",
+   "text": "die Größe des Bad{es}\ndie Farbe des Auto{s}\nder Name des Arzt{es}\ndie Mitarbeiterin des Jahr{es}",
+   "lines": true
+  },
+  {
+   "id": "ab-A12c",
+   "ub": "A 12c",
+   "sec": "Lesen",
+   "tag": "kasus",
+   "t": "Ein neues Geschäft",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Genitiv: das Café → des Cafés; der Monat → des Monats.",
+   "ruleFa": "Genitiv: das Café ← des Cafés؛ der Monat ← des Monats.",
+   "type": "gap",
+   "text": "Im Untergeschoss des {Einkaufszentrums} gibt es Lebensmittel. Die Qualität der {Produkte} ist sehr gut. Die Farbe der {Bluse} gefällt mir. Der Chef des {Cafés} ist nett. Er ist Mitarbeiter des {Monats}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A13",
+   "ub": "A 13",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Höflich sprechen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Höfliche Sätze im Geschäft.",
+   "ruleFa": "جمله‌های مؤدبانه در مغازه.",
+   "type": "repeat",
+   "items": [
+    "Darf ich Sie bitten?",
+    "Dürfen wir es für Sie bestellen?",
+    "Ja, sehr gerne.",
+    "Aber ja.",
+    "Im Moment leider nicht."
+   ]
+  },
+  {
+   "id": "ab-B1",
+   "ub": "B 1",
+   "sec": "Schreiben",
+   "tag": "kasus",
+   "t": "Qualität ist wichtig",
+   "h": "Wo ist Qualität wichtig für Sie? Schreiben Sie drei Dinge.",
+   "en": "Where is quality important to you? Write three things.",
+   "fa": "کیفیت برای شما کجا مهم است؟ سه چیز بنویسید.",
+   "rule": "die Qualität des Essens, der Schuhe …",
+   "ruleFa": "die Qualität des Essens، der Schuhe …",
+   "type": "write",
+   "model": "Die Qualität des Essens ist wichtig. Die Qualität der Schuhe ist wichtig. Die Qualität des Handys ist wichtig.",
+   "min": 6,
+   "max": 40,
+   "checks": [
+    [
+     "Qualität",
+     "Qualität (des|der)"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B2",
+   "ub": "B 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter richtig schreiben",
+   "h": "Schreiben Sie die Wörter richtig.",
+   "en": "Write the words correctly.",
+   "fa": "کلمه‌ها را درست بنویسید.",
+   "rule": "der Single, das Kompliment, der Flirt, die Nähe.",
+   "ruleFa": "der Single، das Kompliment، der Flirt، die Nähe.",
+   "type": "gap",
+   "text": "inSgle = {Single}\nKmopliment = {Kompliment}\ntFrli = {Flirt}\neNhä = {Nähe}",
+   "lines": true
+  },
+  {
+   "id": "ab-B3",
+   "ub": "B 3",
+   "sec": "Grammatik",
+   "tag": "possessiv",
+   "t": "über + Akkusativ",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the verb endings.",
+   "fa": "آخر فعل‌ها را بنویسید.",
+   "rule": "über meinen Humor (m), über mein Aussehen (n), über meine Frisur (f), über meine Schuhe (Plural).",
+   "ruleFa": "über meinen Humor (مذکر)، über mein Aussehen (خنثی)، über meine Frisur (مؤنث)، über meine Schuhe (جمع).",
+   "type": "gap",
+   "text": "Ich bekomme gern Komplimente über mein{en} Humor.\nSie macht Komplimente über dein{e} Frisur.\nEr schreibt über sein{en} Alltag.\nWir sprechen über unser{e} Arbeit.",
+   "lines": true
+  },
+  {
+   "id": "ab-B4",
+   "ub": "B 4",
+   "sec": "Schreiben",
+   "tag": "possessiv",
+   "t": "Worüber sprechen sie?",
+   "h": "Bilden Sie Sätze mit über.",
+   "en": "Form sentences with über.",
+   "fa": "با über جمله بسازید.",
+   "rule": "über + Akkusativ: über ihren Garten, über sein Hobby.",
+   "ruleFa": "über + مفعولی: über ihren Garten، über sein Hobby.",
+   "type": "build",
+   "items": [
+    [
+     "Sie spricht / ihr Garten",
+     "Sie spricht über ihren Garten"
+    ],
+    [
+     "Er erzählt / sein Hobby",
+     "Er erzählt über sein Hobby"
+    ],
+    [
+     "Wir sprechen / unsere Stadt",
+     "Wir sprechen über unsere Stadt"
+    ],
+    [
+     "Ich schreibe / mein Alltag",
+     "Ich schreibe über meinen Alltag"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B5",
+   "ub": "B 5",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Komplimente",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Du siehst toll aus! Die Hose steht dir! Das hast du richtig gut gemacht!",
+   "ruleFa": "Du siehst toll aus! Die Hose steht dir! Das hast du richtig gut gemacht!",
+   "type": "gap",
+   "text": "Du {siehst toll aus}!\nDie Hose {steht dir}!\nDas hast du {richtig gut gemacht}.\nIch {mag deinen Humor}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B6",
+   "ub": "B 6",
+   "sec": "Schreiben",
+   "tag": "pronomen",
+   "t": "Formell komplimentieren",
+   "h": "Schreiben Sie die Komplimente formell mit Sie.",
+   "en": "Write the compliments formally with Sie.",
+   "fa": "تعریف‌ها را رسمی با Sie بنویسید.",
+   "rule": "du → Sie; dir → Ihnen; dein → Ihr.",
+   "ruleFa": "du ← Sie؛ dir ← Ihnen؛ dein ← Ihr.",
+   "type": "build",
+   "items": [
+    [
+     "Du siehst gut aus",
+     "Sie sehen gut aus"
+    ],
+    [
+     "Die Jacke steht dir",
+     "Die Jacke steht Ihnen"
+    ],
+    [
+     "Ich mag dein Lachen",
+     "Ich mag Ihr Lachen"
+    ],
+    [
+     "Das hast du gut gemacht",
+     "Das haben Sie gut gemacht"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B7a",
+   "ub": "B 7a",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Auf Komplimente antworten",
+   "h": "Ergänzen Sie die Antworten auf die Komplimente.",
+   "en": "Complete the answers to the compliments.",
+   "fa": "جواب تعریف‌ها را کامل کنید.",
+   "rule": "Danke schön. Vielen Dank.",
+   "ruleFa": "Danke schön. Vielen Dank.",
+   "type": "gap",
+   "text": "Ihr Pullover ist toll! – Danke {schön}.\nSie sprechen super Deutsch! – Vielen {Dank}.\nDas Essen schmeckt wunderbar! – Vielen {Dank}, das freut mich.",
+   "lines": true
+  },
+  {
+   "id": "ab-B7b",
+   "ub": "B 7b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Englisch und Deutsch",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Viele Wörter sind ähnlich: flirt → der Flirt.",
+   "ruleFa": "بسیاری از کلمه‌ها شبیه‌اند: flirt ← der Flirt.",
+   "type": "match",
+   "pairs": [
+    [
+     "flirt",
+     "der Flirt"
+    ],
+    [
+     "single",
+     "der Single"
+    ],
+    [
+     "compliment",
+     "das Kompliment"
+    ],
+    [
+     "material",
+     "das Material"
+    ],
+    [
+     "thing",
+     "das Ding"
+    ],
+    [
+     "round",
+     "rund"
+    ],
+    [
+     "quality",
+     "die Qualität"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B7c",
+   "ub": "B 7c",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Wo ist der Akzent?",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Hören und wiederholen: der Akzent liegt oft auf der letzten Silbe.",
+   "ruleFa": "گوش کنید و تکرار کنید: تکیه اغلب روی هجای آخر است.",
+   "type": "repeat",
+   "items": [
+    "das Kompliment",
+    "emotional",
+    "der Humor",
+    "die Qualität",
+    "das Material",
+    "das Parfüm",
+    "das Projekt"
+   ]
+  },
+  {
+   "id": "ab-B8",
+   "ub": "B 8",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Wörter mit Material",
+   "h": "Schreiben Sie ein Wort.",
+   "en": "Write one word.",
+   "fa": "یک کلمهٔ مرکب بنویسید.",
+   "rule": "Material + Nomen: das Haus aus Glas = das Glashaus.",
+   "ruleFa": "ماده + اسم: das Haus aus Glas = das Glashaus.",
+   "type": "build",
+   "items": [
+    [
+     "Haus aus Glas",
+     "das Glashaus"
+    ],
+    [
+     "Tüte aus Papier",
+     "die Papiertüte"
+    ],
+    [
+     "Jacke aus Leder",
+     "die Lederjacke"
+    ],
+    [
+     "Flasche aus Plastik",
+     "die Plastikflasche"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B9",
+   "ub": "B 9",
+   "sec": "Lesen",
+   "tag": "adjektiv",
+   "t": "Adjektive finden",
+   "h": "Lesen Sie und wählen Sie das Adjektiv.",
+   "en": "Read and choose the adjective.",
+   "fa": "بخوانید و صفت را انتخاب کنید.",
+   "rule": "Adjektive beschreiben Dinge: der Rock ist grün.",
+   "ruleFa": "صفت‌ها چیزها را توصیف می‌کنند: der Rock ist grün.",
+   "type": "choice",
+   "text": "– Wie ist dein Mantel? – Mein Mantel? Er ist grau, aber leider sehr eng.\nEin Adjektiv: [Mantel|grau*|dein]\nNoch ein Adjektiv: [eng*|Wie|leider]\nUnd noch eins: [Farbe|grau*|aber]",
+   "lines": true
+  },
+  {
+   "id": "ab-B10",
+   "ub": "B 10",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Adjektivendungen nach dem",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the verb endings.",
+   "fa": "آخر فعل‌ها را بنویسید.",
+   "rule": "Nominativ mit Artikel: m, f, n: -e; Plural: -en.",
+   "ruleFa": "حالت فاعلی با حرف تعریف: مذکر، مؤنث، خنثی: e؛ جمع: en.",
+   "type": "gap",
+   "text": "Der grün{e} Pullover steht dir.\nDas warm{e} Kleid gefällt Sara.\nDie rot{e} Tasche gehört Lena.\nDie neu{en} Schuhe gefallen Tom.",
+   "lines": true
+  },
+  {
+   "id": "ab-B11",
+   "ub": "B 11",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Was gefällt Ihnen?",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the verb endings.",
+   "fa": "آخر فعل‌ها را بنویسید.",
+   "rule": "gefallen + Nominativ: der/das/die → -e; die (Plural) → -en.",
+   "ruleFa": "gefallen + فاعلی: der/das/die ← e؛ جمع ← en.",
+   "type": "gap",
+   "text": "Mir gefällt das gelb{e} Kleid.\nMir gefallen die braun{en} Stiefel.\nMir gefällt der lang{e} Schal.\nMir gefällt die rot{e} Tasche.",
+   "lines": true
+  },
+  {
+   "id": "ab-B12",
+   "ub": "B 12",
+   "sec": "Schreiben",
+   "tag": "adjektiv",
+   "t": "Das gefällt mir",
+   "h": "Bilden Sie Sätze mit gefallen.",
+   "en": "Form sentences with gefallen.",
+   "fa": "با gefallen جمله بسازید.",
+   "rule": "die schwarze Lederjacke gefällt mir; die gelben Schuhe gefallen mir.",
+   "ruleFa": "die schwarze Lederjacke gefällt mir؛ die gelben Schuhe gefallen mir.",
+   "type": "build",
+   "items": [
+    [
+     "Lederjacke / schwarz / gefallen / mir",
+     "Die schwarze Lederjacke gefällt mir"
+    ],
+    [
+     "Hemd / weiß / gefallen / mir",
+     "Das weiße Hemd gefällt mir"
+    ],
+    [
+     "Rock / rot / gefallen / mir",
+     "Der rote Rock gefällt mir"
+    ],
+    [
+     "Schuhe / gelb / gefallen / mir",
+     "Die gelben Schuhe gefallen mir"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C1",
+   "ub": "C 1",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Was machen Sie selbst?",
+   "h": "Was machen Sie alles selbst zu Hause? Schreiben Sie drei Sätze.",
+   "en": "What do you do yourself at home? Write three sentences.",
+   "fa": "در خانه چه کارهایی را خودتان انجام می‌دهید؟ سه جمله بنویسید.",
+   "rule": "Ich putze die Wohnung selbst.",
+   "ruleFa": "Ich putze die Wohnung selbst.",
+   "type": "write",
+   "model": "Ich putze die Wohnung selbst. Ich koche jeden Tag selbst. Ich repariere mein Fahrrad selbst.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "selbst",
+     "selbst"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C2",
+   "ub": "C 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Welches Verb passt?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "die Wohnung putzen, ein Getränk anbieten, den Kurs leiten.",
+   "ruleFa": "die Wohnung putzen، ein Getränk anbieten، den Kurs leiten.",
+   "type": "choice",
+   "text": "die Wohnung [putzen*|lesen|feiern]\nden Sprachkurs [leiten*|trinken|spielen]\ndas Getränk [anbieten*|schreiben|reparieren]\ndie Geldbörse [verlieren*|essen|helfen]",
+   "lines": true
+  },
+  {
+   "id": "ab-C3",
+   "ub": "C 3",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "lassen + Verb",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "lassen + Infinitiv am Ende: Ich lasse mein Auto reparieren.",
+   "ruleFa": "lassen + مصدر در آخر: Ich lasse mein Auto reparieren.",
+   "type": "match",
+   "pairs": [
+    [
+     "Ich lasse mein Auto",
+     "reparieren."
+    ],
+    [
+     "Du lässt die Haare",
+     "schneiden."
+    ],
+    [
+     "Wir lassen die Hemden",
+     "waschen."
+    ],
+    [
+     "Er lässt eine Pizza",
+     "liefern."
+    ]
+   ]
+  },
+  {
+   "id": "ab-C4",
+   "ub": "C 4",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "a oder ä?",
+   "h": "Ergänzen Sie die Buchstaben.",
+   "en": "Fill in the missing letters.",
+   "fa": "حرف‌های جاافتاده را بنویسید.",
+   "rule": "lassen: ich lasse, du lässt, er lässt, wir lassen, ihr lasst, sie lassen.",
+   "ruleFa": "lassen: ich lasse، du lässt، er lässt، wir lassen، ihr lasst، sie lassen.",
+   "type": "gap",
+   "text": "ich l{a}sse\ndu l{ä}sst\ner l{ä}sst\nwir l{a}ssen\nihr l{a}sst",
+   "lines": true
+  },
+  {
+   "id": "ab-C5",
+   "ub": "C 5",
+   "sec": "Schreiben",
+   "tag": "modal",
+   "t": "Das lasse ich machen",
+   "h": "Schreiben Sie Sätze mit lassen.",
+   "en": "Write sentences with lassen.",
+   "fa": "با lassen جمله بنویسید.",
+   "rule": "selbst machen → machen lassen.",
+   "ruleFa": "selbst machen ← machen lassen.",
+   "type": "build",
+   "items": [
+    [
+     "Ich repariere das Auto selbst. → Tom",
+     "Tom lässt das Auto reparieren"
+    ],
+    [
+     "Ich wasche die Hemden selbst. → Mia",
+     "Mia lässt die Hemden waschen"
+    ],
+    [
+     "Ich schneide die Haare selbst. → Du",
+     "Du lässt die Haare schneiden"
+    ],
+    [
+     "Ich putze die Fenster selbst. → Wir",
+     "Wir lassen die Fenster putzen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C6a",
+   "ub": "C 6a",
+   "sec": "Schreiben",
+   "tag": "modal",
+   "t": "Antworten mit lassen",
+   "h": "Antworten Sie mit der richtigen Form von lassen.",
+   "en": "Answer with the right form of lassen.",
+   "fa": "با شکل درست lassen جواب بدهید.",
+   "rule": "ich lasse, er lässt, wir lassen.",
+   "ruleFa": "ich lasse، er lässt، wir lassen.",
+   "type": "build",
+   "items": [
+    [
+     "Wäschst du das Hemd selbst? Nein / lassen / ich / es waschen",
+     "Nein ich lasse es waschen"
+    ],
+    [
+     "Repariert Tom das Rad selbst? Nein / lassen / er / es reparieren",
+     "Nein er lässt es reparieren"
+    ],
+    [
+     "Putzt ihr die Fenster selbst? Nein / lassen / wir / sie putzen",
+     "Nein wir lassen sie putzen"
+    ],
+    [
+     "Schreibt Frau Keller die Mail selbst? Nein / lassen / sie / sie schreiben",
+     "Nein sie lässt sie schreiben"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C6b",
+   "ub": "C 6b",
+   "sec": "Schreiben",
+   "tag": "modal",
+   "t": "Was lassen Sie machen?",
+   "h": "Was lassen Sie alles machen? Schreiben Sie drei Sätze.",
+   "en": "What do you have done? Write three sentences.",
+   "fa": "چه کارهایی را به دیگران می‌سپارید؟ سه جمله بنویسید.",
+   "rule": "Ich lasse mein Fahrrad reparieren.",
+   "ruleFa": "Ich lasse mein Fahrrad reparieren.",
+   "type": "write",
+   "model": "Ich lasse mein Fahrrad reparieren. Ich lasse meine Haare schneiden. Meine Hemden lasse ich reinigen.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "lasse",
+     "lasse"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C7",
+   "ub": "C 7",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Kreuzworträtsel-Wörter",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "reparieren, erzählen, putzen, die Meinung.",
+   "ruleFa": "reparieren، erzählen، putzen، die Meinung.",
+   "type": "gap",
+   "text": "Mein Rad ist kaputt. Ich lasse es {reparieren}.\nOpa kann schöne Geschichten {erzählen}.\nDie Wohnung muss man regelmäßig {putzen}.\nEr sagt, was er denkt. Er hat eine eigene {Meinung}.",
+   "lines": true
+  },
+  {
+   "id": "ab-C9",
+   "ub": "C 9",
+   "sec": "Lesen",
+   "tag": "adjektiv",
+   "t": "Satzteile zuordnen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Passende Satzteile finden.",
+   "ruleFa": "قسمت‌های جمله را پیدا کنید.",
+   "type": "match",
+   "pairs": [
+    [
+     "Ich interessiere mich für die",
+     "neuen Filme."
+    ],
+    [
+     "Ich suche einen",
+     "netten Partner."
+    ],
+    [
+     "Er will das",
+     "große Glück finden."
+    ],
+    [
+     "Sie hat den",
+     "richtigen Weg gefunden."
+    ]
+   ]
+  },
+  {
+   "id": "ab-C10a",
+   "ub": "C 10a",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Gegenteile mit Adjektivendung",
+   "h": "Schreiben Sie das Gegenteil.",
+   "en": "Write the opposite.",
+   "fa": "ضد را بنویسید.",
+   "rule": "richtig ↔ falsch; groß ↔ klein; neu ↔ alt; billig ↔ teuer.",
+   "ruleFa": "richtig ↔ falsch؛ groß ↔ klein؛ neu ↔ alt؛ billig ↔ teuer.",
+   "type": "build",
+   "items": [
+    [
+     "Sie hat den richtigen Mann. ↔ falsch",
+     "Sie hat den falschen Mann"
+    ],
+    [
+     "Ich nehme den kleinen Mantel. ↔ groß",
+     "Ich nehme den großen Mantel"
+    ],
+    [
+     "Wir sehen die neue Serie. ↔ alt",
+     "Wir sehen die alte Serie"
+    ],
+    [
+     "Er kauft das teure Auto. ↔ billig",
+     "Er kauft das billige Auto"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C10b",
+   "ub": "C 10b",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Adjektivendungen im Akkusativ",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the verb endings.",
+   "fa": "آخر فعل‌ها را بنویسید.",
+   "rule": "Akkusativ nach dem/der/das/die: m: -en; f, n, Plural: -e / -e / -en.",
+   "ruleFa": "مفعولی بعد از حرف تعریف معین: مذکر en؛ مؤنث e؛ خنثی e؛ جمع en.",
+   "type": "gap",
+   "text": "Ich nehme den schwarz{en} Mantel.\nEr sucht das groß{e} Glück.\nSie kauft die alt{e} Uhr.\nWir mögen die neu{en} Filme.",
+   "lines": true
+  },
+  {
+   "id": "ab-C11a",
+   "ub": "C 11a",
+   "sec": "Schreiben",
+   "tag": "adjektiv",
+   "t": "Ich suche …",
+   "h": "Schreiben Sie Sätze mit Ich suche.",
+   "en": "Write sentences with Ich suche.",
+   "fa": "با Ich suche جمله بنویسید.",
+   "rule": "Ich suche den neuen Film.",
+   "ruleFa": "Ich suche den neuen Film.",
+   "type": "build",
+   "items": [
+    [
+     "Frau / richtig",
+     "Ich suche die richtige Frau"
+    ],
+    [
+     "Film / neu",
+     "Ich suche den neuen Film"
+    ],
+    [
+     "Kochbuch / gut",
+     "Ich suche das gute Kochbuch"
+    ],
+    [
+     "Schuhe / braun",
+     "Ich suche die braunen Schuhe"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C11b",
+   "ub": "C 11b",
+   "sec": "Schreiben",
+   "tag": "adjektiv",
+   "t": "Danke für …",
+   "h": "Schreiben Sie Sätze mit Danke für.",
+   "en": "Write sentences with Danke für.",
+   "fa": "با Danke für جمله بنویسید.",
+   "rule": "Danke für den leckeren Kaffee.",
+   "ruleFa": "Danke für den leckeren Kaffee.",
+   "type": "build",
+   "items": [
+    [
+     "Kaffee / lecker",
+     "Danke für den leckeren Kaffee"
+    ],
+    [
+     "Abend / schön",
+     "Danke für den schönen Abend"
+    ],
+    [
+     "Geschenk / toll",
+     "Danke für das tolle Geschenk"
+    ],
+    [
+     "Tipps / gut",
+     "Danke für die guten Tipps"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C12a",
+   "ub": "C 12a",
+   "sec": "Lesen",
+   "tag": "adjektiv",
+   "t": "Eine Webseite",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the verb endings.",
+   "fa": "آخر فعل‌ها را بنویسید.",
+   "rule": "Akkusativ: den ideal-en Partner, das groß-e Glück, die spannend-en Profile.",
+   "ruleFa": "مفعولی: den idealen Partner، das große Glück، die spannenden Profile.",
+   "type": "gap",
+   "text": "Suchen Sie den ideal{en} Partner? Lesen Sie die spannend{en} Profile! Treffen Sie die richtig{e} Frau. Das groß{e} Glück wartet.",
+   "lines": true
+  },
+  {
+   "id": "ab-C12b",
+   "ub": "C 12b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Verb und Nomen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "ein Kompliment bekommen, eine Meinung haben, eine Geschichte erzählen, einen Satz schreiben, einen Punkt machen.",
+   "ruleFa": "ein Kompliment bekommen، eine Meinung haben، eine Geschichte erzählen، einen Satz schreiben، einen Punkt machen.",
+   "type": "match",
+   "pairs": [
+    [
+     "ein Kompliment",
+     "bekommen"
+    ],
+    [
+     "eine Meinung",
+     "haben"
+    ],
+    [
+     "eine Geschichte",
+     "erzählen"
+    ],
+    [
+     "einen Satz",
+     "schreiben"
+    ],
+    [
+     "einen Punkt",
+     "machen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C12c",
+   "ub": "C 12c",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Welches Thema?",
+   "h": "Über welches Thema schreibt die Person? Wählen Sie.",
+   "en": "Which topic does the person write about? Choose.",
+   "fa": "شخص دربارهٔ چه موضوعی می‌نویسد؟ انتخاب کنید.",
+   "rule": "Charakter, Aussehen, Freizeitaktivität.",
+   "ruleFa": "Charakter، Aussehen، Freizeitaktivität.",
+   "type": "choice",
+   "text": "„Ich bin sehr freundlich und geduldig.“ [Charakter*|Aussehen|Freizeitaktivität]\n„Ich habe braune Haare und bin klein.“ [Charakter|Aussehen*|Freizeitaktivität]\n„Ich spiele oft Fußball und gehe gern schwimmen.“ [Charakter|Aussehen|Freizeitaktivität*]",
+   "lines": true
+  },
+  {
+   "id": "ab-C13",
+   "ub": "C 13",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Das -ng am Ende",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Man schreibt -ng, aber hört das g fast nicht.",
+   "ruleFa": "-ng نوشته می‌شود، اما g تقریباً شنیده نمی‌شود.",
+   "type": "repeat",
+   "items": [
+    "der Ausgang",
+    "das Ding",
+    "die Meinung",
+    "die Bestellung",
+    "der Ring",
+    "die Wanderung"
+   ]
+  },
+  {
+   "id": "ab-D1",
+   "ub": "D 1",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Geschenke im Kaufhaus",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Untergeschoss, Erdgeschoss, 1. Stock, 2. Stock.",
+   "ruleFa": "Untergeschoss، Erdgeschoss، 1. Stock، 2. Stock.",
+   "type": "choice",
+   "text": "Kaufhaus: Untergeschoss: Bücher. Erdgeschoss: Parfüm. 1. Stock: Spielzeug. 2. Stock: Möbel.\nSara möchte ein Parfüm schenken. [Untergeschoss|Erdgeschoss*|1. Stock|2. Stock]\nTom sucht ein Buch für seinen Vater. [Untergeschoss*|Erdgeschoss|1. Stock|2. Stock]\nFrau Keller kauft ein Spielzeug für ihr Kind. [Untergeschoss|Erdgeschoss|1. Stock*|2. Stock]",
+   "lines": true
+  },
+  {
+   "id": "ab-D2",
+   "ub": "D 2",
+   "sec": "Schreiben",
+   "tag": "kasus",
+   "t": "Wem schenken Sie was?",
+   "h": "Bilden Sie Sätze mit schenken.",
+   "en": "Form sentences with schenken.",
+   "fa": "با schenken جمله بسازید.",
+   "rule": "schenken + Dativ (wem?) + Akkusativ (was?).",
+   "ruleFa": "schenken + دادی + مفعولی.",
+   "type": "build",
+   "items": [
+    [
+     "Ich schenke / Omid / das Buch",
+     "Ich schenke Omid das Buch"
+    ],
+    [
+     "Ich schenke / Lena / die Blumen",
+     "Ich schenke Lena die Blumen"
+    ],
+    [
+     "Ich schenke / Tom / eine Kamera",
+     "Ich schenke Tom eine Kamera"
+    ],
+    [
+     "Ich schenke / Sara / das Parfüm",
+     "Ich schenke Sara das Parfüm"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D3a",
+   "ub": "D 3a",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Objekt im Akkusativ",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Akkusativ: einen (m), eine (f), ein (n).",
+   "ruleFa": "مفعولی: einen برای مذکر، eine برای مؤنث، ein برای خنثی.",
+   "type": "gap",
+   "text": "Ich schenke dir {einen} Ball (der Ball).\nWir kaufen unseren Eltern {ein} Radio (das Radio).\nSie gibt ihm {eine} Tasche (die Tasche).\nEr empfiehlt mir {den} Tee aus Indien (der Tee).",
+   "lines": true
+  },
+  {
+   "id": "ab-D3b",
+   "ub": "D 3b",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "ihn, es oder sie?",
+   "h": "Wählen Sie das Pronomen im Akkusativ.",
+   "en": "Choose the accusative pronoun.",
+   "fa": "ضمیر مفعولی را انتخاب کنید.",
+   "rule": "der → ihn; das → es; die → sie.",
+   "ruleFa": "der ← ihn؛ das ← es؛ die ← sie.",
+   "type": "choice",
+   "text": "Kaufst du das Parfüm? – Ja, ich schenke [es*|ihn|sie] dir.\nHast du die Kamera? – Ja, ich gebe [sie*|es|ihn] dir.\nHast du den Schlüssel? – Ja, ich gebe [ihn*|sie|es] dir.\nSchenkst du den Eltern die Blumen? – Ja, ich schenke [sie*|ihn|es] ihnen.",
+   "lines": true
+  },
+  {
+   "id": "ab-D3c",
+   "ub": "D 3c",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Objekt im Dativ",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Dativ: meinem (m, n), meiner (f), meinen (Plural).",
+   "ruleFa": "دادی: meinem برای مذکر و خنثی، meiner برای مؤنث، meinen برای جمع.",
+   "type": "choice",
+   "text": "Ich schenke [meinem*|meiner|meinen] Bruder ein Buch.\nIch schenke [meiner*|meinem|meinen] Schwester eine Tasche.\nIch schenke [meinen*|meinem|meiner] Eltern Blumen.\nIch gebe [meinem*|meiner|meinen] Kind ein Eis.",
+   "lines": true
+  },
+  {
+   "id": "ab-D3d",
+   "ub": "D 3d",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "ihm, ihr oder ihnen?",
+   "h": "Ergänzen Sie ihm, ihr oder ihnen.",
+   "en": "Fill in ihm, ihr or ihnen.",
+   "fa": "ihm، ihr یا ihnen را بنویسید.",
+   "rule": "ihm (er, es), ihr (sie), ihnen (Plural).",
+   "ruleFa": "ihm برای مذکر و خنثی، ihr برای مؤنث، ihnen برای جمع.",
+   "type": "gap",
+   "text": "Und deiner Schwester? Schenk {ihr} doch ein Buch.\nUnd deinem Vater? Gib {ihm} die Karten.\nUnd deinen Eltern? Empfiehl {ihnen} das Hotel.\nUnd dem Kind? Schenk {ihm} einen Ball.",
+   "lines": true
+  },
+  {
+   "id": "ab-D4",
+   "ub": "D 4",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Pronomen im Dativ",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "meinem Vater → ihm; meiner Mutter → ihr; meinen Kindern → ihnen.",
+   "ruleFa": "meinem Vater ← ihm؛ meiner Mutter ← ihr؛ meinen Kindern ← ihnen.",
+   "type": "choice",
+   "text": "meinem Vater = [ihm*|ihr|ihnen]\nmeiner Mutter = [ihm|ihr*|ihnen]\nmeinen Kindern = [ihm|ihr|ihnen*]\nmeinem Kind = [ihm*|ihr|ihnen]",
+   "lines": true
+  },
+  {
+   "id": "ab-D5",
+   "ub": "D 5",
+   "sec": "Schreiben",
+   "tag": "pronomen",
+   "t": "Akkusativ- und Dativpronomen",
+   "h": "Ersetzen Sie beide Objekte durch Pronomen.",
+   "en": "Replace both objects with pronouns.",
+   "fa": "هر دو مفعول را با ضمیر عوض کنید.",
+   "rule": "Erst Akkusativ, dann Dativ: Ich schenke es ihr.",
+   "ruleFa": "اول مفعولی، بعد دادی: Ich schenke es ihr.",
+   "type": "build",
+   "items": [
+    [
+     "Ich schenke das Buch meiner Mutter. → es, ihr",
+     "Ich schenke es ihr"
+    ],
+    [
+     "Ich gebe den Schlüssel dem Nachbarn. → ihn, ihm",
+     "Ich gebe ihn ihm"
+    ],
+    [
+     "Ich zeige die Stadt den Gästen. → sie, ihnen",
+     "Ich zeige sie ihnen"
+    ],
+    [
+     "Ich schicke die E-Mail Frau Keller. → sie, ihr",
+     "Ich schicke sie ihr"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D6a",
+   "ub": "D 6a",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Dativ oder Akkusativ?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Wem? → Dativ; Was? → Akkusativ.",
+   "ruleFa": "Wem؟ ← دادی؛ Was؟ ← مفعولی.",
+   "type": "choice",
+   "text": "Wir empfehlen den Kindern den Film. den Kindern = [Dativ*|Akkusativ]\nWir empfehlen den Kindern den Film. den Film = [Akkusativ*|Dativ]\nWir empfehlen ihnen den Film. ihnen = [Dativ*|Akkusativ]\nWir empfehlen ihn den Kindern. ihn = [Akkusativ*|Dativ]",
+   "lines": true
+  },
+  {
+   "id": "ab-D6b",
+   "ub": "D 6b",
+   "sec": "Schreiben",
+   "tag": "kasus",
+   "t": "Satzbau mit zwei Objekten",
+   "h": "Sortieren Sie die Wörter.",
+   "en": "Put the words in the right order.",
+   "fa": "کلمه‌ها را به ترتیب درست بچینید.",
+   "rule": "Subjekt + Verb + Dativ + Akkusativ.",
+   "ruleFa": "فاعل + فعل + دادی + مفعولی.",
+   "type": "build",
+   "items": [
+    [
+     "ihr / ich / schenke / das Buch",
+     "Ich schenke ihr das Buch"
+    ],
+    [
+     "gibt / ihm / Lena / die Karte",
+     "Lena gibt ihm die Karte"
+    ],
+    [
+     "zeigen / wir / den Gästen / die Stadt",
+     "Wir zeigen den Gästen die Stadt"
+    ],
+    [
+     "schickt / Tom / seiner Tante / ein Foto",
+     "Tom schickt seiner Tante ein Foto"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D7a",
+   "ub": "D 7a",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Sätze mit Pronomen",
+   "h": "Ergänzen Sie die Pronomen.",
+   "en": "Fill in the pronouns.",
+   "fa": "ضمیرها را بنویسید.",
+   "rule": "Dativ: ihm, ihr, ihnen; Akkusativ: ihn, es, sie.",
+   "ruleFa": "دادی: ihm، ihr، ihnen؛ مفعولی: ihn، es، sie.",
+   "type": "gap",
+   "text": "Omid gibt Karl die Pflanze. Karl = {ihm}, die Pflanze = {sie}\nWir empfehlen Clara den Film. Clara = {ihr}, der Film = {ihn}\nTom gibt den Kundinnen das Tuch. den Kundinnen = {ihnen}, das Tuch = {es}",
+   "lines": true
+  },
+  {
+   "id": "ab-D7b",
+   "ub": "D 7b",
+   "sec": "Schreiben",
+   "tag": "kasus",
+   "t": "Sortieren und schreiben",
+   "h": "Sortieren Sie die Wörter.",
+   "en": "Put the words in the right order.",
+   "fa": "کلمه‌ها را به ترتیب درست بچینید.",
+   "rule": "Dativ vor Akkusativ.",
+   "ruleFa": "دادی قبل از مفعولی.",
+   "type": "build",
+   "items": [
+    [
+     "seinem Sohn / Er schenkt / einen Ball",
+     "Er schenkt seinem Sohn einen Ball"
+    ],
+    [
+     "Ich kaufe / ein Parfüm / meiner Freundin",
+     "Ich kaufe meiner Freundin ein Parfüm"
+    ],
+    [
+     "Wir schenken / unserem Opa / eine Karte",
+     "Wir schenken unserem Opa eine Karte"
+    ],
+    [
+     "Mia gibt / das Tablet / ihrem Bruder",
+     "Mia gibt ihrem Bruder das Tablet"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D7c",
+   "ub": "D 7c",
+   "sec": "Schreiben",
+   "tag": "pronomen",
+   "t": "Mit Pronomen",
+   "h": "Schreiben Sie die Sätze mit Pronomen.",
+   "en": "Write the sentences with pronouns.",
+   "fa": "جمله‌ها را با ضمیر بنویسید.",
+   "rule": "Er schenkt seinem Sohn einen Ball → Er schenkt ihn ihm.",
+   "ruleFa": "Er schenkt seinem Sohn einen Ball ← Er schenkt ihn ihm.",
+   "type": "build",
+   "items": [
+    [
+     "Ich kaufe meiner Freundin ein Parfüm. → beide Pronomen",
+     "Ich kaufe es ihr"
+    ],
+    [
+     "Wir schenken unserem Opa eine Karte. → beide Pronomen",
+     "Wir schenken sie ihm"
+    ],
+    [
+     "Er schenkt seinem Sohn einen Ball. → beide Pronomen",
+     "Er schenkt ihn ihm"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D8a",
+   "ub": "D 8a",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Ein oder zwei Objekte?",
+   "h": "Hat das Verb nur ein Akkusativobjekt (A) oder Akkusativ und Dativ (A+D)?",
+   "en": "Does the verb take only an accusative object (A) or accusative and dative (A+D)?",
+   "fa": "فعل فقط مفعولی دارد یا مفعولی و دادی؟",
+   "rule": "A: essen, trinken, lesen, finden. A+D: geben, zeigen, schenken, schicken.",
+   "ruleFa": "فقط مفعولی: essen، trinken، lesen، finden. مفعولی و دادی: geben، zeigen، schenken، schicken.",
+   "type": "choice",
+   "text": "trinken: Er trinkt einen Tee. [A*|A+D]\ngeben: Sie gibt ihm ein Buch. [A+D*|A]\nlesen: Wir lesen den Text. [A*|A+D]\nschenken: Ich schenke dir eine Uhr. [A+D*|A]\nschicken: Er schickt ihr ein Foto. [A+D*|A]",
+   "lines": true
+  },
+  {
+   "id": "ab-D8b",
+   "ub": "D 8b",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Pronomen ergänzen",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Zuerst das Akkusativpronomen, dann das Dativpronomen.",
+   "ruleFa": "اول ضمیر مفعولی، بعد ضمیر دادی.",
+   "type": "gap",
+   "text": "Hast du den Schlüssel? – Ja, ich gebe {ihn} dir.\nWo ist die E-Mail? – Ich schicke {sie} {Ihnen} sofort.\nKannst du mir das Buch leihen? – Ja, ich gebe {es} dir.\nDie Aufgabe? – Ich erkläre {sie} {euch} gleich.",
+   "lines": true
+  },
+  {
+   "id": "ab-D9",
+   "ub": "D 9",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Feminin und maskulin",
+   "h": "Ergänzen Sie die weibliche Form.",
+   "en": "Fill in the feminine form.",
+   "fa": "شکل مؤنث را بنویسید.",
+   "rule": "der Partner → die Partnerin (-in).",
+   "ruleFa": "der Partner ← die Partnerin، با پسوند in.",
+   "type": "gap",
+   "text": "der Kunde → die {Kundin}\nder Experte → die {Expertin}\nder Gastgeber → die {Gastgeberin}\nder Verkäufer → die {Verkäuferin}",
+   "lines": true
+  },
+  {
+   "id": "ab-D10a",
+   "ub": "D 10a",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Adjektive unterstreichen",
+   "h": "Welches Wort ist das Adjektiv?",
+   "en": "Which word is the adjective?",
+   "fa": "کدام کلمه صفت است؟",
+   "rule": "Adjektive: nett, alt, rund, schmutzig …",
+   "ruleFa": "صفت‌ها: nett، alt، rund، schmutzig …",
+   "type": "choice",
+   "text": "Der Tisch ist rund. [Tisch|ist|rund*]\nDie Frau ist freundlich. [Frau|freundlich*|ist]\nDas Auto ist neu. [Auto|ist|neu*]\nDie Schuhe sind schmutzig. [Schuhe|sind|schmutzig*]",
+   "lines": true
+  },
+  {
+   "id": "ab-D10b",
+   "ub": "D 10b",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Adjektivendungen im Dativ",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the verb endings.",
+   "fa": "آخر فعل‌ها را بنویسید.",
+   "rule": "Dativ mit Artikel: -en bei allen Genera und im Plural.",
+   "ruleFa": "دادی با حرف تعریف: en در همهٔ جنس‌ها و در جمع.",
+   "type": "gap",
+   "text": "Ich fahre mit dem neu{en} Auto.\nSie spricht mit der alt{en} Dame.\nEr spielt mit den klein{en} Kindern.\nWir gehen mit dem groß{en} Hund spazieren.",
+   "lines": true
+  },
+  {
+   "id": "ab-D10c",
+   "ub": "D 10c",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Dativ zuordnen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "mit + Dativ: dem neuen, der netten, den kleinen.",
+   "ruleFa": "mit + دادی: dem neuen، der netten، den kleinen.",
+   "type": "match",
+   "pairs": [
+    [
+     "Mit dem neuen",
+     "Handy kann ich Fotos machen."
+    ],
+    [
+     "Ich gehe mit der netten",
+     "Nachbarin einkaufen."
+    ],
+    [
+     "Er spielt mit den kleinen",
+     "Kindern im Garten."
+    ],
+    [
+     "Wir sind mit dem alten",
+     "Bus gefahren."
+    ]
+   ]
+  },
+  {
+   "id": "ab-D10d",
+   "ub": "D 10d",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Nominativ, Akkusativ, Dativ",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "m: der neue / den neuen / dem neuen.",
+   "ruleFa": "مذکر: der neue / den neuen / dem neuen.",
+   "type": "gap",
+   "text": "Nominativ: Das ist {der} neu{e} Rock.\nAkkusativ: Ich möchte {den} neu{en} Rock.\nDativ: Ich bin zufrieden mit {dem} neu{en} Rock.",
+   "lines": true
+  },
+  {
+   "id": "ab-D11a",
+   "ub": "D 11a",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Wie findest du …?",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the verb endings.",
+   "fa": "آخر فعل‌ها را بنویسید.",
+   "rule": "mit dem + Adjektiv: -en.",
+   "ruleFa": "mit dem + صفت: en.",
+   "type": "gap",
+   "text": "Wie findest du den Mann mit dem rot{en} Hut?\nWie findest du das Auto mit dem schwarz{en} Dach?\nWie findest du die Frau mit dem klein{en} Hund?\nWie findest du das Café mit der groß{en} Terrasse?",
+   "lines": true
+  },
+  {
+   "id": "ab-D11b",
+   "ub": "D 11b",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Mit wem?",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the verb endings.",
+   "fa": "آخر فعل‌ها را بنویسید.",
+   "rule": "mit der / dem / den + -en.",
+   "ruleFa": "mit der / dem / den + en.",
+   "type": "gap",
+   "text": "Er spricht gern mit der nett{en} Frau.\nSie spielt mit dem klein{en} Mädchen.\nIch laufe mit den schwarz{en} Schuhen.\nWir sprechen mit dem alt{en} Lehrer.",
+   "lines": true
+  },
+  {
+   "id": "ab-D11c",
+   "ub": "D 11c",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Nominativ, Akkusativ oder Dativ?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Dativ: -en. Akkusativ: der → -en, das und die → -e. Nominativ: -e.",
+   "ruleFa": "دادی: en. مفعولی: مذکر en، خنثی و مؤنث e. فاعلی: e.",
+   "type": "choice",
+   "text": "Mit dem [neuen*|neue|neuer] Handy kann ich telefonieren.\nIch möchte das [kleine*|kleinen|kleinem] Tablet.\nBist du zufrieden mit dem [grauen*|graue|grauer] Mantel?\nDie [kleine*|kleinen|kleiner] Wohnung gefällt mir sehr.",
+   "lines": true
+  },
+  {
+   "id": "ab-D12",
+   "ub": "D 12",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Antworten zuordnen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Ja, sehr. / Nein, überhaupt nicht. / Nein, leider nicht.",
+   "ruleFa": "Ja, sehr. / Nein, überhaupt nicht. / Nein, leider nicht.",
+   "type": "match",
+   "pairs": [
+    [
+     "Gefällt dir die Stadt? Du magst sie sehr.",
+     "Ja, sehr."
+    ],
+    [
+     "Gefällt dir die Musik? Du hasst sie.",
+     "Nein, überhaupt nicht."
+    ],
+    [
+     "Bist du mit dem Auto zufrieden? Es ist top.",
+     "Ja, ich bin sehr zufrieden."
+    ],
+    [
+     "Hast du den Zug noch erreicht? Er war weg.",
+     "Nein, leider nicht."
+    ]
+   ]
+  },
+  {
+   "id": "ab-D13",
+   "ub": "D 13",
+   "sec": "Hören",
+   "tag": "schreiben",
+   "t": "Diktat: Ein Geschenk",
+   "h": "Hören Sie und schreiben Sie die Sätze.",
+   "en": "Listen and write the sentences.",
+   "fa": "گوش کنید و جمله‌ها را بنویسید.",
+   "rule": "Ich schenke meiner Frau ein Parfüm.",
+   "ruleFa": "Ich schenke meiner Frau ein Parfüm.",
+   "type": "dict",
+   "items": [
+    "Morgen hat meine Frau Geburtstag.",
+    "Ich schenke ihr ein schönes Parfüm.",
+    "Danach gehen wir zusammen essen."
+   ]
+  }
+ ]
 }
