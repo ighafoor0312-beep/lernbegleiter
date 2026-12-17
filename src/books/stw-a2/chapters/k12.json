@@ -2455,5 +2455,1750 @@
     ]
    }
   ]
- }
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Kurz mal weg!"
+  ],
+  [
+   "B",
+   "Wo ist das Hotel Cocoon?"
+  ],
+  [
+   "C",
+   "Reisepartnerin gesucht"
+  ],
+  [
+   "D",
+   "Selfies"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1",
+   "ub": "Starten wir! 1",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Urlaubswörter bilden",
+   "h": "Bilden Sie Wörter und schreiben Sie mit Artikel.",
+   "en": "Form words and write them with the article.",
+   "fa": "کلمه بسازید و با حرف تعریف بنویسید.",
+   "rule": "Das letzte Wort bestimmt den Artikel: Regen + der Mantel = der Regenmantel.",
+   "ruleFa": "کلمهٔ آخر حرف تعریف را تعیین می‌کند: Regen + der Mantel = der Regenmantel.",
+   "type": "build",
+   "items": [
+    [
+     "Regen + Mantel",
+     "der Regenmantel"
+    ],
+    [
+     "Sonnen + Creme",
+     "die Sonnencreme"
+    ],
+    [
+     "Ski + Schuhe",
+     "die Skischuhe"
+    ],
+    [
+     "Hand + Tuch",
+     "das Handtuch"
+    ],
+    [
+     "Reise + Führer",
+     "der Reiseführer"
+    ],
+    [
+     "Bade + Hose",
+     "die Badehose"
+    ],
+    [
+     "Ruck + Sack",
+     "der Rucksack"
+    ]
+   ]
+  },
+  {
+   "id": "ab-SW2a",
+   "ub": "Starten wir! 2a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was braucht man?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Buchstaben sortieren: Zelt, Pass, Gitarre, Bikini.",
+   "ruleFa": "مرتب کردن حرف‌ها: Zelt، Pass، Gitarre، Bikini.",
+   "type": "gap",
+   "text": "Für den Campingurlaub braucht man ein tZel = {Zelt}.\nAn der Grenze zeigt man den ssaP = {Pass}.\nEin Musikinstrument ist die rrteGiat = {Gitarre}.\nZum Schwimmen trägt Sara einen kiBnii = {Bikini}.",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2b",
+   "ub": "Starten wir! 2b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Gegenteile",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "ein- ↔ aus-; ab- ↔ an-; auf- ↔ zu-.",
+   "ruleFa": "ein- ↔ aus-؛ ab- ↔ an-؛ auf- ↔ zu-.",
+   "type": "match",
+   "pairs": [
+    [
+     "einpacken",
+     "auspacken"
+    ],
+    [
+     "abfahren",
+     "ankommen"
+    ],
+    [
+     "einschalten",
+     "ausschalten"
+    ],
+    [
+     "aufmachen",
+     "zumachen"
+    ],
+    [
+     "einsteigen",
+     "aussteigen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A1",
+   "ub": "A 1",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "wenn-Sätze",
+   "h": "Schreiben Sie wenn-Sätze.",
+   "en": "Write wenn-sentences.",
+   "fa": "جمله‌های wenn بنویسید.",
+   "rule": "wenn-Satz zuerst: Das Verb steht am Ende, danach kommt das Verb des Hauptsatzes.",
+   "ruleFa": "اگر جملهٔ wenn اول بیاید: فعل آخر جمله است و بعد از آن فعل جملهٔ اصلی می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Ich fahre in die Berge. Ich packe warme Socken ein.",
+     "Wenn ich in die Berge fahre packe ich warme Socken ein"
+    ],
+    [
+     "Wir fliegen nach Spanien. Wir brauchen Sonnencreme.",
+     "Wenn wir nach Spanien fliegen brauchen wir Sonnencreme"
+    ],
+    [
+     "Es regnet. Du brauchst einen Regenschirm.",
+     "Wenn es regnet brauchst du einen Regenschirm"
+    ],
+    [
+     "Wir machen Urlaub am See. Wir schlafen im Zelt.",
+     "Wenn wir Urlaub am See machen schlafen wir im Zelt"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A2a",
+   "ub": "A 2a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Urlaubsarten",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "der Kurzurlaub, die Städtereise, das Wochenende.",
+   "ruleFa": "der Kurzurlaub، die Städtereise، das Wochenende.",
+   "type": "gap",
+   "text": "reäSdteitse = {Städtereise}\nzuaKruubrl = {Kurzurlaub}\ndWoehnecne = {Wochenende}",
+   "lines": true
+  },
+  {
+   "id": "ab-A2b",
+   "ub": "A 2b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Ausdrücke zuordnen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Kurzurlaub = ein bis drei Tage; Städtereise = eine Stadt besuchen.",
+   "ruleFa": "Kurzurlaub = یک تا سه روز؛ Städtereise = دیدن یک شهر.",
+   "type": "match",
+   "pairs": [
+    [
+     "Man fährt nur für zwei Tage weg:",
+     "der Kurzurlaub"
+    ],
+    [
+     "Man besucht Museen und Sehenswürdigkeiten in Rom:",
+     "die Städtereise"
+    ],
+    [
+     "Samstag und Sonntag:",
+     "das Wochenende"
+    ],
+    [
+     "Man liegt eine Woche am Meer:",
+     "der Strandurlaub"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A3",
+   "ub": "A 3",
+   "sec": "Schreiben",
+   "tag": "konnektor",
+   "t": "Meine Meinung",
+   "h": "Was glauben Sie? Schreiben Sie einen Satz mit Ich glaube, dass …",
+   "en": "What do you think? Write a sentence with Ich glaube, dass …",
+   "fa": "نظر شما چیست؟ یک جمله با Ich glaube, dass بنویسید.",
+   "rule": "Nach dass steht das Verb am Ende.",
+   "ruleFa": "بعد از dass فعل در آخر جمله می‌آید.",
+   "type": "write",
+   "model": "Ich glaube, dass viele Menschen im Sommer ans Meer fahren.",
+   "min": 6,
+   "max": 30,
+   "checks": [
+    [
+     "dass",
+     "dass"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A4a",
+   "ub": "A 4a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Viele oder wenige?",
+   "h": "Lesen Sie die Umfrage und wählen Sie.",
+   "en": "Read the survey and choose.",
+   "fa": "نظرسنجی را بخوانید و انتخاب کنید.",
+   "rule": "viele = große Zahl; wenige = kleine Zahl.",
+   "ruleFa": "viele = تعداد زیاد؛ wenige = تعداد کم.",
+   "type": "choice",
+   "text": "Umfrage: 80 Prozent der Befragten fahren im Sommer ans Meer. Nur 10 Prozent fahren in die Berge. 40 Prozent bleiben zu Hause.\n[Viele*|Wenige] Menschen fahren ans Meer.\n[Wenige*|Viele] Menschen fahren in die Berge.\n[Einige*|Alle|Keine] bleiben zu Hause.",
+   "lines": true
+  },
+  {
+   "id": "ab-A4b",
+   "ub": "A 4b",
+   "sec": "Grammatik",
+   "tag": "wortschatz",
+   "t": "ein Paar oder ein paar?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "ein Paar = zwei, die zusammengehören; ein paar = einige.",
+   "ruleFa": "ein Paar = دو چیز که با هم می‌آیند؛ ein paar = چند تا.",
+   "type": "choice",
+   "text": "Ich kaufe [ein Paar*|ein paar] Stiefel, links und rechts.\nIch kaufe [ein paar*|ein Paar] Äpfel, vielleicht fünf oder sechs.\nSie trägt [ein Paar*|ein paar] Ohrringe, beide gleich.\nEr schreibt [ein paar*|ein Paar] Briefe, drei oder vier.",
+   "lines": true
+  },
+  {
+   "id": "ab-A5",
+   "ub": "A 5",
+   "sec": "Schreiben",
+   "tag": "praeposition",
+   "t": "Wohin in den Urlaub?",
+   "h": "Schreiben Sie Sätze mit Wir fahren …",
+   "en": "Write sentences with Wir fahren …",
+   "fa": "جمله‌هایی با Wir fahren بنویسید.",
+   "rule": "Wohin? in/an/auf + Akkusativ.",
+   "ruleFa": "به کجا؟ in/an/auf + مفعولی.",
+   "type": "build",
+   "items": [
+    [
+     "Nordsee / an",
+     "Wir fahren an die Nordsee"
+    ],
+    [
+     "Alpen / in",
+     "Wir fahren in die Alpen"
+    ],
+    [
+     "Insel Rügen / auf",
+     "Wir fahren auf die Insel Rügen"
+    ],
+    [
+     "Land / auf",
+     "Wir fahren aufs Land"
+    ],
+    [
+     "Türkei / in",
+     "Wir fahren in die Türkei"
+    ],
+    [
+     "Strand / an",
+     "Wir fahren an den Strand"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A6a",
+   "ub": "A 6a",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wo seid ihr?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Wo? in/an/auf + Dativ.",
+   "ruleFa": "کجا؟ in/an/auf + دادی.",
+   "type": "choice",
+   "text": "Wo seid ihr? – [An der*|An die] Nordsee.\nWo seid ihr? – [In den*|In die] Alpen.\nWo seid ihr? – [Auf der*|Auf die] Insel Rügen.\nWo seid ihr? – [Auf dem*|Aufs] Land.\nWo seid ihr? – [In der*|In die] Türkei.",
+   "lines": true
+  },
+  {
+   "id": "ab-A6b",
+   "ub": "A 6b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wo ist das?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Orte in Deutschland.",
+   "ruleFa": "جاهایی در آلمان.",
+   "type": "match",
+   "pairs": [
+    [
+     "Köln",
+     "liegt am Rhein"
+    ],
+    [
+     "Die Zugspitze",
+     "ist ein hoher Berg in den Alpen"
+    ],
+    [
+     "Sylt",
+     "ist eine Insel in der Nordsee"
+    ],
+    [
+     "Kiel",
+     "liegt an der Ostsee"
+    ],
+    [
+     "Berlin",
+     "ist die Hauptstadt von Deutschland"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A7a",
+   "ub": "A 7a",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wohin? Wo?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Wohin? → Akkusativ. Wo? → Dativ.",
+   "ruleFa": "به کجا؟ ← مفعولی. کجا؟ ← دادی.",
+   "type": "choice",
+   "text": "Im Sommer fahren wir [in die Berge*|in den Bergen].\nMeine Eltern wohnen [auf dem Land*|aufs Land].\nDie Kinder gehen gern [an den Strand*|am Strand].\nSeid ihr schon [in der Stadt*|in die Stadt]?\nWir waren noch nie [in den USA*|in die USA].\nNächstes Jahr fliegen wir [ans Meer*|am Meer].",
+   "lines": true
+  },
+  {
+   "id": "ab-A7b",
+   "ub": "A 7b",
+   "sec": "Schreiben",
+   "tag": "praeposition",
+   "t": "Dialoge schreiben",
+   "h": "Schreiben Sie den Dialog.",
+   "en": "Write the dialogue.",
+   "fa": "گفتگو را بنویسید.",
+   "rule": "Wollen wir … fahren? – Nein, in/an/auf + Dativ waren wir doch …",
+   "ruleFa": "Wollen wir … fahren؟ – نه، در … که بودیم …",
+   "type": "build",
+   "items": [
+    [
+     "Frage: im Winter / in die Berge fahren",
+     "Wollen wir im Winter in die Berge fahren"
+    ],
+    [
+     "Antwort: in den Bergen / letzten Winter / waren wir doch",
+     "In den Bergen waren wir doch letzten Winter"
+    ],
+    [
+     "Frage: im Frühling / aufs Land fahren",
+     "Wollen wir im Frühling aufs Land fahren"
+    ],
+    [
+     "Antwort: auf dem Land / letztes Jahr / waren wir doch",
+     "Auf dem Land waren wir doch letztes Jahr"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A8a",
+   "ub": "A 8a",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Fragen sortieren",
+   "h": "Sortieren Sie die Wörter zu Fragen.",
+   "en": "Put the words in order to make questions.",
+   "fa": "کلمه‌ها را به پرسش تبدیل کنید.",
+   "rule": "W-Frage: Fragewort, Verb, Subjekt.",
+   "ruleFa": "پرسش W: کلمهٔ پرسشی، فعل، فاعل.",
+   "type": "build",
+   "items": [
+    [
+     "Wo / Lena / ist / gerade",
+     "Wo ist Lena gerade"
+    ],
+    [
+     "wart / Wo / im Winter / ihr",
+     "Wo wart ihr im Winter"
+    ],
+    [
+     "man / kann / Wo / schwimmen gehen",
+     "Wo kann man schwimmen gehen"
+    ],
+    [
+     "Wohin / dein Bruder / gefahren / ist",
+     "Wohin ist dein Bruder gefahren"
+    ],
+    [
+     "Wo / ihr / Urlaub / wollt / machen",
+     "Wo wollt ihr Urlaub machen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A8b",
+   "ub": "A 8b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Urlaub bei uns",
+   "h": "Wohin fahren die Leute in Ihrem Land? Schreiben Sie zwei Sätze.",
+   "en": "Where do people go on holiday in your country? Write two sentences.",
+   "fa": "مردم کشور شما به کجا به تعطیلات می‌روند؟ دو جمله بنویسید.",
+   "rule": "Bei uns fahren viele … in/an/auf …",
+   "ruleFa": "Bei uns fahren viele … in/an/auf …",
+   "type": "write",
+   "model": "Bei uns fahren viele Familien im Sommer ans Meer. Im Winter bleiben sie meistens zu Hause.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "fahren",
+     "fahren"
+    ],
+    [
+     "Ziel",
+     "Meer|Berge|Land|Stadt|See"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Grammatik",
+   "tag": "perfekt",
+   "t": "Urlaub im Perfekt",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Perfekt: haben/sein + Partizip. fahren, fliegen, bleiben → sein.",
+   "ruleFa": "حال کامل: haben/sein + اسم مفعول. fahren، fliegen، bleiben ← sein.",
+   "type": "gap",
+   "text": "Wir {haben} unser Hotel schon im Mai {gebucht}.\nIch {bin} mit dem Zug nach Wien {gefahren}.\nWir {sind} im Urlaub zu Hause {geblieben}.\nIch {habe} noch nie ein Taxi in Rom {genommen}.\n{Seid} ihr nach Spanien {geflogen}?\n{Haben} Sie dieses Jahr schon Urlaub {gemacht}?",
+   "lines": true
+  },
+  {
+   "id": "ab-A10",
+   "ub": "A 10",
+   "sec": "Grammatik",
+   "tag": "perfekt",
+   "t": "Was haben sie gemacht?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "schwimmen, wandern → sein; besichtigen, essen → haben.",
+   "ruleFa": "schwimmen، wandern ← sein؛ besichtigen، essen ← haben.",
+   "type": "gap",
+   "text": "Wir {sind} gestern im See {geschwommen}.\nElke {ist} in den Bergen {gewandert}.\nNadine {hat} sich am Strand {entspannt}.\nDie Kinder {haben} viel {unternommen}.\nIch {habe} abends im Restaurant {gegessen}.\nKlaus {hat} viele Sehenswürdigkeiten {besichtigt}.",
+   "lines": true
+  },
+  {
+   "id": "ab-A11a",
+   "ub": "A 11a",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Urlaubspläne",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Urlaubspläne, gemeinsam, in den Süden, Notizen machen.",
+   "ruleFa": "Urlaubspläne، gemeinsam، in den Süden، Notizen machen.",
+   "type": "gap",
+   "text": "Hast du schon {Urlaubspläne} für den Sommer?\nWollen wir {gemeinsam} fahren?\nVielleicht fliegen wir {in den Süden}.\nIch werde {Notizen machen}, was wir brauchen.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A11b",
+   "ub": "A 11b",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Zwei Hotelzimmer",
+   "h": "Lesen Sie und wählen Sie das passende Hotel.",
+   "en": "Read and choose the matching hotel.",
+   "fa": "بخوانید و هتل مناسب را انتخاب کنید.",
+   "rule": "alt ≠ neu, dunkel ≠ hell, billig ≠ teuer.",
+   "ruleFa": "alt ≠ neu، dunkel ≠ hell، billig ≠ teuer.",
+   "type": "choice",
+   "text": "Hotel Sonne: Das Zimmer ist alt und dunkel, aber billig. Hotel Stern: Das Zimmer ist modern und hell, aber teuer.\nWo ist das Zimmer hell? [Hotel Sonne|Hotel Stern*]\nWo ist das Zimmer billig? [Hotel Sonne*|Hotel Stern]\nWo ist das Zimmer modern? [Hotel Sonne|Hotel Stern*]\nWo ist das Zimmer alt? [Hotel Sonne*|Hotel Stern]",
+   "lines": true
+  },
+  {
+   "id": "ab-B1",
+   "ub": "B 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wegwörter",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "das Navi, der Kompass, einpacken, sammeln.",
+   "ruleFa": "das Navi، der Kompass، einpacken، sammeln.",
+   "type": "gap",
+   "text": "Ohne {Navi} findet Tom den Weg nicht.\nIm Wald hilft ein {Kompass}.\nLena hat alle Koffer {eingepackt}.\nOpa hat viele alte Briefmarken {gesammelt}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B2",
+   "ub": "B 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Stadtwörter",
+   "h": "Ergänzen Sie die Buchstaben.",
+   "en": "Fill in the missing letters.",
+   "fa": "حرف‌های جاافتاده را بنویسید.",
+   "rule": "die Kreuzung, die Ampel, die Baustelle, das Lokal, der Treffpunkt.",
+   "ruleFa": "die Kreuzung، die Ampel، die Baustelle، das Lokal، der Treffpunkt.",
+   "type": "gap",
+   "text": "Kr{e}uz{u}ng\n{A}mp{e}l\nBa{u}st{e}lle\nL{o}k{a}l\nTr{e}ffp{u}nkt",
+   "lines": true
+  },
+  {
+   "id": "ab-B3a",
+   "ub": "B 3a",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Verkehrsmittel",
+   "h": "Sortieren Sie die Buchstaben und schreiben Sie mit Artikel.",
+   "en": "Sort the letters and write with the article.",
+   "fa": "حرف‌ها را مرتب کنید و با حرف تعریف بنویسید.",
+   "rule": "der Bus, der Zug, das Taxi, das Fahrrad, das Schiff, das Motorrad.",
+   "ruleFa": "der Bus، der Zug، das Taxi، das Fahrrad، das Schiff، das Motorrad.",
+   "type": "build",
+   "items": [
+    [
+     "fcihSf",
+     "das Schiff"
+    ],
+    [
+     "tRodMrao",
+     "das Motorrad"
+    ],
+    [
+     "xaTi",
+     "das Taxi"
+    ],
+    [
+     "sBu",
+     "der Bus"
+    ],
+    [
+     "gZu",
+     "der Zug"
+    ],
+    [
+     "rdaFahr",
+     "das Fahrrad"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B3b",
+   "ub": "B 3b",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "bis, am, aus",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "bis zu = bis zum Ziel; am = an dem; aus = von innen nach außen.",
+   "ruleFa": "bis zu = تا مقصد؛ am = an dem؛ aus = از درون به بیرون.",
+   "type": "choice",
+   "text": "Fahren Sie [bis*|am|aus] zum Marktplatz.\nSie kommt gerade [aus*|bis|am] dem Café.\nWir treffen uns [am*|aus|bis] Kiosk.\nDer Zug fährt nur [bis*|aus|am] zur Grenze.",
+   "lines": true
+  },
+  {
+   "id": "ab-B4a",
+   "ub": "B 4a",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "bis zum oder bis zur?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "bis zum (der, das); bis zur (die).",
+   "ruleFa": "bis zum برای der و das؛ bis zur برای die.",
+   "type": "gap",
+   "text": "Er geht bis {zum} Marktplatz.\nEr geht bis {zur} Kreuzung.\nEr geht bis {zur} Baustelle.\nEr geht bis {zum} Lokal.\nEr geht bis {zum} Kiosk.\nEr geht bis {zur} Ampel.",
+   "lines": true
+  },
+  {
+   "id": "ab-B4b",
+   "ub": "B 4b",
+   "sec": "Schreiben",
+   "tag": "praeposition",
+   "t": "Bis wohin?",
+   "h": "Schreiben Sie bis zum oder bis zur und das Nomen.",
+   "en": "Write bis zum or bis zur and the noun.",
+   "fa": "bis zum یا bis zur و اسم را بنویسید.",
+   "rule": "bis zum Supermarkt, bis zur Bäckerei.",
+   "ruleFa": "bis zum Supermarkt، bis zur Bäckerei.",
+   "type": "build",
+   "items": [
+    [
+     "Bushaltestelle",
+     "bis zur Bushaltestelle"
+    ],
+    [
+     "Bäckerei",
+     "bis zur Bäckerei"
+    ],
+    [
+     "Supermarkt",
+     "bis zum Supermarkt"
+    ],
+    [
+     "Rathaus",
+     "bis zum Rathaus"
+    ],
+    [
+     "Schule",
+     "bis zur Schule"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B4c",
+   "ub": "B 4c",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "aus dem oder aus der?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "aus + Dativ: aus dem (der, das), aus der (die).",
+   "ruleFa": "aus + دادی: aus dem برای der و das؛ aus der برای die.",
+   "type": "gap",
+   "text": "Wir kommen gerade aus {dem} Geschäft.\nSie kommt aus {der} U-Bahn-Station.\nOmid steigt aus {dem} Taxi.\nFrau Keller kommt aus {der} Bäckerei.\nDie Kinder kommen aus {dem} Meer.\nLena kommt aus {dem} Flughafen.",
+   "lines": true
+  },
+  {
+   "id": "ab-B4d",
+   "ub": "B 4d",
+   "sec": "Schreiben",
+   "tag": "praeposition",
+   "t": "Woher kommt er?",
+   "h": "Schreiben Sie einen Satz mit kommt gerade aus.",
+   "en": "Write a sentence with kommt gerade aus.",
+   "fa": "یک جمله با kommt gerade aus بنویسید.",
+   "rule": "Er kommt gerade aus dem/der …",
+   "ruleFa": "Er kommt gerade aus dem/der …",
+   "type": "write",
+   "model": "Herr Wolf kommt gerade aus der Kirche.",
+   "min": 4,
+   "max": 20,
+   "checks": [
+    [
+     "kommt gerade aus",
+     "kommt gerade aus"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B5",
+   "ub": "B 5",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "am oder an der?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "am = an dem (der, das); an der (die).",
+   "ruleFa": "am = an dem برای der و das؛ an der برای die.",
+   "type": "gap",
+   "text": "Wo kauft man Zeitungen? – Man kauft sie {am} Kiosk.\nWo gibt es den Zimmerschlüssel? – {An der} Rezeption.\nWo steigt ihr in den Zug? – {Am} Nordbahnhof.\nWo steht die Ampel? – {An der} Kreuzung.\nWo wart ihr im Sommer? – {An der} Ostsee.",
+   "lines": true
+  },
+  {
+   "id": "ab-B6",
+   "ub": "B 6",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Welche Präposition?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "an der, am, bis zur, bis zum, aus dem, aus der.",
+   "ruleFa": "an der، am، bis zur، bis zum، aus dem، aus der.",
+   "type": "choice",
+   "text": "Der Bus hält [an der*|am|bis zur] Schule.\nGehen Sie [bis zur*|an der|aus dem] Ampel und dann rechts.\nDer Taxifahrer steigt [aus dem*|bis zum|an der] Auto.\nDas Café ist [am*|aus dem|bis zur] Marktplatz.\nDer Zug fährt [bis zum*|am|aus der] Hauptbahnhof.\nSie wartet [an der*|bis zur|aus dem] Bushaltestelle.",
+   "lines": true
+  },
+  {
+   "id": "ab-B7",
+   "ub": "B 7",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "In der Stadt",
+   "h": "Sortieren Sie die Buchstaben und schreiben Sie mit Artikel.",
+   "en": "Sort the letters and write with the article.",
+   "fa": "حرف‌ها را مرتب کنید و با حرف تعریف بنویسید.",
+   "rule": "Orte in der Stadt mit Artikel.",
+   "ruleFa": "جاهای شهر با حرف تعریف.",
+   "type": "build",
+   "items": [
+    [
+     "Rtahuas",
+     "das Rathaus"
+    ],
+    [
+     "hcuSle",
+     "die Schule"
+    ],
+    [
+     "Kihcre",
+     "die Kirche"
+    ],
+    [
+     "xaTiatsnd",
+     "der Taxistand"
+    ],
+    [
+     "ceBkreiä",
+     "die Bäckerei"
+    ],
+    [
+     "ltMakzprta",
+     "der Marktplatz"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B8",
+   "ub": "B 8",
+   "sec": "Wortschatz",
+   "tag": "praeposition",
+   "t": "Woher kommen sie?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "von + Dativ oder aus + Dativ.",
+   "ruleFa": "von + دادی یا aus + دادی.",
+   "type": "match",
+   "pairs": [
+    [
+     "Eine Frau kauft Süßigkeiten:",
+     "Sie kommt vom Kiosk."
+    ],
+    [
+     "Ein Schüler hat Unterricht:",
+     "Er kommt aus der Schule."
+    ],
+    [
+     "Ein Mann arbeitet im Büro:",
+     "Er kommt von der Arbeit."
+    ],
+    [
+     "Eine Frau trinkt Kaffee:",
+     "Sie kommt aus dem Café."
+    ]
+   ]
+  },
+  {
+   "id": "ab-B9",
+   "ub": "B 9",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "vom oder von der?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "vom = von dem (der, das); von der (die).",
+   "ruleFa": "vom = von dem برای der و das؛ von der برای die.",
+   "type": "gap",
+   "text": "Wir kommen {vom} Sport.\nSie kommt {von der} Post.\nIch komme {vom} Training.\nEr kommt {von der} Bank.\nIhr kommt {vom} Friseur.\nSie kommt {von der} Ärztin.",
+   "lines": true
+  },
+  {
+   "id": "ab-B10",
+   "ub": "B 10",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "aus + Artikel",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "aus dem (der, das), aus der (die).",
+   "ruleFa": "aus dem برای der و das؛ aus der برای die.",
+   "type": "gap",
+   "text": "Tina kommt {aus dem} Supermarkt.\nDer Arzt geht {aus der} Praxis.\nAntonio geht {aus dem} Schwimmbad.\nKurt kommt {aus der} Kneipe.\nSie geht {aus dem} Hotel.\nIhr geht {aus der} Schule.",
+   "lines": true
+  },
+  {
+   "id": "ab-B11",
+   "ub": "B 11",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "aus oder von?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "aus = Ort, von = Person oder Ort außen.",
+   "ruleFa": "aus = مکان بسته؛ von = شخص یا مکان بیرونی.",
+   "type": "choice",
+   "text": "Ich komme gerade [vom*|aus dem] Zahnarzt.\nEr kommt gerade [aus der*|von der] Tür.\nWir müssen [aus dem*|vom] Geschäft raus.\nIch komme gerade [von der*|aus der] Arbeit.\nSie kommt [aus der*|von der] Schule.",
+   "lines": true
+  },
+  {
+   "id": "ab-B12",
+   "ub": "B 12",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Wörter mit -schule",
+   "h": "Schreiben Sie Wörter mit -schule.",
+   "en": "Write words with -schule.",
+   "fa": "کلمه‌هایی با -schule بنویسید.",
+   "rule": "Nomen + Schule: die Fahrschule.",
+   "ruleFa": "اسم + Schule: die Fahrschule.",
+   "type": "build",
+   "items": [
+    [
+     "Fahr",
+     "die Fahrschule"
+    ],
+    [
+     "Musik",
+     "die Musikschule"
+    ],
+    [
+     "Grund",
+     "die Grundschule"
+    ],
+    [
+     "Tauch",
+     "die Tauchschule"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C1",
+   "ub": "C 1",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Wörter mit -urlaub",
+   "h": "Bilden Sie Wörter mit -urlaub und schreiben Sie mit Artikel.",
+   "en": "Form words with -urlaub and write them with the article.",
+   "fa": "کلمه‌هایی با -urlaub بسازید و با حرف تعریف بنویسید.",
+   "rule": "Nomen + Urlaub = der …urlaub.",
+   "ruleFa": "اسم + Urlaub = der …urlaub.",
+   "type": "build",
+   "items": [
+    [
+     "Urlaub am Strand",
+     "der Strandurlaub"
+    ],
+    [
+     "Urlaub im Winter",
+     "der Winterurlaub"
+    ],
+    [
+     "Urlaub mit dem Rucksack",
+     "der Rucksackurlaub"
+    ],
+    [
+     "Urlaub in den Bergen",
+     "der Bergurlaub"
+    ],
+    [
+     "Urlaub nur für kurze Zeit",
+     "der Kurzurlaub"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C2",
+   "ub": "C 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Eine Anzeige",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "die Reisepartnerin, das Flugzeug, die Wüste, der Nationalpark.",
+   "ruleFa": "die Reisepartnerin، das Flugzeug، die Wüste، der Nationalpark.",
+   "type": "gap",
+   "text": "Ich suche eine {Reisepartnerin} für meine Reise nach Afrika.\nWir fliegen mit dem {Flugzeug} nach Kenia.\nIn Afrika besuchen wir {Nationalparks}.\nIn der {Wüste} ist es tagsüber sehr heiß.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C3",
+   "ub": "C 3",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Meine Anzeige",
+   "h": "Sie suchen eine Reisepartnerin. Schreiben Sie eine kurze Anzeige. Wörter: Rucksack, Zelt, offen sein.",
+   "en": "You are looking for a travel partner. Write a short ad. Words: Rucksack, Zelt, offen sein.",
+   "fa": "شما دنبال همسفر می‌گردید. یک آگهی کوتاه بنویسید. کلمه‌ها: Rucksack، Zelt، offen sein.",
+   "rule": "Hallo, ich suche … Ich bin … und …",
+   "ruleFa": "Hallo, ich suche … Ich bin … und …",
+   "type": "write",
+   "model": "Hallo, ich suche eine Reisepartnerin für eine Reise mit dem Rucksack durch Europa. Ich schlafe gern im Zelt und bin offen für Abenteuer.",
+   "min": 12,
+   "max": 60,
+   "checks": [
+    [
+     "suche",
+     "suche"
+    ],
+    [
+     "Reisepartner",
+     "Reisepartner"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C4",
+   "ub": "C 4",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Quiz mit Adjektiven",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Adjektivendungen: einen + m = -en; die/Plural ohne Artikel = -e.",
+   "ruleFa": "پایانه صفت: einen + مذکر = -en؛ مؤنث و جمع بدون حرف تعریف = -e.",
+   "type": "gap",
+   "text": "Nenne einen {deutschen} (deutsch) Fußballspieler.\nNenne zwei {europäische} (europäisch) Hauptstädte.\nNenne drei {große} (groß) Flüsse.\nNenne einen {berühmten} (berühmt) Maler.\nNenne eine {spanische} (spanisch) Stadt.",
+   "lines": true
+  },
+  {
+   "id": "ab-C5a",
+   "ub": "C 5a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Eine Reiseanzeige",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "aktiv, außerdem, Landschaften, hoffentlich, Interessen.",
+   "ruleFa": "aktiv، außerdem، Landschaften، hoffentlich، Interessen.",
+   "type": "gap",
+   "text": "Ich bin sehr {aktiv} und wandere jedes Wochenende.\nIch liebe {Landschaften} und Natur.\n{Außerdem} fotografiere ich gern.\nDarum finde ich {hoffentlich} jemanden mit denselben {Interessen}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C5b",
+   "ub": "C 5b",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Eine Städtereise",
+   "h": "Lesen Sie die Anzeige und wählen Sie richtig oder falsch.",
+   "en": "Read the ad and choose true or false.",
+   "fa": "آگهی را بخوانید و درست یا نادرست را انتخاب کنید.",
+   "rule": "richtig oder falsch?",
+   "ruleFa": "درست یا نادرست؟",
+   "type": "choice",
+   "text": "Ich suche eine Reisepartnerin für eine Städtereise im Herbst. Ich möchte Museen besuchen und abends gut essen. Ein Zelt brauche ich nicht, ich schlafe lieber im Hotel.\nDie Person sucht eine Reisepartnerin. [richtig*|falsch]\nSie möchte im Zelt schlafen. [richtig|falsch*]\nSie reist im Herbst. [richtig*|falsch]\nSie möchte Museen besuchen. [richtig*|falsch]",
+   "lines": true
+  },
+  {
+   "id": "ab-C6a",
+   "ub": "C 6a",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Wo + Präposition",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "wo + Präposition; bei Vokal: wo + r + Präposition.",
+   "ruleFa": "wo + حرف اضافه؛ اگر حرف اضافه با مصوت شروع شود: wo + r + حرف اضافه.",
+   "type": "gap",
+   "text": "wo + r + an = {woran}\nwo + für = {wofür}\nwo + r + um = {worum}\nwo + mit = {womit}\nwo + r + auf = {worauf}\nwo + r + über = {worüber}",
+   "lines": true
+  },
+  {
+   "id": "ab-C6b",
+   "ub": "C 6b",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Worauf, wofür, woran?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "sich freuen auf; sich interessieren für; denken an; sich ärgern über.",
+   "ruleFa": "sich freuen auf؛ sich interessieren für؛ denken an؛ sich ärgern über.",
+   "type": "choice",
+   "text": "[Wofür*|Worauf|Woran] interessierst du dich? – Für Fotografie.\n[Worüber*|Wofür|Woran] ärgert sich Tom? – Über den Lärm.\n[Woran*|Worauf|Worüber] denkst du? – An meine Familie.\n[Worauf*|Wofür|Worum] wartet ihr? – Auf den Bus.",
+   "lines": true
+  },
+  {
+   "id": "ab-C6c",
+   "ub": "C 6c",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "Reflexivpronomen",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "mich, dich, sich, uns, euch, sich.",
+   "ruleFa": "mich، dich، sich، uns، euch، sich.",
+   "type": "gap",
+   "text": "Interessierst du {dich} für Kunst?\nTom ärgert {sich} über das Wetter.\nWir freuen {uns} auf den Urlaub.\nIch erinnere {mich} gern an den Sommer.\nFreut ihr {euch} auf die Reise?\nSara und Mia interessieren {sich} für Natur.",
+   "lines": true
+  },
+  {
+   "id": "ab-C7a",
+   "ub": "C 7a",
+   "sec": "Schreiben",
+   "tag": "reflexiv",
+   "t": "Wer ärgert sich worüber?",
+   "h": "Schreiben Sie Sätze mit sich ärgern über.",
+   "en": "Write sentences with sich ärgern über.",
+   "fa": "جمله‌هایی با sich ärgern über بنویسید.",
+   "rule": "sich ärgern über + Akkusativ.",
+   "ruleFa": "sich ärgern über + مفعولی.",
+   "type": "build",
+   "items": [
+    [
+     "Herr Wolf / Verspätung",
+     "Herr Wolf ärgert sich über die Verspätung"
+    ],
+    [
+     "ich / Lärm",
+     "Ich ärgere mich über den Lärm"
+    ],
+    [
+     "wir / Preise",
+     "Wir ärgern uns über die Preise"
+    ],
+    [
+     "du / Wetter",
+     "Du ärgerst dich über das Wetter"
+    ],
+    [
+     "ihr / Nachbarn",
+     "Ihr ärgert euch über die Nachbarn"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C7b",
+   "ub": "C 7b",
+   "sec": "Schreiben",
+   "tag": "reflexiv",
+   "t": "Worauf freue ich mich?",
+   "h": "Worauf freuen Sie sich? Schreiben Sie zwei Sätze.",
+   "en": "What are you looking forward to? Write two sentences.",
+   "fa": "به چه چیزی علاقه دارید و منتظرش هستید؟ دو جمله بنویسید.",
+   "rule": "Ich freue mich auf + Akkusativ.",
+   "ruleFa": "Ich freue mich auf + مفعولی.",
+   "type": "write",
+   "model": "Ich freue mich auf das Wochenende. Ich freue mich auch auf meinen Urlaub.",
+   "min": 8,
+   "max": 35,
+   "checks": [
+    [
+     "freue mich auf",
+     "freue mich auf"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C7c",
+   "ub": "C 7c",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Verben mit Präposition",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "sich beschweren über, sich interessieren für, denken an, sich freuen auf, sich bewerben um, es geht um, sich erinnern an.",
+   "ruleFa": "sich beschweren über، sich interessieren für، denken an، sich freuen auf، sich bewerben um، es geht um، sich erinnern an.",
+   "type": "choice",
+   "text": "sich beschweren [über*|für|an|auf]\nsich interessieren [für*|über|um|an]\ndenken [an*|auf|um|für]\nsich freuen [auf*|an|für|um]\nsich bewerben [um*|über|auf|an]\nes geht [um*|an|für|auf]\nsich erinnern [an*|auf|über|für]",
+   "lines": true
+  },
+  {
+   "id": "ab-C7d",
+   "ub": "C 7d",
+   "sec": "Schreiben",
+   "tag": "praeposition",
+   "t": "Sätze mit Verben und Präposition",
+   "h": "Schreiben Sie Sätze.",
+   "en": "Write sentences.",
+   "fa": "جمله بنویسید.",
+   "rule": "Verb + feste Präposition.",
+   "ruleFa": "فعل + حرف اضافهٔ ثابت.",
+   "type": "build",
+   "items": [
+    [
+     "sich bewerben / die Stelle",
+     "Ich bewerbe mich um die Stelle"
+    ],
+    [
+     "sich informieren / die Flüge",
+     "Ich informiere mich über die Flüge"
+    ],
+    [
+     "denken / mein Opa",
+     "Ich denke an meinen Opa"
+    ],
+    [
+     "sich beschweren / das Hotel",
+     "Ich beschwere mich über das Hotel"
+    ],
+    [
+     "es geht / das Thema Urlaub",
+     "Es geht um das Thema Urlaub"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C7e",
+   "ub": "C 7e",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Gefühle und Tätigkeiten",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "weinen, lachen, singen, streiten, träumen.",
+   "ruleFa": "weinen، lachen، singen، streiten، träumen.",
+   "type": "match",
+   "pairs": [
+    [
+     "Eine Person ist sehr traurig:",
+     "weinen"
+    ],
+    [
+     "Zwei Leute sind böse aufeinander:",
+     "streiten"
+    ],
+    [
+     "Man macht Musik mit der Stimme:",
+     "singen"
+    ],
+    [
+     "Man ist fröhlich und hat Spaß:",
+     "lachen"
+    ],
+    [
+     "Man schläft und sieht Bilder im Kopf:",
+     "träumen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C7f",
+   "ub": "C 7f",
+   "sec": "Grammatik",
+   "tag": "perfekt",
+   "t": "Perfekt mit haben",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "streiten → gestritten, träumen → geträumt, lachen → gelacht, singen → gesungen, weinen → geweint.",
+   "ruleFa": "streiten ← gestritten، träumen ← geträumt، lachen ← gelacht، singen ← gesungen، weinen ← geweint.",
+   "type": "gap",
+   "text": "Tom und Lena {haben} gestern lange {gestritten}.\nIch {habe} gestern Nacht von einem Urlaub {geträumt}.\nDie Kinder {haben} laut {gelacht}.\nSara {hat} auf der Bühne {gesungen}.\nDas Baby {hat} die ganze Nacht {geweint}.",
+   "lines": true
+  },
+  {
+   "id": "ab-C8",
+   "ub": "C 8",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Fragepronomen",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Wofür? Worüber? Woran? Worauf? Worum?",
+   "ruleFa": "Wofür؟ Worüber؟ Woran؟ Worauf؟ Worum؟",
+   "type": "gap",
+   "text": "{Wofür} interessiert sich Omid? – Für Fotos.\n{Worüber} ärgerst du dich? – Über den Lärm.\n{Woran} denkst du? – An den Urlaub.\n{Worauf} freut ihr euch? – Auf den Strand.\n{Worum} geht es? – Um Reisen.",
+   "lines": true
+  },
+  {
+   "id": "ab-C9",
+   "ub": "C 9",
+   "sec": "Grammatik",
+   "tag": "wortschatz",
+   "t": "Singular und Plural",
+   "h": "Schreiben Sie den Plural.",
+   "en": "Write the plural.",
+   "fa": "جمع را بنویسید.",
+   "rule": "der Tag → die Tage; die Nacht → die Nächte; die Woche → die Wochen.",
+   "ruleFa": "der Tag ← die Tage؛ die Nacht ← die Nächte؛ die Woche ← die Wochen.",
+   "type": "build",
+   "items": [
+    [
+     "der Monat",
+     "die Monate"
+    ],
+    [
+     "die Stunde",
+     "die Stunden"
+    ],
+    [
+     "das Jahr",
+     "die Jahre"
+    ],
+    [
+     "die Woche",
+     "die Wochen"
+    ],
+    [
+     "der Tag",
+     "die Tage"
+    ],
+    [
+     "die Nacht",
+     "die Nächte"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C10",
+   "ub": "C 10",
+   "sec": "Schreiben",
+   "tag": "zahlen",
+   "t": "Für wie lange?",
+   "h": "Schreiben Sie Für wie lange …?",
+   "en": "Write Für wie lange …?",
+   "fa": "Für wie lange را بنویسید.",
+   "rule": "für + Akkusativ: für eine Woche, für zwei Nächte.",
+   "ruleFa": "für + مفعولی: für eine Woche، für zwei Nächte.",
+   "type": "build",
+   "items": [
+    [
+     "1 Nacht",
+     "Für eine Nacht"
+    ],
+    [
+     "2 Nächte",
+     "Für zwei Nächte"
+    ],
+    [
+     "3 Tage",
+     "Für drei Tage"
+    ],
+    [
+     "1 Woche",
+     "Für eine Woche"
+    ],
+    [
+     "4 Wochen",
+     "Für vier Wochen"
+    ],
+    [
+     "1 Jahr",
+     "Für ein Jahr"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C11",
+   "ub": "C 11",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Reisewörter",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "der Kalender, diskutieren, das Abenteuer, der Intensivkurs, die Fluggesellschaft.",
+   "ruleFa": "der Kalender، diskutieren، das Abenteuer، der Intensivkurs، die Fluggesellschaft.",
+   "type": "gap",
+   "text": "Im {Kalender} sieht man Tage, Wochen und Monate.\nÜber ein Thema sprechen heißt {diskutieren}.\nIn der Wüste fahren ist jedes Mal ein {Abenteuer}.\nIch lerne sechs Stunden täglich in einem {Intensivkurs}.\nEmirates ist eine {Fluggesellschaft}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-D1",
+   "ub": "D 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Welches Wort ist ein Land?",
+   "h": "Welches Wort ist ein Land? Wählen Sie.",
+   "en": "Which word is a country? Choose.",
+   "fa": "کدام کلمه یک کشور است؟ انتخاب کنید.",
+   "rule": "Länder: Österreich, Spanien, Polen, Italien, die Türkei, die Schweiz.",
+   "ruleFa": "کشورها: Österreich، Spanien، Polen، Italien، die Türkei، die Schweiz.",
+   "type": "choice",
+   "text": "[Österreich*|Wien|Alpen]\n[Spanien*|Madrid|Ebro]\n[Polen*|Warschau|Ostsee]\n[Italien*|Rom|Venedig]\n[Türkei*|Istanbul|Bosporus]\n[Schweiz*|Zürich|Bodensee]",
+   "lines": true
+  },
+  {
+   "id": "ab-D2",
+   "ub": "D 2",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "darauf, dafür, daran, darüber",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "da + Präposition ersetzt Präposition + Sache.",
+   "ruleFa": "da + حرف اضافه جای حرف اضافه + چیز را می‌گیرد.",
+   "type": "gap",
+   "text": "Ich interessiere mich für Autos. – Ich interessiere mich nicht {dafür}.\nIch freue mich auf den Urlaub. – Ich freue mich auch {darauf}.\nIch ärgere mich über den Lärm. – Ich ärgere mich auch {darüber}.\nDenkst du an den Termin? – Ja, ich denke {daran}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-D3a",
+   "ub": "D 3a",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Die richtige Antwort",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Antwort mit dafür, daran, darauf, darüber.",
+   "ruleFa": "پاسخ با dafür، daran، darauf، darüber.",
+   "type": "choice",
+   "text": "Interessierst du dich für Sport? – Ja, [dafür*|daran|darüber] interessiere ich mich.\nDenkst du an die Prüfung? – Ja, ich denke [daran*|dafür|darauf].\nFreust du dich auf den Sommer? – Ja, ich freue mich [darauf*|daran|darüber].\nHat er sich über die Rechnung beschwert? – Ja, er hat sich [darüber*|daran|dafür] beschwert.",
+   "lines": true
+  },
+  {
+   "id": "ab-D3b",
+   "ub": "D 3b",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Frage und Antwort",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Frage: wo + Präposition. Antwort: da + Präposition.",
+   "ruleFa": "پرسش: wo + حرف اضافه. پاسخ: da + حرف اضافه.",
+   "type": "gap",
+   "text": "{Wofür} interessierst du dich? – Für Musik, {dafür} interessiere ich mich sehr.\n{Worauf} freust du dich? – Auf das Wochenende, {darauf} freue ich mich schon lange.\n{Worüber} ärgerst du dich? – Über den Lärm. {Darüber} ärgere ich mich oft.",
+   "lines": true
+  },
+  {
+   "id": "ab-D4",
+   "ub": "D 4",
+   "sec": "Schreiben",
+   "tag": "pronomen",
+   "t": "Antworten mit da-",
+   "h": "Antworten Sie mit Ja und da + Präposition.",
+   "en": "Answer with Ja and da + preposition.",
+   "fa": "با Ja و da + حرف اضافه پاسخ بدهید.",
+   "rule": "Ja, darauf freue ich mich.",
+   "ruleFa": "Ja، darauf freue ich mich.",
+   "type": "build",
+   "items": [
+    [
+     "Interessierst du dich für Kunst?",
+     "Ja dafür interessiere ich mich"
+    ],
+    [
+     "Freust du dich auf das Fest?",
+     "Ja darauf freue ich mich"
+    ],
+    [
+     "Denkst du an den Urlaub?",
+     "Ja daran denke ich"
+    ],
+    [
+     "Ärgerst du dich über die Preise?",
+     "Ja darüber ärgere ich mich"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D5a",
+   "ub": "D 5a",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Berühmte Orte",
+   "h": "Sortieren Sie die Buchstaben und schreiben Sie mit Artikel.",
+   "en": "Sort the letters and write with the article.",
+   "fa": "حرف‌ها را مرتب کنید و با حرف تعریف بنویسید.",
+   "rule": "der Eiffelturm, die Alpen, der Rhein, die Nordsee, die Selfies.",
+   "ruleFa": "der Eiffelturm، die Alpen، der Rhein، die Nordsee، die Selfies.",
+   "type": "build",
+   "items": [
+    [
+     "tmfEuiflre",
+     "der Eiffelturm"
+    ],
+    [
+     "fleSeis",
+     "die Selfies"
+    ],
+    [
+     "Aelpn",
+     "die Alpen"
+    ],
+    [
+     "sNoerde",
+     "die Nordsee"
+    ],
+    [
+     "heRni",
+     "der Rhein"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D5b",
+   "ub": "D 5b",
+   "sec": "Schreiben",
+   "tag": "reflexiv",
+   "t": "Worüber ärgern Sie sich?",
+   "h": "Worüber ärgern Sie sich im Urlaub? Schreiben Sie einen Satz.",
+   "en": "What annoys you on holiday? Write a sentence.",
+   "fa": "در تعطیلات از چه چیزی ناراحت می‌شوید؟ یک جمله بنویسید.",
+   "rule": "Ich ärgere mich über + Akkusativ.",
+   "ruleFa": "Ich ärgere mich über + مفعولی.",
+   "type": "write",
+   "model": "Ich ärgere mich über zu viele Touristen am Strand.",
+   "min": 5,
+   "max": 30,
+   "checks": [
+    [
+     "ärgere mich über",
+     "ärgere mich über"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D6a",
+   "ub": "D 6a",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "grüßen",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "grüßen: ich grüße, du grüßt, er grüßt, wir grüßen, ihr grüßt.",
+   "ruleFa": "grüßen: ich grüße، du grüßt، er grüßt، wir grüßen، ihr grüßt.",
+   "type": "gap",
+   "text": "Hi, ich {grüße} euch aus Rom!\nHallo, wir {grüßen} euch aus Wien!\n{Grüßt} du deine Familie von mir?\nOmid {grüßt} dich, er ist gerade in der Stadt.\nWarum {grüßt} ihr denn nie?\nIch {grüße} Sie, Frau Keller.",
+   "lines": true
+  },
+  {
+   "id": "ab-D6b",
+   "ub": "D 6b",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Eine Urlaubskarte",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "grüßen, der Eiffelturm, sich erinnern, die Nachricht.",
+   "ruleFa": "grüßen، der Eiffelturm، sich erinnern، die Nachricht.",
+   "type": "gap",
+   "text": "Liebe Lena, wir {grüßen} dich aus Paris!\nHeute waren wir auf dem {Eiffelturm}.\n{Erinnerst} du dich an unsere letzte Reise?\nSchreib uns bald eine {Nachricht}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-D6c",
+   "ub": "D 6c",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was passt zu Urlaub?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Zum Urlaub passen: Badehose, Sonnencreme, Zelt, einpacken.",
+   "ruleFa": "به تعطیلات می‌خورند: Badehose، Sonnencreme، Zelt، einpacken.",
+   "type": "choice",
+   "text": "[Badehose*|Baustelle|Operation]\n[Sonnencreme*|Prozentzahl|Familienstand]\n[Zelt*|Baustelle|Verpackung]\n[einpacken*|aufräumen|diskutieren]\n[Skiurlaub*|Familienstand|Operation]",
+   "lines": true
+  },
+  {
+   "id": "ab-D7a",
+   "ub": "D 7a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Welcher Typ?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Typen erkennen aus der Beschreibung.",
+   "ruleFa": "تشخیص تیپ‌ها از روی توضیح.",
+   "type": "choice",
+   "text": "Jonas postet ständig Fotos von sich selbst und zählt die Likes. [Selfie-Fan*|Fotograf|Reiseleiter]\nMia fotografiert nur Landschaften und Tiere, nie sich selbst. [Selfie-Fan|Naturfotografin*|Reiseleiterin]\nTom erklärt gern Gästen die Sehenswürdigkeiten. [Selfie-Fan|Fotograf|Reiseleiter*]",
+   "lines": true
+  },
+  {
+   "id": "ab-D7b",
+   "ub": "D 7b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Mein Typ",
+   "h": "Welcher Typ sind Sie? Schreiben Sie zwei Sätze.",
+   "en": "What type are you? Write two sentences.",
+   "fa": "شما چه تیپی هستید؟ دو جمله بنویسید.",
+   "rule": "Ich bin ein … Ich mache gern …",
+   "ruleFa": "Ich bin ein … Ich mache gern …",
+   "type": "write",
+   "model": "Ich bin ein Naturfreund. Ich mache gern Fotos von Bergen.",
+   "min": 8,
+   "max": 35,
+   "checks": [
+    [
+     "Ich bin",
+     "Ich bin"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D8a",
+   "ub": "D 8a",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Verben mit Präposition",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "träumen von; warten auf; denken an; sich freuen auf; sich erinnern an.",
+   "ruleFa": "träumen von؛ warten auf؛ denken an؛ sich freuen auf؛ sich erinnern an.",
+   "type": "gap",
+   "text": "Ich träume {von} einem Strand.\nIch warte {auf} den Bus.\nIch denke {an} meine Oma.\nIch freue mich {auf} das Fest.\nIch erinnere mich {an} den Sommer.\nEr träumt {von} einer Reise.",
+   "lines": true
+  },
+  {
+   "id": "ab-D8b",
+   "ub": "D 8b",
+   "sec": "Schreiben",
+   "tag": "praeposition",
+   "t": "Wovon kann man träumen?",
+   "h": "Schreiben Sie Von + Dativ.",
+   "en": "Write Von + dative.",
+   "fa": "Von + دادی را بنویسید.",
+   "rule": "träumen von + Dativ: von einem Haus, von einer Reise.",
+   "ruleFa": "träumen von + دادی: von einem Haus، von einer Reise.",
+   "type": "build",
+   "items": [
+    [
+     "Strandurlaub in Spanien",
+     "Von einem Strandurlaub in Spanien"
+    ],
+    [
+     "Haus am See",
+     "Von einem Haus am See"
+    ],
+    [
+     "Reise nach Japan",
+     "Von einer Reise nach Japan"
+    ],
+    [
+     "Tag ohne Arbeit",
+     "Von einem Tag ohne Arbeit"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D8c",
+   "ub": "D 8c",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Wovon träumen Sie?",
+   "h": "Wovon träumen Sie? Schreiben Sie zwei Sätze.",
+   "en": "What do you dream of? Write two sentences.",
+   "fa": "درباره چه چیزی خواب می‌بینید؟ دو جمله بنویسید.",
+   "rule": "Ich träume von + Dativ.",
+   "ruleFa": "Ich träume von + دادی.",
+   "type": "write",
+   "model": "Ich träume von einem Haus am Meer. Ich träume auch von einer langen Reise.",
+   "min": 8,
+   "max": 35,
+   "checks": [
+    [
+     "träume von",
+     "träume von"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D9a",
+   "ub": "D 9a",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Dativ oder Akkusativ?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "träumen von + Dativ; warten auf, denken an, sich freuen auf, sich erinnern an + Akkusativ.",
+   "ruleFa": "träumen von + دادی؛ warten auf، denken an، sich freuen auf، sich erinnern an + مفعولی.",
+   "type": "choice",
+   "text": "Ich träume von [einem Freund*|einen Freund].\nEr wartet auf [einen Bus*|einem Bus].\nSie denkt an [ihre Mutter*|ihrer Mutter].\nWir erinnern uns an [den Urlaub*|dem Urlaub].\nIch freue mich auf [meinen Besuch*|meinem Besuch].\nIch träume von [meiner Reise*|meine Reise].",
+   "lines": true
+  },
+  {
+   "id": "ab-D9b",
+   "ub": "D 9b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "nie, manchmal, oft, immer",
+   "h": "Was machen Sie nie, manchmal, oft, immer? Schreiben Sie zwei Sätze.",
+   "en": "What do you never, sometimes, often, always do? Write two sentences.",
+   "fa": "چه کاری را هیچ‌وقت، گاهی، اغلب، همیشه انجام می‌دهید؟ دو جمله بنویسید.",
+   "rule": "Ich träume manchmal von …",
+   "ruleFa": "Ich träume manchmal von …",
+   "type": "write",
+   "model": "Ich träume manchmal von einem Haus am Meer. Ich ärgere mich oft über den Verkehr.",
+   "min": 10,
+   "max": 40,
+   "checks": [
+    [
+     "Häufigkeit",
+     "nie|manchmal|oft|immer"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D10a",
+   "ub": "D 10a",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Auf wen warten Sie?",
+   "h": "Schreiben Sie Auf + Personalpronomen.",
+   "en": "Write Auf + personal pronoun.",
+   "fa": "Auf + ضمیر شخصی را بنویسید.",
+   "rule": "Auf + Akkusativ: auf mich, auf dich, auf ihn, auf sie, auf uns, auf euch.",
+   "ruleFa": "Auf + مفعولی: auf mich، auf dich، auf ihn، auf sie، auf uns، auf euch.",
+   "type": "build",
+   "items": [
+    [
+     "Emma",
+     "Auf sie"
+    ],
+    [
+     "Paul",
+     "Auf ihn"
+    ],
+    [
+     "die Kinder",
+     "Auf sie"
+    ],
+    [
+     "du",
+     "Auf dich"
+    ],
+    [
+     "ich",
+     "Auf mich"
+    ],
+    [
+     "ihr",
+     "Auf euch"
+    ],
+    [
+     "wir",
+     "Auf uns"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D10b",
+   "ub": "D 10b",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Von wem träumen Sie?",
+   "h": "Schreiben Sie Von + Personalpronomen.",
+   "en": "Write Von + personal pronoun.",
+   "fa": "Von + ضمیر شخصی را بنویسید.",
+   "rule": "Von + Dativ: von mir, von dir, von ihm, von ihr, von uns, von euch, von ihnen.",
+   "ruleFa": "Von + دادی: von mir، von dir، von ihm، von ihr، von uns، von euch، von ihnen.",
+   "type": "build",
+   "items": [
+    [
+     "Jens",
+     "Von ihm"
+    ],
+    [
+     "du",
+     "Von dir"
+    ],
+    [
+     "ich",
+     "Von mir"
+    ],
+    [
+     "Karla und Max",
+     "Von ihnen"
+    ],
+    [
+     "ihr",
+     "Von euch"
+    ],
+    [
+     "Luisa",
+     "Von ihr"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D10c",
+   "ub": "D 10c",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Akkusativ oder Dativ?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "an, auf + Akkusativ; von + Dativ.",
+   "ruleFa": "an، auf + مفعولی؛ von + دادی.",
+   "type": "gap",
+   "text": "Ich freue mich auf {dich} (du).\nSie wartet auf {ihn} (er).\nIch träume von {dir} (du).\nWir freuen uns auf {euch} (ihr).\nIhr denkt an {uns} (wir).\nEr träumt von {ihr} (Mia).",
+   "lines": true
+  },
+  {
+   "id": "ab-D11",
+   "ub": "D 11",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Meine Selfies",
+   "h": "Wann, wo, warum machen Sie Selfies? Wem schicken Sie sie? Schreiben Sie.",
+   "en": "When, where, why do you take selfies? Who do you send them to? Write.",
+   "fa": "چه وقت، کجا و چرا سلفی می‌گیرید؟ آن را برای چه کسی می‌فرستید؟ بنویسید.",
+   "rule": "Ich mache Selfies, weil …",
+   "ruleFa": "Ich mache Selfies، weil …",
+   "type": "write",
+   "model": "Ich mache oft Selfies im Urlaub, weil ich schöne Erinnerungen haben möchte. Ich schicke sie meiner Familie und poste sie im Internet.",
+   "min": 12,
+   "max": 60,
+   "checks": [
+    [
+     "Selfie",
+     "Selfie"
+    ],
+    [
+     "weil",
+     "weil"
+    ]
+   ]
+  }
+ ]
 }
