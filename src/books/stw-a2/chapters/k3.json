@@ -1985,5 +1985,1487 @@
     ]
    }
   ]
- }
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Familien"
+  ],
+  [
+   "B",
+   "Paare"
+  ],
+  [
+   "C",
+   "Freunde"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1a",
+   "ub": "Starten wir! 1a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Familienwörter finden",
+   "h": "Ordnen Sie die Buchstaben. Schreiben Sie das Wort mit Artikel.",
+   "en": "Unscramble the letters. Write the word with its article.",
+   "fa": "حرف‌ها را مرتب کنید و کلمه را با حرف تعریف بنویسید.",
+   "rule": "die Mutter, der Vater, die Eltern, die Großeltern, die Geschwister, die Familie.",
+   "ruleFa": "die Mutter، der Vater، die Eltern، die Großeltern، die Geschwister، die Familie.",
+   "type": "gap",
+   "text": "T-E-R-U-M-T → die {Mutter}\nA-V-E-T-R → der {Vater}\nL-E-T-E-R-N → die {Eltern}\nI-L-A-F-I-E-M → die {Familie}\nG-E-S-C-H-W-I-S-T-E-R → die {Geschwister}\nG-O-ß-R-E-L-T-E-R-N → die {Großeltern}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW1b",
+   "ub": "Starten wir! 1b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wer sitzt am Tisch?",
+   "h": "Ergänzen Sie mit Artikel.",
+   "en": "Fill in with the article.",
+   "fa": "با حرف تعریف کامل کنید.",
+   "rule": "der Großvater, die Großmutter, der Bruder, die Schwester, der Sohn, die Tochter.",
+   "ruleFa": "der Großvater، die Großmutter، der Bruder، die Schwester، der Sohn، die Tochter.",
+   "type": "gap",
+   "text": "Omids Mutter hat eine Mutter. Das ist {die} Großmutter.\nOmids Vater hat einen Vater. Das ist {der} Großvater.\nOmid hat einen Sohn von Sara: Das ist Omids {Sohn}.\nLenas Eltern haben zwei Kinder. Lena und ihr {Bruder}.\nSaras Mutter hat eine Tochter. Das ist Saras {Schwester}.\nMias Vater hat ein Mädchen. Das ist seine {Tochter}.",
+   "lines": true
+  },
+  {
+   "id": "ab-SW1c",
+   "ub": "Starten wir! 1c",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Eltern, Großeltern, Geschwister",
+   "h": "Zu welcher Gruppe gehören die Personen?",
+   "en": "Which group do the people belong to?",
+   "fa": "این افراد به کدام گروه تعلق دارند؟",
+   "rule": "die Eltern = Mutter + Vater; die Großeltern = Großmutter + Großvater; die Geschwister = Bruder + Schwester.",
+   "ruleFa": "die Eltern یعنی مادر و پدر؛ die Großeltern یعنی مادربزرگ و پدربزرگ؛ die Geschwister یعنی برادر و خواهر.",
+   "type": "choice",
+   "text": "Mutter + Vater = [die Eltern*|die Großeltern|die Geschwister]\nGroßmutter + Großvater = [die Großeltern*|die Eltern|die Geschwister]\nBruder + Schwester = [die Geschwister*|die Eltern|die Großeltern]\nOma + Opa = [die Großeltern*|die Geschwister|die Eltern]",
+   "lines": true
+  },
+  {
+   "id": "ab-SW1d",
+   "ub": "Starten wir! 1d",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Verwandte: Buchstabensalat",
+   "h": "Sortieren Sie und schreiben Sie mit Artikel.",
+   "en": "Sort and write with the article.",
+   "fa": "مرتب کنید و با حرف تعریف بنویسید.",
+   "rule": "der Onkel, die Tante, der Cousin, die Cousine, der Enkel, die Enkelin.",
+   "ruleFa": "der Onkel، die Tante، der Cousin، die Cousine، der Enkel، die Enkelin.",
+   "type": "gap",
+   "text": "K-L-E-N-O → der {Onkel}\nA-T-N-E → die {Tante}\nS-U-C-O-N-I → der {Cousin}\nE-N-K-E-L → der {Enkel}\nE-K-L-N-I-N-E → die {Enkelin}\nU-S-C-I-N-O-E-C → die {Cousine}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2",
+   "ub": "Starten wir! 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wer ist das?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Cousin = Sohn von Onkel/Tante; Enkel = Sohn von Sohn/Tochter; Neffe = Sohn von Bruder/Schwester.",
+   "ruleFa": "Cousin پسر دایی، عمو، خاله یا عمه است؛ Enkel یعنی نوه.",
+   "type": "match",
+   "pairs": [
+    [
+     "Der Bruder meines Vaters ist mein",
+     "Onkel."
+    ],
+    [
+     "Die Schwester meiner Mutter ist meine",
+     "Tante."
+    ],
+    [
+     "Die Tochter meiner Tante ist meine",
+     "Cousine."
+    ],
+    [
+     "Der Sohn meiner Tochter ist mein",
+     "Enkel."
+    ],
+    [
+     "Ich bin die Tochter meiner Mutter, sie ist meine",
+     "Mutter."
+    ]
+   ]
+  },
+  {
+   "id": "ab-A1",
+   "ub": "A 1",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Meine Familie",
+   "h": "Schreiben Sie über Ihre Familie. Wie viele … haben Sie?",
+   "en": "Write about your family. How many … do you have?",
+   "fa": "درباره خانواده‌تان بنویسید. چند … دارید؟",
+   "rule": "Ich habe zwei Brüder. · Ich habe keine Schwester. (keine for die/Plural, keinen for der)",
+   "ruleFa": "Ich habe zwei Brüder. · Ich habe keine Schwester. برای die و جمع keine، برای der keinen.",
+   "type": "write",
+   "model": "Hallo, ich heiße Jonas. Meine Familie ist klein. Ich habe einen Bruder und zwei Schwestern. Ich habe keine Cousine, aber einen Cousin. Ich habe eine Tante und zwei Onkel.",
+   "min": 15,
+   "max": 80,
+   "checks": [
+    [
+     "ich habe",
+     "\\bich habe\\b"
+    ],
+    [
+     "Familie",
+     "Familie"
+    ],
+    [
+     "Bruder/Schwester",
+     "Bruder|Schwester|Geschwister"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A2a",
+   "ub": "A 2a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Gefühle und Zustände",
+   "h": "Ergänzen Sie die Wörter.",
+   "en": "Fill in the words.",
+   "fa": "کلمه‌ها را کامل کنید.",
+   "rule": "schwanger, glücklich ↔ unglücklich, streiten, ledig, verheiratet, Kindergärtner(in).",
+   "ruleFa": "schwanger، glücklich ضد unglücklich، streiten، ledig، verheiratet.",
+   "type": "gap",
+   "text": "Wenn ein Baby kommt, ist die Frau {schwanger}.\nOmid hat viel Streit. Er ist {unglücklich}.\nSara arbeitet mit kleinen Kindern. Sie ist {Kindergärtnerin}.\nZwei Menschen haben verschiedene Meinungen. Sie {streiten}.\nLena hat gewonnen. Sie ist sehr {glücklich}.",
+   "lines": true
+  },
+  {
+   "id": "ab-A2b",
+   "ub": "A 2b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wer passt zu wem?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "schwanger, streiten, unglücklich, Kindergärtner.",
+   "ruleFa": "schwanger، streiten، unglücklich، Kindergärtner.",
+   "type": "match",
+   "pairs": [
+    [
+     "Marias Bauch ist sehr dick. Bald kommt das Baby.",
+     "Sie ist schwanger."
+    ],
+    [
+     "Jonas weint und hat keine Freude.",
+     "Er ist unglücklich."
+    ],
+    [
+     "Paul und Eva rufen laut und haben Probleme.",
+     "Sie streiten."
+    ],
+    [
+     "Tim spielt gern mit kleinen Kindern.",
+     "Er möchte Kindergärtner werden."
+    ],
+    [
+     "Herr Wolf ist 40 und hat keine Frau.",
+     "Er ist ledig."
+    ]
+   ]
+  },
+  {
+   "id": "ab-A2c",
+   "ub": "A 2c",
+   "sec": "Grammatik",
+   "tag": "partizip",
+   "t": "geheiratet oder verheiratet?",
+   "h": "Was passt?",
+   "en": "Which one fits?",
+   "fa": "کدام درست است؟",
+   "rule": "geheiratet = Perfekt von heiraten (Wir haben geheiratet). verheiratet = Zustand (Wir sind verheiratet).",
+   "ruleFa": "geheiratet برای ماضی است: Wir haben geheiratet. verheiratet حالت است: Wir sind verheiratet.",
+   "type": "choice",
+   "text": "Wann habt ihr [geheiratet*|verheiratet]? – Im Mai 2015.\nSeit zehn Jahren sind Sara und Ali [verheiratet*|geheiratet].\nMeine Tante hat letzte Woche [geheiratet*|verheiratet].\nIst Herr Bauer [verheiratet*|geheiratet]? – Nein, er ist ledig.",
+   "lines": true
+  },
+  {
+   "id": "ab-A2d",
+   "ub": "A 2d",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Familienformen",
+   "h": "Was für eine Familie ist das?",
+   "en": "What kind of family is it?",
+   "fa": "این چه نوع خانواده‌ای است؟",
+   "rule": "Kernfamilie = Eltern + Kinder. Patchwork-Familie = Kinder aus früheren Ehen. Multikulti-Familie = Mitglieder aus verschiedenen Ländern.",
+   "ruleFa": "Kernfamilie یعنی پدر و مادر و بچه‌ها. Patchwork-Familie یعنی بچه‌هایی از ازدواج‌های قبلی. Multikulti-Familie یعنی اعضا از کشورهای مختلف.",
+   "type": "choice",
+   "text": "Tom und Anna haben zwei Kinder und wohnen zusammen. → [Kernfamilie*|Patchwork-Familie|Multikulti-Familie]\nAnnas Mann kommt aus Peru, sie kommt aus Polen. Die Kinder sprechen drei Sprachen. → [Multikulti-Familie*|Kernfamilie|Patchwork-Familie]\nJans Vater hat eine neue Frau mit zwei Kindern. Alle wohnen zusammen. → [Patchwork-Familie*|Kernfamilie|Multikulti-Familie]",
+   "lines": true
+  },
+  {
+   "id": "ab-A3",
+   "ub": "A 3",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Der Plural",
+   "h": "Schreiben Sie den Plural.",
+   "en": "Write the plural.",
+   "fa": "جمع را بنویسید.",
+   "rule": "der Sohn → die Söhne, die Tochter → die Töchter, der Onkel → die Onkel, die Tante → die Tanten, der Mann → die Männer, die Frau → die Frauen, die Familie → die Familien.",
+   "ruleFa": "Sohn ← Söhne، Tochter ← Töchter، Onkel ← Onkel، Tante ← Tanten، Mann ← Männer، Frau ← Frauen، Familie ← Familien.",
+   "type": "gap",
+   "text": "der Sohn → die {Söhne}\ndie Tochter → die {Töchter}\nder Onkel → die {Onkel}\ndie Tante → die {Tanten}\nder Mann → die {Männer}\ndie Frau → die {Frauen}\ndie Familie → die {Familien}\nder Cousin → die {Cousins}",
+   "lines": true
+  },
+  {
+   "id": "ab-A4",
+   "ub": "A 4",
+   "sec": "Sprechen",
+   "tag": "hoeren",
+   "t": "ei und ie",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "ei sounds like 'eye', ie sounds like 'ee': mein, streiten, viele, wie.",
+   "ruleFa": "ei مثل آی تلفظ می‌شود، ie مثل ی کشیده: mein، streiten، viele، wie.",
+   "type": "repeat",
+   "items": [
+    "heiraten",
+    "streiten",
+    "verheiratet",
+    "mein",
+    "spielen",
+    "schließen",
+    "ziemlich",
+    "viele",
+    "wie"
+   ]
+  },
+  {
+   "id": "ab-A5",
+   "ub": "A 5",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Komposita mit Kind-",
+   "h": "Schreiben Sie Komposita mit Kinder-.",
+   "en": "Write compounds with Kinder-.",
+   "fa": "کلمه‌های مرکب با Kinder بنویسید.",
+   "rule": "Kinder + Zimmer = das Kinderzimmer. The article comes from the last word.",
+   "ruleFa": "Kinder + Zimmer = das Kinderzimmer. حرف تعریف از کلمه آخر می‌آید.",
+   "type": "gap",
+   "text": "Kinder + Zimmer = das {Kinderzimmer}\nKinder + Garten = der {Kindergarten}\nKinder + Wagen = der {Kinderwagen}\nKinder + Buch = das {Kinderbuch}\nKinder + Lied = das {Kinderlied}\nKinder + Arzt = der {Kinderarzt}",
+   "lines": true
+  },
+  {
+   "id": "ab-A6",
+   "ub": "A 6",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Wer sagt das?",
+   "h": "Lesen Sie die drei Kurztexte. Wer könnte das sagen?",
+   "en": "Read the three short texts. Who could say this?",
+   "fa": "سه متن کوتاه را بخوانید. چه کسی این را می‌گوید؟",
+   "rule": "Read for key words: Baby, Krankenhaus, Garten, Patchwork.",
+   "ruleFa": "کلمه‌های کلیدی را پیدا کنید: Baby، Krankenhaus، Garten، Patchwork.",
+   "type": "choice",
+   "text": "Rita: Ich arbeite im Krankenhaus. Mein Mann ist Lehrer. Wir erwarten im Mai unser erstes Baby.\nFelix: Ich bin 17. Meine Mutter hat wieder geheiratet. Jetzt habe ich zwei Stiefbrüder und wir streiten oft.\nNora: Meine Eltern kommen aus verschiedenen Ländern. Zu Hause sprechen wir drei Sprachen.\nWer hat bald ein Baby? [Rita*|Felix|Nora]\nWer lebt in einer Patchwork-Familie? [Felix*|Rita|Nora]\nWer hat eine Multikulti-Familie? [Nora*|Rita|Felix]\nWer arbeitet im Krankenhaus? [Rita*|Nora|Felix]",
+   "lines": true
+  },
+  {
+   "id": "ab-A7",
+   "ub": "A 7",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "W-Fragen",
+   "h": "Schreiben Sie W-Fragen zu den unterstrichenen Wörtern.",
+   "en": "Write W-questions about the underlined words.",
+   "fa": "برای کلمه‌های خط‌دار سوال بنویسید.",
+   "rule": "Woher? (from where), Wo? (where), Wie viele? (how many), Wann? (when), Was? (what), Wer? (who).",
+   "ruleFa": "Woher؟ از کجا، Wo؟ کجا، Wie viele؟ چند، Wann؟ چه وقت، Was؟ چه، Wer؟ چه کسی.",
+   "type": "build",
+   "items": [
+    [
+     "Jonas kommt aus Wien.",
+     "Woher kommt Jonas"
+    ],
+    [
+     "Er hat drei Töchter.",
+     "Wie viele Töchter hat er"
+    ],
+    [
+     "Das Baby ist im Zimmer.",
+     "Wo ist das Baby"
+    ],
+    [
+     "Seine Frau heißt Ida.",
+     "Wie heißt seine Frau"
+    ],
+    [
+     "Ida arbeitet als Ärztin.",
+     "Was macht Ida"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A8",
+   "ub": "A 8",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Ein Text für Mia",
+   "h": "Helfen Sie Mia und schreiben Sie einen Text für sie.",
+   "en": "Help Mia and write a text for her.",
+   "fa": "به میا کمک کنید و متنی برایش بنویسید.",
+   "rule": "Mia: 22 Jahre, Mutter aus Italien, Vater aus Deutschland, zwei Brüder, Tante in Rom, Multikulti-Familie.",
+   "ruleFa": "میا: ۲۲ ساله، مادر از ایتالیا، پدر از آلمان، دو برادر، خاله در رم، Multikulti-Familie.",
+   "type": "write",
+   "model": "Hallo, mein Name ist Mia. Ich bin 22 Jahre alt. Meine Mutter kommt aus Italien und mein Vater kommt aus Deutschland. Ich habe zwei Brüder. Meine Tante wohnt in Rom. Wir sind eine Multikulti-Familie.",
+   "min": 20,
+   "max": 90,
+   "checks": [
+    [
+     "Mia",
+     "\\bMia\\b"
+    ],
+    [
+     "22",
+     "22"
+    ],
+    [
+     "Italien",
+     "Italien"
+    ],
+    [
+     "Brüder",
+     "Brüder"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Schreiben",
+   "tag": "fragen",
+   "t": "Fragen an Mia",
+   "h": "Was möchten Sie Mia fragen? Schreiben Sie drei Fragen.",
+   "en": "What would you like to ask Mia? Write three questions.",
+   "fa": "چه چیزی از میا می‌پرسید؟ سه سوال بنویسید.",
+   "rule": "Wie alt ist …? Wo wohnt …? Wie viele … hast du?",
+   "ruleFa": "Wie alt ist …؟ Wo wohnt …؟ Wie viele … hast du؟",
+   "type": "write",
+   "model": "Wie alt ist dein Bruder? Wo wohnt deine Tante? Wie viele Cousins hast du?",
+   "min": 8,
+   "max": 50,
+   "checks": [
+    [
+     "Fragezeichen",
+     "\\?"
+    ],
+    [
+     "W-Wort",
+     "\\b(Wie|Wo|Was|Wer|Wann|Woher)\\b"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A10a",
+   "ub": "A 10a",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Kurz oder lang?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Vowel before one consonant or before h = long (Vater, Sohn). Before two consonants = short (Tante, Mutter).",
+   "ruleFa": "حرف صدادار قبل از یک همخوان یا h کشیده است: Vater، Sohn. قبل از دو همخوان کوتاه است: Tante، Mutter.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "Vater. Mutter. Sohn. Tante. Kinder. Onkel. Tochter. Zahl."
+    ]
+   ],
+   "text": "Vater → [lang*|kurz]\nMutter → [kurz*|lang]\nSohn → [lang*|kurz]\nTante → [kurz*|lang]\nKinder → [kurz*|lang]\nZahl → [lang*|kurz]",
+   "lines": true
+  },
+  {
+   "id": "ab-A10b",
+   "ub": "A 10b",
+   "sec": "Sprechen",
+   "tag": "hoeren",
+   "t": "Vokale hören und sprechen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Long: Name, Sohn, Bruder. Short: Mutter, Tante, Onkel.",
+   "ruleFa": "کشیده: Name، Sohn، Bruder. کوتاه: Mutter، Tante، Onkel.",
+   "type": "repeat",
+   "items": [
+    "Vater",
+    "Mutter",
+    "Sohn",
+    "Tochter",
+    "Tante",
+    "Onkel",
+    "Kinder",
+    "schwanger"
+   ]
+  },
+  {
+   "id": "ab-A11a",
+   "ub": "A 11a",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "sein und haben im Präteritum",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Präteritum: ich war/hatte, du warst/hattest, er war/hatte, wir waren/hatten, ihr wart/hattet, sie waren/hatten.",
+   "ruleFa": "Präteritum: ich war و hatte، du warst و hattest، er war و hatte، wir waren و hatten، ihr wart و hattet، sie waren و hatten.",
+   "type": "choice",
+   "text": "Gestern [war*|waren|wart] ich im Park.\nWir [hatten*|hattest|hatte] keine Zeit.\nWo [warst*|wart|waren] du am Montag?\nLena [hatte*|hatten|hattet] Bauchschmerzen.\nIhr [wart*|waren|warst] sehr müde.\nSie [hatten*|hattet|hatte] ein Haus am Meer.",
+   "lines": true
+  },
+  {
+   "id": "ab-A11b",
+   "ub": "A 11b",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Tabelle: sein und haben",
+   "h": "Ergänzen Sie die Tabelle.",
+   "en": "Complete the table.",
+   "fa": "جدول را کامل کنید.",
+   "rule": "er/es/sie → same as ich (war, hatte). wir/sie → -en (waren, hatten).",
+   "ruleFa": "برای er، es، sie مثل ich است: war، hatte. برای wir و sie پسوند en: waren، hatten.",
+   "type": "gap",
+   "text": "haben: ich hatte, du hattest, er {hatte}, wir {hatten}, ihr hattet, sie hatten\nsein: ich war, du {warst}, er {war}, wir {waren}, ihr {wart}, sie {waren}",
+   "lines": true
+  },
+  {
+   "id": "ab-A11c",
+   "ub": "A 11c",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Die richtige Form von haben",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "ich hatte, du hattest, er hatte, wir hatten, ihr hattet.",
+   "ruleFa": "ich hatte، du hattest، er hatte، wir hatten، ihr hattet.",
+   "type": "choice",
+   "text": "Ich [hatte*|hatten] einen Hund.\nDu [hattest*|hatte] viel Glück.\nNina [hatte*|hattest] kein Geld.\nWir [hatten*|hatte] Hunger.\nIhr [hattet*|hatten] zu wenig Zeit.\nDie Kinder [hatten*|hattet] Spaß.",
+   "lines": true
+  },
+  {
+   "id": "ab-A11d",
+   "ub": "A 11d",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "haben im Präteritum: Dialoge",
+   "h": "Ergänzen Sie haben im Präteritum.",
+   "en": "Fill in haben in the preterite.",
+   "fa": "haben را در Präteritum بنویسید.",
+   "rule": "Ich hatte, du hattest, er/sie hatte, wir hatten, ihr hattet, sie hatten.",
+   "ruleFa": "Ich hatte، du hattest، er و sie hatte، wir hatten، ihr hattet، sie hatten.",
+   "type": "gap",
+   "text": "{Hattet} ihr schönes Wetter? – Ja, wir {hatten} Sonne.\n{Hattest} du Hunger? – Nein, aber ich {hatte} Durst.\n{Hatte} sie Fieber? – Ja, sie {hatte} auch Husten.\n{Hatten} Ali und Eva Streit? – Ja, sie {hatten} ein Problem.",
+   "lines": true
+  },
+  {
+   "id": "ab-A11e",
+   "ub": "A 11e",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "sein im Präteritum",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "ich war, du warst, er war, wir waren, ihr wart, sie waren.",
+   "ruleFa": "ich war، du warst، er war، wir waren، ihr wart، sie waren.",
+   "type": "choice",
+   "text": "Wo [warst*|wart|war] du gestern? – Ich [war*|waren|warst] zu Hause.\n[War*|Warst|Wart] Tom auf der Party? – Nein, er [war*|waren|wart] krank.\n[Wart*|Waren|War] ihr im Kino? – Ja, wir [waren*|war|wart] dort.\nIch [war*|warst|waren] gestern in der Schule.",
+   "lines": true
+  },
+  {
+   "id": "ab-A11f",
+   "ub": "A 11f",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Was war gestern?",
+   "h": "Ergänzen Sie die richtige Form von sein.",
+   "en": "Fill in the right form of sein.",
+   "fa": "شکل درست sein را بنویسید.",
+   "rule": "war, warst, waren, wart.",
+   "ruleFa": "war، warst، waren، wart.",
+   "type": "gap",
+   "text": "Ben und ich {waren} im Café.\nLena {war} nicht im Unterricht.\nEs {war} sehr heiß.\nIhr {wart} doch im Zoo, oder?\nDu {warst} gestern nicht zu Hause.\nDie Kinder {waren} im Garten.\nIch {war} lange im Büro.\nHerr Wolf {war} beim Zahnarzt.",
+   "lines": true
+  },
+  {
+   "id": "ab-A12a",
+   "ub": "A 12a",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Ein Gespräch nach dem Urlaub",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "war/hatte: Ich war in Spanien. Ich hatte Urlaub. Wir waren / hatten.",
+   "ruleFa": "war و hatte: Ich war in Spanien. Ich hatte Urlaub.",
+   "type": "choice",
+   "text": "◆ Hallo, Jan! Lange nicht gesehen! ○ Hallo, Eva. Wo [warst*|hattest] du?\n◆ Ich [war*|hatte] drei Wochen in Kroatien. ○ Du [hattest*|warst] doch dort einen Job im Restaurant?\n◆ Ja, die Arbeit [war*|hatte] schön, aber anstrengend. ○ [Hattest*|Warst] du Freizeit?\n◆ Nur wenig, ich [hatte*|war] viele Gäste. ○ Und die Kollegen? ◆ Sie [waren*|hatten] sehr freundlich.",
+   "lines": true
+  },
+  {
+   "id": "ab-A12b",
+   "ub": "A 12b",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Ein Familienleben",
+   "h": "Ergänzen Sie sein oder haben im Präteritum.",
+   "en": "Fill in sein or haben in the preterite.",
+   "fa": "sein یا haben را در Präteritum بنویسید.",
+   "rule": "Auf dem Land waren wir ruhig. Wir hatten viel Platz.",
+   "ruleFa": "Auf dem Land waren wir ruhig. Wir hatten viel Platz.",
+   "type": "gap",
+   "text": "Vor fünf Jahren wohnten wir in einer Stadt. Die Wohnung {war} klein und wir {hatten} wenig Platz. Unsere Tochter {war} damals zwei Jahre alt. Wir {hatten} keinen Garten. Das {war} nicht schön. Dann zogen wir aufs Land. Seitdem {sind} wir viel glücklicher.",
+   "lines": true
+  },
+  {
+   "id": "ab-B1",
+   "ub": "B 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wer gehört dazu?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Vater – Mutter, Großvater – Großmutter, Bruder – Schwester, Sohn – Tochter, Onkel – Tante, Cousin – Cousine.",
+   "ruleFa": "Vater – Mutter، Großvater – Großmutter، Bruder – Schwester، Sohn – Tochter، Onkel – Tante.",
+   "type": "match",
+   "pairs": [
+    [
+     "der Vater",
+     "die Mutter"
+    ],
+    [
+     "der Großvater",
+     "die Großmutter"
+    ],
+    [
+     "der Bruder",
+     "die Schwester"
+    ],
+    [
+     "der Sohn",
+     "die Tochter"
+    ],
+    [
+     "der Mann",
+     "die Frau"
+    ],
+    [
+     "der Junge",
+     "das Mädchen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B2",
+   "ub": "B 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Charakter-Wörter",
+   "h": "Sortieren Sie die Buchstaben und schreiben Sie das Wort.",
+   "en": "Unscramble the letters and write the word.",
+   "fa": "حرف‌ها را مرتب کنید و بنویسید.",
+   "rule": "sympathisch, freundlich, langweilig, lustig, intelligent.",
+   "ruleFa": "sympathisch، freundlich، langweilig، lustig، intelligent.",
+   "type": "gap",
+   "text": "p-a-t-h-y-s-i-m-c-s-h → {sympathisch}\nl-r-i-n-e-u-f-c-d-h → {freundlich}\nl-n-a-g-e-i-w-l-g-i → {langweilig}\nl-u-t-s-i-g → {lustig}",
+   "lines": true
+  },
+  {
+   "id": "ab-B3",
+   "ub": "B 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wie ist die Person?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "fröhlich, traurig, faul, fleißig, dick, schlank, klug, dumm.",
+   "ruleFa": "fröhlich، traurig، faul، fleißig، dick، schlank، klug، dumm.",
+   "type": "match",
+   "pairs": [
+    [
+     "Er liegt den ganzen Tag im Bett und macht nichts.",
+     "faul"
+    ],
+    [
+     "Sie lacht den ganzen Tag und ist gut gelaunt.",
+     "fröhlich"
+    ],
+    [
+     "Er hat eine Eins in Mathe und liest viel.",
+     "intelligent"
+    ],
+    [
+     "Sie weint, weil ihre Katze weg ist.",
+     "traurig"
+    ],
+    [
+     "Er arbeitet jeden Tag zwölf Stunden.",
+     "fleißig"
+    ],
+    [
+     "Sie macht oft Sport und ist sehr dünn.",
+     "schlank"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B4",
+   "ub": "B 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Gegensatzpaare",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "klein ↔ groß, schön ↔ hässlich, alt ↔ jung, dick ↔ schlank.",
+   "ruleFa": "klein ضد groß، schön ضد hässlich، alt ضد jung، dick ضد schlank.",
+   "type": "match",
+   "pairs": [
+    [
+     "klein",
+     "groß"
+    ],
+    [
+     "schön",
+     "hässlich"
+    ],
+    [
+     "alt",
+     "jung"
+    ],
+    [
+     "dick",
+     "schlank"
+    ],
+    [
+     "lang",
+     "kurz"
+    ],
+    [
+     "schnell",
+     "langsam"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B5a",
+   "ub": "B 5a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Das Gegenteil",
+   "h": "Was ist das Gegenteil? Ergänzen Sie.",
+   "en": "What is the opposite? Fill in.",
+   "fa": "ضد کلمه را بنویسید.",
+   "rule": "un- makes the opposite: sympathisch ↔ unsympathisch, freundlich ↔ unfreundlich, glücklich ↔ unglücklich.",
+   "ruleFa": "پیشوند un ضد می‌سازد: sympathisch ← unsympathisch، freundlich ← unfreundlich.",
+   "type": "gap",
+   "text": "freundlich ↔ {unfreundlich}\nglücklich ↔ {unglücklich}\nsympathisch ↔ {unsympathisch}\nhöflich ↔ {unhöflich}\nfleißig ↔ {faul}\nklug ↔ {dumm}\ntraurig ↔ {fröhlich}",
+   "lines": true
+  },
+  {
+   "id": "ab-B5b",
+   "ub": "B 5b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Satzlücken mit Adjektiven",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "intelligent, höflich, glücklich, hübsch, faul, freundlich.",
+   "ruleFa": "intelligent، höflich، glücklich، hübsch، faul، freundlich.",
+   "type": "gap",
+   "text": "Marta hat ein Baby bekommen. – Ja, sie ist sehr {glücklich}.\nUnser Nachbar sagt immer „Guten Tag“. Er ist sehr {höflich}.\nMax löst alle Aufgaben in Mathe. Er ist {intelligent}.\nDeine Jacke gefällt mir! Sie ist wirklich {hübsch}.\nPeter liegt nur auf dem Sofa. Er ist total {faul}.\nDie Verkäuferin lächelt immer. Sie ist so {freundlich}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B6a",
+   "ub": "B 6a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wie stark?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "nicht besonders (+) < ziemlich (++) < sehr (+++) < total (++++).",
+   "ruleFa": "nicht besonders کم است، ziemlich متوسط، sehr زیاد، total خیلی زیاد.",
+   "type": "match",
+   "pairs": [
+    [
+     "+",
+     "nicht besonders"
+    ],
+    [
+     "++",
+     "ziemlich"
+    ],
+    [
+     "+++",
+     "sehr"
+    ],
+    [
+     "++++",
+     "total"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B6b",
+   "ub": "B 6b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Wie findest du …?",
+   "h": "Schreiben Sie Sätze.",
+   "en": "Write sentences.",
+   "fa": "جمله بنویسید.",
+   "rule": "Er ist ziemlich groß. Sie ist sehr nett. Er ist nicht besonders lustig.",
+   "ruleFa": "Er ist ziemlich groß. Sie ist sehr nett. Er ist nicht besonders lustig.",
+   "type": "build",
+   "items": [
+    [
+     "Wie sieht Ben aus? – groß (ziemlich)",
+     "Er ist ziemlich groß"
+    ],
+    [
+     "Wie findest du Nina? – klug (sehr)",
+     "Sie ist sehr klug"
+    ],
+    [
+     "Wie findest du Herrn Wolf? – lustig (nicht besonders)",
+     "Er ist nicht besonders lustig"
+    ],
+    [
+     "Wie sind die Nachbarn? – freundlich (total)",
+     "Sie sind total freundlich"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B7",
+   "ub": "B 7",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wo lernt man Leute kennen?",
+   "h": "Ergänzen Sie auf der, in der, im, auf einer, am.",
+   "en": "Fill in the preposition and article.",
+   "fa": "حرف اضافه و حرف تعریف را بنویسید.",
+   "rule": "auf der Party, in der Schule, im Büro, im Urlaub, auf einer Reise.",
+   "ruleFa": "auf der Party، in der Schule، im Büro، im Urlaub، auf einer Reise.",
+   "type": "gap",
+   "text": "Ich habe Sofia {auf einer} Reise kennengelernt.\nWir haben uns {in der} Schule kennengelernt.\nMein Chef hat meine Frau {auf der} Party getroffen.\nLeute lernt man oft {im} Büro kennen.\nWir haben uns {im} Urlaub getroffen.",
+   "lines": true
+  },
+  {
+   "id": "ab-B8",
+   "ub": "B 8",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Wann und wo?",
+   "h": "Schreiben Sie wie im Beispiel: Freitag (18–22 Uhr) / Wien → ein Freitagabend in Wien.",
+   "en": "Write as in the example.",
+   "fa": "مثل مثال بنویسید.",
+   "rule": "ein Samstagabend in Berlin, ein Montagmorgen in Bonn …",
+   "ruleFa": "مثل: ein Samstagabend in Berlin، ein Montagmorgen in Bonn",
+   "type": "build",
+   "items": [
+    [
+     "Sonntag (18–22 Uhr) / Hamburg",
+     "ein Sonntagabend in Hamburg"
+    ],
+    [
+     "Montag (7–9 Uhr) / Köln",
+     "ein Montagmorgen in Köln"
+    ],
+    [
+     "Mittwoch (14–16 Uhr) / Graz",
+     "ein Mittwochnachmittag in Graz"
+    ],
+    [
+     "Freitag (22–24 Uhr) / Bern",
+     "eine Freitagnacht in Bern"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B9",
+   "ub": "B 9",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Party-Geschichte lesen",
+   "h": "Lesen Sie den Text und antworten Sie.",
+   "en": "Read the text and answer.",
+   "fa": "متن را بخوانید و جواب دهید.",
+   "rule": "Read for details: Wo? Wer? Was?",
+   "ruleFa": "برای جزئیات بخوانید: کجا؟ چه کسی؟ چه؟",
+   "type": "choice",
+   "text": "Am Samstag war Clara auf einer Party bei ihrer Freundin Julia in Linz. Es war laut, aber lustig. Dort traf sie auch Nils, einen alten Freund aus der Schule. Er hatte leider keine Zeit, denn sein Zug fuhr schon um 22 Uhr. Am nächsten Tag fuhr Clara nach Salzburg.\nWo war die Party? [in Linz*|in Salzburg|in der Schule]\nWer war noch da? [Nils*|Julias Mann|Claras Bruder]\nWas hatte Nils nicht? [Zeit*|Hunger|Geld]\nWohin fuhr Clara am nächsten Tag? [nach Salzburg*|nach Linz|nach Hause]",
+   "lines": true
+  },
+  {
+   "id": "ab-B10",
+   "ub": "B 10",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Eine zweite Party",
+   "h": "Lesen Sie den Text und antworten Sie.",
+   "en": "Read the text and answer.",
+   "fa": "متن را بخوانید و جواب دهید.",
+   "rule": "Past tense: war, kamen, tanzte, sagte.",
+   "ruleFa": "گذشته: war، kamen، tanzte، sagte.",
+   "type": "choice",
+   "text": "Die Party bei Tarek war am Freitag. Sie war toll: Die Musik war gut und alle tanzten. Um zehn Uhr kamen noch Lisa und Ben. Lisa war mit Tarek in der Schule. Am nächsten Tag war Ben müde, aber er war nicht traurig.\nWann war die Party? [am Freitag*|am Samstag|am Sonntag]\nWie war die Party? [toll*|langweilig|schlecht]\nWer kam noch? [Lisa und Ben*|Tarek und Lisa|Ben und Omid]\nWer war mit Tarek in der Schule? [Lisa*|Ben|Omid]\nWer war am nächsten Tag müde? [Ben*|Lisa|Tarek]",
+   "lines": true
+  },
+  {
+   "id": "ab-B11a",
+   "ub": "B 11a",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Infinitiv finden",
+   "h": "Schreiben Sie den Infinitiv.",
+   "en": "Write the infinitive.",
+   "fa": "مصدر را بنویسید.",
+   "rule": "Regular: sagte → sagen; irregular: kam → kommen, sprach → sprechen, dachte → denken.",
+   "ruleFa": "باقاعده: sagte ← sagen؛ بی‌قاعده: kam ← kommen، sprach ← sprechen، dachte ← denken.",
+   "type": "gap",
+   "text": "Er sagte „Hallo“. → {sagen}\nWir tanzten bis elf. → {tanzen}\nIch dachte an dich. → {denken}\nSie kamen spät. → {kommen}\nWir kannten ihn nicht. → {kennen}\nMia sprach leise. → {sprechen}\nSie redeten viel. → {reden}",
+   "lines": true
+  },
+  {
+   "id": "ab-B11b",
+   "ub": "B 11b",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Regelmäßige Verben im Präteritum",
+   "h": "Ergänzen Sie die Tabelle.",
+   "en": "Complete the table.",
+   "fa": "جدول را کامل کنید.",
+   "rule": "Regular: stem + -te, -test, -te, -ten, -tet, -ten. (reden: -ete)",
+   "ruleFa": "باقاعده: ریشه + te، test، te، ten، tet، ten. در reden: ete.",
+   "type": "gap",
+   "text": "sagen: ich sagte, du sagtest, er {sagte}, wir sagten, ihr {sagtet}, sie sagten\ntanzen: ich tanzte, du {tanztest}, er tanzte, wir {tanzten}, ihr tanztet, sie tanzten\nreden: ich redete, du redetest, er {redete}, wir {redeten}, ihr redetet",
+   "lines": true
+  },
+  {
+   "id": "ab-B11c",
+   "ub": "B 11c",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Endungen markieren",
+   "h": "Welche Endung passt?",
+   "en": "Which ending fits?",
+   "fa": "کدام پسوند درست است؟",
+   "rule": "ich/er: -te; du: -test; wir/sie: -ten; ihr: -tet.",
+   "ruleFa": "ich و er: te؛ du: test؛ wir و sie: ten؛ ihr: tet.",
+   "type": "choice",
+   "text": "ich mach[te*|test|ten]\ndu mach[test*|te|tet]\nwir mach[ten*|te|test]\nihr mach[tet*|ten|te]\nsie mach[ten*|tet|te]",
+   "lines": true
+  },
+  {
+   "id": "ab-B11d",
+   "ub": "B 11d",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Unregelmäßige Verben",
+   "h": "Ergänzen Sie die Tabellen.",
+   "en": "Complete the tables.",
+   "fa": "جدول‌ها را کامل کنید.",
+   "rule": "kennen: kannte (e → a); denken: dachte; sprechen: sprach; kommen: kam. Irregular verbs have vowel change.",
+   "ruleFa": "kennen ← kannte، denken ← dachte، sprechen ← sprach، kommen ← kam. فعل‌های بی‌قاعده تغییر حرف صدادار دارند.",
+   "type": "gap",
+   "text": "kennen: ich kannte, du kanntest, er {kannte}, wir {kannten}, ihr kanntet\ndenken: ich {dachte}, du dachtest, er dachte, wir {dachten}, ihr dachtet\nsprechen: ich sprach, du {sprachst}, er sprach, wir {sprachen}, ihr spracht\nkommen: ich kam, du {kamst}, er kam, wir kamen, ihr {kamt}",
+   "lines": true
+  },
+  {
+   "id": "ab-B11e",
+   "ub": "B 11e",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Wo ändert sich der Vokal?",
+   "h": "Welcher Vokal wechselt?",
+   "en": "Which vowel changes?",
+   "fa": "کدام حرف صدادار تغییر می‌کند؟",
+   "rule": "sprechen → sprach (e → a); kommen → kam (o → a); kennen → kannte (e → a).",
+   "ruleFa": "sprechen ← sprach، kommen ← kam، kennen ← kannte.",
+   "type": "choice",
+   "text": "sprechen → sprach: [e → a*|a → e|o → u]\nkommen → kam: [o → a*|a → o|u → i]\nkennen → kannte: [e → a*|a → e|i → a]",
+   "lines": true
+  },
+  {
+   "id": "ab-B12a",
+   "ub": "B 12a",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Unregelmäßig oder regelmäßig?",
+   "h": "Ist das Verb unregelmäßig?",
+   "en": "Is the verb irregular?",
+   "fa": "آیا فعل بی‌قاعده است؟",
+   "rule": "Irregular (Präteritum with vowel change): kommen, sprechen, sein, haben. Regular: wohnen, machen, lachen.",
+   "ruleFa": "بی‌قاعده: kommen، sprechen، sein، haben. باقاعده: wohnen، machen، lachen.",
+   "type": "choice",
+   "text": "wohnen: [regelmäßig*|unregelmäßig]\nkommen: [unregelmäßig*|regelmäßig]\nlachen: [regelmäßig*|unregelmäßig]\nsprechen: [unregelmäßig*|regelmäßig]\nspielen: [regelmäßig*|unregelmäßig]\nsein: [unregelmäßig*|regelmäßig]",
+   "lines": true
+  },
+  {
+   "id": "ab-B12b",
+   "ub": "B 12b",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Ein Märchen",
+   "h": "Ergänzen Sie die Verben im Präteritum.",
+   "en": "Fill in the verbs in the preterite.",
+   "fa": "فعل‌ها را در Präteritum بنویسید.",
+   "rule": "wohnen → wohnte, haben → hatte, sein → war, kommen → kam, sprechen → sprach, lachen → lachte, machen → machte.",
+   "ruleFa": "wohnen ← wohnte، haben ← hatte، sein ← war، kommen ← kam، sprechen ← sprach، lachen ← lachte، machen ← machte.",
+   "type": "gap",
+   "text": "Es {war} einmal ein Junge. Er {wohnte} in einem Dorf. Seine Familie {hatte} viele Tiere. Eines Tages {kam} ein Fremder. Er {sprach} leise mit dem Jungen. Beide {lachten} viel und {machten} zusammen Musik.",
+   "lines": true
+  },
+  {
+   "id": "ab-B13a",
+   "ub": "B 13a",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Wortakzent bei Komposita",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "In compounds the first part is stressed: KINDERgarten, WOCHENende.",
+   "ruleFa": "در کلمه‌های مرکب تکیه روی بخش اول است: KINDERgarten، WOCHENende.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "Wochenende. Kindergarten. Regenschirm. Computerfirma."
+    ]
+   ],
+   "text": "Wochenende: Akzent auf [Wo*|chen|en|de]\nKindergarten: Akzent auf [Kin*|der|gar|ten]\nRegenschirm: Akzent auf [Re*|gen|schirm]\nComputerfirma: Akzent auf [Com*|pu|ter|fir]",
+   "lines": true
+  },
+  {
+   "id": "ab-B13b",
+   "ub": "B 13b",
+   "sec": "Sprechen",
+   "tag": "hoeren",
+   "t": "Komposita nachsprechen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Stress on the first part.",
+   "ruleFa": "تکیه روی بخش اول.",
+   "type": "repeat",
+   "items": [
+    "Wochenende",
+    "Kindergarten",
+    "Regenschirm",
+    "Kinderwagen",
+    "Computerfirma",
+    "Stammbaum",
+    "Großmutter",
+    "Krankenpfleger"
+   ]
+  },
+  {
+   "id": "ab-B14",
+   "ub": "B 14",
+   "sec": "Hören",
+   "tag": "schreiben",
+   "t": "Diktat: Meine Familie",
+   "h": "Hören Sie und schreiben Sie die Sätze.",
+   "en": "Listen and write the sentences.",
+   "fa": "گوش کنید و جمله‌ها را بنویسید.",
+   "rule": "Nouns have capital letters: Familie, Bruder, Großmutter.",
+   "ruleFa": "اسم‌ها با حرف بزرگ: Familie، Bruder، Großmutter.",
+   "type": "dict",
+   "items": [
+    "Meine Familie ist ziemlich groß.",
+    "Ich habe zwei Brüder und eine Schwester.",
+    "Meine Großmutter wohnt in Hamburg.",
+    "Am Wochenende spielen wir im Garten.",
+    "Mein Onkel war früher Kindergärtner."
+   ]
+  },
+  {
+   "id": "ab-C1",
+   "ub": "C 1",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Meine Freunde",
+   "h": "Wie viele Freunde haben Sie? Wie heißen sie? Schreiben Sie.",
+   "en": "How many friends do you have? What are their names? Write.",
+   "fa": "چند دوست دارید؟ اسمشان چیست؟ بنویسید.",
+   "rule": "Ich habe drei Freunde. Sie heißen …",
+   "ruleFa": "Ich habe drei Freunde. Sie heißen …",
+   "type": "write",
+   "model": "Ich habe zwei gute Freunde und eine Freundin. Sie heißen Karim, Jonas und Lea. Wir treffen uns oft am Wochenende.",
+   "min": 12,
+   "max": 70,
+   "checks": [
+    [
+     "Ich habe",
+     "Ich habe"
+    ],
+    [
+     "Freund",
+     "Freund"
+    ],
+    [
+     "heißen",
+     "heißen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C2",
+   "ub": "C 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wer ist das?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "der Bekannte, die Bekannte, der Kollege, die Kollegin, der Nachbar, die Nachbarin, der Freund, die Freundin.",
+   "ruleFa": "der Bekannte، der Kollege، der Nachbar، der Freund و مؤنث‌های آن‌ها.",
+   "type": "match",
+   "pairs": [
+    [
+     "Sie arbeitet in meiner Firma.",
+     "die Kollegin"
+    ],
+    [
+     "Er wohnt im Haus neben mir.",
+     "der Nachbar"
+    ],
+    [
+     "Ich kenne sie nur vom Sehen.",
+     "die Bekannte"
+    ],
+    [
+     "Er ist mein bester Freund.",
+     "der Freund"
+    ],
+    [
+     "Sie wohnt in der Wohnung über uns.",
+     "die Nachbarin"
+    ],
+    [
+     "Er arbeitet im gleichen Büro wie ich.",
+     "der Kollege"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C3",
+   "ub": "C 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Ähnliche Wörter",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Many German words look like English: Onkel – uncle, Tochter – daughter, Sohn – son.",
+   "ruleFa": "کلمه‌های آلمانی و انگلیسی شبیه‌اند: Onkel – uncle، Tochter – daughter، Sohn – son.",
+   "type": "match",
+   "pairs": [
+    [
+     "der Onkel",
+     "uncle"
+    ],
+    [
+     "die Tochter",
+     "daughter"
+    ],
+    [
+     "der Sohn",
+     "son"
+    ],
+    [
+     "der Nachbar",
+     "neighbour"
+    ],
+    [
+     "die Kollegin",
+     "colleague"
+    ],
+    [
+     "der Cousin",
+     "cousin"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C4",
+   "ub": "C 4",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "dich oder uns?",
+   "h": "dich oder uns?",
+   "en": "dich or uns?",
+   "fa": "dich یا uns؟",
+   "rule": "ich → mich/dich; wir → uns (each other): Wir lieben uns. Ich liebe dich.",
+   "ruleFa": "ich ← mich و dich؛ wir ← uns: Wir lieben uns. Ich liebe dich.",
+   "type": "choice",
+   "text": "Ich liebe [dich*|uns].\nWir lieben [uns*|dich].\nIch sehe [dich*|uns].\nWir sehen [uns*|dich].\nOmid, ich rufe [dich*|uns] morgen an.\nSara und ich besuchen [uns*|dich] oft.",
+   "lines": true
+  },
+  {
+   "id": "ab-C5",
+   "ub": "C 5",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "uns oder sich?",
+   "h": "Ergänzen Sie uns oder sich.",
+   "en": "Fill in uns or sich.",
+   "fa": "uns یا sich را بنویسید.",
+   "rule": "wir → uns, man/sie/er → sich. Reflexive: Wir treffen uns. Man trifft sich.",
+   "ruleFa": "wir ← uns، man و sie و er ← sich. Wir treffen uns. Man trifft sich.",
+   "type": "gap",
+   "text": "Wie lange kennt ihr {euch}? – Wir kennen {uns} seit der Schule.\nMan sieht {sich} im Büro jeden Tag.\nKinder streiten {sich} manchmal.\nWir treffen {uns} um acht Uhr.\nMeine Eltern lieben {sich} sehr.\nWir sehen {uns} morgen.",
+   "lines": true
+  },
+  {
+   "id": "ab-C6a",
+   "ub": "C 6a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was ist gefährlich?",
+   "h": "Was meinen Sie? Wählen Sie.",
+   "en": "What do you think? Choose.",
+   "fa": "نظر شما چیست؟ انتخاب کنید.",
+   "rule": "gefährlich ↔ ungefährlich.",
+   "ruleFa": "gefährlich ضد ungefährlich.",
+   "type": "choice",
+   "text": "Du fährst mit dem Rad auf der Autobahn. → [gefährlich*|ungefährlich]\nDu trinkst am Abend einen Tee. → [ungefährlich*|gefährlich]\nDu rennst bei Glatteis im Wald. → [gefährlich*|ungefährlich]\nDu liest ein Buch auf dem Sofa. → [ungefährlich*|gefährlich]",
+   "lines": true
+  },
+  {
+   "id": "ab-C6b",
+   "ub": "C 6b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Zwei Situationen",
+   "h": "Schreiben Sie zwei Situationen: eine gefährliche und eine ungefährliche.",
+   "en": "Write two situations: a dangerous and a harmless one.",
+   "fa": "دو موقعیت بنویسید: یکی خطرناک و یکی بی‌خطر.",
+   "rule": "Use du + verb: Du schwimmst im Meer bei Sturm.",
+   "ruleFa": "از du + فعل استفاده کنید: Du schwimmst im Meer bei Sturm.",
+   "type": "write",
+   "model": "Du schwimmst im Meer bei Sturm. Du hörst am Abend Musik zu Hause.",
+   "min": 8,
+   "max": 50,
+   "checks": [
+    [
+     "du",
+     "\\bDu\\b"
+    ],
+    [
+     "Verb",
+     "schwimmst|hörst"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C7a",
+   "ub": "C 7a",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Frage und Antwort",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "benutzen: ich benutze, du benutzt, er benutzt, wir benutzen, ihr benutzt, sie benutzen.",
+   "ruleFa": "benutzen: ich benutze، du benutzt، er benutzt، wir benutzen، ihr benutzt، sie benutzen.",
+   "type": "match",
+   "pairs": [
+    [
+     "Wo arbeitest du eigentlich?",
+     "Ich arbeite im Krankenhaus."
+    ],
+    [
+     "Duscht ihr nach dem Sport?",
+     "Ja, wir benutzen die Dusche im Studio."
+    ],
+    [
+     "Kann ich hier telefonieren?",
+     "Ja, gern. Benutzen Sie mein Handy."
+    ],
+    [
+     "Fährst du mit dem Auto?",
+     "Nein, ich benutze das Fahrrad."
+    ]
+   ]
+  },
+  {
+   "id": "ab-C7b",
+   "ub": "C 7b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "benutzen: Tabelle",
+   "h": "Ergänzen Sie die Tabelle.",
+   "en": "Complete the table.",
+   "fa": "جدول را کامل کنید.",
+   "rule": "benutzen: -t after a stem ending in z: du benutzt, er benutzt, ihr benutzt.",
+   "ruleFa": "benutzen: du benutzt، er benutzt، ihr benutzt.",
+   "type": "gap",
+   "text": "ich {benutze}\ndu {benutzt}\ner/es/sie {benutzt}\nwir {benutzen}\nihr {benutzt}\nsie/Sie {benutzen}",
+   "lines": true
+  },
+  {
+   "id": "ab-C8a",
+   "ub": "C 8a",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "niemand oder wenige?",
+   "h": "Ergänzen Sie niemand oder wenige.",
+   "en": "Fill in niemand or wenige.",
+   "fa": "niemand یا wenige را بنویسید.",
+   "rule": "niemand = nobody; wenige = few; viele = many; die meisten = most; alle = all.",
+   "ruleFa": "niemand یعنی هیچ‌کس؛ wenige یعنی کم؛ viele یعنی خیلی؛ die meisten یعنی بیشتر؛ alle یعنی همه.",
+   "type": "gap",
+   "text": "Hier wohnt {niemand}. Das Haus ist leer.\nNur {wenige} Leute haben kein Handy.\nIm Winter kommen {wenige} Touristen.\n{Niemand} kann ohne Wasser leben.",
+   "lines": true
+  },
+  {
+   "id": "ab-C8b",
+   "ub": "C 8b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "alle, viele, wenige, niemand",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "alle (100 %), die meisten (80 %), viele (60 %), wenige (10 %), niemand (0 %).",
+   "ruleFa": "alle ۱۰۰٪، die meisten ۸۰٪، viele ۶۰٪، wenige ۱۰٪، niemand ۰٪.",
+   "type": "match",
+   "pairs": [
+    [
+     "alle",
+     "100 von 100 Personen"
+    ],
+    [
+     "die meisten",
+     "90 von 100 Personen"
+    ],
+    [
+     "viele",
+     "60 von 100 Personen"
+    ],
+    [
+     "wenige",
+     "5 von 100 Personen"
+    ],
+    [
+     "niemand",
+     "0 von 100 Personen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C8c",
+   "ub": "C 8c",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Sport in der Stadt",
+   "h": "Lesen Sie und ergänzen Sie: niemand, wenige, alle, die meisten.",
+   "en": "Read and fill in: niemand, wenige, alle, die meisten.",
+   "fa": "بخوانید و کامل کنید.",
+   "rule": "Quantity words: alle, die meisten, viele, wenige, niemand.",
+   "ruleFa": "کلمه‌های مقدار: alle، die meisten، viele، wenige، niemand.",
+   "type": "gap",
+   "text": "Sport ist wichtig. {Alle} wissen das. {Die meisten} Menschen gehen einmal pro Woche ins Fitness-Studio. {Wenige} gehen jeden Tag. Aber {niemand} möchte den ganzen Tag auf dem Sofa liegen.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C9",
+   "ub": "C 9",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Meinung ausdrücken",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "super, toll, klasse, ideal ↔ schlecht, langweilig, stressig, gefährlich.",
+   "ruleFa": "super، toll، klasse، ideal ضد schlecht، langweilig، stressig، gefährlich.",
+   "type": "match",
+   "pairs": [
+    [
+     "Ein Film mit viel Musik und Humor ist …",
+     "toll."
+    ],
+    [
+     "Eine Arbeit ohne Pause ist …",
+     "stressig."
+    ],
+    [
+     "Ein Buch ohne Handlung ist …",
+     "langweilig."
+    ],
+    [
+     "Ein Urlaub am Meer ist …",
+     "ideal."
+    ],
+    [
+     "Fahren im dichten Nebel ist …",
+     "gefährlich."
+    ],
+    [
+     "Regen am freien Tag ist …",
+     "schlecht."
+    ]
+   ]
+  },
+  {
+   "id": "ab-C10",
+   "ub": "C 10",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Zustimmen oder widersprechen",
+   "h": "Zustimmung (+) oder Widerspruch (–)?",
+   "en": "Agreement (+) or disagreement (–)?",
+   "fa": "موافقت یا مخالفت؟",
+   "rule": "Agree: Das stimmt. Ich finde auch. Er hat recht. Disagree: Das stimmt nicht. Das finde ich nicht. Das ist falsch.",
+   "ruleFa": "موافقت: Das stimmt. Ich finde auch. Er hat recht. مخالفت: Das stimmt nicht. Das finde ich nicht. Das ist falsch.",
+   "type": "choice",
+   "text": "Ja, das glaube ich auch. [+*|–]\nNein, das stimmt nicht. [–*|+]\nDa hast du recht. [+*|–]\nDas finde ich nicht. [–*|+]\nIch denke, das ist falsch. [–*|+]\nJa, das finde ich auch. [+*|–]",
+   "lines": true
+  },
+  {
+   "id": "ab-C11a",
+   "ub": "C 11a",
+   "sec": "Grammatik",
+   "tag": "konjunktiv2",
+   "t": "sollten",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "sollte for Rat (advice): Du solltest mehr schlafen.",
+   "ruleFa": "sollte برای توصیه: Du solltest mehr schlafen.",
+   "type": "match",
+   "pairs": [
+    [
+     "Ich habe Husten.",
+     "Du solltest zum Arzt gehen."
+    ],
+    [
+     "Wir haben nie Zeit für Freunde.",
+     "Ihr solltet öfter zusammen essen."
+    ],
+    [
+     "Tom ist immer müde.",
+     "Er sollte früher ins Bett gehen."
+    ],
+    [
+     "Es ist schon spät.",
+     "Wir sollten nach Hause gehen."
+    ]
+   ]
+  },
+  {
+   "id": "ab-C11b",
+   "ub": "C 11b",
+   "sec": "Grammatik",
+   "tag": "konjunktiv2",
+   "t": "Konjunktiv II von sollen",
+   "h": "Ergänzen Sie die Tabelle.",
+   "en": "Complete the table.",
+   "fa": "جدول را کامل کنید.",
+   "rule": "sollte, solltest, sollte, sollten, solltet, sollten.",
+   "ruleFa": "sollte، solltest، sollte، sollten، solltet، sollten.",
+   "type": "gap",
+   "text": "ich {sollte}\ndu {solltest}\ner/es/sie {sollte}\nwir {sollten}\nihr {solltet}\nsie/Sie {sollten}",
+   "lines": true
+  },
+  {
+   "id": "ab-C12",
+   "ub": "C 12",
+   "sec": "Grammatik",
+   "tag": "konjunktiv2",
+   "t": "Rat geben",
+   "h": "Ergänzen Sie die richtige Form von sollen im Konjunktiv II.",
+   "en": "Fill in the right form of sollen in Konjunktiv II.",
+   "fa": "شکل درست sollen را بنویسید.",
+   "rule": "Du solltest …, Wir sollten …, Ihr solltet …",
+   "ruleFa": "Du solltest …، Wir sollten …، Ihr solltet …",
+   "type": "gap",
+   "text": "Du {solltest} nicht so viel fernsehen.\nWir {sollten} bald wieder ins Kino gehen.\nIhr {solltet} mehr Wasser trinken.\nTim und Ida {sollten} heute früher kommen.\n{Sollte} ich ihn anrufen? – Ja, du {solltest} es tun.",
+   "lines": true
+  },
+  {
+   "id": "ab-C13",
+   "ub": "C 13",
+   "sec": "Grammatik",
+   "tag": "konjunktiv2",
+   "t": "Sätze bauen mit sollte",
+   "h": "Schreiben Sie Sätze mit sollte im Konjunktiv II.",
+   "en": "Write sentences with sollte in the subjunctive.",
+   "fa": "جمله با sollte بنویسید.",
+   "rule": "Position 2: sollte. At the end: infinitive.",
+   "ruleFa": "جایگاه دوم: sollte. آخر جمله: مصدر.",
+   "type": "build",
+   "items": [
+    [
+     "du / mehr Obst / essen",
+     "Du solltest mehr Obst essen"
+    ],
+    [
+     "wir / heute / früh / schlafen gehen",
+     "Wir sollten heute früh schlafen gehen"
+    ],
+    [
+     "ihr / die Hausaufgaben / machen",
+     "Ihr solltet die Hausaufgaben machen"
+    ],
+    [
+     "Frau Keller / ihre Mutter / anrufen",
+     "Frau Keller sollte ihre Mutter anrufen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C14",
+   "ub": "C 14",
+   "sec": "Schreiben",
+   "tag": "konjunktiv2",
+   "t": "Tipps schreiben",
+   "h": "Ich möchte Deutsch besser sprechen. Schreiben Sie Tipps.",
+   "en": "I want to speak better German. Write tips.",
+   "fa": "می‌خواهم بهتر آلمانی حرف بزنم. نکته بنویسید.",
+   "rule": "Du solltest … + infinitive at the end.",
+   "ruleFa": "Du solltest … و مصدر آخر جمله.",
+   "type": "write",
+   "model": "Du solltest jeden Tag Deutsch sprechen. Du solltest deutsche Filme sehen.",
+   "min": 8,
+   "max": 50,
+   "checks": [
+    [
+     "solltest",
+     "solltest"
+    ]
+   ]
+  }
+ ]
 }
