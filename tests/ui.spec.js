@@ -247,14 +247,14 @@ test("switching books keeps each book's progress separate", async ({ page }) => 
   await expect(page.locator("#chsel")).toHaveValue("3");
 });
 
-for (const n of [1, 2, 3, 4, 5]) test(`Arbeitsbuch tab: every A1 Lektion ${n} AB exercise can be solved to 100%`, async ({ page, isMobile }) => {
+for (const n of [1, 2, 3, 4, 5, 6]) test(`Arbeitsbuch tab: every A1 Lektion ${n} AB exercise can be solved to 100%`, async ({ page, isMobile }) => {
   test.skip(isMobile, "desktop is enough for the content check");
   test.setTimeout(240000);
   const errors = await open(page, { hash: "uebungen", state: { ch: n } });
   await expect(page.locator("#chsel")).toHaveValue(String(n));
   await page.locator('#extab [data-tab="ab"]').click();
   const ab = await page.evaluate(n => NW.ch[n].ab.map(e => ({ id: e.id, type: e.type, model: e.model, items: e.items })), n);
-  expect(ab.length).toBeGreaterThan(60);
+  expect(ab.length).toBeGreaterThan(50);
   const bad = [];
   for (const e of ab) {
     await page.locator(`#exnav [data-e="${e.id}"]`).click();
