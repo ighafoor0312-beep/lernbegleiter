@@ -2501,5 +2501,1429 @@
     ]
    }
   ]
- }
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Beim Arzt"
+  ],
+  [
+   "B",
+   "Glücklich"
+  ],
+  [
+   "C",
+   "Glücklicher Mensch"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1a",
+   "ub": "Starten wir! 1a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Körperteile",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "der Kopf, das Herz, der Mund, der Magen, das Blut, der Zahn, der Arm, der Bauch.",
+   "ruleFa": "der Kopf یعنی سر؛ das Herz یعنی قلب؛ der Magen یعنی معده.",
+   "type": "match",
+   "pairs": [
+    [
+     "Damit denkt man. Dort sind Augen und Ohren.",
+     "der Kopf"
+    ],
+    [
+     "Es schlägt Tag und Nacht in der Brust.",
+     "das Herz"
+    ],
+    [
+     "Damit spricht und isst man.",
+     "der Mund"
+    ],
+    [
+     "Dort kommt das Essen nach dem Schlucken an.",
+     "der Magen"
+    ],
+    [
+     "Es ist rot und fließt durch den Körper.",
+     "das Blut"
+    ],
+    [
+     "Man putzt ihn jeden Tag.",
+     "der Zahn"
+    ],
+    [
+     "Er hat eine Hand am Ende.",
+     "der Arm"
+    ]
+   ]
+  },
+  {
+   "id": "ab-SW1b",
+   "ub": "Starten wir! 1b",
+   "sec": "Wortschatz",
+   "tag": "zahlen",
+   "t": "Große Zahlen",
+   "h": "Schreiben Sie die Zahlen.",
+   "en": "Write the numbers.",
+   "fa": "عددها را با حروف بنویسید.",
+   "rule": "1.000 = tausend; 100.000 = hunderttausend.",
+   "ruleFa": "1.000 یعنی tausend؛ 100.000 یعنی hunderttausend.",
+   "type": "gap",
+   "text": "10.000 = {zehntausend}\n40.000 = {vierzigtausend}\n50.000 = {fünfzigtausend}\n70.000 = {siebzigtausend}\n100.000 = {hunderttausend}\n200.000 = {zweihunderttausend}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW1c",
+   "ub": "Starten wir! 1c",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Fragen zum Körper",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Wie oft …? Wie schwer …? Wie viele …? Das Verb steht an Position 2.",
+   "ruleFa": "Wie oft؟ Wie schwer؟ Wie viele؟ فعل در جایگاه دوم است.",
+   "type": "gap",
+   "text": "Wie viele Zähne {haben} Kinder mit fünf Jahren?\nWie schwer {ist} ein Baby bei der Geburt?\nWie oft {schlägt} das Herz einer Maus pro Minute?\nWie viele Liter Wasser {passen} in einen Eimer?\nWie viele Finger {hat} eine Hand?",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-SW1d",
+   "ub": "Starten wir! 1d",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Unsere Lunge",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "oft, täglich, ungefähr, schwer.",
+   "ruleFa": "oft، täglich، ungefähr، schwer.",
+   "type": "gap",
+   "text": "Wissen Sie, wie {oft} wir am Tag atmen? Erwachsene atmen {ungefähr} 15-mal pro Minute, also {täglich} über 20.000-mal. Und wissen Sie auch, wie {schwer} unsere Lunge ist?",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-SW1e",
+   "ub": "Starten wir! 1e",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Ich glaube …",
+   "h": "Antworten Sie vorsichtig. Schreiben Sie Sätze.",
+   "en": "Answer carefully. Write sentences.",
+   "fa": "با احتیاط جواب بدهید. جمله بنویسید.",
+   "rule": "Ich glaube / ich denke / ich meine: Man ist nicht ganz sicher.",
+   "ruleFa": "Ich glaube / ich denke / ich meine: مطمئن نیستیم.",
+   "type": "build",
+   "items": [
+    [
+     "Ich glaube / ein Mensch / hat fünf Liter Blut",
+     "Ich glaube ein Mensch hat fünf Liter Blut"
+    ],
+    [
+     "Ich denke / das Herz / schlägt oft",
+     "Ich denke das Herz schlägt oft"
+    ],
+    [
+     "Ich meine / Erwachsene / haben 32 Zähne",
+     "Ich meine Erwachsene haben 32 Zähne"
+    ],
+    [
+     "Ich bin sicher / der Kopf / ist ziemlich schwer",
+     "Ich bin sicher der Kopf ist ziemlich schwer"
+    ]
+   ]
+  },
+  {
+   "id": "ab-SW1f",
+   "ub": "Starten wir! 1f",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Zwei davon",
+   "h": "Von welchen Körperteilen haben wir zwei? Machen Sie eine Liste.",
+   "en": "Which body parts do we have two of? Make a list.",
+   "fa": "از کدام اعضای بدن دو تا داریم؟ فهرست بنویسید.",
+   "rule": "zwei Augen, zwei Ohren, …",
+   "ruleFa": "zwei Augen، zwei Ohren، …",
+   "type": "write",
+   "model": "zwei Augen, zwei Ohren, zwei Arme, zwei Hände, zwei Beine, zwei Füße",
+   "min": 4,
+   "max": 30,
+   "checks": [
+    [
+     "Körperteil",
+     "Auge|Ohr|Arm|Hand|Hände|Bein|Fuß|Füße|Knie"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A1a",
+   "ub": "A 1a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Verb und Nomen",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "den Patienten untersuchen, Grippe haben, einen Termin vereinbaren, krank sein.",
+   "ruleFa": "den Patienten untersuchen یعنی بیمار را معاینه کردن؛ Grippe haben یعنی آنفولانزا داشتن.",
+   "type": "choice",
+   "text": "den Patienten [untersuchen*|hängen|kosten]\nGrippe [haben*|stehen|laufen]\neinen Termin [vereinbaren*|schlagen|lesen]\nsich [verletzt haben*|überweisen|vereinbaren]\nden Patienten [überweisen*|wollen|sein]",
+   "lines": true
+  },
+  {
+   "id": "ab-A1b",
+   "ub": "A 1b",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Sätze bilden",
+   "h": "Schreiben Sie Sätze mit den Ausdrücken.",
+   "en": "Write sentences with the expressions.",
+   "fa": "با این عبارت‌ها جمله بنویسید.",
+   "rule": "Das Verb steht an Position 2.",
+   "ruleFa": "فعل در جایگاه دوم است.",
+   "type": "build",
+   "items": [
+    [
+     "untersucht / Herr Wolf / den Patienten",
+     "Herr Wolf untersucht den Patienten"
+    ],
+    [
+     "Grippe / Frau Keller / hat",
+     "Frau Keller hat Grippe"
+    ],
+    [
+     "verletzt / Jonas / sich / hat",
+     "Jonas hat sich verletzt"
+    ],
+    [
+     "ist / krank / Mia",
+     "Mia ist krank"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A2",
+   "ub": "A 2",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Silben ordnen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Re+zept, Sprech+stunde, Un+fall, Pra+xis, Pat+ient, Land+ärztin.",
+   "ruleFa": "Re+zept، Sprech+stunde، Un+fall، Pra+xis، Pat+ient، Land+ärztin.",
+   "type": "match",
+   "pairs": [
+    [
+     "Re",
+     "zept"
+    ],
+    [
+     "Sprech",
+     "stunde"
+    ],
+    [
+     "Un",
+     "fall"
+    ],
+    [
+     "Pra",
+     "xis"
+    ],
+    [
+     "Pat",
+     "ient"
+    ],
+    [
+     "Land",
+     "ärztin"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A3",
+   "ub": "A 3",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Arzt und Patienten",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Fragen beim Arzt: Was fehlt Ihnen? Was ist passiert? Wo tut es weh?",
+   "ruleFa": "سوال‌ها پیش دکتر: Was fehlt Ihnen؟ Was ist passiert؟ Wo tut es weh؟",
+   "type": "choice",
+   "text": "Guten Tag, Frau Keller. [Was fehlt Ihnen denn?*|Wie viel kostet das?|Wann ist Ihr Geburtstag?] – Ich habe Fieber.\n[Was ist denn passiert?*|Wie spät ist es?|Wo wohnst du?] – Ich hatte einen Unfall mit dem Auto.\n[Wo tut es weh?*|Wie alt sind Sie?|Wann kommt der Bus?] – Hier am Knie, sehr sogar!\nIch muss Ihnen jetzt Blut abnehmen. [Ist das in Ordnung?*|Was kosten die Tabletten?|Wo wohnen Sie?] – Ja, klar.",
+   "lines": true
+  },
+  {
+   "id": "ab-A4a",
+   "ub": "A 4a",
+   "sec": "Grammatik",
+   "tag": "temporal",
+   "t": "Ende oder Anfang?",
+   "h": "Bis oder seit? Ist es das Ende oder der Anfang?",
+   "en": "Bis or seit? Is it the end or the start?",
+   "fa": "bis یا seit؟ پایان است یا آغاز؟",
+   "rule": "bis = Ende (in der Zukunft); seit = Anfang (bis jetzt).",
+   "ruleFa": "bis یعنی پایان؛ seit یعنی آغاز تا حالا.",
+   "type": "choice",
+   "text": "bis morgen [Ende*|Anfang]\nseit einer Woche [Anfang*|Ende]\nbis sieben Uhr [Ende*|Anfang]\nseit Montag [Anfang*|Ende]\nbis Freitag [Ende*|Anfang]\nseit einem Monat [Anfang*|Ende]",
+   "lines": true
+  },
+  {
+   "id": "ab-A4b",
+   "ub": "A 4b",
+   "sec": "Schreiben",
+   "tag": "temporal",
+   "t": "Wann ist …?",
+   "h": "Schreiben Sie Antworten mit von … bis ….",
+   "en": "Write answers with von … bis ….",
+   "fa": "با von … bis … جواب بنویسید.",
+   "rule": "von 10 bis 12 Uhr = zwischen Anfang und Ende.",
+   "ruleFa": "von 10 bis 12 Uhr یعنی از ساعت ده تا دوازده.",
+   "type": "build",
+   "items": [
+    [
+     "Morgen / ist / von 10 bis 12 Uhr / Yoga",
+     "Morgen ist von 10 bis 12 Uhr Yoga"
+    ],
+    [
+     "Heute / ist / von 14 bis 18 Uhr / Sprechstunde",
+     "Heute ist von 14 bis 18 Uhr Sprechstunde"
+    ],
+    [
+     "Gestern / war / von 18 bis 21 Uhr / Deutschkurs",
+     "Gestern war von 18 bis 21 Uhr Deutschkurs"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A5",
+   "ub": "A 5",
+   "sec": "Grammatik",
+   "tag": "temporal",
+   "t": "in, seit oder bis?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "in = ab jetzt, später; seit = Anfang bis jetzt; bis = Ende.",
+   "ruleFa": "in یعنی بعداً؛ seit یعنی از گذشته تا حالا؛ bis یعنی پایان.",
+   "type": "choice",
+   "text": "Der Arzt kommt [in*|seit|bis] fünf Minuten.\nIch habe [seit*|in|bis] drei Tagen Husten.\nBleiben Sie [bis*|seit|in] Montag im Bett.\nDer Bus kommt [in*|seit|bis] zehn Minuten.\nWir warten [seit*|in|bis] einer Stunde.\nDie Praxis ist [bis*|seit|in] 18 Uhr geöffnet.",
+   "lines": true
+  },
+  {
+   "id": "ab-A6",
+   "ub": "A 6",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Was hat sie?",
+   "h": "Schreiben Sie Sätze.",
+   "en": "Write sentences.",
+   "fa": "جمله‌ها را بنویسید.",
+   "rule": "Ihr Kopf tut weh. Sie hat Halsschmerzen. Sie ist müde.",
+   "ruleFa": "Ihr Kopf tut weh. Sie hat Halsschmerzen. Sie ist müde.",
+   "type": "build",
+   "items": [
+    [
+     "Ihr Kopf / tut / weh",
+     "Ihr Kopf tut weh"
+    ],
+    [
+     "hat / Sie / Halsschmerzen",
+     "Sie hat Halsschmerzen"
+    ],
+    [
+     "ist / Sie / müde",
+     "Sie ist müde"
+    ],
+    [
+     "Ihr Rücken / tut / weh",
+     "Ihr Rücken tut weh"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A7a",
+   "ub": "A 7a",
+   "sec": "Grammatik",
+   "tag": "wortschatz",
+   "t": "ist, tut oder hat?",
+   "h": "Ergänzen Sie ist, tut oder hat.",
+   "en": "Fill in ist, tut or hat.",
+   "fa": "ist، tut یا hat را بنویسید.",
+   "rule": "Er hat Husten. Er ist krank. Sein Bein tut weh.",
+   "ruleFa": "Er hat Husten. Er ist krank. Sein Bein tut weh.",
+   "type": "gap",
+   "text": "Er {hat} Fieber.\nEr {ist} müde.\nSein Arm {tut} weh.\nEr {hat} sich verletzt.\nSein Problem {ist} der Magen.\nSein Kopf {tut} weh.",
+   "lines": true
+  },
+  {
+   "id": "ab-A7b",
+   "ub": "A 7b",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Schreiben Sie es anders",
+   "h": "Schreiben Sie es anders.",
+   "en": "Write it differently.",
+   "fa": "آن را به شکل دیگری بنویسید.",
+   "rule": "Ich habe Zahnschmerzen = Mein Zahn tut weh.",
+   "ruleFa": "Ich habe Zahnschmerzen یعنی Mein Zahn tut weh.",
+   "type": "gap",
+   "text": "Ich habe Kopfschmerzen. = Mein {Kopf} tut weh.\nIch habe Halsschmerzen. = Mein {Hals} tut weh.\nIch habe Bauchschmerzen. = Mein {Bauch} tut weh.\nIch habe Rückenschmerzen. = Mein {Rücken} tut weh.",
+   "lines": true
+  },
+  {
+   "id": "ab-A8a",
+   "ub": "A 8a",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "formell oder informell?",
+   "h": "Formell oder informell?",
+   "en": "Formal or informal?",
+   "fa": "رسمی یا غیررسمی؟",
+   "rule": "du = informell; Sie = formell.",
+   "ruleFa": "du یعنی غیررسمی؛ Sie یعنی رسمی.",
+   "type": "choice",
+   "text": "Was hast du? [informell*|formell]\nWas haben Sie? [formell*|informell]\nWas fehlt dir denn? [informell*|formell]\nWas fehlt Ihnen denn? [formell*|informell]\nKann ich Ihnen helfen? [formell*|informell]\nWie geht's dir heute? [informell*|formell]",
+   "lines": true
+  },
+  {
+   "id": "ab-A8b",
+   "ub": "A 8b",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Im Gespräch",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Hilfreiche Wendungen: lange nicht gesehen, was ist denn los, du solltest …",
+   "ruleFa": "عبارت‌های مفید: lange nicht gesehen، was ist denn los، du solltest …",
+   "type": "choice",
+   "text": "Hallo Anna, [lange nicht gesehen!*|du solltest sofort|ich weiß nicht] Wie geht's?\nSag mal, [was ist denn los?*|lange nicht gesehen!|du solltest sofort] Du siehst so blass aus.\nIch habe Rückenschmerzen. – Also, [du solltest*|lange nicht gesehen|hast du denn] einen Arzt besuchen.\nWas [hast du denn?*|ich weiß nicht|lange nicht gesehen]",
+   "lines": true
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was passt zusammen?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "im Bett bleiben, von Beruf, richtig, falsch, raten.",
+   "ruleFa": "im Bett bleiben، von Beruf، richtig، falsch، raten.",
+   "type": "gap",
+   "text": "Du bist krank. Ich {rate} dir: Bleib {im Bett}.\nHerr Wolf ist Arzt {von Beruf}.\nFünf plus fünf ist elf? Nein, das ist {falsch}.\nZwei plus zwei ist vier. Ja, das ist {richtig}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A10a",
+   "ub": "A 10a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Apotheke",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Apothekerin, maximal, raten, gleich, Tag.",
+   "ruleFa": "Apothekerin، maximal، raten، gleich، Tag.",
+   "type": "gap",
+   "text": "Sie arbeitet in der Apotheke: die {Apothekerin}.\nZwei Tabletten, aber nicht mehr: {maximal} zwei.\nWir wissen die Antwort nicht genau und können nur {raten}.\njetzt oder sofort: {gleich}.\nDas sagt man auch für täglich: pro {Tag}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A10b",
+   "ub": "A 10b",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Tabletten richtig nehmen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "einmal täglich, dreimal täglich, vor dem Essen, nach dem Essen.",
+   "ruleFa": "einmal täglich، dreimal täglich، vor dem Essen، nach dem Essen.",
+   "type": "match",
+   "pairs": [
+    [
+     "Einmal täglich",
+     "Eine Tablette pro Tag."
+    ],
+    [
+     "Dreimal täglich",
+     "Morgens, mittags und abends eine Tablette."
+    ],
+    [
+     "Zweimal täglich",
+     "Morgens und abends eine Tablette."
+    ],
+    [
+     "Vor dem Essen",
+     "Zuerst die Tablette nehmen, dann essen."
+    ],
+    [
+     "Nach dem Essen",
+     "Zuerst essen, dann die Tablette nehmen."
+    ]
+   ]
+  },
+  {
+   "id": "ab-A11a",
+   "ub": "A 11a",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Wörter aus Silben",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Quittung, Zahnarzt, Medikament, Rezept.",
+   "ruleFa": "Quittung، Zahnarzt، Medikament، Rezept.",
+   "type": "match",
+   "pairs": [
+    [
+     "Quitt",
+     "ung"
+    ],
+    [
+     "Zahn",
+     "arzt"
+    ],
+    [
+     "Medi",
+     "kament"
+    ],
+    [
+     "Rez",
+     "ept"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A11b",
+   "ub": "A 11b",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Wo ist der Akzent?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Der Akzent liegt oft auf der ersten Silbe: der Unfall. Bei Fremdwörtern oft später: das Rezept.",
+   "ruleFa": "تکیه معمولاً روی هجای اول است: der Unfall. در واژه‌های خارجی دیرتر: das Rezept.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "die Gesundheit. der Unfall. die Sprechstunde. das Rezept. die Apotheke."
+    ]
+   ],
+   "text": "die Gesundheit: [Ge|sund*|heit]\nder Unfall: [Un*|fall]\ndie Sprechstunde: [Sprech*|stunde]\ndas Rezept: [Re|zept*]\ndie Apotheke: [A|po|the*|ke]",
+   "lines": true
+  },
+  {
+   "id": "ab-A11c",
+   "ub": "A 11c",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "In der Apotheke",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Höfliche Bitten: Können Sie mir etwas empfehlen? Haben Sie etwas gegen …?",
+   "ruleFa": "درخواست مؤدبانه: Können Sie mir etwas empfehlen؟ Haben Sie etwas gegen …؟",
+   "type": "choice",
+   "text": "Guten Morgen. [Haben Sie etwas gegen Husten?*|Ich bin der Arzt.|Meine Tasche ist rot.] – Ja, ich habe hier Hustensaft.\nIch habe Kopfschmerzen. [Können Sie mir etwas empfehlen?*|Wo ist der Bahnhof?|Ich bin gesund.] – Ja, diese Tabletten helfen gut.\nHier bitte, ich habe ein Rezept. – [Das macht fünf Euro Gebühr.*|Das ist ein Hund.|Ich habe Hunger.]\nIch habe Zahnschmerzen. [Wo finde ich einen Zahnarzt?*|Ich mag Pizza.|Wie spät ist es?] – Gleich um die Ecke.",
+   "lines": true
+  },
+  {
+   "id": "ab-A12a",
+   "ub": "A 12a",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Satzzeichen",
+   "h": "Welches Satzzeichen passt?",
+   "en": "Which punctuation mark fits?",
+   "fa": "کدام علامت نگارشی مناسب است؟",
+   "rule": "Punkt am Satzende, Komma vor dass und wenn, Fragezeichen bei Fragen.",
+   "ruleFa": "نقطه آخر جمله، ویرگول قبل از dass و wenn، علامت سؤال در پرسش.",
+   "type": "choice",
+   "text": "Ich bin zufrieden mit meiner Gesundheit[.*|,|?] Ich mache viel Sport.\nIch finde es wichtig[,*|.|?] dass man gesund isst.\nWenn ich Zeit habe[,*|.|?] gehe ich schwimmen.\nWas fehlt dir[?*|.|,]",
+   "lines": true
+  },
+  {
+   "id": "ab-A12b",
+   "ub": "A 12b",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Laut lesen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Nach dem Punkt und dem Komma macht man eine kleine Pause.",
+   "ruleFa": "بعد از نقطه و ویرگول یک مکث کوتاه می‌کنیم.",
+   "type": "repeat",
+   "items": [
+    "Ich bin zufrieden mit meiner Gesundheit.",
+    "Ich mache viel Sport, und ich schlafe genug.",
+    "Wenn ich Rückenschmerzen habe, gehe ich zum Arzt.",
+    "Gestern war ich wieder in der Praxis."
+   ]
+  },
+  {
+   "id": "ab-B1",
+   "ub": "B 1",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Wörter mit -stück",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "das Theaterstück, das Kleidungsstück, das Musikstück, das Kuchenstück.",
+   "ruleFa": "das Theaterstück، das Kleidungsstück، das Musikstück، das Kuchenstück.",
+   "type": "match",
+   "pairs": [
+    [
+     "Man sieht es im Theater.",
+     "das Theaterstück"
+    ],
+    [
+     "Eine Hose oder ein Hemd.",
+     "das Kleidungsstück"
+    ],
+    [
+     "Ein Lied, das ein Orchester spielt.",
+     "das Musikstück"
+    ],
+    [
+     "Ein Teil vom Kuchen.",
+     "das Kuchenstück"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B2",
+   "ub": "B 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Gegenteile",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Gegenteil: verheiratet ↔ ledig, glücklich ↔ unglücklich.",
+   "ruleFa": "ضد: verheiratet ↔ ledig، glücklich ↔ unglücklich.",
+   "type": "gap",
+   "text": "verheiratet ↔ {ledig}\noptimistisch ↔ {pessimistisch}\nnegativ ↔ {positiv}\ntraurig ↔ {fröhlich}\ngestresst ↔ {entspannt}\nim Team ↔ {allein}\nschön ↔ {hässlich}",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B3a",
+   "ub": "B 3a",
+   "sec": "Schreiben",
+   "tag": "fragen",
+   "t": "Fragen zur Umfrage",
+   "h": "Sortieren Sie und schreiben Sie Fragen.",
+   "en": "Sort the words and write questions.",
+   "fa": "کلمه‌ها را مرتب کنید و سوال بنویسید.",
+   "rule": "W-Frage: Fragewort + Verb + Subjekt.",
+   "ruleFa": "سوال W: کلمهٔ پرسشی + فعل + فاعل.",
+   "type": "build",
+   "items": [
+    [
+     "Was / machen / Kinder / gerne",
+     "Was machen Kinder gerne"
+    ],
+    [
+     "Wo / hat / die Umfrage / gefragt",
+     "Wo hat die Umfrage gefragt"
+    ],
+    [
+     "Wo / sind / die Menschen / am zufriedensten",
+     "Wo sind die Menschen am zufriedensten"
+    ],
+    [
+     "Warum / sind / die Menschen dort / am zufriedensten",
+     "Warum sind die Menschen dort am zufriedensten"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B3b",
+   "ub": "B 3b",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Lesen: Die Umfrage",
+   "h": "Lesen Sie und wählen Sie.",
+   "en": "Read and choose.",
+   "fa": "بخوانید و انتخاب کنید.",
+   "rule": "Read the short text and find the answers.",
+   "ruleFa": "متن کوتاه را بخوانید و پاسخ را پیدا کنید.",
+   "type": "choice",
+   "text": "Eine Umfrage hat Menschen in vielen Ländern gefragt, was sie gerne machen. Die meisten treffen gern Freunde und gehen spazieren. Am zufriedensten sind die Menschen in Neuseeland. Dort haben die Leute viel Freizeit und sie lachen oft zusammen.\nDie Umfrage hat Menschen in vielen Ländern gefragt. [richtig*|falsch]\nDie meisten Menschen sehen gern Filme allein. [falsch*|richtig]\nIn Neuseeland sind die Menschen am zufriedensten. [richtig*|falsch]\nDie Menschen dort haben wenig Freizeit. [falsch*|richtig]",
+   "lines": true
+  },
+  {
+   "id": "ab-B4a",
+   "ub": "B 4a",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Adjektive aus Silben",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "langweilig, spannend, intelligent, fleißig, sympathisch.",
+   "ruleFa": "langweilig، spannend، intelligent، fleißig، sympathisch.",
+   "type": "match",
+   "pairs": [
+    [
+     "lang",
+     "weilig"
+    ],
+    [
+     "span",
+     "nend"
+    ],
+    [
+     "intelli",
+     "gent"
+    ],
+    [
+     "flei",
+     "ßig"
+    ],
+    [
+     "sym",
+     "pathisch"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B4b",
+   "ub": "B 4b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "werden",
+   "h": "Welche Form von werden passt?",
+   "en": "Which form of werden fits?",
+   "fa": "کدام شکل werden مناسب است؟",
+   "rule": "ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.",
+   "ruleFa": "ich werde، du wirst، er wird، wir werden، ihr werdet، sie werden.",
+   "type": "choice",
+   "text": "Ich [werde*|wird|werden] langsam müde.\nDu [wirst*|werde|wird] bald Vater.\nDas Wetter [wird*|wirst|werdet] besser.\nWir [werden*|wird|wirst] bald umziehen.\nIhr [werdet*|werden|wird] sicher gesund.",
+   "lines": true
+  },
+  {
+   "id": "ab-B5a",
+   "ub": "B 5a",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "Komparativ und Superlativ",
+   "h": "Ergänzen Sie die Formen.",
+   "en": "Fill in the forms.",
+   "fa": "شکل‌ها را بنویسید.",
+   "rule": "schön – schöner – am schönsten; gut – besser – am besten; viel – mehr – am meisten.",
+   "ruleFa": "schön – schöner – am schönsten؛ gut – besser – am besten؛ viel – mehr – am meisten.",
+   "type": "gap",
+   "text": "schön – {schöner} – am {schönsten}\njung – {jünger} – am {jüngsten}\ngut – {besser} – am {besten}\nviel – {mehr} – am {meisten}\ngern – {lieber} – am {liebsten}\nwarm – {wärmer} – am {wärmsten}",
+   "lines": true
+  },
+  {
+   "id": "ab-B5b",
+   "ub": "B 5b",
+   "sec": "Wortschatz",
+   "tag": "komparativ",
+   "t": "Deutsch und Englisch",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Auf Englisch: -er und -est; auf Deutsch: -er und am -sten.",
+   "ruleFa": "در انگلیسی er و est؛ در آلمانی er و am sten.",
+   "type": "match",
+   "pairs": [
+    [
+     "warm – wärmer – am wärmsten",
+     "warm – warmer – warmest"
+    ],
+    [
+     "gut – besser – am besten",
+     "good – better – best"
+    ],
+    [
+     "reich – reicher – am reichsten",
+     "rich – richer – richest"
+    ],
+    [
+     "jung – jünger – am jüngsten",
+     "young – younger – youngest"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B5c",
+   "ub": "B 5c",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "Vergleichen",
+   "h": "Ergänzen Sie die richtige Form.",
+   "en": "Fill in the right form.",
+   "fa": "شکل درست را بنویسید.",
+   "rule": "Komparativ + als; Superlativ: am -sten.",
+   "ruleFa": "درجهٔ برتر + als؛ برترین: am sten.",
+   "type": "gap",
+   "text": "jung: Mia ist {jünger} als Tom. Aber Lena ist {am jüngsten}.\ngut: Pizza schmeckt mir {besser} als Salat. Aber Pasta schmeckt mir {am besten}.\nwarm: In Spanien ist es {wärmer} als in Deutschland. Aber {am wärmsten} ist es in Afrika.\nviel: Mein Bruder arbeitet {mehr} als ich. Aber {am meisten} arbeitet mein Vater.",
+   "lines": true
+  },
+  {
+   "id": "ab-B6",
+   "ub": "B 6",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "Länder vergleichen",
+   "h": "Vergleichen Sie und ergänzen Sie die richtige Form.",
+   "en": "Compare and fill in the right form.",
+   "fa": "مقایسه کنید و شکل درست را بنویسید.",
+   "rule": "+++ = am meisten, ++ = mehr, + = am wenigsten.",
+   "ruleFa": "+++ یعنی بیشترین، ++ یعنی بیشتر، + یعنی کمترین.",
+   "type": "gap",
+   "text": "Spanier: glücklich +++, Freizeit +++, optimistisch +++ | Italiener: glücklich ++, Freizeit ++, optimistisch ++ | Polen: glücklich +, Freizeit +, optimistisch +\nDie Italiener sind {glücklicher} als die Polen. Die Spanier sind {am glücklichsten}.\nDie Spanier haben {mehr} Freizeit als die Italiener. Die Polen haben {am wenigsten} Freizeit.\nDie Italiener sind {optimistischer} als die Polen. Die Spanier sind {am optimistischsten}.",
+   "lines": true
+  },
+  {
+   "id": "ab-B7",
+   "ub": "B 7",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Länder und Nationalitäten",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Polen – die Polen; Italien – die Italiener.",
+   "ruleFa": "Polen – die Polen؛ Italien – die Italiener.",
+   "type": "match",
+   "pairs": [
+    [
+     "Polen",
+     "die Polen"
+    ],
+    [
+     "Frankreich",
+     "die Franzosen"
+    ],
+    [
+     "Spanien",
+     "die Spanier"
+    ],
+    [
+     "Italien",
+     "die Italiener"
+    ],
+    [
+     "Österreich",
+     "die Österreicher"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B8a",
+   "ub": "B 8a",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "genauso … wie",
+   "h": "Ergänzen Sie genauso … wie.",
+   "en": "Fill in genauso … wie.",
+   "fa": "genauso … wie را کامل کنید.",
+   "rule": "genauso + Adjektiv + wie: beide gleich.",
+   "ruleFa": "genauso + صفت + wie: هر دو مثل هم.",
+   "type": "gap",
+   "text": "Mia ist sehr müde. Tom auch. → Tom ist genauso {müde} wie Mia.\nIn Italien ist es oft heiß. In Spanien auch. → In Italien ist es genauso {heiß} {wie} in Spanien.\nIch bin hier fremd. Du auch. → Ich bin hier genauso {fremd} {wie} du.",
+   "lines": true
+  },
+  {
+   "id": "ab-B8b",
+   "ub": "B 8b",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "Größer, gleich oder am größten?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "als = ungleich; wie = gleich.",
+   "ruleFa": "als برای تفاوت؛ wie برای برابری.",
+   "type": "choice",
+   "text": "Tom ist 1,80 m groß, Jonas ist 1,90 m groß. Jonas ist [größer als*|genauso groß wie] Tom.\nSara arbeitet 7 Stunden, Lena arbeitet 7 Stunden. Sara arbeitet [genauso viel wie*|mehr als] Lena.\nDer Fluss A ist 200 km lang, der Fluss B ist 100 km lang. A ist [länger als*|genauso lang wie] B.\nMia ist 25, Omid ist 25. Mia ist [genauso alt wie*|älter als] Omid.",
+   "lines": true
+  },
+  {
+   "id": "ab-B9",
+   "ub": "B 9",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "als oder wie?",
+   "h": "Ergänzen Sie als oder wie.",
+   "en": "Fill in als or wie.",
+   "fa": "als یا wie را بنویسید.",
+   "rule": "als nach Komparativ; wie nach genauso/so.",
+   "ruleFa": "als بعد از درجهٔ برتر؛ wie بعد از genauso و so.",
+   "type": "gap",
+   "text": "Meine Nachbarn heißen Omid und Lena. Sie sind so alt {wie} ich.\nLena läuft schneller {als} ich.\nOmid läuft genauso langsam {wie} ich.\nOmid spricht besser Deutsch {als} ich.",
+   "lines": true
+  },
+  {
+   "id": "ab-B10",
+   "ub": "B 10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Verb und Nomen",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Spaß haben, ledig sein, glücklich sein, Zeit haben.",
+   "ruleFa": "Spaß haben، ledig sein، glücklich sein، Zeit haben.",
+   "type": "choice",
+   "text": "Spaß am Leben [haben*|stellen|müssen]\nglücklich [sein*|haben|gehen]\nledig [sein*|haben|können]\nverheiratet [sein*|gehen|haben]\nviel Freizeit [haben*|sein|stellen]",
+   "lines": true
+  },
+  {
+   "id": "ab-B11",
+   "ub": "B 11",
+   "sec": "Sprechen",
+   "tag": "konjunktiv2",
+   "t": "Fragen im Konjunktiv II",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "wo wärst du? = wo wärst du am liebsten?",
+   "ruleFa": "wo wärst du؟ یعنی کجا دوست داری باشی؟",
+   "type": "match",
+   "pairs": [
+    [
+     "Wo wärst du",
+     "jetzt am liebsten?"
+    ],
+    [
+     "Wo kaufst du",
+     "am liebsten Schuhe?"
+    ],
+    [
+     "Bleibst du ruhig,",
+     "wenn du Stress hast?"
+    ],
+    [
+     "Was machst du,",
+     "wenn du müde bist?"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B12",
+   "ub": "B 12",
+   "sec": "Sprechen",
+   "tag": "konjunktiv2",
+   "t": "Fragen und Antworten",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Passende Antworten finden.",
+   "ruleFa": "جواب‌های مناسب را پیدا کنید.",
+   "type": "match",
+   "pairs": [
+    [
+     "Wo kaufst du am liebsten Schuhe?",
+     "Im Internet oder im Kaufhaus."
+    ],
+    [
+     "Wo wärst du jetzt am liebsten?",
+     "Am Meer, auf einer Insel."
+    ],
+    [
+     "Bleibst du ruhig, wenn du Stress hast?",
+     "Ja, ich bleibe total entspannt."
+    ],
+    [
+     "Was machst du, wenn du müde bist?",
+     "Ich gehe früh ins Bett."
+    ]
+   ]
+  },
+  {
+   "id": "ab-B13",
+   "ub": "B 13",
+   "sec": "Grammatik",
+   "tag": "konjunktiv2",
+   "t": "sein im Konjunktiv II",
+   "h": "Ergänzen Sie wäre, wärst, wären oder wärt.",
+   "en": "Fill in the Konjunktiv II of sein.",
+   "fa": "شکل Konjunktiv II فعل sein را بنویسید.",
+   "rule": "ich wäre, du wärst, er wäre, wir wären, ihr wärt, sie wären.",
+   "ruleFa": "ich wäre، du wärst، er wäre، wir wären، ihr wärt، sie wären.",
+   "type": "gap",
+   "text": "Ich {wäre} am liebsten am Meer.\nDu {wärst} lieber in Rom.\nEr {wäre} gerne in Madrid.\nWir {wären} gerne wieder in Asien.\nIhr {wärt} gerne öfter zu Hause.\nMia und Tom {wären} am liebsten in Spanien.",
+   "lines": true
+  },
+  {
+   "id": "ab-B14",
+   "ub": "B 14",
+   "sec": "Sprechen",
+   "tag": "konjunktiv2",
+   "t": "Wo wärt ihr gern?",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the dialogue in the right order.",
+   "fa": "گفت‌وگو را مرتب کنید.",
+   "rule": "Wo wärst du? – Ich wäre am liebsten in …",
+   "ruleFa": "Wo wärst du؟ – Ich wäre am liebsten in …",
+   "type": "order",
+   "items": [
+    "Wo wärt ihr jetzt am liebsten?",
+    "Wir wären am liebsten in Paris.",
+    "Und warum gerade dort?",
+    "Weil wir dort viele Freunde haben."
+   ]
+  },
+  {
+   "id": "ab-B15a",
+   "ub": "B 15a",
+   "sec": "Grammatik",
+   "tag": "konjunktiv2",
+   "t": "Wünsche",
+   "h": "Ergänzen Sie sein im Konjunktiv II.",
+   "en": "Fill in sein in the Konjunktiv II.",
+   "fa": "sein را در Konjunktiv II بنویسید.",
+   "rule": "Wunsch: Aber ich wäre lieber …",
+   "ruleFa": "Wunsch: Aber ich wäre lieber …",
+   "type": "gap",
+   "text": "Tom ist noch im Büro. Aber er {wäre} jetzt lieber im Kino.\nWir sind nicht so glücklich hier. Wir {wären} lieber wieder zu Hause.\nIhr arbeitet viel. Ihr {wärt} lieber öfter bei euren Kindern.\nIch mag Frankfurt gern. Aber ich {wäre} doch lieber in Wien.",
+   "lines": true
+  },
+  {
+   "id": "ab-B15b",
+   "ub": "B 15b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter ergänzen",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Dänemark, Prinz, Reihenfolge.",
+   "ruleFa": "Dänemark، Prinz، Reihenfolge.",
+   "type": "gap",
+   "text": "Land im Norden von Europa: {Dänemark}\nSohn von einem König: der {Prinz}\nZuerst kommt 1, dann 2, dann 3. Das ist die {Reihenfolge}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B15c",
+   "ub": "B 15c",
+   "sec": "Lesen",
+   "tag": "konjunktiv2",
+   "t": "Ein Brief",
+   "h": "Ergänzen Sie die richtige Form von sein im Konjunktiv II.",
+   "en": "Fill in the right Konjunktiv II form of sein.",
+   "fa": "شکل درست sein را بنویسید.",
+   "rule": "Konjunktiv II von sein: wäre, wärst, wären.",
+   "ruleFa": "Konjunktiv II فعل sein: wäre، wärst، wären.",
+   "type": "gap",
+   "text": "Liebe Mia, ich {wäre} jetzt so gern bei dir in Hamburg.\nWir {wären} am Wochenende am Strand und {wären} sehr glücklich.\nTom {wäre} auch gern dabei.\nEs {wäre} schön, wenn du bald schreibst.",
+   "lines": true
+  },
+  {
+   "id": "ab-B15d",
+   "ub": "B 15d",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Wo ist der Akzent?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Das neue Wort im Satz ist betont.",
+   "ruleFa": "کلمهٔ تازه در جمله تکیه دارد.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "Ich wäre jetzt gerne in Kanada. Er wäre gerne Arzt. Ich würde da gern meine Freunde besuchen."
+    ]
+   ],
+   "text": "Ich wäre jetzt gerne in [Kanada*|wäre]\nEr wäre gerne [Arzt*|wäre]\nIch würde da gern meine [Freunde*|würde] besuchen",
+   "lines": true
+  },
+  {
+   "id": "ab-C1",
+   "ub": "C 1",
+   "sec": "Schreiben",
+   "tag": "komparativ",
+   "t": "Wo sind Sie am glücklichsten?",
+   "h": "Wo sind Sie am glücklichsten? Schreiben Sie zwei Sätze.",
+   "en": "Where are you happiest? Write two sentences.",
+   "fa": "کجا از همه جا خوشحال‌تر هستید؟ دو جمله بنویسید.",
+   "rule": "Am glücklichsten bin ich …",
+   "ruleFa": "Am glücklichsten bin ich …",
+   "type": "write",
+   "model": "Am glücklichsten bin ich zu Hause. Am Wochenende bin ich auch gern im Park.",
+   "min": 8,
+   "max": 30,
+   "checks": [
+    [
+     "Superlativ",
+     "am glücklichsten|am liebsten|am besten"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C2",
+   "ub": "C 2",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Lesen: Herr Berger",
+   "h": "Was ist richtig? Lesen Sie und wählen Sie.",
+   "en": "What is right? Read and choose.",
+   "fa": "کدام درست است؟ بخوانید و انتخاب کنید.",
+   "rule": "Read the short text and find the answers.",
+   "ruleFa": "متن کوتاه را بخوانید و پاسخ را پیدا کنید.",
+   "type": "choice",
+   "text": "Herr Berger ist 82 Jahre alt. Er hat in seinem Leben viel gearbeitet, aber jetzt hat er Zeit für seinen Garten. Jeden Morgen geht er eine Stunde spazieren. Er sagt: Ich bin nicht reich, aber ich bin gesund und meine Familie besucht mich oft. Das reicht mir zum Glück.\nHerr Berger ist [alt*|jung]\nEr ist [gesund*|krank]\nEr ist [glücklich*|unglücklich]",
+   "lines": true
+  },
+  {
+   "id": "ab-C3a",
+   "ub": "C 3a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Frau Weber im Buchladen",
+   "h": "Was ist falsch? Wählen Sie die richtige Korrektur.",
+   "en": "What is wrong? Choose the right correction.",
+   "fa": "چه چیزی غلط است؟ اصلاح درست را انتخاب کنید.",
+   "rule": "Check the text and correct the details.",
+   "ruleFa": "متن را بررسی کنید و جزئیات را اصلاح کنید.",
+   "type": "choice",
+   "text": "Frau Weber ist 70 und arbeitet noch in ihrem kleinen Buchladen. Der Laden gehört ihrem Sohn Lukas. Wenn Kunden ein Buch bestellen, bringt Lukas es mit dem Fahrrad nach Hause. Frau Weber war nie krank. Am Abend liest sie gern und sieht Filme.\nFrau Weber verkauft [Bücher*|Schuhe|Blumen].\nDer Laden gehört ihrem [Sohn*|Bruder|Chef].\nLukas bringt die Bücher mit dem [Fahrrad*|Bus|Flugzeug].\nFrau Weber war [nie*|oft|immer] krank.",
+   "lines": true
+  },
+  {
+   "id": "ab-C3b",
+   "ub": "C 3b",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Im Deutschkurs",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "was heißt das, kennst du, bedeutet.",
+   "ruleFa": "was heißt das، kennst du، bedeutet.",
+   "type": "gap",
+   "text": "Entschuldigung, Lena, {was heißt das} auf Englisch: liefern?\nDas heißt deliver. Und {kennst du} auch das Wort bestellen?\nJa, danke. Und was {bedeutet} der Lieferwagen?",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C4",
+   "ub": "C 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was passt?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "übersetzen, erklären, liefern, fahren: Welches Nomen passt?",
+   "ruleFa": "übersetzen، erklären، liefern، fahren: کدام اسم مناسب است؟",
+   "type": "choice",
+   "text": "Was kann man übersetzen? [Texte*|Sushi|Tische]\nWas kann man erklären? [den Weg*|Autos|Tische]\nWas kann man liefern? [Bücher*|Wörter|Miete]\nWas kann man fahren? [Autos*|Texte|Sushi]",
+   "lines": true
+  },
+  {
+   "id": "ab-C5",
+   "ub": "C 5",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Adjektive erkennen",
+   "h": "Welches Wort ist das Adjektiv?",
+   "en": "Which word is the adjective?",
+   "fa": "کدام کلمه صفت است؟",
+   "rule": "Das Adjektiv beschreibt: Wie ist der Lehrer?",
+   "ruleFa": "صفت توضیح می‌دهد: Wie ist der Lehrer؟",
+   "type": "choice",
+   "text": "Der Chef ist [freundlich*|Chef|Der]\nDie Kollegin ist [nett*|Kollegin|ist]\nDas Mädchen ist noch [jung*|Mädchen|noch]\nDie Schüler sind [fleißig*|Schüler|sind]",
+   "lines": true
+  },
+  {
+   "id": "ab-C6",
+   "ub": "C 6",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Adjektivendungen",
+   "h": "Welche Endung passt?",
+   "en": "Which ending fits?",
+   "fa": "کدام پایانه مناسب است؟",
+   "rule": "ein + m: -er; eine + f: -e; ein + n: -es; Plural: -e.",
+   "ruleFa": "ein + مذکر: er؛ eine + مؤنث: e؛ ein + خنثی: es؛ جمع: e.",
+   "type": "choice",
+   "text": "Das ist ein glücklich[er*|e|es] Lehrer. (m)\nDas ist eine nett[e*|er|es] Lehrerin. (f)\nDas ist ein sehr jung[es*|er|e] Mädchen. (n)\nDas sind sehr fleißig[e*|er|es] Schüler. (Pl.)",
+   "lines": true
+  },
+  {
+   "id": "ab-C7",
+   "ub": "C 7",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Endungen ergänzen",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the endings.",
+   "fa": "پایانه‌ها را بنویسید.",
+   "rule": "m: -er; f: -e; n: -es; Plural: -e.",
+   "ruleFa": "مذکر: er؛ مؤنث: e؛ خنثی: es؛ جمع: e.",
+   "type": "gap",
+   "text": "Er ist ein nett{er} Mann.\nDas ist eine klug{e} Frau.\nDas ist ein klein{es} Kind.\nDas sind ganz neu{e} Kunden.\nSie ist eine interessant{e} Ärztin.\nDas ist ein hübsch{es} Baby!",
+   "lines": true
+  },
+  {
+   "id": "ab-C8a",
+   "ub": "C 8a",
+   "sec": "Schreiben",
+   "tag": "adjektiv",
+   "t": "Was für …!",
+   "h": "Schreiben Sie Ausrufe mit Was für …",
+   "en": "Write exclamations with Was für …",
+   "fa": "جمله تعجبی با Was für … بنویسید.",
+   "rule": "Was für ein/eine + Adjektiv + Nomen!",
+   "ruleFa": "Was für ein/eine + صفت + اسم!",
+   "type": "build",
+   "items": [
+    [
+     "Haus / alt",
+     "Was für ein altes Haus"
+    ],
+    [
+     "Frau / nett",
+     "Was für eine nette Frau"
+    ],
+    [
+     "Film / spannend",
+     "Was für ein spannender Film"
+    ],
+    [
+     "Kinder / laut",
+     "Was für laute Kinder"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C8b",
+   "ub": "C 8b",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Wörter mit -ärztin",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "die Landärztin, die Hausärztin, die Kinderärztin, die Frauenärztin, die Zahnärztin.",
+   "ruleFa": "die Landärztin، die Hausärztin، die Kinderärztin، die Frauenärztin، die Zahnärztin.",
+   "type": "match",
+   "pairs": [
+    [
+     "Sie arbeitet in einem Dorf auf dem Land.",
+     "die Landärztin"
+    ],
+    [
+     "Sie behandelt kleine Kinder.",
+     "die Kinderärztin"
+    ],
+    [
+     "Sie kümmert sich um die Zähne.",
+     "die Zahnärztin"
+    ],
+    [
+     "Sie hilft Frauen bei Fragen zur Gesundheit.",
+     "die Frauenärztin"
+    ],
+    [
+     "Sie ist die erste Ärztin für die ganze Familie.",
+     "die Hausärztin"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C9a",
+   "ub": "C 9a",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Was ist richtig?",
+   "h": "Was ist richtig?",
+   "en": "What is right?",
+   "fa": "کدام درست است؟",
+   "rule": "Das ist aber ein … : m -er, n -es; eine … : -e.",
+   "ruleFa": "Das ist aber ein … : مذکر er، خنثی es؛ eine … : e.",
+   "type": "choice",
+   "text": "Das ist aber eine [glückliche*|glücklicher] Frau!\nDas sind aber [schöne*|schöner] Schuhe!\nDas ist aber ein [großes*|großer] Glück!\nDas ist aber ein [alter*|altes] Laden!\nDas ist aber ein [kleines*|kleiner] Baby!",
+   "lines": true
+  },
+  {
+   "id": "ab-C9b",
+   "ub": "C 9b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Das Wetter",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "warm, kalt, heiß.",
+   "ruleFa": "warm، kalt، heiß.",
+   "type": "gap",
+   "text": "Minus 5 Grad: Es ist sehr {kalt}.\n22 Grad: Es ist {warm}.\n38 Grad: Es ist sehr {heiß}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C10a",
+   "ub": "C 10a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Spaziergang, Bad, Geheimnis",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "der Spaziergang, das Bad, das Geheimnis, die Radtour.",
+   "ruleFa": "der Spaziergang، das Bad، das Geheimnis، die Radtour.",
+   "type": "match",
+   "pairs": [
+    [
+     "Zwei Freundinnen flüstern und niemand soll es wissen.",
+     "das Geheimnis"
+    ],
+    [
+     "Man geht langsam durch den Park.",
+     "der Spaziergang"
+    ],
+    [
+     "Man liegt im warmen Wasser.",
+     "das Bad"
+    ],
+    [
+     "Man fährt lange mit dem Fahrrad.",
+     "die Radtour"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C10b",
+   "ub": "C 10b",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Wichtig im Leben",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the endings.",
+   "fa": "پایانه‌ها را بنویسید.",
+   "rule": "Akkusativ: einen + m: -en; eine + f: -e; ein + n: -es.",
+   "ruleFa": "Akkusativ: einen + مذکر: en؛ eine + مؤنث: e؛ ein + خنثی: es.",
+   "type": "gap",
+   "text": "Ich brauche ein klein{es} Haus.\nIch möchte einen interessant{en} Job.\nIch suche eine nett{e} Kollegin.\nMein Chef hat einen groß{en} Hund.\nWir haben eine schön{e} Wohnung gefunden.",
+   "lines": true
+  },
+  {
+   "id": "ab-C11a",
+   "ub": "C 11a",
+   "sec": "Schreiben",
+   "tag": "imperativ",
+   "t": "Tipps vom Arzt",
+   "h": "Schreiben Sie die Tipps mit Sie.",
+   "en": "Write the tips with Sie.",
+   "fa": "توصیه‌ها را با Sie بنویسید.",
+   "rule": "Imperativ Sie: Verb + Sie: Schlafen Sie viel!",
+   "ruleFa": "امر با Sie: فعل + Sie: Schlafen Sie viel!",
+   "type": "build",
+   "items": [
+    [
+     "viel / Sie / Schlafen",
+     "Schlafen Sie viel"
+    ],
+    [
+     "Freunde / Sie / Treffen",
+     "Treffen Sie Freunde"
+    ],
+    [
+     "Sie / viel / Lachen",
+     "Lachen Sie viel"
+    ],
+    [
+     "Sie / eine Reise / Machen",
+     "Machen Sie eine Reise"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C11b",
+   "ub": "C 11b",
+   "sec": "Hören",
+   "tag": "schreiben",
+   "t": "Diktat: Tipps",
+   "h": "Hören Sie und schreiben Sie die Sätze.",
+   "en": "Listen and write the sentences.",
+   "fa": "گوش کنید و جمله‌ها را بنویسید.",
+   "rule": "Imperativ: Gehen Sie spazieren. Nehmen Sie ein Bad.",
+   "ruleFa": "امر: Gehen Sie spazieren. Nehmen Sie ein Bad.",
+   "type": "dict",
+   "items": [
+    "Gehen Sie jeden Tag spazieren.",
+    "Nehmen Sie am Abend ein warmes Bad.",
+    "Treffen Sie öfter Ihre Freunde.",
+    "Schlafen Sie genug."
+   ]
+  },
+  {
+   "id": "ab-C12a",
+   "ub": "C 12a",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Der Satzakzent",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Neue Information ist betont: eine große Cola.",
+   "ruleFa": "اطلاعات تازه تکیه دارد: eine große Cola.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "Möchten Sie einen Tee? Ja, ich möchte einen heißen Tee. Ist das ein Team? Ja, es ist ein tolles Team."
+    ]
+   ],
+   "text": "Ja, ich möchte einen [heißen*|möchte] Tee.\nJa, es ist ein [tolles*|ist] Team.\nMöchten Sie einen [Tee*|möchten]?",
+   "lines": true
+  },
+  {
+   "id": "ab-C12b",
+   "ub": "C 12b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Forum: Was hilft bei Stress?",
+   "h": "Was hilft Ihnen bei Stress? Schreiben Sie einen Forumtext.",
+   "en": "What helps you with stress? Write a forum post.",
+   "fa": "چه چیزی در برابر استرس به شما کمک می‌کند؟ یک متن برای فروم بنویسید.",
+   "rule": "Wenn ich Stress habe, …",
+   "ruleFa": "Wenn ich Stress habe, …",
+   "type": "write",
+   "model": "Wenn ich Stress habe, gehe ich spazieren. Ein langer Spaziergang hilft mir sehr. Danach nehme ich ein heißes Bad und höre ruhige Musik.",
+   "min": 15,
+   "max": 60,
+   "checks": [
+    [
+     "wenn",
+     "[Ww]enn"
+    ],
+    [
+     "Stress",
+     "Stress"
+    ]
+   ]
+  }
+ ]
 }
