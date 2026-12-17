@@ -2150,5 +2150,1740 @@
     ]
    }
   ]
- }
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Ich fahre mit …"
+  ],
+  [
+   "B",
+   "Gut für die Umwelt"
+  ],
+  [
+   "C",
+   "Ich nehme …"
+  ],
+  [
+   "D",
+   "Wo ist …?"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1",
+   "ub": "Starten wir! 1",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Verkehrsmittel mit Artikel",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "das Fahrrad, das Flugzeug, das Elektroauto, das Taxi · der Zug, der Bus · die Straßenbahn, die U-Bahn.",
+   "ruleFa": "das Fahrrad، das Flugzeug، das Elektroauto، das Taxi · der Zug، der Bus · die Straßenbahn، die U-Bahn.",
+   "type": "choice",
+   "text": "🚲 [das*|der|die] Fahrrad\n✈️ [das*|der|die] Flugzeug\n🚆 [der*|das|die] Zug\n🚋 [die*|der|das] Straßenbahn\n🔌🚗 [das*|der|die] Elektroauto\n🚌 [der*|das|die] Bus",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2",
+   "ub": "Starten wir! 2",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Silben-Adjektive",
+   "h": "Setzen Sie die Silben zusammen und schreiben Sie die Adjektive.",
+   "en": "Put the syllables together and write the adjectives.",
+   "fa": "هجاها را کنار هم بگذارید و صفت‌ها را بنویسید.",
+   "rule": "schnell ↔ langsam · bequem (comfortable) · laut ↔ leise · elektrisch.",
+   "ruleFa": "schnell یعنی تند ↔ langsam یعنی آهسته · bequem یعنی راحت · laut ↔ leise · elektrisch یعنی برقی.",
+   "type": "gap",
+   "text": "🐢 lang + sam → {langsam}\n🛋️ be + quem → {bequem}\n🚄 schn + ell → {schnell}\n📢 la + ut → {laut}\n⚡ elek + trisch → {elektrisch}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW3a",
+   "ub": "Starten wir! 3a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter in der Schlange",
+   "h": "Finden Sie die Wörter in der Buchstabenschlange. – xpraktischqzumweltbnstauvmietenkwidealr",
+   "en": "Find the words in the letter snake.",
+   "fa": "کلمه‌ها را در ردیف حروف پیدا کنید.",
+   "rule": "praktisch (practical), die Umwelt (environment), der Stau (traffic jam), mieten (rent), ideal.",
+   "ruleFa": "praktisch یعنی عملی، die Umwelt یعنی محیط زیست، der Stau یعنی ترافیک بند، mieten یعنی کرایه کردن، ideal یعنی عالی.",
+   "type": "gap",
+   "text": "1 {praktisch}\n2 {Umwelt}\n3 {Stau}\n4 {mieten}\n5 {ideal}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW3b",
+   "ub": "Starten wir! 3b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Ergänzen Sie die Wörter",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "praktisch, Umwelt, Stau, mieten, ideal.",
+   "ruleFa": "praktisch، Umwelt، Stau، mieten، ideal.",
+   "type": "gap",
+   "text": "Die U-Bahn ist schnell und {praktisch}.\nIch wohne neben dem Park und der Bahnhof ist nah. Das ist {ideal}.\nBusse und Fahrräder sind gut für die {Umwelt}.\nWir haben kein Auto. Im Urlaub {mieten} wir eins.\nAm Freitag ist auf der Autobahn immer {Stau}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A1",
+   "ub": "A 1",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Verkehrsmittel im Plural",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Plural: das Auto → die Autos, das Taxi → die Taxis, der Bus → die Busse, der Zug → die Züge, das Fahrrad → die Fahrräder, die S-Bahn → die S-Bahnen.",
+   "ruleFa": "جمع: das Auto ← die Autos، das Taxi ← die Taxis، der Bus ← die Busse، der Zug ← die Züge، das Fahrrad ← die Fahrräder، die S-Bahn ← die S-Bahnen.",
+   "type": "gap",
+   "text": "das Auto → die {Autos}\ndas Taxi → die {Taxis}\nder Bus → die {Busse}\nder Zug → die {Züge}\ndas Fahrrad → die {Fahrräder}\ndas Flugzeug → die {Flugzeuge}\ndie S-Bahn → die {S-Bahnen}\ndie Straßenbahn → die {Straßenbahnen}",
+   "lines": true
+  },
+  {
+   "id": "ab-A2",
+   "ub": "A 2",
+   "sec": "Lesen",
+   "tag": "praeposition",
+   "t": "Wie kommen sie zur Arbeit?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "zu Fuß gehen (walk) · mit dem Fahrrad / mit dem Bus / mit der U-Bahn fahren.",
+   "ruleFa": "zu Fuß gehen یعنی پیاده رفتن · mit dem Fahrrad، mit dem Bus، mit der U-Bahn fahren.",
+   "type": "match",
+   "pairs": [
+    [
+     "Sara: Ich gehe zu",
+     "Fuß. Der Kurs ist nah."
+    ],
+    [
+     "Omid: Ich fahre mit",
+     "dem Fahrrad zur Arbeit."
+    ],
+    [
+     "Lena: Oft fahre ich",
+     "mit der U-Bahn in die Stadt."
+    ],
+    [
+     "Herr Wolf: Manchmal nehme",
+     "ich ein Taxi zum Bahnhof."
+    ]
+   ]
+  },
+  {
+   "id": "ab-A3",
+   "ub": "A 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Oberbegriffe",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Verkehrsmittel (means of transport) · Verkehr (traffic) · Berufe (jobs) · Farben (colours) · Fremdsprachen (foreign languages).",
+   "ruleFa": "Verkehrsmittel یعنی وسیلهٔ نقلیه · Verkehr یعنی ترافیک · Berufe یعنی شغل‌ها · Farben یعنی رنگ‌ها · Fremdsprachen یعنی زبان‌های خارجی.",
+   "type": "choice",
+   "text": "Bus, Zug, U-Bahn → [Verkehrsmittel*|Farben|Berufe]\nStau, Straße, Ampel → [Verkehr*|Fremdsprachen|Farben]\nKoch, Ärztin, Lehrer → [Berufe*|Verkehr|Farben]\nrot, gelb, grün → [Farben*|Berufe|Verkehrsmittel]\nEnglisch, Dari, Türkisch → [Fremdsprachen*|Verkehr|Berufe]",
+   "lines": true
+  },
+  {
+   "id": "ab-A4a",
+   "ub": "A 4a",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Fragen schreiben",
+   "h": "Sortieren Sie und schreiben Sie die Fragen.",
+   "en": "Put the words in order and write the questions.",
+   "fa": "کلمه‌ها را مرتب کنید و سوال‌ها را بنویسید.",
+   "rule": "W-question: W-word + verb … · Yes/no question: verb first.",
+   "ruleFa": "سوال با W: کلمهٔ سوالی و فعل … · سوال بله/نه: فعل در اول.",
+   "type": "build",
+   "items": [
+    [
+     "kommt / woher / Omid",
+     "Woher kommt Omid"
+    ],
+    [
+     "hat / ein Auto / Lena",
+     "Hat Lena ein Auto"
+    ],
+    [
+     "wohnt / wo / Herr Wolf",
+     "Wo wohnt Herr Wolf"
+    ],
+    [
+     "ist / Saras Kurs / weit",
+     "Ist Saras Kurs weit"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A4b",
+   "ub": "A 4b",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Was ist richtig?",
+   "h": "Lesen Sie und wählen Sie. – „Ich bin Omid und komme aus Herat. Ich wohne in Hamburg-Altona und habe kein Auto. Ich fahre mit dem Fahrrad zur Arbeit, das ist schnell und gut für die Umwelt. Lena studiert. Sie wohnt im Zentrum und fährt mit der U-Bahn. Herr Wolf wohnt auf dem Land. Er braucht ein Auto.“",
+   "en": "Read and choose.",
+   "fa": "بخوانید و انتخاب کنید.",
+   "rule": "Check each sentence against the text.",
+   "ruleFa": "هر جمله را با متن مقایسه کنید.",
+   "type": "choice",
+   "text": "Omid kommt aus [Herat*|Hamburg].\nOmid hat [kein Auto*|ein Auto].\nLena [studiert*|arbeitet im Büro].\nLena fährt mit [der U-Bahn*|dem Fahrrad].\nHerr Wolf wohnt [auf dem Land*|im Zentrum].\nHerr Wolf [braucht ein Auto*|fährt Fahrrad].",
+   "lines": true
+  },
+  {
+   "id": "ab-A5",
+   "ub": "A 5",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Gibt es das?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Es gibt … · Es gibt kein/keine … · Yes → Ja, … gibt es. No → Nein, … gibt es nicht.",
+   "ruleFa": "Es gibt … · Es gibt kein یا keine … · بله ← Ja، … gibt es. نه ← Nein، … gibt es nicht.",
+   "type": "choice",
+   "text": "Und in Hamburg? Carsharing 🙂 → [Ja, Carsharing gibt es.*|Nein, Carsharing gibt es nicht.]\nUnd in Lindenau? Carsharing 🙁 → [Nein, Carsharing gibt es nicht.*|Ja, Carsharing gibt es.]\nUnd in Köln? Staus 🙂 → [Ja, Staus gibt es.*|Nein, Staus gibt es nicht.]\nUnd im Dorf? Kinos 🙁 → [Nein, Kinos gibt es nicht.*|Ja, Kinos gibt es.]",
+   "lines": true
+  },
+  {
+   "id": "ab-A6",
+   "ub": "A 6",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Verben in der richtigen Form",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "fahren → ich fahre, du fährst, er fährt · mieten → ich miete · machen → es macht Spaß · bleiben → ich bleibe fit · gehen → ich gehe.",
+   "ruleFa": "fahren ← ich fahre، du fährst، er fährt · mieten ← ich miete · machen ← es macht Spaß · bleiben ← ich bleibe fit · gehen ← ich gehe.",
+   "type": "gap",
+   "text": "Heute regnet es. Ich {fahre} mit dem Bus zur Arbeit.\nManchmal {miete} ich ein Fahrrad. Rad fahren {macht} Spaß und ich {bleibe} fit.\nIm Winter ist es sehr kalt. Dann {gehe} ich zu Fuß.\nUnd Lena? Sie {fährt} immer mit der U-Bahn.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A7",
+   "ub": "A 7",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "mit dem oder mit der?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "mit + dative: der/das → mit dem (mit dem Bus, mit dem Auto) · die → mit der (mit der U-Bahn).",
+   "ruleFa": "mit با داتیف: der/das ← mit dem، مثل mit dem Bus، mit dem Auto · die ← mit der، مثل mit der U-Bahn.",
+   "type": "choice",
+   "text": "der Zug → Wir fahren mit [dem*|der] Zug.\ndas Taxi → Wir fahren mit [dem*|der] Taxi.\ndie Straßenbahn → Wir fahren mit [der*|dem] Straßenbahn.\nder Bus → Ich fahre mit [dem*|der] Bus.\ndie S-Bahn → Ich fahre mit [der*|dem] S-Bahn.",
+   "lines": true
+  },
+  {
+   "id": "ab-A8",
+   "ub": "A 8",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Wie fahren Sie?",
+   "h": "Schreiben Sie Sätze mit mit dem / mit der.",
+   "en": "Write sentences with mit dem / mit der.",
+   "fa": "با mit dem یا mit der جمله بنویسید.",
+   "rule": "Ich fahre mit dem (der/das) / mit der (die) …",
+   "ruleFa": "Ich fahre mit dem برای der و das، mit der برای die …",
+   "type": "build",
+   "items": [
+    [
+     "🚋 die Straßenbahn",
+     "Ich fahre mit der Straßenbahn"
+    ],
+    [
+     "🚆 der Zug",
+     "Ich fahre mit dem Zug"
+    ],
+    [
+     "🚇 die U-Bahn",
+     "Ich fahre mit der U-Bahn"
+    ],
+    [
+     "🚗 das Auto",
+     "Ich fahre mit dem Auto"
+    ],
+    [
+     "🏍️ das Motorrad",
+     "Ich fahre mit dem Motorrad"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Wie kommen sie dahin?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "zu Fuß gehen · mit dem Fahrrad / Bus / Zug / Auto · mit der U-Bahn / Straßenbahn.",
+   "ruleFa": "zu Fuß gehen یعنی پیاده · mit dem Fahrrad، Bus، Zug، Auto · mit der U-Bahn، Straßenbahn.",
+   "type": "gap",
+   "text": "Mina: Mein Kurs ist nicht weit. Ich gehe {zu} Fuß 🚶 oder fahre mit {dem} Fahrrad 🚲.\nFarid: Ich habe kein Auto. Ich fahre mit {der} U-Bahn 🚇 oder mit {dem} Bus 🚌.\nSara: Am Sonntag besuche ich meine Eltern in Bremen. Ich fahre mit {dem} Zug 🚆.",
+   "lines": true
+  },
+  {
+   "id": "ab-A10",
+   "ub": "A 10",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Wie kommst du in die Stadt?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "mit dem (der/das) · mit der (die).",
+   "ruleFa": "mit dem برای der و das · mit der برای die.",
+   "type": "gap",
+   "text": "◆ Wie kommst du zum Kurs? ○ Ich fahre mit {dem} Bus. (der Bus)\n◆ Und Lena? ○ Sie fährt mit {der} S-Bahn. (die S-Bahn)\n◆ Wir fahren mit {dem} Zug nach Köln. (der Zug)\n◆ Kommt Jonas mit {dem} Fahrrad? (das Fahrrad) ○ Nein, es regnet. Er kommt mit {der} Straßenbahn. (die Straßenbahn)",
+   "lines": true
+  },
+  {
+   "id": "ab-A11",
+   "ub": "A 11",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "mit dem, ins, in die …",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "mit + dative (mit dem Auto, mit der U-Bahn) · Wohin? in + accusative (ins Büro, in den Park, in die Stadt).",
+   "ruleFa": "mit با داتیف، مثل mit dem Auto، mit der U-Bahn · Wohin؟ in با اکوزاتیف، مثل ins Büro، in den Park، in die Stadt.",
+   "type": "gap",
+   "text": "Ich bin Mina. Ich fahre immer mit {dem} Auto {ins} Büro. (das Auto, das Büro)\nIch bin Farid. Ich gehe zu Fuß {in den} Park. (der Park)\nIch habe kein Auto. Ich fahre mit {der} U-Bahn {in die} Stadt. (die U-Bahn, die Stadt)\nMein Büro ist nicht weit. Ich fahre mit {dem} Fahrrad {ins} Büro. (das Fahrrad, das Büro)",
+   "lines": true
+  },
+  {
+   "id": "ab-A12",
+   "ub": "A 12",
+   "sec": "Schreiben",
+   "tag": "kasus",
+   "t": "Und Sie?",
+   "h": "Und Sie? Wie kommen Sie in den Kurs, ins Büro, in die Stadt …? Schreiben Sie.",
+   "en": "And you? How do you get to class, to work, to town …? Write.",
+   "fa": "و شما؟ چطور به صنف، دفتر یا شهر می‌روید؟ بنویسید.",
+   "rule": "Ich fahre mit dem / mit der … in den / ins / in die … · Ich gehe zu Fuß.",
+   "ruleFa": "Ich fahre mit dem یا mit der … in den، ins یا in die … · Ich gehe zu Fuß.",
+   "type": "write",
+   "model": "Ich fahre mit dem Bus in den Kurs. In die Stadt fahre ich mit der U-Bahn. Manchmal gehe ich zu Fuß.",
+   "min": 8,
+   "max": 50,
+   "checks": [
+    [
+     "mit dem / mit der",
+     "mit de[mr]"
+    ],
+    [
+     "fahre / gehe",
+     "fahre|gehe"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B1",
+   "ub": "B 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter zum Verkehr",
+   "h": "Ergänzen Sie die Buchstaben.",
+   "en": "Fill in the missing letters.",
+   "fa": "حرف‌های جاافتاده را بنویسید.",
+   "rule": "Traffic words: der Stau, die Ampel, die Straße, das Fahrrad, die Autobahn, der Bahnhof.",
+   "ruleFa": "کلمه‌های ترافیک: der Stau، die Ampel، die Straße، das Fahrrad، die Autobahn، der Bahnhof.",
+   "type": "gap",
+   "text": "🚦 die Am{pel}\n🚗🚗🚗 der S{tau}\n🛣️ die Auto{bahn}\n🚉 der Bahn{hof}\n🚲 das Fahr{rad}\n🎫 die Fahr{karte}",
+   "lines": true
+  },
+  {
+   "id": "ab-B2",
+   "ub": "B 2",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Schnell oder langsam?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "schnell ↔ langsam, billig ↔ teuer, bequem (comfortable), ideal, der Stau – die Staus.",
+   "ruleFa": "schnell ↔ langsam، billig ↔ teuer، bequem یعنی راحت، ideal یعنی عالی، der Stau – die Staus.",
+   "type": "gap",
+   "text": "Die U-Bahn ist super. Sie ist {schnell} und nicht {langsam}.\nTaxis sind {bequem}, aber sehr {teuer}. Und manchmal gibt es {Staus}.\nRikschas sind in Kabul beliebt. Sie sind billig und {ideal} für kurze Wege.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B3",
+   "ub": "B 3",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Personalpronomen im Akkusativ",
+   "h": "Ergänzen Sie die Pronomen im Akkusativ.",
+   "en": "Fill in the pronouns in the accusative.",
+   "fa": "ضمیرها را در اکوزاتیف بنویسید.",
+   "rule": "Accusative: ich → mich, du → dich, er → ihn, es → es, sie → sie, wir → uns, ihr → euch, sie/Sie → sie/Sie.",
+   "ruleFa": "اکوزاتیف: ich ← mich، du ← dich، er ← ihn، es ← es، sie ← sie، wir ← uns، ihr ← euch، sie/Sie ← sie/Sie.",
+   "type": "gap",
+   "text": "ich → Omid liebt {mich}.\ndu → Omid liebt {dich}.\ner → Omid liebt {ihn}.\nwir → Omid liebt {uns}.\nihr → Omid liebt {euch}.",
+   "lines": true
+  },
+  {
+   "id": "ab-B4",
+   "ub": "B 4",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Pronomen im Nominativ",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Replace the name: a man → er, a woman → sie, a thing (das) → es, several people → sie, ich + someone → wir, you (plural) → ihr.",
+   "ruleFa": "به جای نام: مرد ← er، زن ← sie، چیز با das ← es، چند نفر ← sie، من و کسی ← wir، شما جمع ← ihr.",
+   "type": "choice",
+   "text": "Das ist für Sara. [Sie*|Er|Es] mag Tee.\nDa sind Omid und Lena. [Sie*|Wir|Ihr] fahren mit dem Bus.\nIch gehe mit Jonas. [Er*|Sie|Es] spielt auch Fußball.\nFarid und ich, [wir*|ihr|sie] gehen heute ins Kino.\nHallo Mina, hallo Jonas! Fahrt [ihr*|wir|sie] auch in die Stadt?\nMein Vater fährt nicht Auto. [Er*|Sie|Es] hat ein Fahrrad.",
+   "lines": true
+  },
+  {
+   "id": "ab-B5a",
+   "ub": "B 5a",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Wen liebe ich?",
+   "h": "Ergänzen Sie das Personalpronomen im Akkusativ.",
+   "en": "Fill in the personal pronoun in the accusative.",
+   "fa": "ضمیر شخصی را در اکوزاتیف بنویسید.",
+   "rule": "der Mann / der Vater → ihn · die Frau / die Mutter → sie · das Auto / das Haus → es · die Kinder / die Freunde (plural) → sie.",
+   "ruleFa": "der Mann یا der Vater ← ihn · die Frau یا die Mutter ← sie · das Auto یا das Haus ← es · die Kinder یا die Freunde که جمع است ← sie.",
+   "type": "gap",
+   "text": "Mein Mann: Ich liebe {ihn}.\nMein Fahrrad: Ich liebe {es}.\nMeine Kinder: Ich liebe {sie}.\nMeinen Opa: Ich liebe {ihn}.\nMeine Schwester: Ich liebe {sie}.\nMein Zimmer: Ich liebe {es}.\nMeinen Bruder: Ich liebe {ihn}.",
+   "lines": true
+  },
+  {
+   "id": "ab-B5b",
+   "ub": "B 5b",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Siehst du ihn?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "mich, dich, ihn, es, sie, uns, euch, Sie.",
+   "ruleFa": "mich، dich، ihn، es، sie، uns، euch، Sie.",
+   "type": "gap",
+   "text": "◆ Wo ist denn das Taxi? ○ Da! Siehst du {es} (es) nicht?\n◆ Dein Bruder ist nett. Magst du {ihn} (er)? ○ Ja, sehr!\n◆ Ich wohne jetzt in Köln. Besuchst du {mich} (ich) mal? ○ Ja, gerne!\n◆ Wie bitte? Ich kann {euch} (ihr) nicht hören!\n◆ Wo sind Sie, Herr Wolf? Ich sehe {Sie} (Sie) nicht.\n◆ Ich liebe {dich} (du). ○ Ich dich auch.\n◆ Wir wohnen jetzt in Bremen. Besucht {uns} (wir) mal!\n◆ Möchten Sie den Tee? ○ Ja, ich nehme {ihn} (er).",
+   "lines": true
+  },
+  {
+   "id": "ab-B6",
+   "ub": "B 6",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Pronomen statt Nomen",
+   "h": "Ersetzen Sie das Wort in GROSSBUCHSTABEN durch ein Pronomen und schreiben Sie den Satz.",
+   "en": "Replace the word in CAPITALS with a pronoun and write the sentence.",
+   "fa": "کلمه‌ای را که با حروف بزرگ نوشته شده با ضمیر عوض کنید و جمله را بنویسید.",
+   "rule": "Subject → nominative (er, sie, es, wir). Object → accusative (ihn, sie, es, uns).",
+   "ruleFa": "فاعل ← نومیناتیف مثل er، sie، es، wir. مفعول ← اکوزاتیف مثل ihn، sie، es، uns.",
+   "type": "build",
+   "items": [
+    [
+     "MINA UND JONAS nehmen das Taxi.",
+     "Sie nehmen das Taxi"
+    ],
+    [
+     "SARA spielt gerne Gitarre.",
+     "Sie spielt gerne Gitarre"
+    ],
+    [
+     "Omid liebt DIE MUSIK.",
+     "Omid liebt sie"
+    ],
+    [
+     "Farid mag SEINEN LEHRER.",
+     "Farid mag ihn"
+    ],
+    [
+     "LENA UND ICH mieten ein Auto.",
+     "Wir mieten ein Auto"
+    ],
+    [
+     "Komm, wir kaufen DAS FAHRRAD.",
+     "Komm wir kaufen es"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B7",
+   "ub": "B 7",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Mit dem Fahrrad",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the dialogue in the right order.",
+   "fa": "گفتگو را به ترتیب درست بچینید.",
+   "rule": "Greeting + question → answer + question back → answer → agreement.",
+   "ruleFa": "سلام و سوال، جواب و سوال برگشتی، جواب، موافقت.",
+   "type": "order",
+   "items": [
+    "Hallo Sara! Bist du mit dem Bus da?",
+    "Ja, und du?",
+    "Mit dem Fahrrad. Rad fahren in Hamburg ist super: billig, schnell und gut für die Umwelt.",
+    "Stimmt!"
+   ]
+  },
+  {
+   "id": "ab-B8",
+   "ub": "B 8",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Carsharing",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "…, oder? (…, right?) · Stimmt, aber … · Wie geht das? · Man kann …",
+   "ruleFa": "…, oder؟ یعنی «درست است؟» · Stimmt, aber … · Wie geht das؟ یعنی چطور کار می‌کند؟ · Man kann …",
+   "type": "match",
+   "pairs": [
+    [
+     "◆ Autos sind doch schlecht",
+     "für die Umwelt, oder?"
+    ],
+    [
+     "○ Stimmt,",
+     "aber Carsharing ist praktisch."
+    ],
+    [
+     "◆ Und wie",
+     "funktioniert das?"
+    ],
+    [
+     "○ Man kann",
+     "die Autos mit dem Handy mieten."
+    ]
+   ]
+  },
+  {
+   "id": "ab-B9",
+   "ub": "B 9",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "für + Akkusativ",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "für + accusative: für mich, für dich, für ihn, für sie, für uns, für euch, für Sie.",
+   "ruleFa": "für با اکوزاتیف: für mich، für dich، für ihn، für sie، für uns، für euch، für Sie.",
+   "type": "gap",
+   "text": "ich → Gut für {mich}.\nwir → Schön für {uns}.\nSara → Ideal für {sie}.\nihr → Zu teuer für {euch}.\nSie → Zu schnell für {Sie}.\ndie Kinder → Zu groß für {sie}.\nOmid → Zu klein für {ihn}.\ndu → Super für {dich}.",
+   "lines": true
+  },
+  {
+   "id": "ab-B10a",
+   "ub": "B 10a",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Was machen Sie?",
+   "h": "Was machen Sie? Wählen Sie die logische Antwort.",
+   "en": "What do you do? Choose the logical answer.",
+   "fa": "چه کار می‌کنید؟ جواب منطقی را انتخاب کنید.",
+   "rule": "der Laptop → ihn · die Wohnung → sie · das Auto → es. nicht comes after the pronoun: Ich kaufe ihn nicht.",
+   "ruleFa": "der Laptop ← ihn · die Wohnung ← sie · das Auto ← es. nicht بعد از ضمیر می‌آید: Ich kaufe ihn nicht.",
+   "type": "choice",
+   "text": "Der Laptop kostet 2500 Euro. Das ist zu teuer. → [Ich kaufe ihn nicht.*|Ich kaufe ihn.]\nEs ist sehr kalt. → [Ich ziehe eine Jacke an.*|Ich ziehe keine Jacke an.]\nDas Taxi ist zu teuer. → [Ich nehme den Bus.*|Ich nehme das Taxi.]\nDas Auto ist klein und billig, super für die Stadt. → [Ich miete es.*|Ich miete es nicht.]\nDie Suppe hier schmeckt sehr gut. → [Wir essen sie gern.*|Wir essen sie nicht gern.]\nDie Wohnung hat sechs Zimmer. Sie ist zu groß für uns. → [Wir mieten sie nicht.*|Wir mieten sie.]",
+   "lines": true
+  },
+  {
+   "id": "ab-B10b",
+   "ub": "B 10b",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Zu teuer! Ich nehme ihn nicht.",
+   "h": "Schreiben Sie zwei Sätze.",
+   "en": "Write two sentences.",
+   "fa": "دو جمله بنویسید.",
+   "rule": "Das/Der/Die … ist zu … Ich … ihn/es/sie nicht.",
+   "ruleFa": "Das، Der یا Die … ist zu … Ich … ihn، es یا sie nicht.",
+   "type": "build",
+   "items": [
+    [
+     "der Fernseher / teuer / nicht kaufen",
+     "Der Fernseher ist zu teuer Ich kaufe ihn nicht"
+    ],
+    [
+     "das Zimmer / klein / nicht mieten",
+     "Das Zimmer ist zu klein Ich miete es nicht"
+    ],
+    [
+     "die Jacke / alt / nicht nehmen",
+     "Die Jacke ist zu alt Ich nehme sie nicht"
+    ],
+    [
+     "die Wohnung / laut / nicht mieten",
+     "Die Wohnung ist zu laut Ich miete sie nicht"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B11",
+   "ub": "B 11",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Ein Fahrrad kaufen",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "teuer ↔ billig, schnell, weit, gut ↔ schlecht, ideal.",
+   "ruleFa": "teuer ↔ billig، schnell، weit، gut ↔ schlecht، ideal.",
+   "type": "gap",
+   "text": "Hallo! Ich wohne jetzt in Hamburg und möchte ein Fahrrad kaufen. Aber bitte nicht zu {teuer}! Ein Fahrrad ist {ideal} für die Stadt. Ich brauche nur zehn Minuten zur Arbeit. Der Bus ist zu {weit} weg. Autos sind {schnell}, aber nicht {gut} für die Umwelt. Und ein Auto ist nicht {billig}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B12a",
+   "ub": "B 12a",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Gut oder schlecht für die Umwelt?",
+   "h": "Schreiben Sie Sätze im Plural.",
+   "en": "Write sentences in the plural.",
+   "fa": "جمله‌ها را به شکل جمع بنویسید.",
+   "rule": "Plural noun + sind + adjective + und gut/schlecht für die Umwelt.",
+   "ruleFa": "اسم جمع، sind، صفت و gut یا schlecht für die Umwelt.",
+   "type": "build",
+   "items": [
+    [
+     "Zug (schnell / 🙂)",
+     "Züge sind schnell und gut für die Umwelt"
+    ],
+    [
+     "Bus (billig / 🙂)",
+     "Busse sind billig und gut für die Umwelt"
+    ],
+    [
+     "Auto (bequem / 🙁)",
+     "Autos sind bequem und schlecht für die Umwelt"
+    ],
+    [
+     "Flugzeug (schnell / 🙁)",
+     "Flugzeuge sind schnell und schlecht für die Umwelt"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B12b",
+   "ub": "B 12b",
+   "sec": "Grammatik",
+   "tag": "negation",
+   "t": "Nein, nicht …",
+   "h": "Antworten Sie mit nein und nicht.",
+   "en": "Answer with nein and nicht.",
+   "fa": "با nein و nicht جواب دهید.",
+   "rule": "nicht comes before the adjective: Die Stadt ist nicht schön.",
+   "ruleFa": "nicht پیش از صفت می‌آید: Die Stadt ist nicht schön.",
+   "type": "build",
+   "items": [
+    [
+     "Sind Flugzeuge gut für die Umwelt?",
+     "Nein Flugzeuge sind nicht gut für die Umwelt"
+    ],
+    [
+     "Ist die U-Bahn teuer?",
+     "Nein die U-Bahn ist nicht teuer"
+    ],
+    [
+     "Ist der Bahnhof weit?",
+     "Nein der Bahnhof ist nicht weit"
+    ],
+    [
+     "Ist deine Straße laut?",
+     "Nein meine Straße ist nicht laut"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B13a",
+   "ub": "B 13a",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Vokale: kurz oder lang?",
+   "h": "Hören Sie. Ist der Vokal kurz oder lang?",
+   "en": "Listen. Is the vowel short or long?",
+   "fa": "گوش کنید. واکه کوتاه است یا بلند؟",
+   "rule": "Vowel + h → long (Bahn, ihn, fahren). Vowel + two or more consonants → short (Stress, schnell, billig).",
+   "ruleFa": "واکه با h ← بلند، مثل Bahn، ihn، fahren. واکه با دو یا چند صامت ← کوتاه، مثل Stress، schnell، billig.",
+   "type": "choice",
+   "say": [
+    [
+     "C",
+     "Bahn"
+    ],
+    [
+     "T",
+     "mich"
+    ],
+    [
+     "C",
+     "Jahr"
+    ],
+    [
+     "T",
+     "schnell"
+    ],
+    [
+     "C",
+     "wohne"
+    ],
+    [
+     "T",
+     "billig"
+    ]
+   ],
+   "text": "Bahn [lang*|kurz]\nmich [kurz*|lang]\nJahr [lang*|kurz]\nschnell [kurz*|lang]\nwohne [lang*|kurz]\nbillig [kurz*|lang]",
+   "lines": true
+  },
+  {
+   "id": "ab-B13b",
+   "ub": "B 13b",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Kurz und lang sprechen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Long: Bahn, ihn, fahren, wohnen, Uhr. Short: mich, Stress, schnell, Bus, Mutter.",
+   "ruleFa": "بلند: Bahn، ihn، fahren، wohnen، Uhr. کوتاه: mich، Stress، schnell، Bus، Mutter.",
+   "type": "repeat",
+   "items": [
+    "Bahn",
+    "ihn",
+    "fahren",
+    "wohnen",
+    "Uhr",
+    "mich",
+    "Stress",
+    "schnell",
+    "Bus",
+    "Mutter"
+   ]
+  },
+  {
+   "id": "ab-B14",
+   "ub": "B 14",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Diktat: mit h oder ohne h?",
+   "h": "Hören Sie die Wörter und ergänzen Sie die Buchstaben.",
+   "en": "Listen to the words and fill in the letters.",
+   "fa": "کلمه‌ها را بشنوید و حرف‌ها را بنویسید.",
+   "rule": "Long vowel often + h: Uhr, ihr, zehn, Bahn, fahren. But: Tag, gut, Name (long without h).",
+   "ruleFa": "واکهٔ بلند اغلب با h: Uhr، ihr، zehn، Bahn، fahren. اما Tag، gut، Name بدون h هم بلند هستند.",
+   "type": "gap",
+   "say": [
+    [
+     "C",
+     "Uhr"
+    ],
+    [
+     "T",
+     "zehn"
+    ],
+    [
+     "C",
+     "Kino"
+    ],
+    [
+     "T",
+     "fahren"
+    ],
+    [
+     "C",
+     "Mittag"
+    ],
+    [
+     "T",
+     "wohnen"
+    ]
+   ],
+   "text": "1 U{h}r\n2 ze{h}n\n3 K{i}no\n4 fa{h}ren\n5 Mi{tt}ag\n6 wo{h}nen",
+   "lines": true
+  },
+  {
+   "id": "ab-C1",
+   "ub": "C 1",
+   "sec": "Wortschatz",
+   "tag": "praesens",
+   "t": "Verben in der Schlange",
+   "h": "Finden Sie die Verben in der Buchstabenschlange. – QWFLIEGENBXWARTENPLNEHMENZKAUFENTRSTEIGENMV",
+   "en": "Find the verbs in the letter snake.",
+   "fa": "فعل‌ها را در ردیف حروف پیدا کنید.",
+   "rule": "fliegen (fly), warten (wait), nehmen (take), kaufen (buy), steigen (climb/get on).",
+   "ruleFa": "fliegen یعنی پرواز کردن، warten یعنی انتظار کشیدن، nehmen یعنی گرفتن، kaufen یعنی خریدن، steigen یعنی بالا رفتن یا سوار شدن.",
+   "type": "gap",
+   "text": "1 {fliegen}\n2 {warten}\n3 {nehmen}\n4 {kaufen}\n5 {steigen}",
+   "lines": true
+  },
+  {
+   "id": "ab-C2a",
+   "ub": "C 2a",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Wie fahren wir nach München?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Listen for the details: time, transport, place.",
+   "ruleFa": "به جزئیات گوش کنید: وقت، وسیلهٔ نقلیه، جا.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "Hallo Omid. Wann ist denn der Termin in München?"
+    ],
+    [
+     "C",
+     "Am Freitag um vierzehn Uhr. Ich nehme den Bus, der ist billig."
+    ],
+    [
+     "T",
+     "Billig, ja, aber langsam. Ich nehme den Zug. Mit der S-Bahn zum Bahnhof, dann vier Stunden im ICE."
+    ],
+    [
+     "C",
+     "Okay, okay. Dann nehmen wir den Zug. Kaufst du die Tickets?"
+    ]
+   ],
+   "text": "Der Termin ist um [14 Uhr*|4 Uhr].\nOmid möchte zuerst [den Bus*|das Flugzeug] nehmen.\nZum Bahnhof fahren sie mit [der S-Bahn*|dem Taxi].\nIm ICE sind sie [vier Stunden*|zwei Stunden].\nAm Ende nehmen sie [den Zug*|den Bus].",
+   "lines": true
+  },
+  {
+   "id": "ab-C2b",
+   "ub": "C 2b",
+   "sec": "Wortschatz",
+   "tag": "praesens",
+   "t": "Welches Verb passt?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "den Zug nehmen · mit dem Flugzeug fliegen · eine Stunde warten · ein Ticket kaufen · fit bleiben · viel von der Stadt sehen.",
+   "ruleFa": "den Zug nehmen · mit dem Flugzeug fliegen · eine Stunde warten · ein Ticket kaufen · fit bleiben · viel von der Stadt sehen.",
+   "type": "choice",
+   "text": "den Bus [nehmen*|bleiben|fliegen]\nnach Istanbul [fliegen*|sehen|warten]\nzehn Minuten [warten*|kaufen|sehen]\neine Fahrkarte [kaufen*|warten|bleiben]\ngesund [bleiben*|warten|sehen]\nviel von Wien [sehen*|bleiben|fliegen]",
+   "lines": true
+  },
+  {
+   "id": "ab-C3",
+   "ub": "C 3",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Kurze Dialoge",
+   "h": "Sortieren Sie und schreiben Sie die Fragen.",
+   "en": "Put the words in order and write the questions.",
+   "fa": "کلمه‌ها را مرتب کنید و سوال‌ها را بنویسید.",
+   "rule": "W-question: W-word + verb + subject. Yes/no question: verb + subject …",
+   "ruleFa": "سوال با W: کلمهٔ سوالی، فعل، فاعل. سوال بله/نه: فعل، فاعل …",
+   "type": "build",
+   "items": [
+    [
+     "ist / wann / der Termin / in München – Am Freitag.",
+     "Wann ist der Termin in München"
+    ],
+    [
+     "Busse / sind / billig – Ja, sehr billig.",
+     "Sind Busse billig"
+    ],
+    [
+     "du / kaufst / die Fahrkarten – Ja, klar.",
+     "Kaufst du die Fahrkarten"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C4",
+   "ub": "C 4",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "und oder aber?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "und (+) adds something similar. aber (↔) shows a contrast.",
+   "ruleFa": "und چیزی شبیه را اضافه می‌کند. aber تضاد را نشان می‌دهد.",
+   "type": "choice",
+   "text": "Der Zug ist bequem, [aber*|und] nicht billig.\nIm Bus kann man lesen [und*|aber] Musik hören.\nIch fahre immer mit dem Fahrrad, [aber*|und] im Winter nicht.\nTaxis sind schnell, [aber*|und] teuer.\nFahrräder sind billig [und*|aber] gut für die Umwelt.\nIch muss einkaufen [und*|aber] kochen.",
+   "lines": true
+  },
+  {
+   "id": "ab-C5a",
+   "ub": "C 5a",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "Was kann man im Zug machen?",
+   "h": "Schreiben Sie einen Satz mit allen Aktivitäten.",
+   "en": "Write one sentence with all the activities.",
+   "fa": "یک جمله با همهٔ فعالیت‌ها بنویسید.",
+   "rule": "Lists: A, B und C – comma between, und before the last one.",
+   "ruleFa": "فهرست: A، B und C – بین آن‌ها ویرگول و پیش از آخری und.",
+   "type": "build",
+   "items": [
+    [
+     "lesen + essen",
+     "Man kann lesen und essen"
+    ],
+    [
+     "lesen + essen + schlafen",
+     "Man kann lesen essen und schlafen"
+    ],
+    [
+     "arbeiten + Musik hören",
+     "Man kann arbeiten und Musik hören"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C5b",
+   "ub": "C 5b",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "und oder aber? Dialoge",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "aber = contrast · und = also / and.",
+   "ruleFa": "aber برای تضاد · und یعنی و.",
+   "type": "choice",
+   "text": "◆ Fliegen ist schnell [und*|aber] billig! ○ Billig, ja, [aber*|und] schnell?\n◆ Mit dem Taxi? Das ist teuer! ○ Ja, [aber*|und] bequem.\n◆ Möchtest du ein Motorrad? ○ Ja, [aber*|und] es ist zu teuer für mich.\n◆ Wie kommt Sara zum Kurs? ○ Sie nimmt den Bus [oder*|aber] die U-Bahn.\n◆ Zug fahren ist toll! ○ Ja, man kann lesen [und*|aber] schlafen.",
+   "lines": true
+  },
+  {
+   "id": "ab-C6a",
+   "ub": "C 6a",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "den, das, die",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Accusative (definite): der → den · das → das · die → die. Only masculine changes!",
+   "ruleFa": "حرف تعریف معین در اکوزاتیف: der ← den · das ← das · die ← die. فقط مذکر تغییر می‌کند.",
+   "type": "choice",
+   "text": "der Bus → Ich nehme [den*|der|das] Bus.\ndas Taxi → Ich nehme [das*|den|die] Taxi.\ndie S-Bahn → Ich nehme [die*|den|das] S-Bahn.",
+   "lines": true
+  },
+  {
+   "id": "ab-C6b",
+   "ub": "C 6b",
+   "sec": "Grammatik",
+   "tag": "negation",
+   "t": "Ich nehme …, ich brauche kein …",
+   "h": "Schreiben Sie Sätze.",
+   "en": "Write sentences.",
+   "fa": "جمله بنویسید.",
+   "rule": "Ich nehme den/das/die … Ich brauche keinen (der) / kein (das) / keine (die) …",
+   "ruleFa": "Ich nehme den، das یا die … Ich brauche keinen برای der، kein برای das، keine برای die …",
+   "type": "build",
+   "items": [
+    [
+     "die U-Bahn – das Auto",
+     "Ich nehme die U-Bahn ich brauche kein Auto"
+    ],
+    [
+     "der Bus – das Taxi",
+     "Ich nehme den Bus ich brauche kein Taxi"
+    ],
+    [
+     "das Fahrrad – der Bus",
+     "Ich nehme das Fahrrad ich brauche keinen Bus"
+    ],
+    [
+     "der Zug – das Flugzeug",
+     "Ich nehme den Zug ich brauche kein Flugzeug"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C7",
+   "ub": "C 7",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Der bestimmte Artikel im Akkusativ",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "der → den · das → das · die → die.",
+   "ruleFa": "der ← den · das ← das · die ← die.",
+   "type": "choice",
+   "text": "Sara nimmt [das*|den|die] Ticket von der Bahn. (das Ticket)\nIch nehme [das*|den|die] Flugzeug. (das Flugzeug)\nOmid nimmt [den*|der|das] Zug um 8.15 Uhr. (der Zug)\nMorgens nehme ich immer [die*|den|das] Straßenbahn. (die Straßenbahn)\nNimmst du [den*|der|das] Bus oder ein Taxi? (der Bus)\nWir nehmen [den*|der|das] ICE. (der ICE)",
+   "lines": true
+  },
+  {
+   "id": "ab-C8a",
+   "ub": "C 8a",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Städte hören",
+   "h": "Hören Sie. Welche Stadt hören Sie?",
+   "en": "Listen. Which city do you hear?",
+   "fa": "گوش کنید. نام کدام شهر را می‌شنوید؟",
+   "rule": "German city names: Hamburg, Bremen, Dresden, Leipzig, Hannover, Nürnberg …",
+   "ruleFa": "نام شهرهای آلمان: Hamburg، Bremen، Dresden، Leipzig، Hannover، Nürnberg …",
+   "type": "choice",
+   "say": [
+    [
+     "C",
+     "Leipzig"
+    ],
+    [
+     "T",
+     "Hannover"
+    ],
+    [
+     "C",
+     "Nürnberg"
+    ],
+    [
+     "T",
+     "Bremen"
+    ]
+   ],
+   "text": "1 [Leipzig*|Lübeck|Linz]\n2 [Hannover*|Hamburg|Halle]\n3 [Nürnberg*|Neuss|Bremen]\n4 [Bremen*|Berlin|Bonn]",
+   "lines": true
+  },
+  {
+   "id": "ab-C8b",
+   "ub": "C 8b",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Wo ist der Akzent?",
+   "h": "Wo ist der Akzent? Wählen Sie die betonte Silbe (GROSS).",
+   "en": "Where is the stress? Choose the stressed syllable (CAPITALS).",
+   "fa": "تکیه کجاست؟ هجای با تکیه را با حروف بزرگ انتخاب کنید.",
+   "rule": "Most German city names are stressed on the first syllable (HAMburg, LEIPzig). Exceptions: HanNOver, BerLIN.",
+   "ruleFa": "بیشتر نام شهرهای آلمانی تکیه را روی هجای اول دارند، مثل HAMburg، LEIPzig. استثنا: HanNOver، BerLIN.",
+   "type": "choice",
+   "text": "Hamburg → [HAMburg*|hamBURG]\nBerlin → [berLIN*|BERlin]\nHannover → [hanNOver*|HANnover]\nLeipzig → [LEIPzig*|leipZIG]\nDresden → [DRESden*|dresDEN]",
+   "lines": true
+  },
+  {
+   "id": "ab-C8c",
+   "ub": "C 8c",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Städte sprechen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Pay attention to the stress: HAMburg, berLIN, hanNOver, LEIPzig, DRESden, BREmen, NÜRNberg.",
+   "ruleFa": "به تکیه دقت کنید: HAMburg، berLIN، hanNOver، LEIPzig، DRESden، BREmen، NÜRNberg.",
+   "type": "repeat",
+   "items": [
+    "Hamburg",
+    "Berlin",
+    "Hannover",
+    "Leipzig",
+    "Dresden",
+    "Bremen",
+    "Nürnberg"
+   ]
+  },
+  {
+   "id": "ab-C9",
+   "ub": "C 9",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Durchsagen",
+   "h": "Ordnen Sie die Buchstaben und ergänzen Sie.",
+   "en": "Unscramble the letters and complete.",
+   "fa": "حروف را مرتب کنید و کامل کنید.",
+   "rule": "die Abfahrt (departure), das Gleis (platform), die Autobahn, der Stau (traffic jam).",
+   "ruleFa": "die Abfahrt یعنی حرکت، das Gleis یعنی سکوی قطار، die Autobahn، der Stau یعنی ترافیک بند.",
+   "type": "gap",
+   "text": "Achtung: ICE 581 von Hamburg nach München, {Abfahrt} (fthbAar) 9 Uhr 12, fährt heute von {Gleis} (silGe) 7.\nVerkehr: Auf der {Autobahn} (bnAtouah) A7 bei Hannover 5 km {Stau} (utaS).",
+   "lines": true
+  },
+  {
+   "id": "ab-C10",
+   "ub": "C 10",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Artikel",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "die Autobahn · der Stau · das Gleis · das Ticket · die Fahrkarte · der Flughafen.",
+   "ruleFa": "die Autobahn · der Stau · das Gleis · das Ticket · die Fahrkarte · der Flughafen.",
+   "type": "choice",
+   "text": "[die*|der|das] Autobahn\n[der*|die|das] Stau\n[das*|der|die] Gleis\n[das*|der|die] Ticket\n[die*|der|das] Fahrkarte\n[der*|die|das] Flughafen",
+   "lines": true
+  },
+  {
+   "id": "ab-C11",
+   "ub": "C 11",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was passt nicht?",
+   "h": "Welches Wort passt nicht? Wählen Sie.",
+   "en": "Which word does not fit? Choose.",
+   "fa": "کدام کلمه جور نمی‌آید؟ انتخاب کنید.",
+   "rule": "Find the group: road traffic, train, weather, verbs of movement, roads.",
+   "ruleFa": "گروه را پیدا کنید: ترافیک جاده، قطار، هوا، فعل‌های حرکت، جاده‌ها.",
+   "type": "choice",
+   "text": "Stau – Auto – Autobahn – [Wolke*|Straße]\nBahnhof – Gleis – ICE – [Fahrrad*|Zug]\nRegen – Sonne – Schnee – [Bus*|Wind]\nfahren – fliegen – gehen – [lernen*|laufen]\nStraße – Autobahn – A7 – [Flugzeug*|Ampel]",
+   "lines": true
+  },
+  {
+   "id": "ab-C12",
+   "ub": "C 12",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Liebe oder Lieber?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Liebe + woman (Liebe Lena, Liebe Frau Keller) · Lieber + man (Lieber Omid, Lieber Herr Wolf). Formal letters: Sehr geehrte / Sehr geehrter …",
+   "ruleFa": "Liebe برای زن، مثل Liebe Lena، Liebe Frau Keller · Lieber برای مرد، مثل Lieber Omid، Lieber Herr Wolf.",
+   "type": "choice",
+   "text": "[Liebe*|Lieber] Mina,\n[Lieber*|Liebe] Jonas,\n[Lieber*|Liebe] Herr Wolf,\n[Liebe*|Lieber] Frau Keller,\n[Lieber*|Liebe] Farid,\n[Liebe*|Lieber] Sara,",
+   "lines": true
+  },
+  {
+   "id": "ab-C13",
+   "ub": "C 13",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Ich hole dich ab",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "abholen (pick up) + accusative: Ich hole dich / ihn / sie / euch ab. ab goes to the end.",
+   "ruleFa": "abholen یعنی گرفتن کسی از جایی، با اکوزاتیف: Ich hole dich، ihn، sie، euch ab. ab در آخر می‌آید.",
+   "type": "gap",
+   "text": "Lieber Omid, ich hole {dich} (du) ab.\nHallo Mina, hallo Jonas, wartet! Ich hole {euch} (ihr) ab.\nKommt Farid heute? Holst du {ihn} (er) ab?\nWir warten schon. Holst du {uns} (wir) ab?\nSara wartet am Bahnhof. Ich hole {sie} (sie) ab.\nIch bin am Flughafen. Holst du {mich} (ich) ab?",
+   "lines": true
+  },
+  {
+   "id": "ab-C14a",
+   "ub": "C 14a",
+   "sec": "Grammatik",
+   "tag": "trennbar",
+   "t": "abfahren und ankommen",
+   "h": "Schreiben Sie die Fragen.",
+   "en": "Write the questions.",
+   "fa": "سوال‌ها را بنویسید.",
+   "rule": "Separable verbs: abfahren → Wann fährt der Zug ab? · ankommen → Wann komme ich an? The prefix goes to the end.",
+   "ruleFa": "فعل‌های جداشدنی: abfahren ← Wann fährt der Zug ab؟ · ankommen ← Wann komme ich an؟ پیشوند در آخر می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "wann / abfahren / der Zug nach Köln",
+     "Wann fährt der Zug nach Köln ab"
+    ],
+    [
+     "wann / ankommen / ich / in Köln",
+     "Wann komme ich in Köln an"
+    ],
+    [
+     "wann / abfahren / der Bus nach Bremen",
+     "Wann fährt der Bus nach Bremen ab"
+    ],
+    [
+     "wann / ankommen / der Bus / in Bremen",
+     "Wann kommt der Bus in Bremen an"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C14b",
+   "ub": "C 14b",
+   "sec": "Grammatik",
+   "tag": "trennbar",
+   "t": "Trennbare Verben",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "ankommen, abholen, aussteigen, einsteigen, hinkommen: verb in position 2, prefix at the end.",
+   "ruleFa": "ankommen، abholen، aussteigen، einsteigen، hinkommen: فعل در جای دوم و پیشوند در آخر.",
+   "type": "gap",
+   "text": "(ankommen) Wo {kommen} Sie {an}? – In Hamburg-Altona.\n(abholen) Ich {hole} dich {ab}. – Oh, danke.\n(aussteigen) Ich {steige} in Köln {aus}. Und Sie?\n(einsteigen) Da ist der Bus. Komm, wir {steigen} {ein}!",
+   "lines": true
+  },
+  {
+   "id": "ab-C14c",
+   "ub": "C 14c",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Wo oder wann?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Wo? → place (In Köln. Im Zentrum.) · Wann? → time (Um 10 Uhr. In fünf Minuten.)",
+   "ruleFa": "Wo؟ برای جا، مثل In Köln. Im Zentrum. · Wann؟ برای وقت، مثل Um 10 Uhr. In fünf Minuten.",
+   "type": "choice",
+   "text": "[Wo*|Wann] steigen wir um? – In Hannover.\n[Wann*|Wo] fährt der Zug ab? – In zehn Minuten.\n[Wo*|Wann] fährt der Bus ab? – Hier, vor dem Bahnhof.\n[Wann*|Wo] kommst du in Wien an? – Um 18.40 Uhr.\n[Wo*|Wann] steigen Sie aus? – Am Hauptbahnhof.",
+   "lines": true
+  },
+  {
+   "id": "ab-C14d",
+   "ub": "C 14d",
+   "sec": "Grammatik",
+   "tag": "trennbar",
+   "t": "Sätze mit trennbaren Verben",
+   "h": "Sortieren Sie und schreiben Sie die Sätze.",
+   "en": "Put the words in order and write the sentences.",
+   "fa": "کلمه‌ها را مرتب کنید و جمله‌ها را بنویسید.",
+   "rule": "Statement: verb in position 2, prefix at the end. Imperative (Sie): verb first, prefix at the end.",
+   "ruleFa": "جملهٔ خبری: فعل در جای دوم و پیشوند در آخر. امر با Sie: فعل در اول و پیشوند در آخر.",
+   "type": "build",
+   "items": [
+    [
+     "holen / dich / wir / ab",
+     "Wir holen dich ab"
+    ],
+    [
+     "Sie / aus / steigen / am Hauptbahnhof",
+     "Steigen Sie am Hauptbahnhof aus"
+    ],
+    [
+     "sie / um sieben / an / kommen",
+     "Sie kommen um sieben an"
+    ],
+    [
+     "steige / ich / in Altona / aus",
+     "Ich steige in Altona aus"
+    ],
+    [
+     "der Bus / ab / fährt / am Markt",
+     "Der Bus fährt am Markt ab"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C15",
+   "ub": "C 15",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Akkusativ: den, das, die, dich …",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "nehmen + accusative: den Zug, das Fahrrad, den Bus, das Flugzeug · abholen: Ich hole dich ab.",
+   "ruleFa": "nehmen با اکوزاتیف: den Zug، das Fahrrad، den Bus، das Flugzeug · abholen: Ich hole dich ab.",
+   "type": "gap",
+   "text": "◆ Ich komme nach Bremen und nehme {den} Zug. (der Zug) ○ Gut, ich hole {dich} (du) ab.\n◆ Wie kommst du zum Kurs? ○ Ich nehme {das} Fahrrad. (das Fahrrad)\n◆ Fahren Sie mit der U-Bahn? ○ Nein, ich nehme {den} Bus. (der Bus)\n◆ Wann kommt das Flugzeug an? ○ Um zwei. Holst du {mich} (ich) ab?",
+   "lines": true
+  },
+  {
+   "id": "ab-C16a",
+   "ub": "C 16a",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Verben und Artikel",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "nehmen + accusative (das Auto, den Zug) · fahren mit + dative (mit dem Zug, mit dem Fahrrad). nehmen: du nimmst, er nimmt.",
+   "ruleFa": "nehmen با اکوزاتیف، مثل das Auto، den Zug · fahren mit با داتیف، مثل mit dem Zug، mit dem Fahrrad. nehmen: du nimmst، er nimmt.",
+   "type": "choice",
+   "text": "◆ Wie kommt Omid hin? ○ Er [nimmt*|nehmt] das Auto.\n◆ [Nimmt*|Nehmt] Lena auch das Auto? ○ Nein, sie fährt mit [dem*|den] Zug.\n◆ [Gehen*|Geht] Sara und Mina zu Fuß? ○ Ja.\n◆ Und wie kommen wir nach Wien? ○ Du [nimmst*|nehmst] [den*|dem] Zug und ich fliege.\n◆ Wir fahren immer mit [dem*|das] Fahrrad. ○ Wir auch!",
+   "lines": true
+  },
+  {
+   "id": "ab-C16b",
+   "ub": "C 16b",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "zu Hause oder nach Hause?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Wo? → zu Hause (at home) · Wohin? → nach Hause (home, direction).",
+   "ruleFa": "Wo؟ ← zu Hause یعنی در خانه · Wohin؟ ← nach Hause یعنی به طرف خانه.",
+   "type": "choice",
+   "text": "Wo ist Sara? – Sie ist [zu*|nach] Hause.\nWohin fährst du? – Ich fahre jetzt [nach*|zu] Hause.\nEs ist Sonntag. Omid bleibt [zu*|nach] Hause und schläft lange.\nHerr Wolf arbeitet heute [zu*|nach] Hause.\nWann kommst du [nach*|zu] Hause? – Um sechs.",
+   "lines": true
+  },
+  {
+   "id": "ab-C17a",
+   "ub": "C 17a",
+   "sec": "Sprechen",
+   "tag": "trennbar",
+   "t": "Akzent bei trennbaren Verben",
+   "h": "Wo ist der Akzent? Wählen Sie (betonte Silbe in GROSSBUCHSTABEN).",
+   "en": "Where is the stress? Choose (stressed syllable in CAPITALS).",
+   "fa": "تکیه کجاست؟ انتخاب کنید؛ هجای با تکیه با حروف بزرگ است.",
+   "rule": "Separable verbs: the stress is on the prefix: ANkommen, ABholen, EINkaufen, AUFstehen.",
+   "ruleFa": "در فعل‌های جداشدنی تکیه روی پیشوند است: ANkommen، ABholen، EINkaufen، AUFstehen.",
+   "type": "choice",
+   "text": "ankommen → [ANkommen*|anKOMmen]\nabholen → [ABholen*|abHOlen]\neinkaufen → [EINkaufen*|einKAUfen]\naufstehen → [AUFstehen*|aufSTEhen]\nausmachen → [AUSmachen*|ausMAchen]",
+   "lines": true
+  },
+  {
+   "id": "ab-C17b",
+   "ub": "C 17b",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Trennbare Verben sprechen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Stress on the prefix: ANkommen, HINkommen, EINkaufen, ANziehen, ABholen, AUSmachen, AUFstehen.",
+   "ruleFa": "تکیه روی پیشوند: ANkommen، HINkommen، EINkaufen، ANziehen، ABholen، AUSmachen، AUFstehen.",
+   "type": "repeat",
+   "items": [
+    "kommen",
+    "ankommen",
+    "kaufen",
+    "einkaufen",
+    "ziehen",
+    "anziehen",
+    "holen",
+    "abholen",
+    "stehen",
+    "aufstehen"
+   ]
+  },
+  {
+   "id": "ab-C17c",
+   "ub": "C 17c",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Sätze sprechen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "The prefix comes at the end of the sentence and is stressed: Ich hole dich AB.",
+   "ruleFa": "پیشوند در آخر جمله می‌آید و تکیه دارد: Ich hole dich AB.",
+   "type": "repeat",
+   "items": [
+    "Ich hole dich ab.",
+    "Bitte steh auf!",
+    "Steigen Sie bitte aus!",
+    "Bitte alle einsteigen!",
+    "Mach bitte das Licht aus!",
+    "Wie kommst du hin?"
+   ]
+  },
+  {
+   "id": "ab-D1",
+   "ub": "D 1",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Meine Lieblingsstädte",
+   "h": "Wie heißen Ihre Lieblingsstädte? Warum? Schreiben Sie.",
+   "en": "What are your favourite cities? Why? Write.",
+   "fa": "شهرهای دلخواه شما کدام‌ها هستند؟ چرا؟ بنویسید.",
+   "rule": "Meine Lieblingsstädte sind … und … · Die Stadt ist …",
+   "ruleFa": "Meine Lieblingsstädte sind … und … · Die Stadt ist …",
+   "type": "write",
+   "model": "Meine Lieblingsstädte sind Herat und Hamburg. Herat ist alt und schön. Hamburg ist groß und grün.",
+   "min": 6,
+   "max": 40,
+   "checks": [
+    [
+     "Lieblingsstädte / Lieblingsstadt",
+     "lieblingsst"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D2",
+   "ub": "D 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Städte und Länder",
+   "h": "Ordnen Sie die Buchstaben. Wo liegt die Stadt? Wählen Sie.",
+   "en": "Unscramble the letters. Where is the city? Choose.",
+   "fa": "حروف را مرتب کنید. این شهر کجاست؟ انتخاب کنید.",
+   "rule": "in Deutschland, in Österreich – but: in der Schweiz (with article!).",
+   "ruleFa": "in Deutschland، in Österreich – اما in der Schweiz با حرف تعریف.",
+   "type": "choice",
+   "text": "(nreB) Bern liegt [in der Schweiz*|in Österreich|in Deutschland].\n(zarG) Graz liegt [in Österreich*|in der Schweiz|in Deutschland].\n(ölKn) Köln liegt [in Deutschland*|in Österreich|in der Schweiz].\n(gruzbalS) Salzburg liegt [in Österreich*|in Deutschland|in der Schweiz].\n(neruzL) Luzern liegt [in der Schweiz*|in Deutschland|in Österreich].\n(ckebüL) Lübeck liegt [in Deutschland*|in der Schweiz|in Österreich].",
+   "lines": true
+  },
+  {
+   "id": "ab-D3",
+   "ub": "D 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Stadt-Wörter",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "berühmt (famous) · die Einwohner (inhabitants) · die Sehenswürdigkeit (sight) · der Stadtrundgang (city walk).",
+   "ruleFa": "berühmt یعنی مشهور · die Einwohner یعنی باشندگان · die Sehenswürdigkeit یعنی جای دیدنی · der Stadtrundgang یعنی گشت شهر.",
+   "type": "match",
+   "pairs": [
+    [
+     "Das Holstentor in Lübeck ist",
+     "berühmt."
+    ],
+    [
+     "Lübeck hat 220 000",
+     "Einwohner."
+    ],
+    [
+     "Der Kölner Dom ist eine",
+     "Sehenswürdigkeit."
+    ],
+    [
+     "Wir machen heute einen",
+     "Stadtrundgang."
+    ]
+   ]
+  },
+  {
+   "id": "ab-D4",
+   "ub": "D 4",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Lübeck",
+   "h": "Lesen Sie und wählen Sie. – „Lübeck liegt im Norden, an der Ostsee. Die Stadt hat 220 000 Einwohner. Sie ist nicht sehr groß, aber sehr alt. Das Holstentor und das Marzipan machen Lübeck berühmt. Pro Jahr kommen 1,5 Millionen Touristen, viele aus Skandinavien. Im Juli und August ist es oft sonnig und warm.“",
+   "en": "Read and choose.",
+   "fa": "بخوانید و انتخاب کنید.",
+   "rule": "Find the answer in the text. Numbers: 220 000 = zweihundertzwanzigtausend.",
+   "ruleFa": "جواب را در متن پیدا کنید. 220 000 یعنی zweihundertzwanzigtausend.",
+   "type": "choice",
+   "text": "Wann ist es oft sonnig und warm? [Im Juli und August.*|Im Januar.]\nWie viele Einwohner hat Lübeck? [220 000.*|1,5 Millionen.]\nIst Lübeck groß? [Nein, nicht sehr groß.*|Ja, sehr groß.]\nWas macht Lübeck berühmt? [Das Holstentor und das Marzipan.*|Der Hafen und die Berge.]\nWoher kommen viele Touristen? [Aus Skandinavien.*|Aus Spanien.]",
+   "lines": true
+  },
+  {
+   "id": "ab-D5",
+   "ub": "D 5",
+   "sec": "Grammatik",
+   "tag": "imperativ",
+   "t": "Tipps im Imperativ",
+   "h": "Schreiben Sie Tipps im Imperativ (Sie-Form).",
+   "en": "Write tips in the imperative (Sie form).",
+   "fa": "نکته‌ها را با امر به شکل Sie بنویسید.",
+   "rule": "Sie imperative: verb + Sie + …: Kommen Sie nach Lübeck! Separable: Steigen Sie am Bahnhof aus!",
+   "ruleFa": "امر با Sie: فعل، Sie و …: Kommen Sie nach Lübeck! جداشدنی: Steigen Sie am Bahnhof aus!",
+   "type": "build",
+   "items": [
+    [
+     "nach Lübeck kommen",
+     "Kommen Sie nach Lübeck"
+    ],
+    [
+     "Lübeck im Sommer besuchen",
+     "Besuchen Sie Lübeck im Sommer"
+    ],
+    [
+     "das Holstentor ansehen",
+     "Sehen Sie das Holstentor an"
+    ],
+    [
+     "zu Fuß gehen",
+     "Gehen Sie zu Fuß"
+    ],
+    [
+     "den Bus nehmen",
+     "Nehmen Sie den Bus"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D6",
+   "ub": "D 6",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Stadtrundgang-Wörter",
+   "h": "Ergänzen Sie die Buchstaben.",
+   "en": "Fill in the missing letters.",
+   "fa": "حرف‌های جاافتاده را بنویسید.",
+   "rule": "der Treffpunkt (meeting point), der Stadtrundgang (city walk), immer geradeaus (straight on).",
+   "ruleFa": "der Treffpunkt یعنی جای ملاقات، der Stadtrundgang یعنی گشت شهر، immer geradeaus یعنی مستقیم.",
+   "type": "gap",
+   "text": "📍 der Treff{punkt}\n🚶 der Stadtrund{gang}\n⬆️ immer gerade{aus}",
+   "lines": true
+  },
+  {
+   "id": "ab-D7",
+   "ub": "D 7",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Ein Stadtrundgang",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Directions: geradeaus, links, rechts, über den Marktplatz, in die Hauptstraße.",
+   "ruleFa": "جهت‌ها: geradeaus، links، rechts، über den Marktplatz، in die Hauptstraße.",
+   "type": "match",
+   "pairs": [
+    [
+     "Herzlich willkommen",
+     "in Lübeck!"
+    ],
+    [
+     "Unser Stadtrundgang beginnt",
+     "um 10 Uhr."
+    ],
+    [
+     "Treffpunkt ist",
+     "am Holstentor."
+    ],
+    [
+     "Wir gehen",
+     "über die Brücke."
+    ],
+    [
+     "Dann links",
+     "in die Breite Straße."
+    ],
+    [
+     "Dann geht's immer",
+     "geradeaus."
+    ],
+    [
+     "Kommen",
+     "Sie einfach mit!"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D8",
+   "ub": "D 8",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Wörter in der Stadt",
+   "h": "Setzen Sie die Wörter zusammen und schreiben Sie sie mit Artikel.",
+   "en": "Put the words together and write them with their article.",
+   "fa": "کلمه‌ها را کنار هم بگذارید و با حرف تعریف بنویسید.",
+   "rule": "The last part gives the article: der Stand → der Taxistand, die Stelle → die Bushaltestelle, das Haus → das Rathaus.",
+   "ruleFa": "قسمت آخر حرف تعریف را می‌دهد: der Stand ← der Taxistand، die Stelle ← die Bushaltestelle، das Haus ← das Rathaus.",
+   "type": "gap",
+   "text": "🚕 Taxi + stand → der {Taxistand}\n🚏 Bushalte + stelle → die {Bushaltestelle}\n🛍️ Haupt + straße → die {Hauptstraße}\n🏛️ Rat + haus → das {Rathaus}\n⛲ Markt + platz → der {Marktplatz}",
+   "lines": true
+  },
+  {
+   "id": "ab-D9a",
+   "ub": "D 9a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Wo ist die Bushaltestelle?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "geradeaus ⬆️ · links ⬅️ · rechts ➡️ · dann (then).",
+   "ruleFa": "geradeaus ⬆️ · links ⬅️ · rechts ➡️ · dann یعنی بعد.",
+   "type": "match",
+   "pairs": [
+    [
+     "⬆️ then ⬅️ into Hauptstraße",
+     "Gehen Sie geradeaus. Dann links in die Hauptstraße."
+    ],
+    [
+     "⬆️ to the market, stop on the ➡️",
+     "Gehen Sie geradeaus zum Marktplatz. Die Haltestelle ist rechts."
+    ],
+    [
+     "⬅️ then ⬆️, stop on the ➡️",
+     "Gehen Sie links, dann immer geradeaus. Rechts ist die Haltestelle."
+    ],
+    [
+     "➡️ then ⬆️",
+     "Gehen Sie rechts, dann geradeaus."
+    ]
+   ]
+  },
+  {
+   "id": "ab-D9b",
+   "ub": "D 9b",
+   "sec": "Grammatik",
+   "tag": "imperativ",
+   "t": "Sie-Form und du-Form",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Sie-Form: Gehen Sie! Fahren Sie! · du-Form: Geh! Fahr! (no -st, no du).",
+   "ruleFa": "شکل Sie: Gehen Sie! Fahren Sie! · شکل du: Geh! Fahr! بدون ‎-st و بدون du.",
+   "type": "gap",
+   "text": "🚶➡️ {Gehen} Sie bitte rechts. – {Geh} bitte rechts.\n🚗⬅️ {Fahren} Sie bitte links. – {Fahr} bitte links.\n🚶⬆️ Gehen Sie bitte geradeaus. – {Geh} bitte geradeaus.\n🚗⬆️ Fahren Sie bitte geradeaus. – {Fahr} bitte geradeaus.",
+   "lines": true
+  },
+  {
+   "id": "ab-D10a",
+   "ub": "D 10a",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "über den, über das, über die",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Wohin? über + accusative: der → über den · das → übers (über das) · die → über die.",
+   "ruleFa": "Wohin؟ über با اکوزاتیف: der ← über den · das ← übers یعنی über das · die ← über die.",
+   "type": "choice",
+   "text": "der Marktplatz → [Über den*|Über die|Übers] Marktplatz.\ndas Land → [Übers*|Über den|Über die] Land.\ndie Straße → [Über die*|Über den|Übers] Straße.\ndie Brücke → [Über die*|Übers|Über den] Brücke.\nder Fluss → [Über den*|Über die|Übers] Fluss.",
+   "lines": true
+  },
+  {
+   "id": "ab-D10b",
+   "ub": "D 10b",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Was macht die Katze?",
+   "h": "Schreiben Sie Sätze mit über.",
+   "en": "Write sentences with über.",
+   "fa": "با über جمله بنویسید.",
+   "rule": "Sie geht/läuft über den (der) / übers (das) / über die (die) …",
+   "ruleFa": "Sie geht یا läuft über den برای der، übers برای das، über die برای die …",
+   "type": "build",
+   "items": [
+    [
+     "der Marktplatz / gehen",
+     "Sie geht über den Marktplatz"
+    ],
+    [
+     "die Straße / laufen",
+     "Sie läuft über die Straße"
+    ],
+    [
+     "das Dach / gehen",
+     "Sie geht übers Dach"
+    ],
+    [
+     "die Brücke / laufen",
+     "Sie läuft über die Brücke"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D10c",
+   "ub": "D 10c",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wohin gehen wir?",
+   "h": "Schreiben Sie Sätze mit über.",
+   "en": "Write sentences with über.",
+   "fa": "با über جمله بنویسید.",
+   "rule": "über den (der) · übers (das) · über die (die).",
+   "ruleFa": "über den برای der · übers برای das · über die برای die.",
+   "type": "build",
+   "items": [
+    [
+     "die Hauptstraße / wir / gehen",
+     "Wir gehen über die Hauptstraße"
+    ],
+    [
+     "der Bahnhofsplatz / die Kinder / laufen",
+     "Die Kinder laufen über den Bahnhofsplatz"
+    ],
+    [
+     "die Stadt / wir / fliegen",
+     "Wir fliegen über die Stadt"
+    ],
+    [
+     "der Marktplatz / Lena / gehen",
+     "Lena geht über den Marktplatz"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D11",
+   "ub": "D 11",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "über den oder in die?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "über den Platz (across) · in die Straße (into). Both are Wohin? + accusative.",
+   "ruleFa": "über den Platz یعنی از روی میدان · in die Straße یعنی به داخل کوچه. هر دو برای Wohin با اکوزاتیف.",
+   "type": "choice",
+   "text": "Gehen Sie geradeaus [über den*|in die] Bahnhofsplatz.\nDann rechts [in die*|über den] Mühlenstraße.\nDann gehen Sie [über den*|in die] Marktplatz\nund links [in die*|über den] Hauptstraße.",
+   "lines": true
+  },
+  {
+   "id": "ab-D12a",
+   "ub": "D 12a",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Entschuldigung, wo ist …?",
+   "h": "Schreiben Sie Fragen mit Entschuldigung, wo ist hier …?",
+   "en": "Write questions with Entschuldigung, wo ist hier …?",
+   "fa": "با Entschuldigung، wo ist hier … سوال بنویسید.",
+   "rule": "Entschuldigung, wo ist hier der/das/die …? (Excuse me, where is … here?)",
+   "ruleFa": "Entschuldigung، wo ist hier der، das یا die …؟ یعنی ببخشید، اینجا … کجاست؟",
+   "type": "build",
+   "items": [
+    [
+     "der Taxistand",
+     "Entschuldigung wo ist hier der Taxistand"
+    ],
+    [
+     "die Apotheke",
+     "Entschuldigung wo ist hier die Apotheke"
+    ],
+    [
+     "das Krankenhaus",
+     "Entschuldigung wo ist hier das Krankenhaus"
+    ],
+    [
+     "der Bahnhof",
+     "Entschuldigung wo ist hier der Bahnhof"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D12b",
+   "ub": "D 12b",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Eine Postkarte",
+   "h": "Bringen Sie die Postkarte in die richtige Reihenfolge.",
+   "en": "Put the postcard in the right order.",
+   "fa": "کارت پستال را به ترتیب درست بچینید.",
+   "rule": "Greeting → where we are now → what we did yesterday → plan for tomorrow → goodbye.",
+   "ruleFa": "سلام، جایی که حالا هستیم، کاری که دیروز کردیم، برنامهٔ فردا، خداحافظی.",
+   "type": "order",
+   "items": [
+    "Hallo Omid,",
+    "Sara und ich sind in Lübeck. Die Stadt ist alt und schön. Es ist sonnig.",
+    "Gestern haben wir einen Stadtrundgang gemacht und das Holstentor besucht.",
+    "Morgen nehmen wir den Zug und fahren zurück nach Hamburg.",
+    "Viele Grüße, deine Lena"
+   ]
+  },
+  {
+   "id": "ab-D12c",
+   "ub": "D 12c",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Meine Postkarte",
+   "h": "Sie haben eine Stadt besucht. Schreiben Sie eine Postkarte.",
+   "en": "You have visited a city. Write a postcard.",
+   "fa": "شما از یک شهر دیدن کرده‌اید. یک کارت پستال بنویسید.",
+   "rule": "Liebe/Lieber … · Ich bin in … · Die Stadt ist … · Gestern habe ich … gemacht / besucht. · Viele Grüße, …",
+   "ruleFa": "Liebe یا Lieber … · Ich bin in … · Die Stadt ist … · Gestern habe ich … · Viele Grüße …",
+   "type": "write",
+   "model": "Liebe Mina, ich bin in Wien. Die Stadt ist groß und sehr schön. Gestern habe ich das Schloss besucht. Morgen fahre ich mit dem Zug nach Salzburg. Viele Grüße, dein Farid",
+   "min": 15,
+   "max": 70,
+   "checks": [
+    [
+     "Liebe(r) …",
+     "liebe"
+    ],
+    [
+     "Grüße",
+     "grü(ß|ss)e"
+    ],
+    [
+     "Die Stadt ist …",
+     "ist"
+    ]
+   ]
+  }
+ ]
 }
