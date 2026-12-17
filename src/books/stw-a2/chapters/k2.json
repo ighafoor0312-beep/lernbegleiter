@@ -2235,5 +2235,1715 @@
     ]
    }
   ]
- }
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "In einer Boutique"
+  ],
+  [
+   "B",
+   "Mode"
+  ],
+  [
+   "C",
+   "Filmstars"
+  ],
+  [
+   "D",
+   "Ich empfehle …"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1a",
+   "ub": "Starten wir! 1a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Kleidungs-Rätsel",
+   "h": "Welches Kleidungsstück ist das? Schreiben Sie.",
+   "en": "Which piece of clothing is it? Write.",
+   "fa": "این کدام لباس است؟ بنویسید.",
+   "rule": "das Hemd, der Anzug, die Stiefel, die Hose, die Turnschuhe, der Rock, das Kleid, der Pullover, der Mantel, die Mütze.",
+   "ruleFa": "das Hemd، der Anzug، die Stiefel، die Hose، die Turnschuhe، der Rock، das Kleid، der Pullover، der Mantel، die Mütze.",
+   "type": "gap",
+   "text": "Herr Wolf trägt es unter dem Anzug, oft mit Krawatte. → das {Hemd}\nEine Jacke und eine Hose in einer Farbe, für das Büro. → der {Anzug}\nHohe Schuhe für den Winter. → die {Stiefel}\nSie hat zwei Beine und ist oft aus Jeans. → die {Hose}\nSchuhe für den Sport. → die {Turnschuhe}\nEr ist warm und dick, man trägt ihn im Winter über der Jacke. → der {Mantel}\nSie ist warm und man trägt sie auf dem Kopf. → die {Mütze}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW1b",
+   "ub": "Starten wir! 1b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Buchstaben-Salat",
+   "h": "Sortieren Sie die Buchstaben.",
+   "en": "Unscramble the letters.",
+   "fa": "حروف را مرتب کنید.",
+   "rule": "die Mode, die Kleidung, der Schal, die Bluse.",
+   "ruleFa": "die Mode، die Kleidung، der Schal، die Bluse.",
+   "type": "gap",
+   "text": "E-D-O-M → die {Mode}\nG-L-U-K-N-I-D-E → die {Kleidung}\nL-A-H-C-S → der {Schal}\nS-E-B-L-U → die {Bluse}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2",
+   "ub": "Starten wir! 2",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "der, die oder das?",
+   "h": "Welcher Artikel passt?",
+   "en": "Which article fits?",
+   "fa": "کدام حرف تعریف درست است؟",
+   "rule": "der Mantel, der Schal, der Gürtel · die Hose, die Mütze, die Bluse · das Kleid, das Hemd, das T-Shirt · Plural: die Socken, die Stiefel.",
+   "ruleFa": "der Mantel، der Schal، der Gürtel · die Hose، die Mütze، die Bluse · das Kleid، das Hemd، das T-Shirt · جمع: die Socken، die Stiefel.",
+   "type": "choice",
+   "text": "[der*|die|das] Schal\n[die*|der|das] Bluse\n[das*|der|die] T-Shirt\n[der*|die|das] Gürtel\n[die*|der|das] Socken (Pl.)\n[das*|der|die] Kleid\n[die*|der|das] Mütze\n[der*|die|das] Mantel",
+   "lines": true
+  },
+  {
+   "id": "ab-A1a",
+   "ub": "A 1a",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Wer trägt was?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "tragen: ich trage, du trägst, er/sie trägt, wir tragen, ihr tragt, sie tragen (a → ä in du/er).",
+   "ruleFa": "tragen: ich trage، du trägst، er و sie trägt، wir tragen، ihr tragt، sie tragen؛ در du و er حرف a به ä تبدیل می‌شود.",
+   "type": "choice",
+   "text": "Lena [trägt*|trage] heute eine Bluse.\nOmid [trägt*|tragen] einen Anzug.\nIch [trage*|tragen] gerne Turnschuhe.\nDu [trägst*|trägt] einen schönen Schal!\nSara und Mia [tragen*|trägt] Mützen.\nIhr [tragt*|trägt] immer Jeans.\nWir [tragen*|trägt] im Winter Stiefel.",
+   "lines": true
+  },
+  {
+   "id": "ab-A1b",
+   "ub": "A 1b",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Ich trage …",
+   "h": "Schreiben Sie den Akkusativ mit ein-.",
+   "en": "Write the accusative with ein-.",
+   "fa": "Akkusativ را با ein بنویسید.",
+   "rule": "Akkusativ: der → einen, das → ein, die → eine, Plural → – (Ich trage Socken).",
+   "ruleFa": "Akkusativ: der ← einen، das ← ein، die ← eine، جمع بدون حرف تعریف.",
+   "type": "gap",
+   "text": "der Schal → Ich trage {einen} Schal.\ndie Bluse → Ich trage {eine} Bluse.\ndas T-Shirt → Ich trage {ein} T-Shirt.\nder Gürtel → Ich trage {einen} Gürtel.\ndie Mütze → Ich trage {eine} Mütze.\ndas Kleid → Ich trage {ein} Kleid.",
+   "lines": true
+  },
+  {
+   "id": "ab-A2a",
+   "ub": "A 2a",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "hat oder haben?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Welche Farbe hat der Schal? (Singular) · Welche Farbe haben die Socken? (Plural)",
+   "ruleFa": "Welche Farbe hat der Schal؟ برای مفرد · Welche Farbe haben die Socken؟ برای جمع.",
+   "type": "choice",
+   "text": "Welche Farbe [hat*|haben] die Bluse?\nWelche Farbe [haben*|hat] die Turnschuhe?\nWelche Farbe [hat*|haben] das Kleid?\nWelche Farbe [haben*|hat] die Socken hier?",
+   "lines": true
+  },
+  {
+   "id": "ab-A2b",
+   "ub": "A 2b",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Welche Farbe …?",
+   "h": "Schreiben Sie Fragen.",
+   "en": "Write questions.",
+   "fa": "سوال بنویسید.",
+   "rule": "Welche Farbe hat der/die/das …? · Plural: Welche Farbe haben die …?",
+   "ruleFa": "Welche Farbe hat der، die یا das …؟ · جمع: Welche Farbe haben die …؟",
+   "type": "build",
+   "items": [
+    [
+     "der Schal",
+     "Welche Farbe hat der Schal"
+    ],
+    [
+     "die Bluse",
+     "Welche Farbe hat die Bluse"
+    ],
+    [
+     "die Socken (Pl.)",
+     "Welche Farbe haben die Socken"
+    ],
+    [
+     "das Hemd",
+     "Welche Farbe hat das Hemd"
+    ],
+    [
+     "die Turnschuhe (Pl.)",
+     "Welche Farbe haben die Turnschuhe"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A3a",
+   "ub": "A 3a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Farben",
+   "h": "Welche Farbe ist das? Schreiben Sie.",
+   "en": "Which colour is it? Write.",
+   "fa": "این چه رنگی است؟ بنویسید.",
+   "rule": "gelb, grün, weiß, rot, blau, braun, schwarz, grau, orange, rosa, lila.",
+   "ruleFa": "gelb، grün، weiß، rot، blau، braun، schwarz، grau، orange، rosa، lila.",
+   "type": "gap",
+   "text": "Die Banane ist {gelb}.\nDas Gras ist {grün}.\nDer Schnee ist {weiß}.\nDie Tomate ist {rot}.\nDer Himmel ist {blau}.\nDie Schokolade ist {braun}.\nDie Nacht ist {schwarz}.\nDer Elefant ist {grau}.\nRot + Weiß = {rosa}\nRot + Blau = {lila}",
+   "lines": true
+  },
+  {
+   "id": "ab-A3b",
+   "ub": "A 3b",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Im Kurs: Wer trägt was?",
+   "h": "Ergänzen Sie die Personalpronomen im Akkusativ.",
+   "en": "Fill in the personal pronouns in the accusative.",
+   "fa": "ضمیرهای شخصی را در Akkusativ بنویسید.",
+   "rule": "der Schal → ihn, die Bluse → sie, das Hemd → es, die Socken → sie.",
+   "ruleFa": "der Schal ← ihn، die Bluse ← sie، das Hemd ← es، die Socken ← sie.",
+   "type": "gap",
+   "text": "Ich sehe einen Schal in Grün. – Ja, Omid trägt {ihn}.\nIch sehe eine Bluse in Rosa. – Ja, Lena trägt {sie}.\nIch sehe ein Hemd in Blau. – Ja, Herr Wolf trägt {es}.\nIch sehe Socken in Gelb. – Ja, Jonas trägt {sie}.\nIch sehe einen Mantel in Grau. – Ja, Frau Keller trägt {ihn}.\nIch sehe ein T-Shirt in Orange. – Ja, Sara trägt {es}.",
+   "lines": true
+  },
+  {
+   "id": "ab-A4a",
+   "ub": "A 4a",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wo?",
+   "h": "Ergänzen Sie die Präposition und den Artikel.",
+   "en": "Fill in the preposition and the article.",
+   "fa": "حرف اضافه و حرف تعریف را بنویسید.",
+   "rule": "Wo? auf dem Flohmarkt, im (= in dem) Restaurant, in der Boutique, im Kaufhaus.",
+   "ruleFa": "Wo؟ auf dem Flohmarkt، im یعنی in dem Restaurant، in der Boutique، im Kaufhaus.",
+   "type": "gap",
+   "text": "Alte Sachen kaufe ich billig {auf dem} Flohmarkt.\nWir essen heute Abend {im} Restaurant.\nLena kauft eine Bluse {in der} Boutique.\nMäntel und Schuhe kaufen wir {im} Kaufhaus.",
+   "lines": true
+  },
+  {
+   "id": "ab-A4b",
+   "ub": "A 4b",
+   "sec": "Wortschatz",
+   "tag": "sprechen",
+   "t": "Restaurant oder Boutique?",
+   "h": "Wo hört man das?",
+   "en": "Where do you hear this?",
+   "fa": "این را کجا می‌شنوید؟",
+   "rule": "Restaurant: essen, trinken, bestellen. Boutique: Farbe, Größe, anprobieren, aussehen.",
+   "ruleFa": "رستوران: خوردن، نوشیدن، سفارش دادن. بوتیک: رنگ، سایز، پرو کردن، به نظر رسیدن.",
+   "type": "choice",
+   "text": "Welche Farbe darf's denn sein? [Boutique*|Restaurant]\nFür mich bitte einen Tee. [Restaurant*|Boutique]\nHaben Sie die Hose in Größe 40? [Boutique*|Restaurant]\nUnd was möchten Sie essen? [Restaurant*|Boutique]\nDie Jacke sieht toll aus! [Boutique*|Restaurant]\nDie Rechnung, bitte. [Restaurant*|Boutique]",
+   "lines": true
+  },
+  {
+   "id": "ab-A5a",
+   "ub": "A 5a",
+   "sec": "Sprechen",
+   "tag": "wortschatz",
+   "t": "In der Umkleide",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "gefallen, passen (Größe), stehen (sieht gut aus), anziehen, eine Nummer größer/kleiner.",
+   "ruleFa": "gefallen، passen برای سایز، stehen یعنی به کسی آمدن، anziehen، eine Nummer größer یا kleiner.",
+   "type": "match",
+   "pairs": [
+    [
+     "Ich finde die Jacke",
+     "in Grün schön."
+    ],
+    [
+     "Aber in Blau",
+     "gefällt sie mir noch besser."
+    ],
+    [
+     "Ich möchte sie",
+     "gerne mal anziehen."
+    ],
+    [
+     "Ja, sie steht",
+     "dir richtig gut."
+    ],
+    [
+     "Aber die Hose",
+     "passt mir nicht."
+    ],
+    [
+     "Haben Sie sie auch",
+     "eine Nummer kleiner?"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A5b",
+   "ub": "A 5b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Sara kauft eine Jacke",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "in Größe 38, eine Nummer kleiner, passen, brauchen.",
+   "ruleFa": "in Größe 38، eine Nummer kleiner، passen، brauchen.",
+   "type": "gap",
+   "text": "Sara gefällt die Jacke {in Grün} gut. Aber in Blau gefällt sie ihr noch besser.\nSara zieht die Jacke {in Größe} 40 an.\nDie Jacke {passt} Sara nicht. Sie ist zu groß.\nSara {braucht} sie eine Nummer kleiner.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A6a",
+   "ub": "A 6a",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "Komparativ",
+   "h": "Schreiben Sie den Komparativ.",
+   "en": "Write the comparative.",
+   "fa": "صفت تفضیلی را بنویسید.",
+   "rule": "Komparativ: + -er (schön → schöner); a/o/u → ä/ö/ü (groß → größer, alt → älter). Irregular: gut → besser.",
+   "ruleFa": "صفت تفضیلی: er اضافه می‌شود، schön ← schöner؛ a، o، u گاهی ä، ö، ü می‌شوند: groß ← größer، alt ← älter. بی‌قاعده: gut ← besser.",
+   "type": "gap",
+   "text": "schön → {schöner}\ngroß → {größer}\ngut → {besser}\nklein → {kleiner}\nbillig → {billiger}\nalt → {älter}\nlang → {länger}",
+   "lines": true
+  },
+  {
+   "id": "ab-A6b",
+   "ub": "A 6b",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "Aber das hier ist …",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Compare: Das Hemd ist schön, aber das hier ist schöner.",
+   "ruleFa": "مقایسه: Das Hemd ist schön، aber das hier ist schöner.",
+   "type": "gap",
+   "text": "Der Schal ist schön. – Ja, aber der Schal hier ist noch {schöner}.\nDie Jacke steht dir gut. – Ja, aber der Mantel steht mir {besser}.\nDie Hose ist groß. – Ja, aber die Hose hier ist noch {größer}.\nDie Bluse ist billig. – Ja, aber das T-Shirt ist {billiger}.",
+   "lines": true
+  },
+  {
+   "id": "ab-A7",
+   "ub": "A 7",
+   "sec": "Wortschatz",
+   "tag": "komparativ",
+   "t": "Sieh mal!",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Sieh mal! (du-Imperativ von sehen) · gut aussehen · besser",
+   "ruleFa": "Sieh mal! امر du از sehen است · gut aussehen · besser",
+   "type": "gap",
+   "text": "Lena: {Sieh} mal, ich habe einen tollen Schal gefunden.\nSara: Ja, er sieht wirklich {gut} aus. Aber der Schal hier sieht noch {besser} aus.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A8a",
+   "ub": "A 8a",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Im Geschäft: Satzzeichen",
+   "h": "Welcher Satz ist richtig geschrieben?",
+   "en": "Which sentence is written correctly?",
+   "fa": "کدام جمله درست نوشته شده است؟",
+   "rule": "Sie (polite) always with a capital S. Questions end with ?",
+   "ruleFa": "Sie برای احترام همیشه با S بزرگ. سوال با علامت سوال تمام می‌شود.",
+   "type": "choice",
+   "text": "gutenmorgenkannichihnenhelfen → [Guten Morgen, kann ich Ihnen helfen?*|guten Morgen, kann ich ihnen helfen.|Guten Morgen kann ich Ihnen helfen.]\njakönnensiemirdiejackezeigen → [Ja, können Sie mir die Jacke zeigen?*|Ja, können sie mir die jacke zeigen?|Ja können Sie mir die Jacke zeigen.]\ngernewelchegrößebrauchensie → [Gerne. Welche Größe brauchen Sie?*|gerne. welche Größe brauchen sie?|Gerne, welche größe brauchen Sie.]",
+   "lines": true
+  },
+  {
+   "id": "ab-A8b",
+   "ub": "A 8b",
+   "sec": "Schreiben",
+   "tag": "sprechen",
+   "t": "Ein Dialog im Geschäft",
+   "h": "Schreiben Sie einen Dialog wie in 8a. Variieren Sie mit Mantel.",
+   "en": "Write a dialogue like 8a. Vary it with Mantel.",
+   "fa": "یک گفت‌وگو مثل 8a بنویسید. با Mantel تغییرش دهید.",
+   "rule": "Kann ich Ihnen helfen? – Können Sie mir … zeigen? – Gerne. Welche Größe brauchen Sie?",
+   "ruleFa": "Kann ich Ihnen helfen؟ – Können Sie mir … zeigen؟ – Gerne. Welche Größe brauchen Sie؟",
+   "type": "write",
+   "model": "Guten Tag, kann ich Ihnen helfen? – Ja, können Sie mir bitte den Mantel zeigen? – Gerne. Welche Größe brauchen Sie?",
+   "min": 10,
+   "max": 50,
+   "checks": [
+    [
+     "Mantel",
+     "\\bMantel\\b"
+    ],
+    [
+     "helfen",
+     "\\bhelfen\\b"
+    ],
+    [
+     "Größe",
+     "Größe"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A8c",
+   "ub": "A 8c",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Passt, steht, gefällt",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "gefallen (I like it), stehen (it suits me), passen (right size), eng (tight), brauchen.",
+   "ruleFa": "gefallen یعنی خوشم می‌آید، stehen یعنی به من می‌آید، passen یعنی اندازه است، eng یعنی تنگ، brauchen.",
+   "type": "gap",
+   "text": "Du, die Bluse hier {gefällt} mir gut. – Ja, aber sie {passt} dir nicht. Sieh mal, sie ist viel zu {eng}.\nWow, der Schal {steht} dir richtig gut. – Danke! Aber die Hose ist zu kurz. Ich {brauche} sie eine Nummer größer.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Sprechen",
+   "tag": "wortschatz",
+   "t": "Mode-Kommentare",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Der Rock passt mir nicht. · Die Jacke steht dir gut. · Er sieht cool aus. · Ich finde Rot besser.",
+   "ruleFa": "Der Rock passt mir nicht. · Die Jacke steht dir gut. · Er sieht cool aus. · Ich finde Rot besser.",
+   "type": "match",
+   "pairs": [
+    [
+     "Ich",
+     "finde Grün besser."
+    ],
+    [
+     "Die Kleidung von Omid",
+     "gefällt mir gut."
+    ],
+    [
+     "Die Hose passt mir",
+     "nicht."
+    ],
+    [
+     "Die Jacke steht",
+     "dir wirklich gut."
+    ],
+    [
+     "Der Mantel sieht",
+     "richtig cool aus."
+    ]
+   ]
+  },
+  {
+   "id": "ab-A10a",
+   "ub": "A 10a",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Der Akzent wandert",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "The stress is on the most important information: Sie sieht SEHR gut aus.",
+   "ruleFa": "تکیه روی مهم‌ترین اطلاعات است: Sie sieht SEHR gut aus.",
+   "type": "repeat",
+   "items": [
+    "aussehen",
+    "gut aussehen",
+    "Wie sieht sie aus?",
+    "Sie sieht gut aus.",
+    "Sie sieht wirklich gut aus.",
+    "Sie sieht wirklich sehr gut aus."
+   ]
+  },
+  {
+   "id": "ab-A10b",
+   "ub": "A 10b",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Wo ist der Akzent?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "New information gets the stress: lesen → Bücher lesen → GERN Bücher lesen.",
+   "ruleFa": "اطلاعات تازه تکیه می‌گیرد: lesen ← Bücher lesen ← GERN Bücher lesen.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "Er liest Bücher. Er liest gern Bücher. Er liest sehr gern Bücher. Er liest wirklich sehr gern Bücher."
+    ]
+   ],
+   "text": "Er liest Bücher. → [Bücher*|liest]\nEr liest gern Bücher. → [gern*|Bücher]\nEr liest sehr gern Bücher. → [sehr*|liest]\nEr liest wirklich sehr gern Bücher. → [wirklich*|Bücher]",
+   "lines": true
+  },
+  {
+   "id": "ab-A11",
+   "ub": "A 11",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "gefallen, passen, stehen, aussehen",
+   "h": "Schreiben Sie das Verb in der richtigen Form.",
+   "en": "Write the verb in the right form.",
+   "fa": "فعل را در شکل درست بنویسید.",
+   "rule": "Singular: gefällt, passt, steht, sieht … aus · Plural: gefallen, passen, stehen, sehen … aus.",
+   "ruleFa": "مفرد: gefällt، passt، steht، sieht … aus · جمع: gefallen، passen، stehen، sehen … aus.",
+   "type": "gap",
+   "text": "Der Schal {gefällt} mir gut. (gefallen)\nDie Turnschuhe {gefallen} mir gut. (gefallen)\nIch {finde} die Jacke in Grün besser. (finden)\nDie Socken {passen} dir gut. (passen)\nDas Kleid {passt} dir besser. (passen)\nDie Bluse {steht} ihr wirklich gut. (stehen)\nDer Mantel {sieht} richtig cool {aus}. (aussehen)\nDie Stiefel {sehen} nicht so gut {aus}. (aussehen)",
+   "lines": true
+  },
+  {
+   "id": "ab-A12",
+   "ub": "A 12",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Wer sagt was?",
+   "h": "Wer sagt das: die Verkäuferin oder die Kundin?",
+   "en": "Who says this: the shop assistant or the customer?",
+   "fa": "چه کسی این را می‌گوید: فروشنده یا مشتری؟",
+   "rule": "Verkäufer/in: helfen, Größe, steht Ihnen. Kunde/Kundin: zeigen, kosten, nehmen, Größe …?",
+   "ruleFa": "فروشنده: helfen، Größe، steht Ihnen. مشتری: zeigen، kosten، nehmen، Größe …؟",
+   "type": "choice",
+   "text": "Kann ich Ihnen helfen? [Verkäuferin*|Kundin]\nKönnen Sie mir bitte die Schals zeigen? [Kundin*|Verkäuferin]\nWelche Größe brauchen Sie? [Verkäuferin*|Kundin]\nWas kostet die Bluse? [Kundin*|Verkäuferin]\nDer Mantel steht Ihnen sehr gut. [Verkäuferin*|Kundin]\nGut, dann nehme ich die Jacke. [Kundin*|Verkäuferin]\nHaben Sie die Hose auch in Größe 42? [Kundin*|Verkäuferin]",
+   "lines": true
+  },
+  {
+   "id": "ab-B1a",
+   "ub": "B 1a",
+   "sec": "Grammatik",
+   "tag": "wortschatz",
+   "t": "Was tragen sie gerne?",
+   "h": "Schreiben Sie Sätze mit dem Nomen im Plural.",
+   "en": "Write sentences with the noun in the plural.",
+   "fa": "جمله بنویسید و اسم را جمع بیاورید.",
+   "rule": "Plural: das Hemd → die Hemden, der Schal → die Schals, die Bluse → die Blusen, das Kleid → die Kleider, der Mantel → die Mäntel, der Rock → die Röcke.",
+   "ruleFa": "جمع: Hemden، Schals، Blusen، Kleider، Mäntel، Röcke.",
+   "type": "build",
+   "items": [
+    [
+     "Omid: das Hemd",
+     "Omid trägt gerne Hemden"
+    ],
+    [
+     "Omid: der Schal",
+     "Omid trägt gerne Schals"
+    ],
+    [
+     "Lena: die Bluse",
+     "Lena trägt gerne Blusen"
+    ],
+    [
+     "Lena und Sara: das Kleid",
+     "Lena und Sara tragen gerne Kleider"
+    ],
+    [
+     "Lena und Sara: der Mantel",
+     "Lena und Sara tragen gerne Mäntel"
+    ],
+    [
+     "Lena und Sara: der Rock",
+     "Lena und Sara tragen gerne Röcke"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B1b",
+   "ub": "B 1b",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Und Sie?",
+   "h": "Was tragen Sie gerne? Schreiben Sie einen Satz mit zwei Kleidungsstücken im Plural.",
+   "en": "What do you like to wear? Write a sentence with two pieces of clothing in the plural.",
+   "fa": "چه چیزی دوست دارید بپوشید؟ یک جمله با دو لباس به صورت جمع بنویسید.",
+   "rule": "Ich trage gerne … und …",
+   "ruleFa": "Ich trage gerne … und …",
+   "type": "write",
+   "model": "Ich trage gerne Jeans und Turnschuhe.",
+   "min": 4,
+   "max": 25,
+   "checks": [
+    [
+     "trage gerne",
+     "trage .*gern"
+    ],
+    [
+     "und",
+     "\\bund\\b"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B2",
+   "ub": "B 2",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Junge Mode aus Hamburg",
+   "h": "Lesen Sie den Text. Was ist richtig?",
+   "en": "Read the text. What is right?",
+   "fa": "متن را بخوانید. کدام درست است؟",
+   "rule": "regional produzieren = make things in the region. der Stoff = fabric. die Modefirma = fashion company.",
+   "ruleFa": "regional produzieren یعنی در همان منطقه تولید کردن. der Stoff یعنی پارچه. die Modefirma یعنی شرکت مد.",
+   "type": "choice",
+   "text": "Hamburg ist eine Modestadt: Hier gibt es viele junge Designer. Mia Becker ist 26 und kommt aus Köln. Sie lebt seit vier Jahren in Hamburg und macht Mode nur aus alten Jeans. Ali und Tom haben zusammen in Mailand studiert. Ihre Firma gibt es seit zwei Jahren und sie lieben die Farbe Grün. Ihre Stoffe kaufen sie in Italien. Jana Wolf ist 31. Sie produziert nur regional, in Norddeutschland.\nMia Becker macht Mode aus [alten Jeans*|grünen Stoffen|Italien].\nAli und Tom haben in [Mailand*|Köln|Hamburg] studiert.\nJana Wolf produziert nur [regional*|in Italien|in Köln].\nMia lebt seit [vier*|zwei|26] Jahren in Hamburg.\nDie Stoffe von Ali und Tom kommen aus [Italien*|Norddeutschland|Köln].",
+   "lines": true
+  },
+  {
+   "id": "ab-B3a",
+   "ub": "B 3a",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Fragen zum Text",
+   "h": "Sortieren Sie und schreiben Sie die Fragen.",
+   "en": "Put in order and write the questions.",
+   "fa": "مرتب کنید و سوال‌ها را بنویسید.",
+   "rule": "W-Frage: question word + verb + subject … (Perfekt: participle at the end).",
+   "ruleFa": "سوال با W: کلمهٔ پرسشی + فعل + فاعل … در Perfekt اسم مفعول در آخر.",
+   "type": "build",
+   "items": [
+    [
+     "kommt / Woher / Mia",
+     "Woher kommt Mia"
+    ],
+    [
+     "Wo / Mia / jetzt / lebt",
+     "Wo lebt Mia jetzt"
+    ],
+    [
+     "studiert / haben / Ali und Tom / Wo",
+     "Wo haben Ali und Tom studiert"
+    ],
+    [
+     "gibt es / Seit wann / die Firma",
+     "Seit wann gibt es die Firma"
+    ],
+    [
+     "lieben / Welche Farbe / Ali und Tom",
+     "Welche Farbe lieben Ali und Tom"
+    ],
+    [
+     "Jana / produziert / Wo",
+     "Wo produziert Jana"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B3b",
+   "ub": "B 3b",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Die Antworten",
+   "h": "Lesen Sie den Text in B 2 noch einmal. Welche Antwort passt?",
+   "en": "Read the text in B 2 again. Which answer fits?",
+   "fa": "متن B 2 را دوباره بخوانید. کدام جواب مناسب است؟",
+   "rule": "Woher? → aus · Wo? → in · Seit wann? → seit · Welche Farbe? → Grün …",
+   "ruleFa": "Woher ← aus · Wo ← in · Seit wann ← seit · Welche Farbe ← Grün …",
+   "type": "match",
+   "pairs": [
+    [
+     "Woher kommt Mia?",
+     "Aus Köln."
+    ],
+    [
+     "Wo lebt Mia jetzt?",
+     "In Hamburg."
+    ],
+    [
+     "Wo haben Ali und Tom studiert?",
+     "In Mailand."
+    ],
+    [
+     "Seit wann gibt es die Firma?",
+     "Seit zwei Jahren."
+    ],
+    [
+     "Welche Farbe lieben Ali und Tom?",
+     "Grün."
+    ],
+    [
+     "Wo produziert Jana?",
+     "In Norddeutschland."
+    ]
+   ]
+  },
+  {
+   "id": "ab-B3c",
+   "ub": "B 3c",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Englische Freunde",
+   "h": "Englisch und Deutsch: Was passt zusammen?",
+   "en": "English and German: what goes together?",
+   "fa": "انگلیسی و آلمانی: کدام با هم جورند؟",
+   "rule": "Many words look like English: kreativ, jung, produzieren. besser/am besten = better/best.",
+   "ruleFa": "بسیاری از کلمه‌ها شبیه انگلیسی هستند: kreativ، jung، produzieren. besser و am besten یعنی بهتر و بهترین.",
+   "type": "match",
+   "pairs": [
+    [
+     "better",
+     "besser"
+    ],
+    [
+     "creative",
+     "kreativ"
+    ],
+    [
+     "best",
+     "am besten"
+    ],
+    [
+     "young",
+     "jung"
+    ],
+    [
+     "produce",
+     "produzieren"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B3d",
+   "ub": "B 3d",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Karten-Puzzle: Leipzig",
+   "h": "Sortieren Sie die Karten. Dann lesen Sie den Satz.",
+   "en": "Put the cards in order. Then read the sentence.",
+   "fa": "کارت‌ها را مرتب کنید و بعد جمله را بخوانید.",
+   "rule": "Leipzig ist nicht so teuer wie München. (nicht so … wie = not as … as)",
+   "ruleFa": "Leipzig ist nicht so teuer wie München. nicht so … wie یعنی به اندازهٔ … نیست.",
+   "type": "order",
+   "items": [
+    "LEIPZ",
+    "IG IST NI",
+    "CHT SO TE",
+    "UER WIE M",
+    "ÜNCHEN."
+   ]
+  },
+  {
+   "id": "ab-B4",
+   "ub": "B 4",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "gut, gern, viel",
+   "h": "Welche Form passt?",
+   "en": "Which form fits?",
+   "fa": "کدام شکل درست است؟",
+   "rule": "gut – besser – am besten · gern – lieber – am liebsten · viel – mehr – am meisten.",
+   "ruleFa": "gut – besser – am besten · gern – lieber – am liebsten · viel – mehr – am meisten.",
+   "type": "choice",
+   "text": "gut – [besser*|lieber|mehr] – am besten\ngern – lieber – [am liebsten*|am besten|am meisten]\nviel – [mehr*|besser|lieber] – am meisten\ngut – besser – [am besten*|am liebsten|am meisten]\ngern – [lieber*|mehr|besser] – am liebsten\nviel – mehr – [am meisten*|am besten|am liebsten]",
+   "lines": true
+  },
+  {
+   "id": "ab-B5a",
+   "ub": "B 5a",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "gut – besser – am besten",
+   "h": "Ergänzen Sie die richtige Form von gut (+ / ++ / +++).",
+   "en": "Fill in the right form of gut (+ / ++ / +++).",
+   "fa": "شکل درست gut را بنویسید: + یا ++ یا +++.",
+   "rule": "+ gut, ++ besser, +++ am besten.",
+   "ruleFa": "+ gut، ++ besser، +++ am besten.",
+   "type": "gap",
+   "text": "Ich finde Mias Mode {gut} (+). Aber die Mode von Ali und Tom finde ich {besser} (++).\nUnd ich finde Janas Mode {am besten} (+++).\nHamburg ist toll! – Also, ich finde Köln {besser} (++).\nWie ist dein neuer Job? – Na ja, der alte Job war {besser} (++).\nMagst du Grün? – Ja, aber Blau gefällt mir {am besten} (+++).",
+   "lines": true
+  },
+  {
+   "id": "ab-B5b",
+   "ub": "B 5b",
+   "sec": "Schreiben",
+   "tag": "komparativ",
+   "t": "Werbung",
+   "h": "Gut, besser, … Schreiben Sie zwei Werbe-Slogans.",
+   "en": "Good, better, … Write two advertising slogans.",
+   "fa": "خوب، بهتر، … دو شعار تبلیغاتی بنویسید.",
+   "rule": "Gut, besser, … ! · Besser? Nein, am besten!",
+   "ruleFa": "Gut، besser، … ! · Besser؟ Nein، am besten!",
+   "type": "write",
+   "model": "Gut, besser, Bäckerei Wolf! Besser? Nein, am besten: Mode aus Hamburg!",
+   "min": 4,
+   "max": 30,
+   "checks": [
+    [
+     "besser",
+     "\\bbesser\\b"
+    ],
+    [
+     "am besten / ein Name",
+     "(am besten|[A-ZÄÖÜ]\\w+!)"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B6a",
+   "ub": "B 6a",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "gern – lieber – am liebsten",
+   "h": "Ergänzen Sie die richtige Form von gern (+ / ++ / +++).",
+   "en": "Fill in the right form of gern (+ / ++ / +++).",
+   "fa": "شکل درست gern را بنویسید: + یا ++ یا +++.",
+   "rule": "+ gern(e), ++ lieber, +++ am liebsten.",
+   "ruleFa": "+ gern یا gerne، ++ lieber، +++ am liebsten.",
+   "type": "gap",
+   "text": "Ich trinke {gerne} (+) Tee, aber noch {lieber} (++) Kakao.\nIch trinke {am liebsten} (+++) Wasser.\nIch fahre {gerne} (+) Fahrrad. Und du? – Ich gehe {lieber} (++) zu Fuß.\nOmid kocht {am liebsten} (+++) afghanisch.",
+   "lines": true
+  },
+  {
+   "id": "ab-B6b",
+   "ub": "B 6b",
+   "sec": "Sprechen",
+   "tag": "komparativ",
+   "t": "Und was machst du am liebsten?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "am liebsten = most of all. Beides = both. zusammen = together.",
+   "ruleFa": "am liebsten یعنی از همه بیشتر. Beides یعنی هر دو. zusammen یعنی با هم.",
+   "type": "gap",
+   "text": "Lena: Und was machst du gerne?\nSara: Ich lese gerne. Aber noch lieber koche ich.\nLena: Und was machst du {am liebsten}?\nSara: {Beides} {zusammen}: Ich lese Kochbücher und koche!",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B7a",
+   "ub": "B 7a",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "viel – mehr – am meisten",
+   "h": "Ergänzen Sie die richtige Form von viel (+ / ++ / +++).",
+   "en": "Fill in the right form of viel (+ / ++ / +++).",
+   "fa": "شکل درست viel را بنویسید: + یا ++ یا +++.",
+   "rule": "+ viel, ++ mehr, +++ am meisten.",
+   "ruleFa": "+ viel، ++ mehr، +++ am meisten.",
+   "type": "gap",
+   "text": "Das Zimmer in der Altstadt kostet {viel} (+).\nAber das Zimmer am Bahnhof kostet {mehr} (++).\nDer Mantel in Grau kostet {am meisten} (+++).\nOmid arbeitet {viel} (+), aber Lena arbeitet noch {mehr} (++).",
+   "lines": true
+  },
+  {
+   "id": "ab-B7b",
+   "ub": "B 7b",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "Superlativ",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "am besten (gut), am meisten (viel), am liebsten (gern).",
+   "ruleFa": "am besten برای gut، am meisten برای viel، am liebsten برای gern.",
+   "type": "gap",
+   "text": "Hamburg macht Mode – gut, besser, {am besten}!\nStoffe kosten viel, Designer kosten noch mehr, aber {am meisten} kostet die Miete.\nIn Hamburg wohne ich {am liebsten}. Die Stadt ist einfach toll.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B7c",
+   "ub": "B 7c",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "gern, lieber, am liebsten",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Verb + gern / lieber / am liebsten: Sie isst gern Reis. Aber sie isst lieber Nudeln.",
+   "ruleFa": "فعل + gern، lieber، am liebsten: Sie isst gern Reis. Aber sie isst lieber Nudeln.",
+   "type": "gap",
+   "text": "Mia isst gerne Reis. Aber sie isst {lieber} Nudeln. Und {am liebsten} isst sie Pizza.\nSara trägt gerne Röcke. Aber sie trägt {lieber} Kleider. Und am liebsten trägt sie Jeans.\nJonas mag gerne Blau. Aber er mag {lieber} Grün. Und {am liebsten} mag er Schwarz.\nDer Schal kostet viel. Aber die Jacke kostet {mehr}. Und {am meisten} kostet der Mantel.",
+   "lines": true
+  },
+  {
+   "id": "ab-B8",
+   "ub": "B 8",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Wer ist das?",
+   "h": "Lesen Sie 7c noch einmal. Wer ist das?",
+   "en": "Read 7c again. Who is it?",
+   "fa": "7c را دوباره بخوانید. این کیست؟",
+   "rule": "am liebsten = what someone likes most.",
+   "ruleFa": "am liebsten یعنی آن چیزی که کسی از همه بیشتر دوست دارد.",
+   "type": "choice",
+   "text": "Sie isst eine Pizza. Das ist bestimmt [Mia*|Sara|Jonas].\nSie trägt Jeans und ein T-Shirt. Das ist bestimmt [Sara*|Mia|Jonas].\nEr trägt einen schwarzen Pullover. Das ist bestimmt [Jonas*|Mia|Sara].",
+   "lines": true
+  },
+  {
+   "id": "ab-C1a",
+   "ub": "C 1a",
+   "sec": "Sprechen",
+   "tag": "komparativ",
+   "t": "Fragen und Antworten",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Was … am liebsten? · …du gerne …? – Ja, sehr gerne. Aber noch lieber … / Nein, am liebsten …",
+   "ruleFa": "Was … am liebsten؟ · … du gerne …؟ – Ja، sehr gerne. Aber noch lieber … یا Nein، am liebsten …",
+   "type": "match",
+   "pairs": [
+    [
+     "Was isst du am liebsten?",
+     "Reis mit Gemüse."
+    ],
+    [
+     "Trinkst du gerne Kaffee?",
+     "Ja, aber noch lieber trinke ich Tee."
+    ],
+    [
+     "Spielst du gerne Fußball?",
+     "Nein, am liebsten spiele ich Volleyball."
+    ],
+    [
+     "Was machst du am liebsten am Wochenende?",
+     "Lange schlafen!"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C1b",
+   "ub": "C 1b",
+   "sec": "Grammatik",
+   "tag": "komparativ",
+   "t": "Trägst du gerne …?",
+   "h": "Schreiben Sie Fragen und Antworten.",
+   "en": "Write questions and answers.",
+   "fa": "سوال و جواب بنویسید.",
+   "rule": "Isst du gerne Fisch? – Nein, am liebsten esse ich Reis. (verb in position 2 after am liebsten)",
+   "ruleFa": "Isst du gerne Fisch؟ – Nein، am liebsten esse ich Reis. بعد از am liebsten فعل در جای دوم است.",
+   "type": "build",
+   "items": [
+    [
+     "Frage: Hemden",
+     "Trägst du gerne Hemden"
+    ],
+    [
+     "Antwort: nein / T-Shirts",
+     "Nein am liebsten trage ich T-Shirts"
+    ],
+    [
+     "Frage: Fisch",
+     "Isst du gerne Fisch"
+    ],
+    [
+     "Antwort: nein / Reis",
+     "Nein am liebsten esse ich Reis"
+    ],
+    [
+     "Frage: Tennis",
+     "Spielst du gerne Tennis"
+    ],
+    [
+     "Antwort: nein / Basketball",
+     "Nein am liebsten spiele ich Basketball"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C2",
+   "ub": "C 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Das bin ich",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "die Haare (Pl.), die Augen (Pl.), ziemlich groß, die Brille, nicht so gut sehen.",
+   "ruleFa": "die Haare جمع است، die Augen جمع است، ziemlich groß، die Brille، nicht so gut sehen.",
+   "type": "gap",
+   "text": "Hallo, das bin ich: Omid. Meine {Haare} sind kurz und schwarz,\nmeine {Augen} sind braun und ich bin {ziemlich} groß.\nIch trage eine {Brille}, denn ich kann {nicht so gut} sehen.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C3a",
+   "ub": "C 3a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Haar- und Augenfarben",
+   "h": "Sortieren Sie die Silben und schreiben Sie die Farbe.",
+   "en": "Put the syllables in order and write the colour.",
+   "fa": "هجاها را مرتب کنید و رنگ را بنویسید.",
+   "rule": "Haare: blond, braun, schwarz, grau, rot. Augen: blau, grün, braun, grau.",
+   "ruleFa": "مو: blond، braun، schwarz، grau، rot. چشم: blau، grün، braun، grau.",
+   "type": "gap",
+   "text": "Lenas Augen sind (ün-gr) {grün}.\nOmids Haare sind (rz-schwa) {schwarz}.\nSaras Haare sind (ond-bl) {blond}.\nHerrn Wolfs Haare sind (au-gr) {grau}.\nJonas' Augen sind (au-bl) {blau}.",
+   "lines": true
+  },
+  {
+   "id": "ab-C3b",
+   "ub": "C 3b",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Gegenteile",
+   "h": "Was ist das Gegenteil?",
+   "en": "What is the opposite?",
+   "fa": "متضاد آن چیست؟",
+   "rule": "kurz ↔ lang, alt ↔ jung, klein ↔ groß, schwer ↔ leicht, viel ↔ wenig, hell ↔ dunkel.",
+   "ruleFa": "kurz در برابر lang، alt در برابر jung، klein در برابر groß، schwer در برابر leicht، viel در برابر wenig، hell در برابر dunkel.",
+   "type": "gap",
+   "text": "kurz ↔ {lang}\nalt ↔ {jung}\nklein ↔ {groß}\nschwer ↔ {leicht}\nviel ↔ {wenig}\nhell ↔ {dunkel}",
+   "lines": true
+  },
+  {
+   "id": "ab-C4",
+   "ub": "C 4",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Wie sehen Sie aus?",
+   "h": "Und Sie? Wie sehen Sie aus? Schreiben Sie drei Sätze.",
+   "en": "And you? What do you look like? Write three sentences.",
+   "fa": "و شما؟ چه شکلی هستید؟ سه جمله بنویسید.",
+   "rule": "Meine Haare sind … · Meine Augen sind … · Ich bin ziemlich groß/klein. · Ich trage (k)eine Brille.",
+   "ruleFa": "Meine Haare sind … · Meine Augen sind … · Ich bin ziemlich groß یا klein. · Ich trage eine Brille یا keine Brille.",
+   "type": "write",
+   "model": "Meine Haare sind kurz und schwarz. Meine Augen sind braun. Ich bin ziemlich groß und trage keine Brille.",
+   "min": 10,
+   "max": 50,
+   "checks": [
+    [
+     "Haare",
+     "Haare"
+    ],
+    [
+     "Augen",
+     "Augen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C5a",
+   "ub": "C 5a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Kino-Rätsel",
+   "h": "Welches Wort passt? Schreiben Sie.",
+   "en": "Which word fits? Write.",
+   "fa": "کدام کلمه مناسب است؟ بنویسید.",
+   "rule": "blond, der Schauspieler, kurz, die Brille, der Film, der Preis, grau.",
+   "ruleFa": "blond، der Schauspieler، kurz، die Brille، der Film، der Preis، grau.",
+   "type": "gap",
+   "text": "Ihre Haare sind gelb wie die Sonne. Sie sind {blond}.\nEr spielt in Filmen und ist sehr bekannt. Er ist {Schauspieler}.\nDas Gegenteil von lang ist {kurz}.\nMan trägt sie auf der Nase: die {Brille}\nIm Kino sehen wir einen {Film}.\nFür einen sehr guten Film bekommt man vielleicht einen {Preis}.\nMein Opa ist alt, seine Haare sind {grau}.",
+   "lines": true
+  },
+  {
+   "id": "ab-C5b",
+   "ub": "C 5b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Das Lösungswort",
+   "h": "Sortieren Sie die Buchstaben.",
+   "en": "Unscramble the letters.",
+   "fa": "حروف را مرتب کنید.",
+   "rule": "der Filmstar, das Kino, die Haare.",
+   "ruleFa": "der Filmstar، das Kino، die Haare.",
+   "type": "gap",
+   "text": "M-S-T-A-R-F-I-L → der {Filmstar}\nO-K-N-I → das {Kino}\nR-E-H-A-A → die {Haare}",
+   "lines": true
+  },
+  {
+   "id": "ab-C5c",
+   "ub": "C 5c",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Land, Sprache, Nationalität",
+   "h": "Ergänzen Sie die Nationalität.",
+   "en": "Fill in the nationality.",
+   "fa": "ملیت را بنویسید.",
+   "rule": "Often: -er (♂ man) / -erin (♀ woman): Italiener/Italienerin. Some: -e / -in: Türke/Türkin, Afghane/Afghanin. Careful: Deutscher/Deutsche.",
+   "ruleFa": "اغلب er برای مرد و erin برای زن: Italiener و Italienerin. بعضی e و in: Türke و Türkin، Afghane و Afghanin. دقت: Deutscher و Deutsche.",
+   "type": "gap",
+   "text": "Italien – Italienisch – Mann: {Italiener}, Frau: {Italienerin}\nSpanien – Spanisch – Mann: {Spanier}, Frau: {Spanierin}\nÖsterreich – Deutsch – Mann: {Österreicher}, Frau: {Österreicherin}\ndie Türkei – Türkisch – Mann: {Türke}, Frau: {Türkin}\nAfghanistan – Dari, Paschtu – Mann: {Afghane}, Frau: {Afghanin}\nDeutschland – Deutsch – Mann: {Deutscher}, Frau: {Deutsche}",
+   "lines": true
+  },
+  {
+   "id": "ab-C5d",
+   "ub": "C 5d",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Welche Sprache spricht man da?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Languages often end in -isch: Polnisch, Türkisch, Spanisch, Französisch.",
+   "ruleFa": "نام زبان‌ها اغلب با isch تمام می‌شود: Polnisch، Türkisch، Spanisch، Französisch.",
+   "type": "match",
+   "pairs": [
+    [
+     "Polen",
+     "Polnisch"
+    ],
+    [
+     "Frankreich",
+     "Französisch"
+    ],
+    [
+     "Afghanistan",
+     "Dari und Paschtu"
+    ],
+    [
+     "die Türkei",
+     "Türkisch"
+    ],
+    [
+     "Spanien",
+     "Spanisch"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C6",
+   "ub": "C 6",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Personen beschreiben",
+   "h": "Lesen Sie die Notizen und beschreiben Sie die Personen.",
+   "en": "Read the notes and describe the people.",
+   "fa": "یادداشت‌ها را بخوانید و افراد را توصیف کنید.",
+   "rule": "Ihre (♀ Frau) / Seine (♂ Mann) Haare sind … Ihre/Seine Augen sind … Sie ist Engländerin. Er ist Italiener.",
+   "ruleFa": "برای زن Ihre و برای مرد Seine: Ihre Haare sind … · Er ist Italiener. · Sie ist Engländerin.",
+   "type": "gap",
+   "text": "Lena (♀ Frau): Haare braun und kurz, Augen grün, England → Ihre Haare sind {braun} und kurz. Ihre {Augen} sind grün. Sie ist {Engländerin}.\nMarco (♂ Mann): Haare schwarz, Augen braun, Italien → {Seine} Haare sind schwarz. Seine Augen sind {braun}. Er ist {Italiener}.",
+   "lines": true
+  },
+  {
+   "id": "ab-C7",
+   "ub": "C 7",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "dieser, dieses, diese",
+   "h": "Ergänzen Sie dies- im Nominativ.",
+   "en": "Fill in dies- in the nominative.",
+   "fa": "dies را در Nominativ بنویسید.",
+   "rule": "der → dieser, das → dieses, die → diese, Plural die → diese.",
+   "ruleFa": "der ← dieser، das ← dieses، die ← diese، جمع die ← diese.",
+   "type": "gap",
+   "text": "der Schal → {dieser} Schal\ndas Hemd → {dieses} Hemd\ndie Bluse → {diese} Bluse\ndie Socken (Pl.) → {diese} Socken",
+   "lines": true
+  },
+  {
+   "id": "ab-C8a",
+   "ub": "C 8a",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Das Gesicht",
+   "h": "Welcher Artikel passt?",
+   "en": "Which article fits?",
+   "fa": "کدام حرف تعریف درست است؟",
+   "rule": "der Mund, der Bauch · die Nase, die Brille · das Gesicht, das Ohr, das Lächeln (-en → das) · Plural: die Haare.",
+   "ruleFa": "der Mund، der Bauch · die Nase، die Brille · das Gesicht، das Ohr، das Lächeln · جمع: die Haare.",
+   "type": "choice",
+   "text": "[die*|der|das] Nase\n[der*|die|das] Mund\n[das*|der|die] Gesicht\n[die*|der|das] Brille\n[das*|der|die] Lächeln\n[der*|die|das] Bauch\n[das*|der|die] Ohr\n[die*|der|das] Haare (Pl.)",
+   "lines": true
+  },
+  {
+   "id": "ab-C8b",
+   "ub": "C 8b",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Dieser Film ist super!",
+   "h": "Ergänzen Sie die Form von dies- im Nominativ.",
+   "en": "Fill in the form of dies- in the nominative.",
+   "fa": "شکل dies را در Nominativ بنویسید.",
+   "rule": "dieser Mann, dieses Lächeln, diese Brille, diese Augen (Pl.).",
+   "ruleFa": "dieser Mann، dieses Lächeln، diese Brille، diese Augen جمع.",
+   "type": "gap",
+   "text": "{Diese} Brille ist ganz toll! – Das finde ich auch!\n{Dieser} Schauspieler gefällt mir! Und dir? – Mir auch!\n{Diese} Augen! Ich liebe die Frau. – Aha!? Bist du nicht verheiratet?\nSieh mal, {dieses} Kleid ist wunderschön! – Hm, die Farbe gefällt mir nicht.\nIch bin ein Fan von Lena Stern. {Dieses} Lächeln und {diese} Haare gefallen mir so!",
+   "lines": true
+  },
+  {
+   "id": "ab-C9a",
+   "ub": "C 9a",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Welcher? Dieser!",
+   "h": "Hier stehen Zahlen statt Buchstaben (4 = a, 3 = e, 1 = i, 0 = o). Schreiben Sie die Wörter richtig.",
+   "en": "Numbers stand for letters (4 = a, 3 = e, 1 = i, 0 = o). Write the words correctly.",
+   "fa": "عددها جای حرف‌ها هستند: 4 = a، 3 = e، 1 = i، 0 = o. کلمه‌ها را درست بنویسید.",
+   "rule": "Welcher/Welches/Welche …? – Dieser/Dieses/Diese … hier.",
+   "ruleFa": "Welcher، Welches، Welche …؟ – Dieser، Dieses، Diese … hier.",
+   "type": "gap",
+   "text": "D13 J4ck3 s13ht sup3r 4us! → Die {Jacke} sieht super aus!\nW3lch3? D13s3 J4ck3 h13r? → {Welche}? {Diese} Jacke hier?\nJ4, g3n4u! → Ja, {genau}!",
+   "lines": true
+  },
+  {
+   "id": "ab-C9b",
+   "ub": "C 9b",
+   "sec": "Schreiben",
+   "tag": "artikel",
+   "t": "Zwei Dialoge",
+   "h": "Schreiben Sie zwei Dialoge wie in 9a. Variieren Sie mit Mantel und T-Shirt.",
+   "en": "Write two dialogues like 9a. Vary with Mantel and T-Shirt.",
+   "fa": "دو گفت‌وگو مثل 9a بنویسید؛ با Mantel و T-Shirt.",
+   "rule": "der Mantel → Welcher? Dieser Mantel hier? · das T-Shirt → Welches? Dieses T-Shirt hier?",
+   "ruleFa": "der Mantel ← Welcher؟ Dieser Mantel hier؟ · das T-Shirt ← Welches؟ Dieses T-Shirt hier؟",
+   "type": "write",
+   "model": "Der Mantel sieht super aus! – Welcher? Dieser Mantel hier? – Ja. Das T-Shirt sieht toll aus! – Welches? Dieses T-Shirt hier? – Ja.",
+   "min": 12,
+   "max": 60,
+   "checks": [
+    [
+     "Welcher? Dieser Mantel",
+     "dieser Mantel"
+    ],
+    [
+     "Welches? Dieses T-Shirt",
+     "dieses T-Shirt"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C10",
+   "ub": "C 10",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Ein Filmstar",
+   "h": "Hier stehen Zahlen statt Buchstaben (4 = a, 3 = e, 1 = i, 0 = o). Schreiben Sie die Wörter richtig.",
+   "en": "Numbers stand for letters (4 = a, 3 = e, 1 = i, 0 = o). Write the words correctly.",
+   "fa": "عددها جای حرف‌ها هستند: 4 = a، 3 = e، 1 = i، 0 = o. کلمه‌ها را درست بنویسید.",
+   "rule": "4 = a, 3 = e, 1 = i, 0 = o. Nouns with a capital letter.",
+   "ruleFa": "4 یعنی a، 3 یعنی e، 1 یعنی i، 0 یعنی o. اسم‌ها با حرف بزرگ.",
+   "type": "gap",
+   "text": "L3n4 St3rn ist 1990 in Wien g3b0r3n. → Lena Stern ist 1990 in Wien {geboren}.\nIhr3 Mutt3r ist S4ng3r1n. → Ihre Mutter ist {Sängerin}.\nL3n4 ist F1lmst4r und spielt auch Th34t3r. → Lena ist {Filmstar} und spielt auch {Theater}.\nSie hat bl0nd3 H44r3 und gr4u3 4ug3n. → Sie hat blonde {Haare} und graue {Augen}.",
+   "lines": true
+  },
+  {
+   "id": "ab-C11",
+   "ub": "C 11",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Wer ist es?",
+   "h": "Sortieren Sie die Fragen.",
+   "en": "Put the questions in order.",
+   "fa": "سوال‌ها را مرتب کنید.",
+   "rule": "Ja/Nein-Frage: verb in position 1: Ist es …? Sind seine Haare …?",
+   "ruleFa": "سوال بله و نه: فعل در جای اول: Ist es …؟ Sind seine Haare …؟",
+   "type": "build",
+   "items": [
+    [
+     "ein Mann / ist / es",
+     "Ist es ein Mann"
+    ],
+    [
+     "schwarz / sind / seine Haare",
+     "Sind seine Haare schwarz"
+    ],
+    [
+     "braun / seine Augen / sind",
+     "Sind seine Augen braun"
+    ],
+    [
+     "eine Brille / er / trägt",
+     "Trägt er eine Brille"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C12a",
+   "ub": "C 12a",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Beschreiben Sie Omid",
+   "h": "Omid: 25 Jahre, aus Afghanistan, Haare schwarz und kurz, Augen braun, Brille. Beschreiben Sie ihn.",
+   "en": "Omid: 25, from Afghanistan, short black hair, brown eyes, glasses. Describe him.",
+   "fa": "امید: ۲۵ ساله، از افغانستان، موی سیاه و کوتاه، چشم قهوه‌ای، عینک. او را توصیف کنید.",
+   "rule": "Das ist … Er ist … Jahre alt. Seine Haare sind … Seine Augen sind … Er trägt …",
+   "ruleFa": "Das ist … Er ist … Jahre alt. Seine Haare sind … Seine Augen sind … Er trägt …",
+   "type": "write",
+   "model": "Das ist Omid. Er ist 25 Jahre alt und kommt aus Afghanistan. Seine Haare sind schwarz und kurz. Seine Augen sind braun. Er trägt eine Brille.",
+   "min": 15,
+   "max": 60,
+   "checks": [
+    [
+     "Seine Haare",
+     "seine Haare"
+    ],
+    [
+     "Seine Augen",
+     "seine Augen"
+    ],
+    [
+     "Brille",
+     "Brille"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C12b",
+   "ub": "C 12b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Mein bester Freund / Meine beste Freundin",
+   "h": "Schreiben Sie einen Text über Ihre beste Freundin oder Ihren besten Freund: Name, Herkunft, Aussehen. Fünf Sätze.",
+   "en": "Write about your best friend: name, origin, appearance. Five sentences.",
+   "fa": "دربارهٔ بهترین دوستتان بنویسید: نام، اهل کجا، ظاهر. پنج جمله.",
+   "rule": "Meine beste Freundin heißt … Sie kommt aus … Ihre Haare sind … · Mein bester Freund … Seine …",
+   "ruleFa": "Meine beste Freundin heißt … Sie kommt aus … Ihre Haare sind … · Mein bester Freund … Seine …",
+   "type": "write",
+   "model": "Mein bester Freund heißt Jonas. Er kommt aus Hamburg. Seine Haare sind blond und lang. Seine Augen sind blau. Er trägt gerne Turnschuhe.",
+   "min": 20,
+   "max": 80,
+   "checks": [
+    [
+     "heißt",
+     "\\bheißt\\b"
+    ],
+    [
+     "kommt aus",
+     "kommt aus"
+    ],
+    [
+     "Haare / Augen",
+     "(Haare|Augen)"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D1a",
+   "ub": "D 1a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Wer ist das?",
+   "h": "Lesen Sie und raten Sie.",
+   "en": "Read and guess.",
+   "fa": "بخوانید و حدس بزنید.",
+   "rule": "Ist … geboren (Perfekt with sein). bekannt = famous.",
+   "ruleFa": "ist … geboren با sein ساخته می‌شود. bekannt یعنی مشهور.",
+   "type": "choice",
+   "text": "Mein Lieblingsstar ist kein Schauspieler, er ist Physiker. Er ist 1879 in Ulm geboren und hat 1921 den Nobelpreis bekommen. Auf vielen Fotos hat er weiße, lange Haare. Seine bekannteste Formel: E = mc².\nEr heißt [Albert Einstein*|Wolfgang Amadeus Mozart|Johann Wolfgang von Goethe].\nEr ist in [Ulm*|Wien|Berlin] geboren.\nSeine Haare sind auf vielen Fotos [weiß*|schwarz|blond].",
+   "lines": true
+  },
+  {
+   "id": "ab-D1b",
+   "ub": "D 1b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Ein Rate-Text",
+   "h": "Schreiben Sie einen Rate-Text über Ihren Lieblingsstar wie in 1a. Den Namen schreiben Sie nicht.",
+   "en": "Write a guessing text about your favourite star like 1a. Don't write the name.",
+   "fa": "یک متن حدسی دربارهٔ ستارهٔ محبوبتان مثل 1a بنویسید. اسم را ننویسید.",
+   "rule": "Mein Lieblingsstar ist … Er/Sie ist … in … geboren. Er/Sie hat … Haare.",
+   "ruleFa": "Mein Lieblingsstar ist … Er یا Sie ist … in … geboren. Er یا Sie hat … Haare.",
+   "type": "write",
+   "model": "Mein Lieblingsstar ist Sängerin. Sie ist 1989 in Amerika geboren. Sie hat blonde Haare und blaue Augen. Sie singt sehr gut.",
+   "min": 12,
+   "max": 60,
+   "checks": [
+    [
+     "Lieblingsstar",
+     "Lieblingsstar"
+    ],
+    [
+     "geboren",
+     "\\bgeboren\\b"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D2a",
+   "ub": "D 2a",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Schmuck und Kosmetik",
+   "h": "Sortieren Sie die Silben und schreiben Sie das Wort mit Artikel.",
+   "en": "Put the syllables in order and write the word with its article.",
+   "fa": "هجاها را مرتب کنید و کلمه را با حرف تعریف بنویسید.",
+   "rule": "die Creme, das Parfüm, die Kette, der Ring, die Ohrringe (Pl.), der Schmuck.",
+   "ruleFa": "die Creme، das Parfüm، die Kette، der Ring، die Ohrringe جمع، der Schmuck.",
+   "type": "gap",
+   "text": "me – Cre → {die Creme}\nfüm – Par → {das Parfüm}\nte – Ket → {die Kette}\nng – Ri → {der Ring}\nrin – ge – Ohr → {die Ohrringe}\nmuck – Sch → {der Schmuck}",
+   "lines": true
+  },
+  {
+   "id": "ab-D2b",
+   "ub": "D 2b",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Adjektive in der Schlange",
+   "h": "Finden Sie die fünf Adjektive und schreiben Sie sie: xkschönqwhässlichpteuerzzbilligmrlangweiligt",
+   "en": "Find the five adjectives and write them: xkschönqwhässlichpteuerzzbilligmrlangweiligt",
+   "fa": "پنج صفت را پیدا کنید و بنویسید: xkschönqwhässlichpteuerzzbilligmrlangweiligt",
+   "rule": "schön ↔ hässlich, teuer ↔ billig, langweilig ↔ interessant.",
+   "ruleFa": "schön در برابر hässlich، teuer در برابر billig، langweilig در برابر interessant.",
+   "type": "gap",
+   "text": "1 {schön}\n2 {hässlich}\n3 {teuer}\n4 {billig}\n5 {langweilig}",
+   "lines": true
+  },
+  {
+   "id": "ab-D2c",
+   "ub": "D 2c",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "empfehlen",
+   "h": "Ergänzen Sie die Formen von empfehlen.",
+   "en": "Fill in the forms of empfehlen.",
+   "fa": "شکل‌های empfehlen را بنویسید.",
+   "rule": "empfehlen: e → ie in du and er/es/sie: du empfiehlst, er empfiehlt.",
+   "ruleFa": "empfehlen: در du و er، e به ie تبدیل می‌شود: du empfiehlst، er empfiehlt.",
+   "type": "gap",
+   "text": "ich {empfehle}\ndu empfiehlst\ner/es/sie {empfiehlt}\nwir {empfehlen}\nihr {empfehlt}\nsie/Sie {empfehlen}",
+   "lines": true
+  },
+  {
+   "id": "ab-D2d",
+   "ub": "D 2d",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Was empfiehlst du?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "ich empfehle, du empfiehlst, er empfiehlt, wir empfehlen, ihr empfehlt, sie empfehlen.",
+   "ruleFa": "ich empfehle، du empfiehlst، er empfiehlt، wir empfehlen، ihr empfehlt، sie empfehlen.",
+   "type": "gap",
+   "text": "Lena {empfiehlt} den Flohmarkt am Hafen.\nUnd was {empfiehlst} du?\nWir {empfehlen} dieses Café.\n{Empfehlt} ihr das Kaufhaus am Bahnhof?\nOmid und Sara {empfehlen} den Laden in der Lindenstraße.\nIch {empfehle} dir die Pizza.",
+   "lines": true
+  },
+  {
+   "id": "ab-D3a",
+   "ub": "D 3a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Einkaufstipps",
+   "h": "Lesen Sie den Text. Was ist richtig?",
+   "en": "Read the text. What is right?",
+   "fa": "متن را بخوانید. کدام درست است؟",
+   "rule": "einkaufen = to shop, der Flohmarkt = flea market, das Outlet-Center = outlet with cheap brands.",
+   "ruleFa": "einkaufen یعنی خرید کردن، der Flohmarkt یعنی بازار کهنه‌فروشی، das Outlet-Center مرکز خرید ارزان.",
+   "type": "choice",
+   "text": "Mia kauft sehr gerne ein. Sie empfiehlt eine kleine Boutique in der Lindenstraße: Dort gibt es schöne Ketten und Ringe. Jonas findet Einkaufen schrecklich! Seine Schuhe kauft er im Internet. Herr Wolf und seine Frau fahren einmal im Jahr ins Outlet-Center. Sara mag Flohmärkte: Dort findet sie wirklich alles.\nMia kauft [sehr gerne*|nicht gerne] ein.\nIn der Boutique gibt es [Ketten und Ringe*|Schuhe und Jacken].\nJonas kauft seine Schuhe [im Internet*|auf dem Flohmarkt].\nHerr Wolf fährt [einmal im Jahr*|jede Woche] ins Outlet-Center.\nSara findet auf dem Flohmarkt [alles*|nichts].",
+   "lines": true
+  },
+  {
+   "id": "ab-D3b",
+   "ub": "D 3b",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wohin? (Akkusativ)",
+   "h": "Ergänzen Sie Präposition und Artikel im Akkusativ.",
+   "en": "Fill in preposition and article in the accusative.",
+   "fa": "حرف اضافه و حرف تعریف را در Akkusativ بنویسید.",
+   "rule": "Wohin? + Akkusativ: in die Stadt, auf den Flohmarkt, ins (= in das) Outlet-Center.",
+   "ruleFa": "Wohin؟ با Akkusativ: in die Stadt، auf den Flohmarkt، ins یعنی in das Outlet-Center.",
+   "type": "gap",
+   "text": "Mia: Meine Freundin und ich gehen gerne {in die} Stadt. (die Stadt)\nSara: Am Samstag gehe ich {auf den} Flohmarkt. (der Flohmarkt)\nHerr Wolf: Meine Frau und ich fahren einmal im Jahr {ins} Outlet-Center. (das Outlet-Center)",
+   "lines": true
+  },
+  {
+   "id": "ab-D3c",
+   "ub": "D 3c",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wo? (Dativ)",
+   "h": "Ergänzen Sie Präposition und Artikel im Dativ.",
+   "en": "Fill in preposition and article in the dative.",
+   "fa": "حرف اضافه و حرف تعریف را در Dativ بنویسید.",
+   "rule": "Wo? + Dativ: im (= in dem) Internet, in der Straße, auf dem Flohmarkt, in der Nähe von …",
+   "ruleFa": "Wo؟ با Dativ: im یعنی in dem Internet، in der Straße، auf dem Flohmarkt، in der Nähe von …",
+   "type": "gap",
+   "text": "Jonas: Schuhe kaufe ich {im} Internet. (das Internet)\nMia: Die Boutique {in der} Lindenstraße gefällt mir sehr. (die Lindenstraße)\nSara: {Auf dem} Flohmarkt finde ich wirklich alles. (der Flohmarkt)\nHerr Wolf: Ein Outlet-Center gibt es {in der} Nähe von Hamburg. (die Nähe)",
+   "lines": true
+  },
+  {
+   "id": "ab-D4",
+   "ub": "D 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Kosmetik oder Schmuck?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "die Kosmetik: die Creme, das Parfüm, der Lippenstift. der Schmuck: der Ring, die Kette, der Ohrring.",
+   "ruleFa": "die Kosmetik: die Creme، das Parfüm، der Lippenstift. der Schmuck: der Ring، die Kette، der Ohrring.",
+   "type": "choice",
+   "text": "die Creme [Kosmetik*|Schmuck]\nder Ring [Schmuck*|Kosmetik]\nder Ohrring [Schmuck*|Kosmetik]\ndas Parfüm [Kosmetik*|Schmuck]\ndie Kette [Schmuck*|Kosmetik]\nder Lippenstift [Kosmetik*|Schmuck]",
+   "lines": true
+  },
+  {
+   "id": "ab-D5",
+   "ub": "D 5",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Welch- und der Artikel",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Akkusativ: der → welchen, das → welches, die → welche, Plural → welche.",
+   "ruleFa": "Akkusativ: der ← welchen، das ← welches، die ← welche، جمع ← welche.",
+   "type": "match",
+   "pairs": [
+    [
+     "der Laptop",
+     "Welchen Laptop nehmen wir?"
+    ],
+    [
+     "das Fahrrad",
+     "Welches Fahrrad empfehlen Sie?"
+    ],
+    [
+     "die Uhr",
+     "Welche Uhr möchtest du?"
+    ],
+    [
+     "die Ohrringe (Pl.)",
+     "Welche Ohrringe kaufst du?"
+    ],
+    [
+     "der Supermarkt",
+     "Welchen Supermarkt empfehlt ihr?"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D6a",
+   "ub": "D 6a",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "welch- im Akkusativ",
+   "h": "Ergänzen Sie welch- im Akkusativ.",
+   "en": "Fill in welch- in the accusative.",
+   "fa": "welch را در Akkusativ بنویسید.",
+   "rule": "welchen (der), welches (das), welche (die, Plural).",
+   "ruleFa": "welchen برای der، welches برای das، welche برای die و جمع.",
+   "type": "gap",
+   "text": "{Welche} Bäckerei empfehlen Sie? – Die Bäckerei am Marktplatz.\n{Welches} Café findest du gut? – Das Café Rosa.\n{Welchen} Flohmarkt kannst du empfehlen? – Den Flohmarkt am Hafen.\n{Welche} Schuhe nimmst du? – Die Schuhe hier.\n{Welches} Kleid kaufen wir? – Das grüne Kleid.\n{Welchen} Schal möchten Sie? – Den Schal hier, er ist so weich.",
+   "lines": true
+  },
+  {
+   "id": "ab-D6b",
+   "ub": "D 6b",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Fragen mit welch-",
+   "h": "Bilden Sie Fragen mit welch-.",
+   "en": "Make questions with welch-.",
+   "fa": "با welch سوال بسازید.",
+   "rule": "Welchen (der) / Welches (das) / Welche (die, Pl.) + noun + verb + subject?",
+   "ruleFa": "Welchen برای der، Welches برای das، Welche برای die و جمع + اسم + فعل + فاعل؟",
+   "type": "build",
+   "items": [
+    [
+     "der Fernseher / empfehlen / Sie",
+     "Welchen Fernseher empfehlen Sie"
+    ],
+    [
+     "die Lampe / kaufen / du",
+     "Welche Lampe kaufst du"
+    ],
+    [
+     "das Handy / nehmen / wir",
+     "Welches Handy nehmen wir"
+    ],
+    [
+     "der Mantel / möchten / du",
+     "Welchen Mantel möchtest du"
+    ],
+    [
+     "die Stiefel (Pl.) / gut finden / er",
+     "Welche Stiefel findet er gut"
+    ],
+    [
+     "das Restaurant / mögen / ihr",
+     "Welches Restaurant mögt ihr"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D7",
+   "ub": "D 7",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Die Endungen",
+   "h": "Welche Endung ist richtig?",
+   "en": "Which ending is right?",
+   "fa": "کدام پسوند درست است؟",
+   "rule": "Akkusativ der: welchen/diesen · das: welches/dieses · die, Pl.: welche/diese.",
+   "ruleFa": "Akkusativ برای der: welchen و diesen · das: welches و dieses · die و جمع: welche و diese.",
+   "type": "choice",
+   "text": "Welch[en*|er] Schal trägst du gerne? – Dies[en*|er] Schal hier.\nWelch[es*|en] Hemd ziehst du an? – Dies[es*|en] Hemd hier.\nWelch[e*|en] Bluse kaufst du? – Dies[e*|es] Bluse in Rot.",
+   "lines": true
+  },
+  {
+   "id": "ab-D8",
+   "ub": "D 8",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Welchen? Diesen!",
+   "h": "Ergänzen Sie welch- und dies- im Akkusativ.",
+   "en": "Fill in welch- and dies- in the accusative.",
+   "fa": "welch و dies را در Akkusativ بنویسید.",
+   "rule": "welchen – diesen (der), welches – dieses (das), welche – diese (die, Pl.).",
+   "ruleFa": "welchen و diesen برای der، welches و dieses برای das، welche و diese برای die و جمع.",
+   "type": "gap",
+   "text": "{Welchen} Schal findest du besser? – {Diesen} Schal hier!\n{Welche} Bluse kaufe ich jetzt? – {Diese} Bluse hier!\n{Welches} Kleid möchten Sie? – {Dieses} Kleid hier!\n{Welche} Socken nimmst du? – {Diese} Socken hier!",
+   "lines": true
+  },
+  {
+   "id": "ab-D9a",
+   "ub": "D 9a",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "der, welch-, dies-",
+   "h": "Ergänzen Sie im Akkusativ.",
+   "en": "Fill in the accusative.",
+   "fa": "در Akkusativ بنویسید.",
+   "rule": "den – welchen – diesen · das – welches – dieses · die – welche – diese.",
+   "ruleFa": "den – welchen – diesen · das – welches – dieses · die – welche – diese.",
+   "type": "gap",
+   "text": "Kann ich {den} Laptop nehmen? – {Welchen} Laptop? – {Diesen} Laptop hier.\nDarf ich {die} Uhr kaufen? – {Welche} Uhr denn? – {Diese} Uhr hier.\nMieten wir {das} Haus? – {Welches} Haus denn? – Na, {dieses} Haus hier.",
+   "lines": true
+  },
+  {
+   "id": "ab-D9b",
+   "ub": "D 9b",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Was empfehlt ihr?",
+   "h": "Schreiben Sie Fragen mit welch- und empfehlen.",
+   "en": "Write questions with welch- and empfehlen.",
+   "fa": "با welch و empfehlen سوال بنویسید.",
+   "rule": "Ich lese gerne. Welches Buch empfiehlst du? (empfehlen: du empfiehlst, ihr empfehlt, Sie empfehlen)",
+   "ruleFa": "Ich lese gerne. Welches Buch empfiehlst du؟ برای du empfiehlst، برای ihr empfehlt، برای Sie empfehlen.",
+   "type": "build",
+   "items": [
+    [
+     "Ich lese gerne. (das Buch / du)",
+     "Welches Buch empfiehlst du"
+    ],
+    [
+     "Morgen hat mein Bruder Geburtstag. (das Parfüm / Sie)",
+     "Welches Parfüm empfehlen Sie"
+    ],
+    [
+     "Ich brauche ein Fahrrad. (der Laden / ihr)",
+     "Welchen Laden empfehlt ihr"
+    ],
+    [
+     "Es ist so kalt! (die Jacke / du)",
+     "Welche Jacke empfiehlst du"
+    ],
+    [
+     "Ich gehe heute an den Strand. (die Creme / Sie)",
+     "Welche Creme empfehlen Sie"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D10a",
+   "ub": "D 10a",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Wie muss ein Freund sein?",
+   "h": "Ergänzen Sie die Vokale und schreiben Sie das Wort.",
+   "en": "Add the vowels and write the word.",
+   "fa": "حرف‌های صدادار را اضافه کنید و کلمه را بنویسید.",
+   "rule": "☺ nett, freundlich, sympathisch, lustig, interessant · ☹ schrecklich, langweilig, laut.",
+   "ruleFa": "☺ nett، freundlich، sympathisch، lustig، interessant · ☹ schrecklich، langweilig، laut.",
+   "type": "gap",
+   "text": "n_tt → {nett}\nfr__ndl_ch → {freundlich}\nsymp_th_sch → {sympathisch}\nl_st_g → {lustig}\n_nt_r_ss_nt → {interessant}\nl_ngw__l_g → {langweilig}\nl__t → {laut}",
+   "lines": true
+  },
+  {
+   "id": "ab-D10b",
+   "ub": "D 10b",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Wie findest du …?",
+   "h": "Sortieren Sie und schreiben Sie die Fragen. Setzen Sie finden in die richtige Form.",
+   "en": "Put in order and write the questions. Put finden in the right form.",
+   "fa": "مرتب کنید و سوال بنویسید. finden را در شکل درست بیاورید.",
+   "rule": "finden: du findest, Sie finden, ihr findet. Wen findest du …? (Akkusativ)",
+   "ruleFa": "finden: du findest، Sie finden، ihr findet. Wen findest du …؟ با Akkusativ.",
+   "type": "build",
+   "items": [
+    [
+     "finden / Wen / langweilig / du",
+     "Wen findest du langweilig"
+    ],
+    [
+     "Wen / finden / sympathisch / Sie",
+     "Wen finden Sie sympathisch"
+    ],
+    [
+     "Sie / Jonas / freundlich / finden",
+     "Finden Sie Jonas freundlich"
+    ],
+    [
+     "ihr / Wie / Lena / finden",
+     "Wie findet ihr Lena"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D10c",
+   "ub": "D 10c",
+   "sec": "Sprechen",
+   "tag": "fragen",
+   "t": "Die Antworten",
+   "h": "Welche Antwort passt zu den Fragen aus 10b?",
+   "en": "Which answer fits the questions from 10b?",
+   "fa": "کدام جواب با سوال‌های 10b جور است؟",
+   "rule": "Wen …? → a person · Finden Sie …? → ja/nein · Wie …? → an adjective.",
+   "ruleFa": "Wen …؟ ← یک شخص · Finden Sie …؟ ← بله یا نه · Wie …؟ ← یک صفت.",
+   "type": "match",
+   "pairs": [
+    [
+     "Wen findest du langweilig?",
+     "Herrn Bauer. Er erzählt immer das Gleiche."
+    ],
+    [
+     "Wen finden Sie sympathisch?",
+     "Frau Keller. Ich mag sie einfach."
+    ],
+    [
+     "Finden Sie Jonas freundlich?",
+     "Eigentlich nicht."
+    ],
+    [
+     "Wie findet ihr Lena?",
+     "Wir finden sie super!"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D11",
+   "ub": "D 11",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was passt nicht?",
+   "h": "Welches Wort passt nicht?",
+   "en": "Which word doesn't fit?",
+   "fa": "کدام کلمه جور نیست؟",
+   "rule": "Check the meaning: people are nett/lustig (not teuer); you wear Schmuck (not Lächeln) …",
+   "ruleFa": "به معنی دقت کنید: آدم‌ها nett یا lustig هستند نه teuer؛ Schmuck می‌پوشند نه Lächeln …",
+   "type": "choice",
+   "text": "Mein Freund Omid ist [teuer*|nett|lustig].\nSara trägt gerne [Lächeln*|Ketten|Ringe].\nLenas Haare sind [freundlich*|blond|lang].\nHerr Wolf trägt oft [Größen*|Anzüge|Hemden].\nMia kauft gerne im [Büro*|Kaufhaus|Schuhgeschäft] ein.\nWir mögen Frau Keller. Sie ist [schrecklich*|lustig|sympathisch].",
+   "lines": true
+  },
+  {
+   "id": "ab-D12",
+   "ub": "D 12",
+   "sec": "Hören",
+   "tag": "schreiben",
+   "t": "Diktat: Auf dem Flohmarkt",
+   "h": "Hören Sie und schreiben Sie die Sätze.",
+   "en": "Listen and write the sentences.",
+   "fa": "گوش کنید و جمله‌ها را بنویسید.",
+   "rule": "Nouns with a capital letter: Flohmarkt, Preise, Kleidung. welch-/dies- with the right ending.",
+   "ruleFa": "اسم‌ها با حرف بزرگ: Flohmarkt، Preise، Kleidung. welch و dies با پسوند درست.",
+   "type": "dict",
+   "items": [
+    "Ich gehe jeden Samstag auf den Flohmarkt.",
+    "Die Preise hier sind wirklich gut.",
+    "Es gibt alte Bücher, Schmuck und Kleidung.",
+    "Welchen Schal findest du schöner?",
+    "Diesen Schal hier, er ist ganz weich."
+   ]
+  }
+ ]
 }
