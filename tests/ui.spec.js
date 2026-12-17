@@ -272,6 +272,31 @@ for (const n of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) test(`Arbeitsbuch tab: 
   expect(errors).toEqual([]);
 });
 
+for (const n of [1]) test(`Arbeitsbuch tab: every A2 Lektion ${n} AB exercise can be solved to 100%`, async ({ page, isMobile }) => {
+  test.skip(isMobile, "desktop is enough for the content check");
+  test.setTimeout(240000);
+  const errors = await open(page, { hash: "uebungen", state: { ch: n }, book: "stw-a2", key: "stwa2" });
+  await expect(page.locator("#chsel")).toHaveValue(String(n));
+  await page.locator('#extab [data-tab="ab"]').click();
+  const ab = await page.evaluate(n => NW.ch[n].ab.map(e => ({ id: e.id, type: e.type, model: e.model, items: e.items })), n);
+  expect(ab.length).toBeGreaterThan(50);
+  const bad = [];
+  for (const e of ab) {
+    await page.locator(`#exnav [data-e="${e.id}"]`).click();
+    const box = page.locator("#exbox");
+    if (e.type === "build") {
+      for (let k = 0; k < e.items.length; k++)
+        for (const w of e.items[k][1].split(" ")) await box.locator(`[data-p="${k}"] button`).filter({ hasText: new RegExp(`^${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`) }).first().click();
+    } else if (e.type === "write") await box.locator("textarea").fill(e.model);
+    else if (e.type !== "repeat") await box.locator('[data-x="sol"]').click();
+    await box.locator('[data-x="chk"]').click();
+    const r = await box.locator(".result").textContent();
+    if (!/100%/.test(r)) bad.push(`${e.id}: ${r}`);
+  }
+  expect(bad).toEqual([]);
+  expect(errors).toEqual([]);
+});
+
 test("choosing a book works even when the link names another book (?b=)", async ({ page }) => {
   await page.addInitScript(() => { if (!sessionStorage.getItem("seeded")) { localStorage.clear(); localStorage.setItem("lb-onb", "1"); sessionStorage.setItem("seeded", "1"); } });
   await page.goto("/?b=stw-a1#uebungen");

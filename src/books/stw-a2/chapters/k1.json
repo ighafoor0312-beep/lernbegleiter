@@ -2219,5 +2219,1377 @@
     ]
    }
   ]
- }
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Freut mich sehr."
+  ],
+  [
+   "B",
+   "In die weite Welt"
+  ],
+  [
+   "C",
+   "Warum Deutsch?"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1",
+   "ub": "Starten wir! 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Internationale Wörter",
+   "h": "Wie heißt das Wort auf Deutsch? Schreiben Sie.",
+   "en": "What is the word in German? Write.",
+   "fa": "این کلمه به آلمانی چه می‌شود؟ بنویسید.",
+   "rule": "Many international words are almost the same in German: the spelling changes a little (ph → f, c → k/z) and nouns have a capital letter.",
+   "ruleFa": "بسیاری از کلمه‌های بین‌المللی در آلمانی تقریباً یکی هستند: املا کمی فرق می‌کند، مثلاً ph به f و c به k یا z، و اسم‌ها با حرف بزرگ نوشته می‌شوند.",
+   "type": "gap",
+   "text": "global → {global}\ninternational → {international}\nphoto → das {Foto}\nmusic → die {Musik}\ntelephone → das {Telefon}\ncafé → das {Café}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2a",
+   "ub": "Starten wir! 2a",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Zahlen statt Buchstaben",
+   "h": "Hier stehen Zahlen statt Buchstaben (4 = a, 3 = e, 1 = i, 0 = o). Schreiben Sie richtig.",
+   "en": "Here numbers stand for letters (4 = a, 3 = e, 1 = i, 0 = o). Write correctly.",
+   "fa": "اینجا عددها جای حرف‌ها هستند: 4 = a، 3 = e، 1 = i، 0 = o. درست بنویسید.",
+   "rule": "4 = a, 3 = e, 1 = i, 0 = o. Nouns and names start with a capital letter.",
+   "ruleFa": "4 یعنی a، 3 یعنی e، 1 یعنی i، 0 یعنی o. اسم‌ها و نام‌ها با حرف بزرگ شروع می‌شوند.",
+   "type": "gap",
+   "text": "H4ll0, 0m1d! → {Hallo}, Omid!\nGut3n M0rg3n! → Guten {Morgen}!\nW13 g3ht's? → {Wie} geht's?\nD4nk3, sup3r! → {Danke}, super!",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2b",
+   "ub": "Starten wir! 2b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Satzzeichen und große Buchstaben",
+   "h": "Welcher Satz ist richtig geschrieben?",
+   "en": "Which sentence is written correctly?",
+   "fa": "کدام جمله درست نوشته شده است؟",
+   "rule": "Capital letter at the start and for names; a statement ends with a full stop, a question with ?",
+   "ruleFa": "اول جمله و نام‌ها با حرف بزرگ؛ جملهٔ خبری با نقطه و سوال با علامت سوال تمام می‌شود.",
+   "type": "choice",
+   "text": "meinnameistomid → [Mein Name ist Omid.*|mein Name ist omid.|Mein Name ist Omid?]\nundwieheißtdu → [Und wie heißt du?*|Und wie heißt du.|und wie heißt Du?]\nichheißelena → [Ich heiße Lena.*|ich heiße lena?|Ich heiße Lena?]",
+   "lines": true
+  },
+  {
+   "id": "ab-A1",
+   "ub": "A 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wo liegt die Stadt?",
+   "h": "In welchem Land liegt die Stadt?",
+   "en": "In which country is the city?",
+   "fa": "این شهر در کدام کشور است؟",
+   "rule": "D-A-CH = Deutschland, Österreich (A) und die Schweiz (CH). Note: in der Schweiz (with article).",
+   "ruleFa": "D-A-CH یعنی آلمان، اتریش و سوئیس. دقت کنید: in der Schweiz با حرف تعریف.",
+   "type": "choice",
+   "text": "Graz liegt in [Österreich*|Deutschland|der Schweiz].\nBasel liegt in [der Schweiz*|Österreich|Deutschland].\nKöln liegt in [Deutschland*|der Schweiz|Österreich].\nSalzburg liegt in [Österreich*|Deutschland|der Schweiz].\nDresden liegt in [Deutschland*|Österreich|der Schweiz].\nMadrid liegt [nicht in D-A-CH*|in Deutschland|in Österreich].",
+   "lines": true
+  },
+  {
+   "id": "ab-A2",
+   "ub": "A 2",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Wen kennen Sie schon?",
+   "h": "Wen kennen Sie schon in Ihrem Deutschkurs, wen noch nicht? Schreiben Sie zwei Sätze.",
+   "en": "Whom do you already know in your German course, and whom not yet? Write two sentences.",
+   "fa": "چه کسی را در کلاس آلمانی‌تان می‌شناسید و چه کسی را هنوز نه؟ دو جمله بنویسید.",
+   "rule": "Ich kenne schon … · Ich kenne … noch nicht.",
+   "ruleFa": "Ich kenne schon … · Ich kenne … noch nicht.",
+   "type": "write",
+   "model": "Ich kenne schon Sara und Omid. Ich kenne Herrn Wolf noch nicht.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "schon",
+     "\\bschon\\b"
+    ],
+    [
+     "noch nicht",
+     "noch nicht"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A3",
+   "ub": "A 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wiedersehen im Kurs",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Feste Wendungen: Freut mich sehr. · Lange nicht gesehen! · Wie geht's dir denn?",
+   "ruleFa": "عبارت‌های ثابت: Freut mich sehr. · Lange nicht gesehen! · Wie geht's dir denn?",
+   "type": "match",
+   "pairs": [
+    [
+     "Freut",
+     "mich sehr."
+    ],
+    [
+     "Lange nicht",
+     "gesehen!"
+    ],
+    [
+     "Wie lange bist du",
+     "schon in Wien?"
+    ],
+    [
+     "Sprichst du",
+     "auch Englisch?"
+    ],
+    [
+     "Schön, dich",
+     "zu sehen!"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A4",
+   "ub": "A 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Sätze zum Auswendiglernen",
+   "h": "Was passt zusammen? Englisch und Deutsch.",
+   "en": "Match English and German.",
+   "fa": "انگلیسی و آلمانی را به هم وصل کنید.",
+   "rule": "Such phrases are not translated word for word: learn them by heart.",
+   "ruleFa": "این عبارت‌ها کلمه به کلمه ترجمه نمی‌شوند؛ آن‌ها را حفظ کنید.",
+   "type": "match",
+   "pairs": [
+    [
+     "How are you?",
+     "Wie geht's dir denn?"
+    ],
+    [
+     "Long time no see.",
+     "Lange nicht gesehen!"
+    ],
+    [
+     "Nice to meet you.",
+     "Freut mich sehr."
+    ],
+    [
+     "See you soon.",
+     "Bis bald!"
+    ],
+    [
+     "Have a nice day.",
+     "Schönen Tag noch!"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A5",
+   "ub": "A 5",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Hallo, wie geht's?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Wie geht's dir? – Gut. Und dir? · Lange nicht gesehen!",
+   "ruleFa": "Wie geht's dir؟ – Gut. Und dir؟ · Lange nicht gesehen!",
+   "type": "gap",
+   "text": "Omid: Hallo, Sara. {Wie geht's} dir denn?\nSara: Hi, Omid. Danke, gut. Und {dir}?\nOmid: Auch {gut}, danke.\nLena: Hallo, Jonas! Lange nicht {gesehen}!",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A6a",
+   "ub": "A 6a",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Personalpronomen im Dativ",
+   "h": "Ergänzen Sie die Personalpronomen im Dativ.",
+   "en": "Fill in the personal pronouns in the dative.",
+   "fa": "ضمیرهای شخصی را در حالت Dativ بنویسید.",
+   "rule": "ich → mir, du → dir, er/es → ihm, sie → ihr, wir → uns, ihr → euch, sie/Sie → ihnen/Ihnen.",
+   "ruleFa": "ich ← mir، du ← dir، er و es ← ihm، sie ← ihr، wir ← uns، ihr ← euch، sie و Sie ← ihnen و Ihnen.",
+   "type": "gap",
+   "text": "du → {dir}\ner → {ihm}\nes → {ihm}\nsie (Lena) → {ihr}\nwir → {uns}\nihr → {euch}\nSie (höflich) → {Ihnen}",
+   "lines": true
+  },
+  {
+   "id": "ab-A6b",
+   "ub": "A 6b",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Verben mit Dativ",
+   "h": "Steht das Verb mit dem Dativ oder dem Akkusativ?",
+   "en": "Does the verb take the dative or the accusative?",
+   "fa": "این فعل با Dativ می‌آید یا با Akkusativ؟",
+   "rule": "+ Dativ: gefallen, helfen, gehören, schmecken, danken. + Akkusativ: lieben, haben, brauchen, essen, trinken.",
+   "ruleFa": "با Dativ: gefallen، helfen، gehören، schmecken، danken. با Akkusativ: lieben، haben، brauchen، essen، trinken.",
+   "type": "choice",
+   "text": "helfen + [Dativ*|Akkusativ]\nbrauchen + [Akkusativ*|Dativ]\ngehören + [Dativ*|Akkusativ]\ntrinken + [Akkusativ*|Dativ]\nschmecken + [Dativ*|Akkusativ]\nlieben + [Akkusativ*|Dativ]\ndanken + [Dativ*|Akkusativ]",
+   "lines": true
+  },
+  {
+   "id": "ab-A6c",
+   "ub": "A 6c",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Gefällt dir das?",
+   "h": "Ergänzen Sie das Verb in der richtigen Form.",
+   "en": "Fill in the verb in the right form.",
+   "fa": "فعل را در شکل درست بنویسید.",
+   "rule": "The verb agrees with the thing: Das Fahrrad gefällt mir. Die Schuhe gefallen mir.",
+   "ruleFa": "فعل با چیز جور می‌شود: Das Fahrrad gefällt mir. Die Schuhe gefallen mir.",
+   "type": "gap",
+   "text": "Wie {gefällt} dir mein neues Fahrrad? (gefallen)\n{Gehört} das Handy dir? – Ja, das ist mein Handy. (gehören)\n{Schmeckt} Ihnen die Suppe? – Ja, sehr! (schmecken)\n{Hilf} mir bitte! Die Tasche ist so schwer. (helfen)\nDanke für das Buch! Ich {danke} dir. (danken)",
+   "lines": true
+  },
+  {
+   "id": "ab-A6d",
+   "ub": "A 6d",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "mir, dir, ihm …",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+   "ruleFa": "Dativ: mir، dir، ihm، ihr، ihm، uns، euch، ihnen، Ihnen.",
+   "type": "gap",
+   "text": "Kannst du {mir} helfen? (ich)\nIst das Omids Jacke? – Ja, sie gehört {ihm}. (er)\nGuten Tag, Herr Wolf, wie geht es {Ihnen}? (Sie)\nWie geht's {euch} in Hamburg? (ihr) – Danke, uns geht es gut.\nSie haben {mir} sehr geholfen. (ich)\nDie Kinder sind im Park. Es geht {ihnen} gut. (sie)\nDas Baby weint. Wir helfen {ihm}. (es)\nGehört das Auto {euch}? (ihr) – Ja, es gehört {uns}. (wir)",
+   "lines": true
+  },
+  {
+   "id": "ab-A7",
+   "ub": "A 7",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "du oder Sie?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Friends: Wie geht's dir? – Danke, gut. Und dir? · Formal: Wie geht es Ihnen? – Danke, mir geht's gut. Und Ihnen?",
+   "ruleFa": "دوستان: Wie geht's dir؟ – Und dir؟ · رسمی: Wie geht es Ihnen؟ – Danke، mir geht's gut. Und Ihnen؟",
+   "type": "choice",
+   "text": "Lena: Hi, Omid! Wie geht's [dir*|Ihnen|mir]?\nOmid: Gut, danke. Und [dir*|Ihnen|mir]?\nHerr Wolf: Guten Morgen, Frau Keller. Wie geht es [Ihnen*|dir|mir]?\nFrau Keller: Danke, [mir*|dir|Ihnen] geht es gut. Und [Ihnen*|dir|mir]?",
+   "lines": true
+  },
+  {
+   "id": "ab-A8",
+   "ub": "A 8",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Wem geht es gut?",
+   "h": "Was ist richtig? Wählen Sie.",
+   "en": "What is right? Choose.",
+   "fa": "کدام درست است؟ انتخاب کنید.",
+   "rule": "meine Eltern → ihnen, meine Schwester → ihr, mein Bruder → ihm, wir → uns, ihr → euch.",
+   "ruleFa": "meine Eltern ← ihnen، meine Schwester ← ihr، mein Bruder ← ihm، wir ← uns، ihr ← euch.",
+   "type": "choice",
+   "text": "Meine Eltern wohnen in Kabul. Wie geht es [ihnen*|euch] jetzt?\nMeine Schwester lernt Spanisch. Die Sprache gefällt [ihr*|ihm] sehr.\nMein Bruder hat einen neuen Job. Es geht [ihm*|ihr] gut.\nWir sind jetzt in Köln. Es gefällt [uns*|euch] hier. Und wie gefällt es [euch*|uns] in Bern?\nIhr habt viele Fragen? Ich kann [euch*|uns] helfen!",
+   "lines": true
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Geht's dir gut?",
+   "h": "Ergänzen Sie die Personalpronomen im Dativ.",
+   "en": "Fill in the dative pronouns.",
+   "fa": "ضمیرهای Dativ را بنویسید.",
+   "rule": "Ask the person you talk to: dir (du), euch (ihr), Ihnen (Sie).",
+   "ruleFa": "از کسی که با او حرف می‌زنید: dir برای du، euch برای ihr، Ihnen برای Sie.",
+   "type": "gap",
+   "text": "Hallo, Sara! Lange nicht gesehen! Geht's {dir} gut? – Na ja, es geht.\nHallo, Omid! Hallo, Jonas! Wie geht's {euch}? – Super, danke.\nWart ihr am Wochenende im Kino? – Ja, der Film hat {uns} sehr gefallen.\nIch verstehe die Aufgabe nicht. Kannst du {mir} helfen? – Ja, klar.\nUnd Lena und Mia? – Sie ziehen um. Ich helfe {ihnen} am Samstag.\nGuten Tag, Frau Keller. Wie geht es {Ihnen}? – Danke, gut.",
+   "lines": true
+  },
+  {
+   "id": "ab-A10",
+   "ub": "A 10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Adressdaten",
+   "h": "Was ist was? Ordnen Sie zu.",
+   "en": "What is what? Match.",
+   "fa": "کدام چیست؟ وصل کنید.",
+   "rule": "der Name, die Straße, die Postleitzahl (PLZ, 5 Ziffern), die Stadt, die Telefonnummer.",
+   "ruleFa": "der Name، die Straße، die Postleitzahl که پنج رقم دارد، die Stadt، die Telefonnummer.",
+   "type": "match",
+   "pairs": [
+    [
+     "Lena Wolf",
+     "Name"
+    ],
+    [
+     "0221 55 81 30",
+     "Telefon"
+    ],
+    [
+     "Köln",
+     "Stadt"
+    ],
+    [
+     "Rheinstraße 12",
+     "Straße"
+    ],
+    [
+     "50667",
+     "Postleitzahl"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A11",
+   "ub": "A 11",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Rätsel: Über mich",
+   "h": "Welches Wort passt? Schreiben Sie.",
+   "en": "Which word fits? Write.",
+   "fa": "کدام کلمه مناسب است؟ بنویسید.",
+   "rule": "das Hobby, das Alter, die Stadt, das Heimatland, die Sprache, die Menschen.",
+   "ruleFa": "das Hobby، das Alter، die Stadt، das Heimatland، die Sprache، die Menschen.",
+   "type": "gap",
+   "text": "Ich lese sehr gerne. Lesen ist mein {Hobby}.\nIch bin 25 Jahre alt. Das ist mein {Alter}.\nIch wohne in Graz. Graz ist meine {Stadt}.\nIch komme aus Afghanistan. Das ist mein {Heimatland}.\nIch spreche Dari. Das ist meine {Sprache}.\nIn Berlin wohnen sehr viele {Menschen}.",
+   "lines": true
+  },
+  {
+   "id": "ab-A12a",
+   "ub": "A 12a",
+   "sec": "Grammatik",
+   "tag": "negation",
+   "t": "Doch!",
+   "h": "Wählen Sie die Verneinung und die Antwort.",
+   "en": "Choose the negation and the answer.",
+   "fa": "کلمهٔ نفی و جواب را انتخاب کنید.",
+   "rule": "kein- before nouns without article, nicht for verbs/names. A negative question + yes → Doch!",
+   "ruleFa": "kein پیش از اسم بی‌حرف تعریف، nicht برای فعل و نام. سوال منفی + بله ← Doch!",
+   "type": "choice",
+   "text": "Hast du [keine*|nicht] Zeit? – [Doch*|Ja], ich habe Zeit.\nKommst du [nicht*|kein] mit ins Kino? – Doch, ich komme mit.\nIst das [nicht*|kein] dein Handy? – [Doch*|Ja], das ist mein Handy.\nHast du [kein*|nicht] Wörterbuch? – Doch, hier!\nHast du heute Zeit? – [Ja*|Doch], ich habe Zeit.",
+   "lines": true
+  },
+  {
+   "id": "ab-A12b",
+   "ub": "A 12b",
+   "sec": "Schreiben",
+   "tag": "negation",
+   "t": "Zwei Mini-Dialoge",
+   "h": "Schreiben Sie zwei Mini-Dialoge mit nicht oder kein- und der Antwort Doch.",
+   "en": "Write two mini dialogues with nicht or kein- and the answer Doch.",
+   "fa": "دو گفت‌وگوی کوتاه با nicht یا kein و جواب Doch بنویسید.",
+   "rule": "Kommst du nicht …? – Doch. · Hast du kein …? – Doch.",
+   "ruleFa": "Kommst du nicht …؟ – Doch. · Hast du kein …؟ – Doch.",
+   "type": "write",
+   "model": "Hast du keinen Hunger? – Doch. Kommst du nicht zur Party? – Doch.",
+   "min": 6,
+   "max": 40,
+   "checks": [
+    [
+     "nicht / kein-",
+     "\\b(nicht|kein\\w*)\\b"
+    ],
+    [
+     "Frage",
+     "\\?"
+    ],
+    [
+     "Doch",
+     "\\bdoch\\b"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A13a",
+   "ub": "A 13a",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "r am Wortende",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "At the end of mir, dir, wir … the r sounds like a short a. You hardly hear an r.",
+   "ruleFa": "در آخر mir، dir، wir … حرف r مثل یک a کوتاه شنیده می‌شود و تقریباً r شنیده نمی‌شود.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "Eins: dir. Zwei: vier. Drei: Tier. Vier: wir. Fünf: hier. Sechs: Bier."
+    ]
+   ],
+   "text": "1 [dir*|du]\n2 [vier*|viel]\n3 [Tier*|Tee]\n4 [wir*|wie]\n5 [hier*|hin]\n6 [Bier*|bitte]",
+   "lines": true
+  },
+  {
+   "id": "ab-A13b",
+   "ub": "A 13b",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "mir, dir, wir",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "-r at the end of a word: say a short a (mir ≈ mia).",
+   "ruleFa": "r در آخر کلمه: یک a کوتاه بگویید؛ mir تقریباً مثل mia.",
+   "type": "repeat",
+   "items": [
+    "mir",
+    "dir",
+    "ihr",
+    "wir",
+    "vier",
+    "hier",
+    "Bier",
+    "Papier",
+    "Tier"
+   ]
+  },
+  {
+   "id": "ab-B1",
+   "ub": "B 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Vorname oder Nachname?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Typical German family names often come from jobs: Weber, Fischer, Becker, Wagner …",
+   "ruleFa": "نام‌های خانوادگی رایج آلمانی اغلب از شغل‌ها می‌آیند: Weber، Fischer، Becker، Wagner …",
+   "type": "choice",
+   "text": "Weber [Nachname*|Vorname]\nOmid [Vorname*|Nachname]\nFischer [Nachname*|Vorname]\nLena [Vorname*|Nachname]\nBecker [Nachname*|Vorname]\nJonas [Vorname*|Nachname]\nHoffmann [Nachname*|Vorname]\nMia [Vorname*|Nachname]",
+   "lines": true
+  },
+  {
+   "id": "ab-B2",
+   "ub": "B 2",
+   "sec": "Wortschatz",
+   "tag": "sprechen",
+   "t": "Formell oder informell?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "formell: Sie, Herr/Frau + Nachname, Guten Tag, Auf Wiedersehen. informell: du, Vorname, Hallo/Hi, Tschüss.",
+   "ruleFa": "رسمی: Sie، Herr یا Frau با نام خانوادگی، Guten Tag، Auf Wiedersehen. غیررسمی: du، نام کوچک، Hallo یا Hi، Tschüss.",
+   "type": "choice",
+   "text": "Guten Morgen, Herr Wolf. [formell*|informell]\nHi, Lena! [informell*|formell]\nWie geht es Ihnen? [formell*|informell]\nWoher kommst du? [informell*|formell]\nBis morgen, Sara! [informell*|formell]\nAuf Wiedersehen, Frau Keller. [formell*|informell]\nWo wohnen Sie? [formell*|informell]",
+   "lines": true
+  },
+  {
+   "id": "ab-B3",
+   "ub": "B 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wer ist das?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "der Vater, die Kinderärztin, das Au-pair-Mädchen, der Student, die Lehrerin.",
+   "ruleFa": "der Vater، die Kinderärztin، das Au-pair-Mädchen، der Student، die Lehrerin.",
+   "type": "match",
+   "pairs": [
+    [
+     "Er hat zwei Kinder.",
+     "der Vater"
+    ],
+    [
+     "Sie arbeitet im Krankenhaus mit kranken Kindern.",
+     "die Kinderärztin"
+    ],
+    [
+     "Sie wohnt bei einer Gastfamilie und hilft mit den Kindern.",
+     "das Au-pair-Mädchen"
+    ],
+    [
+     "Er studiert an der Uni.",
+     "der Student"
+    ],
+    [
+     "Sie unterrichtet Deutsch.",
+     "die Lehrerin"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B4a",
+   "ub": "B 4a",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Wörter mit Artikel",
+   "h": "Ordnen Sie die Buchstaben und schreiben Sie das Wort mit Artikel.",
+   "en": "Unscramble the letters and write the word with its article.",
+   "fa": "حروف را مرتب کنید و کلمه را با حرف تعریفش بنویسید.",
+   "rule": "die Gastfamilie, der Lebenslauf, die Agentur, der Opa, die Unterkunft (-ung, -kunft, -ie → die).",
+   "ruleFa": "die Gastfamilie، der Lebenslauf، die Agentur، der Opa، die Unterkunft؛ کلمه‌های با -ung، -kunft، -ie همیشه die هستند.",
+   "type": "gap",
+   "text": "ilmaGtfaisei → {die Gastfamilie}\nnesbufLela → {der Lebenslauf}\ntAgunre → {die Agentur}\npaO → {der Opa}\nkuftnUnetr → {die Unterkunft}",
+   "lines": true
+  },
+  {
+   "id": "ab-B4b",
+   "ub": "B 4b",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Au-pair mit 60",
+   "h": "Lesen Sie den Text. Was ist richtig?",
+   "en": "Read the text. What is right?",
+   "fa": "متن را بخوانید. کدام درست است؟",
+   "rule": "der Lebenslauf = CV, die Agentur = agency, die Gastfamilie = host family, kostenlos = free.",
+   "ruleFa": "der Lebenslauf یعنی رزومه، die Agentur یعنی آژانس، die Gastfamilie یعنی خانوادهٔ میزبان، kostenlos یعنی رایگان.",
+   "type": "choice",
+   "text": "Brigitte Wolf ist 61 und Oma. Ihr Mann ist schon lange tot. Letztes Jahr hat sie im Internet eine Agentur gefunden: Sie schickt Leute über 50 als Au-pairs ins Ausland. Brigitte hat ihren Lebenslauf geschickt und jetzt wohnt sie bei einer Gastfamilie in Madrid. Sie hilft mit den zwei Kindern. Das Zimmer und das Essen sind kostenlos.\nBrigitte hat [eine Agentur*|eine Gastfamilie|einen Mann] im Internet gefunden.\nDie Agentur schickt Leute über 50 [ins Ausland*|in die Schule|nach Hause].\nBrigitte hat ihren Lebenslauf [geschickt*|geheiratet|gefeiert].\nFür das Zimmer muss sie [nichts*|viel|wenig] zahlen.",
+   "lines": true
+  },
+  {
+   "id": "ab-B4c",
+   "ub": "B 4c",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Saras Blog aus Wien",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "die Gastfamilie, die Unterkunft (Zimmer), die Verpflegung (Essen), kennenlernen, zufrieden sein.",
+   "ruleFa": "die Gastfamilie، die Unterkunft یعنی جای خواب، die Verpflegung یعنی غذا، kennenlernen، zufrieden sein.",
+   "type": "gap",
+   "text": "Seit Oktober bin ich {Au-pair} in Wien.\nMeine {Gastfamilie} ist sehr nett. Sie haben zwei Kinder und einen Hund.\nDie {Verpflegung} ist super, wir kochen oft zusammen.\nDie {Unterkunft} kostet nichts: Ich habe ein kleines Zimmer unter dem Dach.\nAm Wochenende habe ich im Café einen Studenten {kennengelernt}. Er ist nett, aber {heiraten} möchte ich noch nicht!\nIch bin hier wirklich sehr {zufrieden}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B5a",
+   "ub": "B 5a",
+   "sec": "Wortschatz",
+   "tag": "zahlen",
+   "t": "Jahreszahlen",
+   "h": "Schreiben Sie die Jahreszahlen in Ziffern.",
+   "en": "Write the years in figures.",
+   "fa": "سال‌ها را با عدد بنویسید.",
+   "rule": "Until 1999: neunzehnhundert… (1984 = neunzehnhundertvierundachtzig). From 2000: zweitausend… (2016 = zweitausendsechzehn).",
+   "ruleFa": "تا ۱۹۹۹: neunzehnhundert… مثل neunzehnhundertvierundachtzig. از ۲۰۰۰: zweitausend… مثل zweitausendsechzehn.",
+   "type": "gap",
+   "text": "neunzehnhundertvierundachtzig → {1984}\nzweitausendsechzehn → {2016}\nneunzehnhundertneunundsiebzig → {1979}\nzweitausendzwölf → {2012}\nneunzehnhundertdreiundfünfzig → {1953}\nzweitausendvierundzwanzig → {2024}",
+   "lines": true
+  },
+  {
+   "id": "ab-B5b",
+   "ub": "B 5b",
+   "sec": "Schreiben",
+   "tag": "zahlen",
+   "t": "Und Sie?",
+   "h": "Wann sind Sie geboren? Seit wann lernen Sie Deutsch? Schreiben Sie die Jahreszahlen in Wörtern.",
+   "en": "When were you born? Since when have you been learning German? Write the years in words.",
+   "fa": "کی به دنیا آمده‌اید؟ از کی آلمانی یاد می‌گیرید؟ سال‌ها را با حروف بنویسید.",
+   "rule": "Ich bin neunzehnhundert… / zweitausend… geboren. Ich lerne seit … Deutsch.",
+   "ruleFa": "Ich bin neunzehnhundert… یا zweitausend… geboren. Ich lerne seit … Deutsch.",
+   "type": "write",
+   "model": "Ich bin neunzehnhundertneunzig geboren. Ich lerne seit zweitausenddreiundzwanzig Deutsch.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "geboren",
+     "\\bgeboren\\b"
+    ],
+    [
+     "seit",
+     "\\bseit\\b"
+    ],
+    [
+     "Jahr in Wörtern",
+     "(neunzehnhundert|zweitausend)"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B6a",
+   "ub": "B 6a",
+   "sec": "Grammatik",
+   "tag": "perfekt",
+   "t": "Partizip-Schlange",
+   "h": "Hier stehen zwei Partizipien zusammen. Trennen Sie sie.",
+   "en": "Two participles are stuck together. Separate them.",
+   "fa": "اینجا دو Partizip به هم چسبیده‌اند. آن‌ها را جدا کنید.",
+   "rule": "Partizip II: ge- + Stamm + -t (gelernt) or ge- + Stamm + -en (gefahren).",
+   "ruleFa": "Partizip II: ge + ریشه + t مثل gelernt یا ge + ریشه + en مثل gefahren.",
+   "type": "gap",
+   "text": "GELERNTGEFAHREN → {gelernt} + {gefahren}\nGEKOCHTGEGANGEN → {gekocht} + {gegangen}\nGETRUNKENGESCHLAFEN → {getrunken} + {geschlafen}\nGEWOHNTGESCHRIEBEN → {gewohnt} + {geschrieben}",
+   "lines": true
+  },
+  {
+   "id": "ab-B6b",
+   "ub": "B 6b",
+   "sec": "Grammatik",
+   "tag": "trennbar",
+   "t": "Wo ist die Schere?",
+   "h": "Trennbare Verben: Welcher Teil ist das Präfix?",
+   "en": "Separable verbs: which part is the prefix?",
+   "fa": "فعل‌های جداشدنی: پیشوند کدام قسمت است؟",
+   "rule": "Separable prefixes: an-, auf-, aus-, ein-, mit-, zu-, fern-, ab- …",
+   "ruleFa": "پیشوندهای جداشدنی: an، auf، aus، ein، mit، zu، fern، ab …",
+   "type": "choice",
+   "text": "anrufen → [an*|anr]\nmitkommen → [mit*|mi]\nzumachen → [zu*|zum]\nfernsehen → [fern*|fe]\nausgehen → [aus*|au]\neinsteigen → [ein*|einst]\naufwachen → [auf*|au]",
+   "lines": true
+  },
+  {
+   "id": "ab-B6c",
+   "ub": "B 6c",
+   "sec": "Grammatik",
+   "tag": "perfekt",
+   "t": "Partizip von trennbaren Verben",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Separable verbs: prefix + ge + stem: anrufen → angerufen, aufwachen → aufgewacht.",
+   "ruleFa": "فعل‌های جداشدنی: پیشوند + ge + ریشه: anrufen ← angerufen، aufwachen ← aufgewacht.",
+   "type": "gap",
+   "text": "anrufen → Ich habe Lena {angerufen}.\naufwachen → Omid ist um sechs Uhr {aufgewacht}.\nmitbringen → Wir haben Kuchen {mitgebracht}.\nzumachen → Hast du das Fenster {zugemacht}?\neinkaufen → Sara hat Obst {eingekauft}.",
+   "lines": true
+  },
+  {
+   "id": "ab-B6d",
+   "ub": "B 6d",
+   "sec": "Grammatik",
+   "tag": "perfekt",
+   "t": "Besuch für Omid",
+   "h": "Ergänzen Sie haben oder sein und das Partizip.",
+   "en": "Fill in haben or sein and the participle.",
+   "fa": "haben یا sein و Partizip را بنویسید.",
+   "rule": "sein with movement/change (kommen, fahren, ankommen); haben with most other verbs.",
+   "ruleFa": "sein برای حرکت یا تغییر مثل kommen، fahren، ankommen؛ haben برای بیشتر فعل‌های دیگر.",
+   "type": "gap",
+   "text": "Am Samstag {hat} Omid Besuch bekommen.\nAm Morgen {hat} er die Wohnung {aufgeräumt}. (aufräumen)\nDann {ist} er zum Bahnhof {gefahren}. (fahren)\nDer Zug {ist} pünktlich {angekommen}. (ankommen)\nOmid {hat} seine Freunde {abgeholt}. (abholen)\nAm Abend {haben} sie zusammen {gekocht}. (kochen)",
+   "lines": true
+  },
+  {
+   "id": "ab-B7",
+   "ub": "B 7",
+   "sec": "Grammatik",
+   "tag": "perfekt",
+   "t": "Jonas' Tagebuch",
+   "h": "Schreiben Sie die Sätze. Das Verb steht auf Position 2, das Partizip am Ende.",
+   "en": "Write the sentences. The verb is in position 2, the participle at the end.",
+   "fa": "جمله‌ها را بنویسید. فعل در جای دوم و Partizip در آخر است.",
+   "rule": "Satzklammer: Um acht Uhr | habe | ich meine Mutter | angerufen.",
+   "ruleFa": "قاب جمله: Um acht Uhr | habe | ich meine Mutter | angerufen.",
+   "type": "build",
+   "items": [
+    [
+     "ich / sein / heute um sieben Uhr / aufwachen",
+     "Ich bin heute um sieben Uhr aufgewacht"
+    ],
+    [
+     "um acht Uhr / haben / ich / meine Mutter / anrufen",
+     "Um acht Uhr habe ich meine Mutter angerufen"
+    ],
+    [
+     "dann / sein / ich / zum Kurs / fahren",
+     "Dann bin ich zum Kurs gefahren"
+    ],
+    [
+     "am Nachmittag / haben / ich / Brot / einkaufen",
+     "Am Nachmittag habe ich Brot eingekauft"
+    ],
+    [
+     "am Abend / haben / ich / Sara / einladen",
+     "Am Abend habe ich Sara eingeladen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B8a",
+   "ub": "B 8a",
+   "sec": "Grammatik",
+   "tag": "perfekt",
+   "t": "Ein Samstag von Lena",
+   "h": "Ergänzen Sie die richtige Form von haben oder sein.",
+   "en": "Fill in the right form of haben or sein.",
+   "fa": "شکل درست haben یا sein را بنویسید.",
+   "rule": "sein: aufstehen, fahren, gehen, kommen. haben: frühstücken, lesen, treffen, tanzen.",
+   "ruleFa": "sein: aufstehen، fahren، gehen، kommen. haben: frühstücken، lesen، treffen، tanzen.",
+   "type": "gap",
+   "text": "Lena {ist} am Samstag erst um elf Uhr aufgestanden.\nDann {hat} sie lange gefrühstückt und {ist} in die Stadt gefahren.\nAm Nachmittag {hat} sie ein Buch gelesen.\nAm Abend {ist} sie ins Konzert gegangen. Dort {hat} sie Jonas getroffen.\nSie {haben} viel getanzt. Lena {ist} erst um drei Uhr nach Hause gekommen.",
+   "lines": true
+  },
+  {
+   "id": "ab-B8b",
+   "ub": "B 8b",
+   "sec": "Grammatik",
+   "tag": "perfekt",
+   "t": "Fragen im Perfekt",
+   "h": "Schreiben Sie Fragen im Perfekt.",
+   "en": "Write questions in the perfect tense.",
+   "fa": "سوال‌ها را در زمان Perfekt بنویسید.",
+   "rule": "Ja/Nein-Frage: Hast du …? · W-Frage: Wann bist du …? Partizip am Ende.",
+   "ruleFa": "سوال بله و نه: Hast du …؟ · سوال با W: Wann bist du …؟ Partizip در آخر.",
+   "type": "build",
+   "items": [
+    [
+     "schon / die Wohnung / aufräumen / du",
+     "Hast du schon die Wohnung aufgeräumt"
+    ],
+    [
+     "was / ihr / auf dem Markt / einkaufen",
+     "Was habt ihr auf dem Markt eingekauft"
+    ],
+    [
+     "deinen Vater / du / anrufen",
+     "Hast du deinen Vater angerufen"
+    ],
+    [
+     "du / wann / heute / aufstehen",
+     "Wann bist du heute aufgestanden"
+    ],
+    [
+     "Lena / wo / kennenlernen / du",
+     "Wo hast du Lena kennengelernt"
+    ],
+    [
+     "das Licht / du / ausmachen",
+     "Hast du das Licht ausgemacht"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B8c",
+   "ub": "B 8c",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Wo ist der Akzent?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Separable verbs: the stress is on the prefix, also in the Partizip: ANgerufen, AUFgestanden.",
+   "ruleFa": "فعل‌های جداشدنی: تکیه روی پیشوند است، در Partizip هم: ANgerufen، AUFgestanden.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "angerufen. aufgewacht. mitgebracht. eingekauft. ausgemacht. zugemacht."
+    ]
+   ],
+   "text": "angerufen: [AN*|GE|RU]\naufgewacht: [AUF*|GE|WACHT]\nmitgebracht: [MIT*|GE|BRACHT]\neingekauft: [EIN*|GE|KAUFT]\nausgemacht: [AUS*|GE|MACHT]\nzugemacht: [ZU*|GE|MACHT]",
+   "lines": true
+  },
+  {
+   "id": "ab-B8d",
+   "ub": "B 8d",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Akzent bei trennbaren Verben",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Stress the prefix: ANgerufen, MITgebracht.",
+   "ruleFa": "روی پیشوند تکیه کنید: ANgerufen، MITgebracht.",
+   "type": "repeat",
+   "items": [
+    "angerufen",
+    "aufgewacht",
+    "mitgebracht",
+    "eingekauft",
+    "ausgemacht",
+    "zugemacht",
+    "abgeholt",
+    "eingeladen"
+   ]
+  },
+  {
+   "id": "ab-B9a",
+   "ub": "B 9a",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wo? Woher? Seit wann? Wohin?",
+   "h": "Welche Frage passt?",
+   "en": "Which question fits?",
+   "fa": "کدام سوال مناسب است؟",
+   "rule": "Wo? in + Dativ · Woher? aus · Seit wann? seit + Dativ · Wohin? nach (Städte, Länder).",
+   "ruleFa": "Wo؟ in با Dativ · Woher؟ aus · Seit wann؟ seit با Dativ · Wohin؟ nach برای شهر و کشور.",
+   "type": "choice",
+   "text": "in Hamburg → [Wo?*|Woher?|Wohin?]\naus Kabul → [Woher?*|Wo?|Seit wann?]\nseit zwei Monaten → [Seit wann?*|Wo?|Wohin?]\nnach Österreich → [Wohin?*|Woher?|Wo?]\nim Büro → [Wo?*|Wohin?|Seit wann?]\nseit Montag → [Seit wann?*|Woher?|Wo?]\naus der Türkei → [Woher?*|Wohin?|Wo?]",
+   "lines": true
+  },
+  {
+   "id": "ab-B9b",
+   "ub": "B 9b",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Omid stellt sich vor",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "seit + Dativ (seit einem Jahr), in + Stadt (in Köln), bei + Firma/Person (bei Siemens), im = in dem.",
+   "ruleFa": "seit با Dativ مثل seit einem Jahr، in با شهر مثل in Köln، bei با شرکت یا شخص مثل bei Siemens، im یعنی in dem.",
+   "type": "gap",
+   "text": "Hallo, ich heiße Omid. Ich wohne {seit} zwei Jahren {in} Köln.\nIch lerne {seit} einem Jahr Deutsch.\n{In} Afghanistan habe ich schon Englisch gelernt.\nJetzt arbeite ich {bei} einer Bäckerei {im} Zentrum.\nIm Sommer möchte ich eine Ausbildung {in} Deutschland machen.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B10",
+   "ub": "B 10",
+   "sec": "Grammatik",
+   "tag": "temporal",
+   "t": "Seit wann?",
+   "h": "Ergänzen Sie den Artikel im Dativ.",
+   "en": "Fill in the article in the dative.",
+   "fa": "حرف تعریف را در Dativ بنویسید.",
+   "rule": "seit + Dativ: der/das → seit einem (Tag, Jahr), die → seit einer (Stunde, Woche). No article: seit gestern, seit 2019.",
+   "ruleFa": "seit با Dativ: برای der و das ← seit einem، برای die ← seit einer. بدون حرف تعریف: seit gestern، seit 2019.",
+   "type": "gap",
+   "text": "(der Tag) Seit {einem} Tag.\n(die Stunde) Seit {einer} Stunde.\n(das Jahr) Seit {einem} Jahr.\n(die Woche) Seit {einer} Woche.\n(der Monat) Seit {einem} Monat.\n(die Minute) Seit {einer} Minute.",
+   "lines": true
+  },
+  {
+   "id": "ab-B11",
+   "ub": "B 11",
+   "sec": "Grammatik",
+   "tag": "temporal",
+   "t": "Plural im Dativ",
+   "h": "Schreiben Sie das Nomen im Plural.",
+   "en": "Write the noun in the plural.",
+   "fa": "اسم را به صورت جمع بنویسید.",
+   "rule": "Plural -n / -en: Wochen, Minuten, Stunden, Jahren (Dativ). Tag → seit zwei Tagen (Dativ plural + -n).",
+   "ruleFa": "جمع با n یا en: Wochen، Minuten، Stunden. در Dativ جمع یک n اضافه می‌شود: seit zwei Tagen، seit drei Jahren.",
+   "type": "gap",
+   "text": "Seit zwei {Stunden} (Stunde)\nSeit vier {Wochen} (Woche)\nSeit zehn {Minuten} (Minute)\nSeit drei {Jahren} (Jahr)\nSeit zwei {Tagen} (Tag)\nSeit sechs {Monaten} (Monat)",
+   "lines": true
+  },
+  {
+   "id": "ab-B12",
+   "ub": "B 12",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "s wie eine Biene",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "s before a vowel is voiced, like a bee: Sonne, Rose.",
+   "ruleFa": "s پیش از حرف صدادار، با صدا و مثل زنبور است: Sonne، Rose.",
+   "type": "repeat",
+   "items": [
+    "Sonne",
+    "Salat",
+    "Suppe",
+    "Musik",
+    "Rose",
+    "Sofa",
+    "sieben",
+    "Reise"
+   ]
+  },
+  {
+   "id": "ab-B13",
+   "ub": "B 13",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "s wie eine Schlange",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "s at the end, ss and ß are voiceless, like a snake: Bus, Klasse, Straße.",
+   "ruleFa": "s در آخر کلمه، ss و ß بی‌صدا و مثل مار هستند: Bus، Klasse، Straße.",
+   "type": "repeat",
+   "items": [
+    "Bus",
+    "Fuß",
+    "Klasse",
+    "Straße",
+    "Eis",
+    "Tasse",
+    "groß",
+    "dass"
+   ]
+  },
+  {
+   "id": "ab-C1a",
+   "ub": "C 1a",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "formell → informell",
+   "h": "Wie fragt man informell (mit du)?",
+   "en": "How do you ask informally (with du)?",
+   "fa": "به شکل غیررسمی با du چطور می‌پرسند؟",
+   "rule": "Sie heißen → du heißt, Sie wohnen → du wohnst, Sie sind → du bist, Sie sprechen → du sprichst.",
+   "ruleFa": "Sie heißen ← du heißt، Sie wohnen ← du wohnst، Sie sind ← du bist، Sie sprechen ← du sprichst.",
+   "type": "choice",
+   "text": "Wie heißen Sie? → [Wie heißt du?*|Wie heißen du?|Wie heiße du?]\nWo wohnen Sie? → [Wo wohnst du?*|Wo wohnen du?|Wo wohnt du?]\nWoher kommen Sie? → [Woher kommst du?*|Woher kommt du?|Woher komme du?]\nWas sind Sie von Beruf? → [Was bist du von Beruf?*|Was sind du von Beruf?|Was ist du von Beruf?]\nWie alt sind Sie? → [Wie alt bist du?*|Wie alt seid du?|Wie alt ist du?]\nSind Sie verheiratet? → [Bist du verheiratet?*|Sind du verheiratet?|Ist du verheiratet?]\nWelche Sprachen sprechen Sie? → [Welche Sprachen sprichst du?*|Welche Sprachen sprechst du?|Welche Sprachen spricht du?]",
+   "lines": true
+  },
+  {
+   "id": "ab-C1b",
+   "ub": "C 1b",
+   "sec": "Wortschatz",
+   "tag": "fragen",
+   "t": "Fragewörter",
+   "h": "Englisch und Deutsch: Was passt zusammen?",
+   "en": "English and German: what goes together?",
+   "fa": "انگلیسی و آلمانی: کدام با هم جورند؟",
+   "rule": "Wer? = who, Warum? = why, Wie? = how, Was? = what, Wo? = where. Careful: Wer ≠ where!",
+   "ruleFa": "Wer یعنی چه کسی، Warum یعنی چرا، Wie یعنی چطور، Was یعنی چه، Wo یعنی کجا. دقت: Wer به معنی where نیست!",
+   "type": "match",
+   "pairs": [
+    [
+     "Who?",
+     "Wer?"
+    ],
+    [
+     "Why?",
+     "Warum?"
+    ],
+    [
+     "How?",
+     "Wie?"
+    ],
+    [
+     "What?",
+     "Was?"
+    ],
+    [
+     "Where?",
+     "Wo?"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C2a",
+   "ub": "C 2a",
+   "sec": "Sprechen",
+   "tag": "konnektor",
+   "t": "Über Fragen sprechen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Gute Frage, denn … · Die Frage ist langweilig. · Diese Frage nicht, denn das ist zu persönlich.",
+   "ruleFa": "Gute Frage، denn … · Die Frage ist langweilig. · Diese Frage nicht، denn das ist zu persönlich.",
+   "type": "match",
+   "pairs": [
+    [
+     "Interessante Frage,",
+     "denn das interessiert mich auch."
+    ],
+    [
+     "Super Idee, das möchte",
+     "ich auch wissen."
+    ],
+    [
+     "Hm, die Frage ist",
+     "langweilig."
+    ],
+    [
+     "Nein, diese Frage nicht,",
+     "denn das ist zu persönlich."
+    ],
+    [
+     "Die Frage",
+     "finde ich toll!"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C2b",
+   "ub": "C 2b",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "☺ oder ☹?",
+   "h": "Ist die Reaktion positiv oder negativ?",
+   "en": "Is the reaction positive or negative?",
+   "fa": "واکنش مثبت است یا منفی؟",
+   "rule": "Positive: interessant, gute Frage, möchte ich auch wissen. Negative: langweilig, uninteressant, zu persönlich.",
+   "ruleFa": "مثبت: interessant، gute Frage، möchte ich auch wissen. منفی: langweilig، uninteressant، zu persönlich.",
+   "type": "choice",
+   "text": "Die Frage ist wirklich interessant. [☺ positiv*|☹ negativ]\nNa ja, die Frage ist langweilig. [☹ negativ*|☺ positiv]\nGute Frage, das möchte ich auch wissen. [☺ positiv*|☹ negativ]\nDiese Frage nicht, denn das ist zu persönlich. [☹ negativ*|☺ positiv]\nToll, das interessiert mich auch! [☺ positiv*|☹ negativ]",
+   "lines": true
+  },
+  {
+   "id": "ab-C2c",
+   "ub": "C 2c",
+   "sec": "Schreiben",
+   "tag": "fragen",
+   "t": "Fragen an Mia",
+   "h": "Das ist Mia, 24, aus Graz. Was möchten Sie Mia fragen? Schreiben Sie drei bis fünf Fragen mit du.",
+   "en": "This is Mia, 24, from Graz. What would you like to ask Mia? Write three to five questions with du.",
+   "fa": "این میا است، ۲۴ ساله، از گراتس. می‌خواهید از میا چه بپرسید؟ سه تا پنج سوال با du بنویسید.",
+   "rule": "W-Frage: Was machst du …? · Ja/Nein-Frage: Hast du …? Every question ends with ?",
+   "ruleFa": "سوال با W: Was machst du …؟ · سوال بله و نه: Hast du …؟ هر سوال با علامت سوال تمام می‌شود.",
+   "type": "write",
+   "model": "Was bist du von Beruf? Hast du Geschwister? Warum lernst du Englisch? Was ist dein Hobby?",
+   "min": 8,
+   "max": 60,
+   "checks": [
+    [
+     "du",
+     "\\b(du|dein\\w*)\\b"
+    ],
+    [
+     "drei Fragen",
+     "\\?[^?]*\\?[^?]*\\?"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C3a",
+   "ub": "C 3a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Die Wörter-Schlange",
+   "h": "Finden Sie die Wörter in der Schlange und ergänzen Sie: SPRACHKURSXKULTURQMOTTOZERFOLGREICHMNATÜRLICHPPROJEKT",
+   "en": "Find the words in the snake and fill them in: SPRACHKURSXKULTURQMOTTOZERFOLGREICHMNATÜRLICHPPROJEKT",
+   "fa": "کلمه‌ها را در این مار پیدا کنید و بنویسید: SPRACHKURSXKULTURQMOTTOZERFOLGREICHMNATÜRLICHPPROJEKT",
+   "rule": "der Sprachkurs, die Kultur, das Motto, erfolgreich, natürlich, das Projekt.",
+   "ruleFa": "der Sprachkurs، die Kultur، das Motto، erfolgreich، natürlich، das Projekt.",
+   "type": "gap",
+   "text": "Ich lerne Deutsch in einem {Sprachkurs}.\nMusik, Essen und Feste gehören zur {Kultur} von einem Land.\nUnser {Motto}: Jeden Tag zehn neue Wörter!\nMeine Schwester hat eine eigene Firma und ist sehr {erfolgreich}.\nKommst du am Samstag mit? – {Natürlich}!\nIn der Firma machen wir gerade ein großes {Projekt}.",
+   "lines": true
+  },
+  {
+   "id": "ab-C3b",
+   "ub": "C 3b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Arbeit und Leben in Berlin",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "die Kauffrau für Büromanagement (Beruf), immer mehr, aus ganz Europa, die Universitätsklinik.",
+   "ruleFa": "die Kauffrau für Büromanagement یک شغل است، immer mehr یعنی هر روز بیشتر، aus ganz Europa، die Universitätsklinik.",
+   "type": "gap",
+   "text": "Lena arbeitet im Büro. Sie ist {Kauffrau} für {Büromanagement}.\n{Immer mehr} Menschen ziehen nach Berlin, aus {Europa} und aus der {ganzen} Welt.\nSara hat zwei Kinder und ist nachmittags oft auf dem {Spielplatz}.\nOmids Schwester ist Ärztin. Sie arbeitet in der {Universitätsklinik}.\nDie Lehrerin ist sehr {zufrieden} mit unserem Deutsch.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C4",
+   "ub": "C 4",
+   "sec": "Wortschatz",
+   "tag": "fragen",
+   "t": "Was heißt …? Was bedeutet …?",
+   "h": "Welche Erklärung passt zur Frage?",
+   "en": "Which explanation fits the question?",
+   "fa": "کدام توضیح با سوال جور است؟",
+   "rule": "Ask about words: Was heißt …? / Was bedeutet …? – Das ist …",
+   "ruleFa": "برای پرسیدن معنی کلمه: Was heißt …؟ یا Was bedeutet …؟ – Das ist …",
+   "type": "match",
+   "pairs": [
+    [
+     "Was heißt Spielplatz?",
+     "Dort spielen Kinder draußen."
+    ],
+    [
+     "Was bedeutet selbstständig?",
+     "Man hat eine eigene Firma und keinen Chef."
+    ],
+    [
+     "Was heißt Prüfung?",
+     "Am Ende vom Kurs schreibt man einen Test."
+    ],
+    [
+     "Was bedeutet Kultur?",
+     "Musik, Feste, Essen und Sprache von einem Land."
+    ],
+    [
+     "Was heißt Sprachkurs?",
+     "Dort lernt man zum Beispiel Deutsch."
+    ],
+    [
+     "Was bedeutet Universitätsklinik?",
+     "Ein großes Krankenhaus an der Uni."
+    ]
+   ]
+  },
+  {
+   "id": "ab-C5a",
+   "ub": "C 5a",
+   "sec": "Wortschatz",
+   "tag": "temporal",
+   "t": "Montags, dienstags …",
+   "h": "Bringen Sie die Wörter in die richtige Reihenfolge (von Montag bis Sonntag).",
+   "en": "Put the words in the right order (Monday to Sunday).",
+   "fa": "کلمه‌ها را به ترتیب درست بچینید، از دوشنبه تا یکشنبه.",
+   "rule": "montags = every Monday (small letter, -s). Am Montag = on (this) Monday.",
+   "ruleFa": "montags یعنی هر دوشنبه، با حرف کوچک و s. Am Montag یعنی این دوشنبه.",
+   "type": "order",
+   "items": [
+    "montags",
+    "dienstags",
+    "mittwochs",
+    "donnerstags",
+    "freitags",
+    "samstags",
+    "sonntags"
+   ]
+  },
+  {
+   "id": "ab-C5b",
+   "ub": "C 5b",
+   "sec": "Schreiben",
+   "tag": "temporal",
+   "t": "Meine Woche",
+   "h": "Wann machen Sie was? Schreiben Sie drei Sätze.",
+   "en": "When do you do what? Write three sentences.",
+   "fa": "چه کاری را کی انجام می‌دهید؟ سه جمله بنویسید.",
+   "rule": "Montags gehe ich … – the time word is in position 1, the verb in position 2.",
+   "ruleFa": "Montags gehe ich … – کلمهٔ زمان در جای اول و فعل در جای دوم است.",
+   "type": "write",
+   "model": "Montags gehe ich in den Deutschkurs. Mittwochs spiele ich Fußball. Sonntags schlafe ich lange.",
+   "min": 8,
+   "max": 50,
+   "checks": [
+    [
+     "…tags / mittwochs",
+     "\\b(montags|dienstags|mittwochs|donnerstags|freitags|samstags|sonntags)\\b"
+    ],
+    [
+     "Verb auf Position 2",
+     "(tags|mittwochs) \\w+ ich\\b"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C6a",
+   "ub": "C 6a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Verben in der Schlange",
+   "h": "Finden Sie die fünf Verben und schreiben Sie sie: kursvergleichenstadtsendenfreundkontrollierenhausunterrichtenzeitfinden",
+   "en": "Find the five verbs and write them: kursvergleichenstadtsendenfreundkontrollierenhausunterrichtenzeitfinden",
+   "fa": "پنج فعل را پیدا کنید و بنویسید: kursvergleichenstadtsendenfreundkontrollierenhausunterrichtenzeitfinden",
+   "rule": "Verbs end in -en; nouns (Kurs, Stadt, Freund, Haus, Zeit) are not verbs.",
+   "ruleFa": "فعل‌ها با en تمام می‌شوند؛ اسم‌ها مثل Kurs، Stadt، Freund، Haus، Zeit فعل نیستند.",
+   "type": "gap",
+   "text": "1 {vergleichen}\n2 {senden}\n3 {kontrollieren}\n4 {unterrichten}\n5 {finden}",
+   "lines": true
+  },
+  {
+   "id": "ab-C6b",
+   "ub": "C 6b",
+   "sec": "Grammatik",
+   "tag": "praesens",
+   "t": "Das richtige Verb",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "schicken, heiraten, berichten, kontrollieren, vergleichen, finden, unterrichten. -ten/-den: er berichtet, er findet.",
+   "ruleFa": "schicken، heiraten، berichten، kontrollieren، vergleichen، finden، unterrichten. با ten یا den: er berichtet، er findet.",
+   "type": "gap",
+   "text": "Sara {schickt} ihrer Mutter ein Foto. (schicken)\nLena und Jonas {heiraten} im Mai. Alle Freunde kommen. (heiraten)\nOmid war in Wien. Jetzt {berichtet} er von der Reise. (berichten)\nDie Lehrerin {kontrolliert} die Hausaufgaben. (kontrollieren)\nIch möchte ein Handy kaufen und {vergleiche} die Preise. (vergleichen)\nHerr Wolf {unterrichtet} Mathematik. (unterrichten)\nWo ist mein Schlüssel? Ich {finde} ihn nicht. (finden)",
+   "lines": true
+  },
+  {
+   "id": "ab-C6c",
+   "ub": "C 6c",
+   "sec": "Sprechen",
+   "tag": "other",
+   "t": "Das Präfix ge-",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "The e in ge- is short and weak: g'funden, g'macht.",
+   "ruleFa": "e در ge کوتاه و ضعیف است: g'funden، g'macht.",
+   "type": "repeat",
+   "items": [
+    "gefunden",
+    "Gemüse",
+    "gesund",
+    "Geschenk",
+    "gesehen",
+    "Gepäck",
+    "geboren",
+    "gemacht",
+    "Gesicht"
+   ]
+  },
+  {
+   "id": "ab-C7a",
+   "ub": "C 7a",
+   "sec": "Grammatik",
+   "tag": "kausal",
+   "t": "Warum?",
+   "h": "Welcher weil-Satz passt?",
+   "en": "Which weil clause fits?",
+   "fa": "کدام جملهٔ weil مناسب است؟",
+   "rule": "weil gives the reason; the verb goes to the end: …, weil er Italiener ist.",
+   "ruleFa": "weil دلیل را می‌گوید و فعل به آخر جمله می‌رود: …، weil er Italiener ist.",
+   "type": "match",
+   "pairs": [
+    [
+     "Im Büro spricht Omid Englisch, weil",
+     "seine Kollegen aus London kommen."
+    ],
+    [
+     "Zu Hause sprechen wir Dari, weil",
+     "meine Eltern aus Kabul kommen."
+    ],
+    [
+     "Wir gehen in den Park, weil",
+     "die Kinder dort spielen können."
+    ],
+    [
+     "Wien ist meine Lieblingsstadt, weil",
+     "die Stadt so schön ist."
+    ],
+    [
+     "Lena trinkt Tee, weil",
+     "sie keinen Kaffee mag."
+    ]
+   ]
+  },
+  {
+   "id": "ab-C7b",
+   "ub": "C 7b",
+   "sec": "Grammatik",
+   "tag": "kausal",
+   "t": "Das Verb am Ende",
+   "h": "Ergänzen Sie das Verb im weil-Satz.",
+   "en": "Fill in the verb in the weil clause.",
+   "fa": "فعل را در جملهٔ weil بنویسید.",
+   "rule": "Omid wohnt in Köln. → …, weil er in Köln wohnt. (verb at the end)",
+   "ruleFa": "Omid wohnt in Köln. ← …، weil er in Köln wohnt. فعل در آخر.",
+   "type": "gap",
+   "text": "Omid lernt Deutsch. Er wohnt in Köln. → Omid lernt Deutsch, weil er in Köln {wohnt}.\nSara lernt Deutsch. Das ist wichtig für den Job. → Sara lernt Deutsch, weil das wichtig für den Job {ist}.\nLena lernt Spanisch. Ihr Freund kommt aus Madrid. → Lena lernt Spanisch, weil ihr Freund aus Madrid {kommt}.\nHerr Wolf lernt Englisch. Er möchte in London arbeiten. → Herr Wolf lernt Englisch, weil er in London arbeiten {möchte}.",
+   "lines": true
+  },
+  {
+   "id": "ab-C8",
+   "ub": "C 8",
+   "sec": "Grammatik",
+   "tag": "kausal",
+   "t": "weil-Sätze",
+   "h": "Schreiben Sie weil-Sätze.",
+   "en": "Write weil sentences.",
+   "fa": "جمله‌های weil بنویسید.",
+   "rule": "weil + subject … verb at the end. Modal verb: …, weil sie lernen muss.",
+   "ruleFa": "weil + فاعل … فعل در آخر. با فعل کمکی: …، weil sie lernen muss.",
+   "type": "build",
+   "items": [
+    [
+     "Omid kauft Blumen. Er liebt Sara.",
+     "Omid kauft Blumen weil er Sara liebt"
+    ],
+    [
+     "Lena trinkt viel Tee. Sie mag Tee.",
+     "Lena trinkt viel Tee weil sie Tee mag"
+    ],
+    [
+     "Jonas kommt nicht. Er muss arbeiten.",
+     "Jonas kommt nicht weil er arbeiten muss"
+    ],
+    [
+     "Sara bleibt zu Hause. Sie ist krank.",
+     "Sara bleibt zu Hause weil sie krank ist"
+    ],
+    [
+     "Wir fahren nach Wien. Wir möchten dort studieren.",
+     "Wir fahren nach Wien weil wir dort studieren möchten"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C9a",
+   "ub": "C 9a",
+   "sec": "Grammatik",
+   "tag": "kausal",
+   "t": "Warum Deutsch lernen?",
+   "h": "Ich lerne Deutsch, … Schreiben Sie den Grund als weil-Satz.",
+   "en": "I'm learning German, … Write the reason as a weil clause.",
+   "fa": "من آلمانی یاد می‌گیرم، … دلیل را با جملهٔ weil بنویسید.",
+   "rule": "Ich arbeite in Wien. → …, weil ich in Wien arbeite.",
+   "ruleFa": "Ich arbeite in Wien. ← …، weil ich in Wien arbeite.",
+   "type": "build",
+   "items": [
+    [
+     "Ich arbeite in Wien.",
+     "weil ich in Wien arbeite"
+    ],
+    [
+     "Deutsch ist meine Lieblingssprache.",
+     "weil Deutsch meine Lieblingssprache ist"
+    ],
+    [
+     "Meine Frau kommt aus Österreich.",
+     "weil meine Frau aus Österreich kommt"
+    ],
+    [
+     "Ich suche in Deutschland Arbeit.",
+     "weil ich in Deutschland Arbeit suche"
+    ],
+    [
+     "Ich möchte in Berlin studieren.",
+     "weil ich in Berlin studieren möchte"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C9b",
+   "ub": "C 9b",
+   "sec": "Schreiben",
+   "tag": "kausal",
+   "t": "Und Sie?",
+   "h": "Warum lernen Sie Deutsch? Schreiben Sie drei Sätze mit weil.",
+   "en": "Why are you learning German? Write three sentences with weil.",
+   "fa": "چرا آلمانی یاد می‌گیرید؟ سه جمله با weil بنویسید.",
+   "rule": "Ich lerne Deutsch, weil ich … + verb at the end.",
+   "ruleFa": "Ich lerne Deutsch، weil ich … و فعل در آخر.",
+   "type": "write",
+   "model": "Ich lerne Deutsch, weil ich in Deutschland wohne. Ich lerne Deutsch, weil ich eine Ausbildung machen möchte. Ich lerne Deutsch, weil die Sprache schön ist.",
+   "min": 12,
+   "max": 70,
+   "checks": [
+    [
+     "weil",
+     "\\bweil\\b"
+    ],
+    [
+     "drei weil-Sätze",
+     "weil[\\s\\S]*weil[\\s\\S]*weil"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C10",
+   "ub": "C 10",
+   "sec": "Hören",
+   "tag": "schreiben",
+   "t": "Diktat: Warum Deutsch?",
+   "h": "Hören Sie und schreiben Sie die Sätze.",
+   "en": "Listen and write the sentences.",
+   "fa": "گوش کنید و جمله‌ها را بنویسید.",
+   "rule": "weil: comma before it, verb at the end. Nouns with capital letters.",
+   "ruleFa": "پیش از weil ویرگول بگذارید و فعل را آخر بنویسید. اسم‌ها با حرف بزرگ.",
+   "type": "dict",
+   "items": [
+    "Ich heiße Omid und wohne seit zwei Jahren in Köln.",
+    "Ich lerne Deutsch, weil ich hier arbeiten möchte.",
+    "Meine Freundin kommt aus Österreich.",
+    "Montags und mittwochs gehe ich in den Sprachkurs.",
+    "Deutsch ist nicht leicht, aber es macht Spaß."
+   ]
+  },
+  {
+   "id": "ab-C11",
+   "ub": "C 11",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Reagieren",
+   "h": "Welche Reaktion passt?",
+   "en": "Which reaction fits?",
+   "fa": "کدام واکنش مناسب است؟",
+   "rule": "Wirklich? · Ach ja? · Das ist wirklich interessant! · Das ist neu für mich!",
+   "ruleFa": "Wirklich؟ · Ach ja؟ · Das ist wirklich interessant! · Das ist neu für mich!",
+   "type": "choice",
+   "text": "Omid wohnt schon zehn Jahre in Hamburg. – [Wirklich?*|Nein, er mag Fußball.]\nSara ist Pilotin! – [Das ist wirklich interessant!*|Das schmeckt mir.]\nLenas Lieblingsessen ist Kartoffelsuppe. – [Ach ja?*|Sie kommt aus Wien.]\nHerr Wolf singt in einem Chor. – [Das ist neu für mich!*|Wohin?]",
+   "lines": true
+  }
+ ]
 }
