@@ -272,7 +272,7 @@ for (const n of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) test(`Arbeitsbuch tab: 
   expect(errors).toEqual([]);
 });
 
-for (const n of [1, 2, 3, 4]) test(`Arbeitsbuch tab: every A2 Lektion ${n} AB exercise can be solved to 100%`, async ({ page, isMobile }) => {
+for (const n of [1, 2, 3, 4, 5]) test(`Arbeitsbuch tab: every A2 Lektion ${n} AB exercise can be solved to 100%`, async ({ page, isMobile }) => {
   test.skip(isMobile, "desktop is enough for the content check");
   test.setTimeout(240000);
   const errors = await open(page, { hash: "uebungen", state: { ch: n }, book: "stw-a2", key: "stwa2" });

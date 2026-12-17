@@ -2363,5 +2363,1534 @@
     ]
    }
   ]
- }
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Plastiktüten?"
+  ],
+  [
+   "B",
+   "Kindergeburtstag"
+  ],
+  [
+   "C",
+   "Ein Essen in Wien"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1a",
+   "ub": "Starten wir! 1a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Welches Verb passt?",
+   "h": "Was passt? Wählen Sie das richtige Verb.",
+   "en": "Which verb fits? Choose.",
+   "fa": "کدام فعل می‌خواند؟ انتخاب کنید.",
+   "rule": "Obst essen, Wasser trinken, Auto fahren, Tür aufmachen, Tasche auspacken.",
+   "ruleFa": "Obst essen، Wasser trinken، Auto fahren، Tür aufmachen، Tasche auspacken.",
+   "type": "choice",
+   "text": "den Apfel [essen*|fahren|aussteigen]\ndas Wasser [trinken*|auspacken|zumachen]\ndas Fahrrad [fahren*|essen|lesen]\ndie Koffer [auspacken*|trinken|waschen]\ndas Fenster [aufmachen*|essen|mieten]\ndie Hände [waschen*|fahren|zumachen]",
+   "lines": true
+  },
+  {
+   "id": "ab-SW1b",
+   "ub": "Starten wir! 1b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Verb und Nomen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Typical verb + noun pairs.",
+   "ruleFa": "ترکیب‌های رایج فعل و اسم.",
+   "type": "match",
+   "pairs": [
+    [
+     "die Zeitung",
+     "lesen"
+    ],
+    [
+     "die Einkäufe",
+     "auspacken"
+    ],
+    [
+     "die Tür",
+     "zumachen"
+    ],
+    [
+     "den Bus",
+     "nehmen"
+    ],
+    [
+     "das Hemd",
+     "anziehen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-SW2a",
+   "ub": "Starten wir! 2a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter richtig schreiben",
+   "h": "Schreiben Sie die Wörter richtig.",
+   "en": "Write the words correctly.",
+   "fa": "کلمه‌ها را درست بنویسید.",
+   "rule": "Food words: die Tomate, die Suppe, der Kuchen, die Nudeln, die Birne.",
+   "ruleFa": "کلمه‌های غذا: die Tomate، die Suppe، der Kuchen، die Nudeln، die Birne.",
+   "type": "gap",
+   "text": "matoTe → die {Tomate}\nuppSe → die {Suppe}\nhecKun → der {Kuchen}\nlenNdu → die {Nudeln}\nrnBie → die {Birne}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2b",
+   "ub": "Starten wir! 2b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was passt nicht?",
+   "h": "Was passt nicht?",
+   "en": "What does not fit?",
+   "fa": "کدام نمی‌خواند؟",
+   "rule": "Look for the word from a different group.",
+   "ruleFa": "کلمه از گروه دیگر را پیدا کنید.",
+   "type": "choice",
+   "text": "die Dose – die Tüte – das Päckchen – [der Apfel*|das Glas]\nder Tee – der Saft – das Wasser – [der Reis*|die Milch]\nder Apfel – die Birne – die Orange – [die Bohne*|die Banane]\ndie Suppe – der Salat – die Torte – [die Flasche*|die Nachspeise]",
+   "lines": true
+  },
+  {
+   "id": "ab-SW3",
+   "ub": "Starten wir! 3",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Dialog im Laden",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the dialogue in the right order.",
+   "fa": "گفت‌وگو را مرتب کنید.",
+   "rule": "Was musst du noch kaufen? Ich muss noch … kaufen.",
+   "ruleFa": "Was musst du noch kaufen؟ Ich muss noch … kaufen.",
+   "type": "order",
+   "items": [
+    "Was musst du heute noch einkaufen, Lena?",
+    "Ich muss noch eine Dose Tomaten und Käse kaufen.",
+    "Und du, Omid?",
+    "Ich muss nur Brot und Milch besorgen."
+   ]
+  },
+  {
+   "id": "ab-SW4",
+   "ub": "Starten wir! 4",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Was müssen Sara und Tom kaufen?",
+   "h": "Schreiben Sie Sätze mit müssen.",
+   "en": "Write sentences with müssen.",
+   "fa": "جمله با müssen بنویسید.",
+   "rule": "Sara muss ein Kilo Äpfel kaufen. müssen on position 2.",
+   "ruleFa": "Sara muss ein Kilo Äpfel kaufen. müssen در جایگاه دوم.",
+   "type": "build",
+   "items": [
+    [
+     "Sara / Äpfel / Kilo",
+     "Sara muss ein Kilo Äpfel kaufen"
+    ],
+    [
+     "Tom / Flasche / Saft",
+     "Tom muss eine Flasche Saft kaufen"
+    ],
+    [
+     "Sara / Päckchen / Butter",
+     "Sara muss ein Päckchen Butter kaufen"
+    ],
+    [
+     "Tom / Dose / Bohnen",
+     "Tom muss eine Dose Bohnen kaufen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A1a",
+   "ub": "A 1a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Packungen und Mengen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "eine Flasche Saft, eine Dose Mais, ein Päckchen Butter, eine Tüte Reis, ein Glas Honig, ein Stück Kuchen.",
+   "ruleFa": "eine Flasche Saft، eine Dose Mais، ein Päckchen Butter، eine Tüte Reis، ein Glas Honig، ein Stück Kuchen.",
+   "type": "match",
+   "pairs": [
+    [
+     "eine Flasche",
+     "Mineralwasser"
+    ],
+    [
+     "eine Dose",
+     "Bohnen"
+    ],
+    [
+     "ein Päckchen",
+     "Salz"
+    ],
+    [
+     "eine Tüte",
+     "Nudeln"
+    ],
+    [
+     "ein Glas",
+     "Honig"
+    ],
+    [
+     "ein Stück",
+     "Käse"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A1b",
+   "ub": "A 1b",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Mit Artikel",
+   "h": "Ergänzen Sie den Artikel.",
+   "en": "Fill in the article.",
+   "fa": "حرف تعریف را بنویسید.",
+   "rule": "die Flasche, die Dose, die Tüte, das Glas, das Päckchen, das Stück.",
+   "ruleFa": "die Flasche، die Dose، die Tüte، das Glas، das Päckchen، das Stück.",
+   "type": "gap",
+   "text": "{die} Flasche\n{die} Dose\n{die} Tüte\n{das} Glas\n{das} Päckchen\n{das} Stück",
+   "lines": true
+  },
+  {
+   "id": "ab-A2",
+   "ub": "A 2",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Linda geht einkaufen",
+   "h": "Ergänzen Sie den Artikel im Akkusativ.",
+   "en": "Fill in the article in the accusative.",
+   "fa": "حرف تعریف را در Akkusativ بنویسید.",
+   "rule": "Akkusativ: einen (m), ein (n), eine (f).",
+   "ruleFa": "Akkusativ: einen برای m، ein برای n، eine برای f.",
+   "type": "gap",
+   "text": "Omid kauft {einen} Salat, {eine} Flasche Öl, {ein} Päckchen Tee, {ein} Stück Käse, {einen} Kuchen und {eine} Dose Mais.",
+   "lines": true
+  },
+  {
+   "id": "ab-A3a",
+   "ub": "A 3a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter ordnen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Compound words: der Biomüll, die Selbstbedienung, die Verpackung.",
+   "ruleFa": "کلمه‌های مرکب: der Biomüll، die Selbstbedienung، die Verpackung.",
+   "type": "match",
+   "pairs": [
+    [
+     "Bio-",
+     "müll"
+    ],
+    [
+     "Selbst-",
+     "bedienung"
+    ],
+    [
+     "Plastik-",
+     "tüte"
+    ],
+    [
+     "Super-",
+     "markt"
+    ],
+    [
+     "Glas-",
+     "flasche"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A3b",
+   "ub": "A 3b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was ist das?",
+   "h": "Welches Wort passt?",
+   "en": "Which word fits?",
+   "fa": "کدام کلمه می‌خواند؟",
+   "rule": "die Tonne = bin; die Kellnerin = waitress; der Müll = rubbish.",
+   "ruleFa": "die Tonne یعنی سطل بزرگ؛ die Kellnerin یعنی خدمتکار زن؛ der Müll یعنی زباله.",
+   "type": "choice",
+   "text": "Dort wirft man Papier hinein: die [Tonne*|Kellnerin|Tüte]\nSie bringt im Restaurant das Essen: die [Kellnerin*|Tonne|Dose]\nBananenschalen sind [Biomüll*|Glas|Papier]\nIm Laden nimmt man alles selbst: [Selbstbedienung*|Müll|Nachspeise]",
+   "lines": true
+  },
+  {
+   "id": "ab-A4a",
+   "ub": "A 4a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Im Café",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Selbstbedienung, Ende, Tonne, spannend.",
+   "ruleFa": "Selbstbedienung، Ende، Tonne، spannend.",
+   "type": "gap",
+   "text": "Wohin kommt der Müll? – Dort links in die {Tonne}.\nMuss ich selbst holen? – Ja, hier ist {Selbstbedienung}.\nWie war der Film? – Der Anfang war langweilig, aber das {Ende} war toll.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A4b",
+   "ub": "A 4b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter ergänzen",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Müll, Verpackungen, Flaschen, gegen, Revolution.",
+   "ruleFa": "Müll، Verpackungen، Flaschen، gegen، Revolution.",
+   "type": "gap",
+   "text": "Wir wollen weniger {Müll} produzieren.\nViele {Verpackungen} sind aus Plastik.\nGlas-{Flaschen} kann man oft zurückgeben.\nIch bin {gegen} Plastiktüten.\nDas ist eine kleine {Revolution}!",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A5",
+   "ub": "A 5",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Ein Plakat schreiben",
+   "h": "Schreiben Sie drei Sätze für ein Plakat gegen Müll.",
+   "en": "Write three sentences for a poster against waste.",
+   "fa": "سه جمله برای یک پوستر علیه زباله بنویسید.",
+   "rule": "Wir brauchen … Wir sind gegen …",
+   "ruleFa": "Wir brauchen … Wir sind gegen …",
+   "type": "write",
+   "model": "Wir brauchen weniger Müll. Wir sind gegen Plastiktüten. Wir wollen Obst ohne Verpackung kaufen.",
+   "min": 8,
+   "max": 50,
+   "checks": [
+    [
+     "Müll/Verpackung",
+     "Müll|Verpackung|Plastik"
+    ],
+    [
+     "wir",
+     "\\bWir\\b"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A6a",
+   "ub": "A 6a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Ein Supermarkt ohne Verpackung",
+   "h": "Lesen Sie und wählen Sie.",
+   "en": "Read and choose.",
+   "fa": "بخوانید و انتخاب کنید.",
+   "rule": "Reading: the text is short, find the answer.",
+   "ruleFa": "متن کوتاه است، جواب را پیدا کنید.",
+   "type": "choice",
+   "text": "In Linz gibt es seit einem Jahr einen Laden ohne Verpackungen. Die Kunden bringen eigene Gläser und Taschen mit. Der Laden hat ungefähr 300 Produkte. Die Besitzerin Frau Keller kommt aus Wien.\nWo gibt es den Laden? [In Linz*|In Wien|In Bern]\nWas bringen die Kunden mit? [Gläser und Taschen*|Tüten aus Plastik|Nichts]\nWie viele Produkte hat der Laden? [Ungefähr 300*|Ungefähr 30|Ungefähr 3000]\nWoher kommt Frau Keller? [Aus Wien*|Aus Linz|Aus Bern]",
+   "lines": true
+  },
+  {
+   "id": "ab-A7a",
+   "ub": "A 7a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter schreiben",
+   "h": "Schreiben Sie die Wörter richtig.",
+   "en": "Write the words correctly.",
+   "fa": "کلمه‌ها را درست بنویسید.",
+   "rule": "Opinion words: toll, genial, blöd, verrückt, perfekt, super.",
+   "ruleFa": "کلمه‌های نظر: toll، genial، blöd، verrückt، perfekt، super.",
+   "type": "gap",
+   "text": "lolt → {toll}\nailegn → {genial}\nlöbd → {blöd}\nkürtvcre → {verrückt}\nfeprekt → {perfekt}\nrpeus → {super}",
+   "lines": true
+  },
+  {
+   "id": "ab-A7b",
+   "ub": "A 7b",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Positiv oder negativ?",
+   "h": "Positiv (+) oder negativ (–)?",
+   "en": "Positive (+) or negative (–)?",
+   "fa": "مثبت یا منفی؟",
+   "rule": "Ich finde die Idee toll. ↔ Ich finde die Idee blöd.",
+   "ruleFa": "Ich finde die Idee toll. ضد Ich finde die Idee blöd.",
+   "type": "choice",
+   "text": "Ich glaube, die Idee ist genial. [+*|–]\nAlso, nein, das ist doch Unsinn. [–*|+]\nIch denke, die Idee ist perfekt. [+*|–]\nDie Idee gefällt mir nicht. [–*|+]\nDie Idee ist nicht so gut. [–*|+]\nDas finde ich total gut. [+*|–]",
+   "lines": true
+  },
+  {
+   "id": "ab-A7c1",
+   "ub": "A 7c1",
+   "sec": "Grammatik",
+   "tag": "kausal",
+   "t": "denn oder weil?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "denn + Hauptsatz (Verb auf Position 2); weil + Nebensatz (Verb am Ende).",
+   "ruleFa": "denn + جمله اصلی؛ weil + جمله فرعی با فعل در آخر.",
+   "type": "choice",
+   "text": "Ich finde die Idee gut, [denn es gibt weniger Müll*|denn es weniger Müll gibt|weil es gibt weniger Müll].\nIch gehe nicht hin, [weil ich keine Zeit habe*|weil ich habe keine Zeit|weil keine Zeit ich habe].\nSie kauft Obst, [denn sie mag Obst*|denn sie Obst mag|weil sie mag Obst].",
+   "lines": true
+  },
+  {
+   "id": "ab-A7c2",
+   "ub": "A 7c2",
+   "sec": "Schreiben",
+   "tag": "kausal",
+   "t": "Sätze mit denn",
+   "h": "Schreiben Sie Sätze mit denn.",
+   "en": "Write sentences with denn.",
+   "fa": "جمله با denn بنویسید.",
+   "rule": "denn + subject + verb: Ich bleibe zu Hause, denn ich bin müde.",
+   "ruleFa": "denn + فاعل + فعل: Ich bleibe zu Hause, denn ich bin müde.",
+   "type": "build",
+   "items": [
+    [
+     "Ich finde die Idee gut / es gibt weniger Müll",
+     "Ich finde die Idee gut denn es gibt weniger Müll"
+    ],
+    [
+     "Wir kaufen hier ein / die Produkte sind frisch",
+     "Wir kaufen hier ein denn die Produkte sind frisch"
+    ],
+    [
+     "Er nimmt eine Tasche mit / er braucht keine Tüte",
+     "Er nimmt eine Tasche mit denn er braucht keine Tüte"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A7c3",
+   "ub": "A 7c3",
+   "sec": "Schreiben",
+   "tag": "kausal",
+   "t": "Sätze mit weil",
+   "h": "Schreiben Sie Sätze mit weil.",
+   "en": "Write sentences with weil.",
+   "fa": "جمله با weil بنویسید.",
+   "rule": "weil: verb at the end.",
+   "ruleFa": "weil: فعل در آخر.",
+   "type": "build",
+   "items": [
+    [
+     "Ich finde das Café gut / die Kellner sind nett",
+     "Ich finde das Café gut weil die Kellner nett sind"
+    ],
+    [
+     "Wir kaufen Bio / es ist gesund",
+     "Wir kaufen Bio weil es gesund ist"
+    ],
+    [
+     "Sie geht nicht hin / sie hat keine Zeit",
+     "Sie geht nicht hin weil sie keine Zeit hat"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A8",
+   "ub": "A 8",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Singular und Plural",
+   "h": "Ergänzen Sie den Plural.",
+   "en": "Fill in the plural.",
+   "fa": "جمع را بنویسید.",
+   "rule": "der Löffel → die Löffel; das Glas → die Gläser; die Tüte → die Tüten; der Topf → die Töpfe; der Teller → die Teller; die Gabel → die Gabeln.",
+   "ruleFa": "der Löffel ← die Löffel؛ das Glas ← die Gläser؛ die Tüte ← die Tüten؛ der Topf ← die Töpfe.",
+   "type": "gap",
+   "text": "der Löffel → die {Löffel}\ndas Glas → die {Gläser}\ndie Tüte → die {Tüten}\nder Topf → die {Töpfe}\nder Teller → die {Teller}\ndie Gabel → die {Gabeln}\ndas Messer → die {Messer}",
+   "lines": true
+  },
+  {
+   "id": "ab-A9a",
+   "ub": "A 9a",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "ein, eins, eine, welche",
+   "h": "Ergänzen Sie einer, eins, eine oder welche.",
+   "en": "Fill in einer, eins, eine or welche.",
+   "fa": "einer، eins، eine یا welche را بنویسید.",
+   "rule": "Ersatz für Nomen: einer (m), eins (n), eine (f), welche (Pl.).",
+   "ruleFa": "جایگزین اسم: einer برای m، eins برای n، eine برای f، welche برای جمع.",
+   "type": "gap",
+   "text": "Wo ist ein Löffel? – Hier ist doch {einer}.\nWo ist ein Messer? – Hier ist doch {eins}.\nWo ist eine Tasse? – Hier ist doch {eine}.\nWo sind Teller? – Hier sind doch {welche}.",
+   "lines": true
+  },
+  {
+   "id": "ab-A9b",
+   "ub": "A 9b",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Im Schrank",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "ein Apfel → einer; ein Glas → eins; eine Birne → eine; Äpfel → welche.",
+   "ruleFa": "ein Apfel ← einer؛ ein Glas ← eins؛ eine Birne ← eine؛ Äpfel ← welche.",
+   "type": "choice",
+   "text": "Hast du einen Apfel? – Ja, hier ist [einer*|eins|welche].\nHast du ein Glas? – Ja, hier ist [eins*|einer|eine].\nHast du eine Gabel? – Ja, hier ist [eine*|einer|eins].\nHast du Nudeln? – Ja, hier sind [welche*|eine|einer].\nHast du einen Topf? – Ja, hier ist [einer*|eins|welche].\nHast du ein Päckchen Salz? – Ja, hier ist [eins*|eine|einer].",
+   "lines": true
+  },
+  {
+   "id": "ab-A9c",
+   "ub": "A 9c",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Fragen und Antworten",
+   "h": "Ergänzen Sie einer, eins, eine oder welche.",
+   "en": "Fill in einer, eins, eine or welche.",
+   "fa": "einer، eins، eine یا welche را بنویسید.",
+   "rule": "Don't repeat the noun: einer / eins / eine / welche.",
+   "ruleFa": "اسم را تکرار نکنید: einer / eins / eine / welche.",
+   "type": "gap",
+   "text": "Wo finde ich einen Stift? – Hier ist doch {einer}.\nHast du eine Tasse? – Ja, hier ist {eine}.\nWo ist ein Handtuch? – Da hinten ist {eins}.\nBrauchen Sie Tüten? – Ja, haben Sie {welche}?\nIch suche einen Aufzug. – Da rechts ist {einer}.",
+   "lines": true
+  },
+  {
+   "id": "ab-A10",
+   "ub": "A 10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was kommt in den Müll?",
+   "h": "Was kommt in den Müll? Wählen Sie.",
+   "en": "What goes in the rubbish? Choose.",
+   "fa": "چه چیزی در زباله می‌رود؟ انتخاب کنید.",
+   "rule": "Zeitungen = Papier; Flaschen = Glas; Tüten, Dosen = Plastik/Metall.",
+   "ruleFa": "Zeitungen = Papier؛ Flaschen = Glas؛ Tüten و Dosen = پلاستیک و فلز.",
+   "type": "choice",
+   "text": "Alte Zeitungen kommen ins [Papier*|Glas|Plastik].\nLeere Flaschen aus Glas kommen ins [Glas*|Papier|Biomüll].\nBananenschalen kommen in den [Biomüll*|Plastikmüll|Glascontainer].\nPlastiktüten kommen in den [Plastikmüll*|Biomüll|Papiermüll].",
+   "lines": true
+  },
+  {
+   "id": "ab-A11",
+   "ub": "A 11",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Lena hilft",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Papier, Biomüll, Plastik.",
+   "ruleFa": "Papier، Biomüll، Plastik.",
+   "type": "gap",
+   "text": "Hier liegen viele Zeitungen. – {Papier} kommt in diese Tonne.\nDie Äpfel sind schon alt. – Sie müssen in den {Biomüll}.\nDie Tüten sind kein Papier, das ist {Plastik}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B1a",
+   "ub": "B 1a",
+   "sec": "Wortschatz",
+   "tag": "zahlen",
+   "t": "Datum in Zahlen",
+   "h": "Schreiben Sie das Datum in Zahlen.",
+   "en": "Write the date in numbers.",
+   "fa": "تاریخ را با عدد بنویسید.",
+   "rule": "am ersten = 1.; am dritten = 3.; am siebten = 7.; ab 20: -sten (am zwanzigsten).",
+   "ruleFa": "am ersten = 1.؛ am dritten = 3.؛ am siebten = 7.؛ از 20 به بعد: -sten.",
+   "type": "gap",
+   "text": "am zweiten Mai → am {2.5.}\nam fünften August → am {5.8.}\nam einundzwanzigsten Juni → am {21.6.}\nam dreißigsten April → am {30.4.}",
+   "lines": true
+  },
+  {
+   "id": "ab-B1b",
+   "ub": "B 1b",
+   "sec": "Wortschatz",
+   "tag": "zahlen",
+   "t": "Datum in Worten",
+   "h": "Schreiben Sie das Datum in Worten.",
+   "en": "Write the date in words.",
+   "fa": "تاریخ را با حروف بنویسید.",
+   "rule": "1. = ersten; 3. = dritten; 7. = siebten; 20. = zwanzigsten.",
+   "ruleFa": "1. = ersten؛ 3. = dritten؛ 7. = siebten؛ 20. = zwanzigsten.",
+   "type": "gap",
+   "text": "am 1.3. → am {ersten} März\nam 3.7. → am {dritten} Juli\nam 7.11. → am {siebten} November\nam 20.9. → am {zwanzigsten} September",
+   "lines": true
+  },
+  {
+   "id": "ab-B2a",
+   "ub": "B 2a",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Geburtstage hören",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Perfekt: haben/sein + Partizip II.",
+   "ruleFa": "Perfekt: haben یا sein + Partizip II.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "Mein Geburtstag war schön. Meine Freunde sind gekommen. Wir haben Kuchen gegessen. Dann sind wir spazieren gegangen."
+    ]
+   ],
+   "text": "Wie war der Geburtstag? [Schön*|Langweilig|Traurig]\nWer ist gekommen? [Die Freunde*|Die Eltern|Der Chef]\nWas haben sie gegessen? [Kuchen*|Pizza|Suppe]\nWas haben sie danach gemacht? [Einen Spaziergang*|Einen Film|Sport]",
+   "lines": true
+  },
+  {
+   "id": "ab-B2b",
+   "ub": "B 2b",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Wer sagt das?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Wer hat was gesagt? Match speaker and sentence.",
+   "ruleFa": "هر جمله را به گوینده‌اش وصل کنید.",
+   "type": "match",
+   "say": [
+    [
+     "T",
+     "Ich heiße Jonas. Meine Partys waren immer lustig. Ich heiße Hannah. Meine Eltern hatten nie Zeit. Ich heiße Noemi. Wir haben im Garten Spiele gemacht."
+    ]
+   ],
+   "pairs": [
+    [
+     "Meine Partys waren immer lustig.",
+     "Jonas"
+    ],
+    [
+     "Meine Eltern hatten nie Zeit.",
+     "Hannah"
+    ],
+    [
+     "Wir haben im Garten Spiele gemacht.",
+     "Noemi"
+    ],
+    [
+     "Ich habe zwei Torten gebacken.",
+     "Frau Keller"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B3a",
+   "ub": "B 3a",
+   "sec": "Grammatik",
+   "tag": "perfekt",
+   "t": "haben oder sein?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "sein: Bewegung (gehen, kommen, fahren) und Zustandswechsel; haben: die meisten anderen Verben.",
+   "ruleFa": "sein برای حرکت و تغییر حالت؛ haben برای بیشتر فعل‌ها.",
+   "type": "choice",
+   "text": "Wir [haben*|sind] Kuchen gegessen.\nSie [ist*|hat] nach Hause gegangen.\nEr [hat*|ist] ein Geschenk gekauft.\nIhr [seid*|habt] spät gekommen.\nIch [habe*|bin] Kakao getrunken.\nMia [ist*|hat] nach Berlin gefahren.",
+   "lines": true
+  },
+  {
+   "id": "ab-B3b",
+   "ub": "B 3b",
+   "sec": "Grammatik",
+   "tag": "partizip",
+   "t": "Partizip II",
+   "h": "Schreiben Sie das Partizip II.",
+   "en": "Write the past participle.",
+   "fa": "Partizip II را بنویسید.",
+   "rule": "backen → gebacken; trinken → getrunken; essen → gegessen; einladen → eingeladen; machen → gemacht; gehen → gegangen.",
+   "ruleFa": "backen ← gebacken؛ trinken ← getrunken؛ essen ← gegessen؛ einladen ← eingeladen.",
+   "type": "gap",
+   "text": "backen → {gebacken}\ntrinken → {getrunken}\nessen → {gegessen}\neinladen → {eingeladen}\nmachen → {gemacht}\ngehen → {gegangen}",
+   "lines": true
+  },
+  {
+   "id": "ab-B3c",
+   "ub": "B 3c",
+   "sec": "Grammatik",
+   "tag": "perfekt",
+   "t": "Perfekt: Hilfsverb",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "hat/haben, ist/sind, bin, habe.",
+   "ruleFa": "hat، haben، ist، sind، bin، habe.",
+   "type": "gap",
+   "text": "Gestern {habe} ich einen Kuchen gebacken.\nSara {ist} zum Bahnhof gegangen.\nWir {haben} im Garten gegrillt.\nDie Gäste {sind} um acht Uhr gekommen.\nIch {bin} nach Hause gefahren.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B4",
+   "ub": "B 4",
+   "sec": "Schreiben",
+   "tag": "perfekt",
+   "t": "Pias Wochenende",
+   "h": "Schreiben Sie Sätze im Perfekt.",
+   "en": "Write sentences in the perfect.",
+   "fa": "جمله در Perfekt بنویسید.",
+   "rule": "Am Samstag haben wir … gekauft.",
+   "ruleFa": "Am Samstag haben wir … gekauft.",
+   "type": "build",
+   "items": [
+    [
+     "Am Samstag / Oma / Kuchen backen",
+     "Am Samstag hat Oma einen Kuchen gebacken"
+    ],
+    [
+     "Am Samstag / Sina und Max / kommen",
+     "Am Samstag sind Sina und Max gekommen"
+    ],
+    [
+     "Am Sonntag / wir / Film sehen",
+     "Am Sonntag haben wir einen Film gesehen"
+    ],
+    [
+     "Am Montag / ich / nach Berlin fahren",
+     "Am Montag bin ich nach Berlin gefahren"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B5",
+   "ub": "B 5",
+   "sec": "Schreiben",
+   "tag": "perfekt",
+   "t": "Mein letztes Wochenende",
+   "h": "Was haben Sie am letzten Wochenende gemacht? Schreiben Sie.",
+   "en": "What did you do last weekend? Write.",
+   "fa": "آخر هفتهٔ گذشته چه کردید؟ بنویسید.",
+   "rule": "Am Wochenende habe ich … gemacht. Ich bin … gegangen.",
+   "ruleFa": "Am Wochenende habe ich … gemacht. Ich bin … gegangen.",
+   "type": "write",
+   "model": "Am Samstag habe ich Freunde besucht. Wir haben zusammen gekocht und Tee getrunken. Am Sonntag bin ich spazieren gegangen.",
+   "min": 10,
+   "max": 60,
+   "checks": [
+    [
+     "habe/bin",
+     "habe|bin"
+    ],
+    [
+     "Partizip",
+     "ge\\w+t\\b|ge\\w+en\\b"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B6",
+   "ub": "B 6",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Chat: Einkaufsliste",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Einkaufsliste, Kilo, Flaschen, Tüten.",
+   "ruleFa": "Einkaufsliste، Kilo، Flaschen، Tüten.",
+   "type": "gap",
+   "text": "Wir müssen eine {Einkaufsliste} schreiben.\nIch brauche zwei {Kilo} Kartoffeln.\nBring bitte vier {Flaschen} Wasser mit.\nUnd drei {Tüten} Chips.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B7a",
+   "ub": "B 7a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "zu wenig, genug, zu viel",
+   "h": "Was passt? Wählen Sie.",
+   "en": "What fits? Choose.",
+   "fa": "کدام می‌خواند؟ انتخاب کنید.",
+   "rule": "zu wenig = not enough; genug = enough; zu viel = too much.",
+   "ruleFa": "zu wenig یعنی کم؛ genug یعنی کافی؛ zu viel یعنی زیاد.",
+   "type": "choice",
+   "text": "Wir sind 20 Gäste, aber nur zwei Pizzen: Das ist [zu wenig*|genug|zu viel].\nWir sind vier Personen und haben vier Pizzen. Das ist [zu viel*|zu wenig|genug].\nWir sind zehn Gäste und haben zehn Stück Kuchen: Das ist [genug*|zu wenig|zu viel].\nEr trinkt zehn Tassen Kaffee am Tag. Das ist [zu viel*|zu wenig|genug].",
+   "lines": true
+  },
+  {
+   "id": "ab-B7b",
+   "ub": "B 7b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Heute, morgen, gestern",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "vorgestern, gestern, heute, morgen, übermorgen.",
+   "ruleFa": "vorgestern، gestern، heute، morgen، übermorgen.",
+   "type": "match",
+   "pairs": [
+    [
+     "Heute ist der 10. Mai. Gestern war der …",
+     "9. Mai"
+    ],
+    [
+     "Heute ist der 10. Mai. Morgen ist der …",
+     "11. Mai"
+    ],
+    [
+     "Heute ist der 10. Mai. Übermorgen ist der …",
+     "12. Mai"
+    ],
+    [
+     "Heute ist der 10. Mai. Vorgestern war der …",
+     "8. Mai"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B8a",
+   "ub": "B 8a",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Im Supermarkt",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "einen → einen; eins; eine; welche.",
+   "ruleFa": "einen، eins، eine، welche.",
+   "type": "match",
+   "pairs": [
+    [
+     "Brauchen wir einen Joghurt?",
+     "Nein, wir haben noch einen."
+    ],
+    [
+     "Brauchen wir Eier?",
+     "Nein, wir haben noch welche."
+    ],
+    [
+     "Brauchen wir ein Päckchen Tee?",
+     "Nein, wir haben noch eins."
+    ],
+    [
+     "Brauchen wir eine Dose Mais?",
+     "Nein, wir haben noch eine."
+    ]
+   ]
+  },
+  {
+   "id": "ab-B8b",
+   "ub": "B 8b",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Wir brauchen noch …",
+   "h": "Ergänzen Sie den Artikel und einen, eins, eine oder welche.",
+   "en": "Fill in the article and einen, eins, eine or welche.",
+   "fa": "حرف تعریف و einen، eins، eine یا welche را بنویسید.",
+   "rule": "Akkusativ: einen (m), eins (n), eine (f), welche (Pl.).",
+   "ruleFa": "Akkusativ: einen، eins، eine، welche.",
+   "type": "gap",
+   "text": "Wir haben ein Brot. Wir brauchen kein Brot, wir haben schon {eins}.\nWir haben keinen Käse. Wir brauchen {einen}.\nWir haben keine Tomaten. Wir brauchen {welche}.\nWir haben keine Dose Bohnen. Wir brauchen {eine}.",
+   "lines": true
+  },
+  {
+   "id": "ab-B8c",
+   "ub": "B 8c",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Moritz und seine Mutter",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "ein Päckchen → eins; eine Torte → eine; Chips → welche; ein Salat → einen.",
+   "ruleFa": "ein Päckchen ← eins؛ eine Torte ← eine؛ Chips ← welche؛ ein Salat ← einen.",
+   "type": "choice",
+   "text": "Brauchst du Nudeln? – Nein, ich habe noch [welche*|eins|einen].\nBrauchst du ein Päckchen Reis? – Nein, ich habe noch [eins*|einen|welche].\nBrauchst du einen Salat? – Nein, ich habe gestern [einen*|eins|welche] gekauft.\nBrauchst du eine Pizza? – Nein, ich habe schon [eine*|einen|eins].",
+   "lines": true
+  },
+  {
+   "id": "ab-B9",
+   "ub": "B 9",
+   "sec": "Hören",
+   "tag": "schreiben",
+   "t": "Diktat: Einkaufen",
+   "h": "Hören Sie und schreiben Sie die Sätze.",
+   "en": "Listen and write the sentences.",
+   "fa": "گوش کنید و جمله‌ها را بنویسید.",
+   "rule": "Capital letters for nouns: Orangensaft, Wasser, Kühlschrank.",
+   "ruleFa": "اسم‌ها با حرف بزرگ: Orangensaft، Wasser، Kühlschrank.",
+   "type": "dict",
+   "items": [
+    "Hast du noch Orangensaft?",
+    "Ja, ich habe noch zwei Flaschen.",
+    "Und Wasser?",
+    "Nein, wir brauchen welches."
+   ]
+  },
+  {
+   "id": "ab-B10a",
+   "ub": "B 10a",
+   "sec": "Wortschatz",
+   "tag": "trennbar",
+   "t": "Trennbare Verben",
+   "h": "Welches Verb ist trennbar?",
+   "en": "Which verb is separable?",
+   "fa": "کدام فعل جدا شدنی است؟",
+   "rule": "Trennbar: aufstehen, einkaufen, einladen, ausfüllen, anziehen. Nicht trennbar: bekommen, besuchen, gefallen, verstecken.",
+   "ruleFa": "جدا شدنی: aufstehen، einkaufen، einladen، ausfüllen. غیرجدا: bekommen، besuchen، gefallen.",
+   "type": "choice",
+   "text": "[einkaufen*|bekommen]\n[besuchen|einladen*]\n[gefallen|ausfüllen*]\n[verstecken|auspacken*]\n[anziehen*|vermieten]\n[übernachten|aufstehen*]",
+   "lines": true
+  },
+  {
+   "id": "ab-B10b",
+   "ub": "B 10b",
+   "sec": "Sprechen",
+   "tag": "hoeren",
+   "t": "Betonung nachsprechen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Separable verbs: stress on the first syllable (EINkaufen). Others: stress on the second (beKOMmen).",
+   "ruleFa": "فعل‌های جدا شدنی: تکیه روی هجای اول. دیگران: تکیه روی هجای دوم.",
+   "type": "repeat",
+   "items": [
+    "aufstehen",
+    "einkaufen",
+    "einladen",
+    "auspacken",
+    "bekommen",
+    "besuchen",
+    "gefallen",
+    "vermieten"
+   ]
+  },
+  {
+   "id": "ab-B11a",
+   "ub": "B 11a",
+   "sec": "Grammatik",
+   "tag": "temporal",
+   "t": "Wie oft?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "immer = 100 %; oft = 70 %; manchmal = 30 %; nie = 0 %.",
+   "ruleFa": "immer = 100 %؛ oft = 70 %؛ manchmal = 30 %؛ nie = 0 %.",
+   "type": "choice",
+   "text": "Tims Kühlschrank: Milch 100 %. Tim hat [immer*|oft|nie] Milch.\nEier 0 %. Tim hat [nie*|manchmal|immer] Eier.\nSalat 70 %. Tim hat [oft*|immer|nie] Salat.\nFleisch 20 %. Tim hat [manchmal*|immer|oft] Fleisch.\nSaft 100 %. Tim hat [immer*|manchmal|nie] Saft.",
+   "lines": true
+  },
+  {
+   "id": "ab-B11b",
+   "ub": "B 11b",
+   "sec": "Schreiben",
+   "tag": "temporal",
+   "t": "Mein Kühlschrank",
+   "h": "Was haben Sie im Kühlschrank? Schreiben Sie mit immer, oft, manchmal, nie.",
+   "en": "What is in your fridge? Write with immer, oft, manchmal, nie.",
+   "fa": "در یخچال شما چه هست؟ با immer، oft، manchmal، nie بنویسید.",
+   "rule": "Ich habe immer Milch im Kühlschrank. Ich habe nie Fleisch.",
+   "ruleFa": "Ich habe immer Milch im Kühlschrank. Ich habe nie Fleisch.",
+   "type": "write",
+   "model": "Ich habe immer Milch im Kühlschrank. Ich habe oft Käse und manchmal Joghurt. Fleisch habe ich nie.",
+   "min": 10,
+   "max": 50,
+   "checks": [
+    [
+     "immer",
+     "immer"
+    ],
+    [
+     "nie",
+     "\\bnie\\b"
+    ],
+    [
+     "Kühlschrank",
+     "Kühlschrank"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B12a",
+   "ub": "B 12a",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "E-Mail ordnen",
+   "h": "Sortieren Sie die Wörter zu einem Satz.",
+   "en": "Put the words in order to make a sentence.",
+   "fa": "کلمه‌ها را به جمله تبدیل کنید.",
+   "rule": "Am Freitag hat Noah Geburtstag.",
+   "ruleFa": "Am Freitag hat Noah Geburtstag.",
+   "type": "order",
+   "items": [
+    "Am Freitag",
+    "hat",
+    "Noah",
+    "Geburtstag."
+   ]
+  },
+  {
+   "id": "ab-B12b",
+   "ub": "B 12b",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "E-Mail ordnen 2",
+   "h": "Sortieren Sie die Wörter zu einem Satz.",
+   "en": "Put the words in order to make a sentence.",
+   "fa": "کلمه‌ها را به جمله تبدیل کنید.",
+   "rule": "Kannst du bitte Chips kaufen?",
+   "ruleFa": "Kannst du bitte Chips kaufen؟",
+   "type": "order",
+   "items": [
+    "Kannst du",
+    "bitte",
+    "Chips und Saft",
+    "kaufen?"
+   ]
+  },
+  {
+   "id": "ab-B12c",
+   "ub": "B 12c",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Einkaufsliste",
+   "h": "Schreiben Sie eine Einkaufsliste mit drei Mengen.",
+   "en": "Write a shopping list with three quantities.",
+   "fa": "یک لیست خرید با سه مقدار بنویسید.",
+   "rule": "3 Gläser Joghurt, 5 Flaschen Wasser, 1 Kilo Äpfel.",
+   "ruleFa": "3 Gläser Joghurt، 5 Flaschen Wasser، 1 Kilo Äpfel.",
+   "type": "write",
+   "model": "Wir brauchen drei Gläser Joghurt, fünf Flaschen Wasser und ein Kilo Äpfel.",
+   "min": 6,
+   "max": 40,
+   "checks": [
+    [
+     "Menge",
+     "Flaschen|Gläser|Kilo|Päckchen"
+    ],
+    [
+     "brauchen",
+     "brauchen|kaufen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C1",
+   "ub": "C 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Länder und Sprachen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Polen – Polnisch; Italien – Italienisch; Griechenland – Griechisch; Spanien – Spanisch.",
+   "ruleFa": "Polen – Polnisch؛ Italien – Italienisch؛ Griechenland – Griechisch؛ Spanien – Spanisch.",
+   "type": "match",
+   "pairs": [
+    [
+     "Polen",
+     "Polnisch"
+    ],
+    [
+     "Italien",
+     "Italienisch"
+    ],
+    [
+     "Griechenland",
+     "Griechisch"
+    ],
+    [
+     "Spanien",
+     "Spanisch"
+    ],
+    [
+     "Frankreich",
+     "Französisch"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C2a",
+   "ub": "C 2a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Abendessen mit Freunden",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "einladen, Italienisch, natürlich, reserviere.",
+   "ruleFa": "einladen، Italienisch، natürlich، reserviere.",
+   "type": "gap",
+   "text": "Darf ich dich zum Essen {einladen}?\nHast du Lust auf {Italienisch}?\nJa, {natürlich}!\nDann {reserviere} ich einen Tisch.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C2b",
+   "ub": "C 2b",
+   "sec": "Schreiben",
+   "tag": "konjunktiv2",
+   "t": "Fragen mit Lust",
+   "h": "Schreiben Sie Fragen wie im Beispiel.",
+   "en": "Write questions like the example.",
+   "fa": "سوال بنویسید.",
+   "rule": "Hättest du Lust auf …?",
+   "ruleFa": "Hättest du Lust auf …؟",
+   "type": "build",
+   "items": [
+    [
+     "Spanisch",
+     "Hättest du Lust auf Spanisch"
+    ],
+    [
+     "Pizza",
+     "Hättest du Lust auf Pizza"
+    ],
+    [
+     "Fisch",
+     "Hättest du Lust auf Fisch"
+    ],
+    [
+     "Eis",
+     "Hättest du Lust auf Eis"
+    ],
+    [
+     "Griechisch",
+     "Hättest du Lust auf Griechisch"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C3",
+   "ub": "C 3",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Höflich bestellen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Polite questions go up (↗), statements go down (↘).",
+   "ruleFa": "سوال مؤدبانه بالا می‌رود و جمله خبری پایین.",
+   "type": "repeat",
+   "items": [
+    "Könnten wir bitte bestellen?",
+    "Wir hätten gerne die Speisekarte, bitte.",
+    "Könnte ich bitte zahlen?",
+    "Die Rechnung, bitte."
+   ]
+  },
+  {
+   "id": "ab-C4",
+   "ub": "C 4",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Wer sagt was?",
+   "h": "Wer sagt das: Kellner oder Gast?",
+   "en": "Who says this: waiter or guest?",
+   "fa": "چه کسی این را می‌گوید: گارسون یا مهمان؟",
+   "rule": "Kellner: Haben Sie gewählt? Das macht … Gast: Könnte ich zahlen? Ich hätte gerne …",
+   "ruleFa": "گارسون: Haben Sie gewählt؟ Das macht … مهمان: Könnte ich zahlen؟ Ich hätte gerne …",
+   "type": "choice",
+   "text": "Haben Sie gewählt? [Kellner*|Gast]\nDas macht 14 Euro. [Kellner*|Gast]\nWas können Sie empfehlen? [Gast*|Kellner]\nKönnte ich bitte zahlen? [Gast*|Kellner]\nIch hätte gerne eine Suppe. [Gast*|Kellner]",
+   "lines": true
+  },
+  {
+   "id": "ab-C5a",
+   "ub": "C 5a",
+   "sec": "Schreiben",
+   "tag": "sprechen",
+   "t": "Im Restaurant: Dialog",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the dialogue in the right order.",
+   "fa": "گفت‌وگو را مرتب کنید.",
+   "rule": "Könnte ich zahlen? – Sofort. – Das macht 20 Euro.",
+   "ruleFa": "Könnte ich zahlen؟ – Sofort. – Das macht 20 Euro.",
+   "type": "order",
+   "items": [
+    "Könnte ich bitte zahlen?",
+    "Sofort. Hatten Sie die Suppe und das Wasser?",
+    "Ja, genau.",
+    "Das macht neun Euro fünfzig."
+   ]
+  },
+  {
+   "id": "ab-C5b",
+   "ub": "C 5b",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Wichtige Sätze",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Satzteile für das Restaurant.",
+   "ruleFa": "بخش‌های جمله برای رستوران.",
+   "type": "match",
+   "pairs": [
+    [
+     "Ich habe für 8 Uhr",
+     "einen Tisch reserviert."
+    ],
+    [
+     "Könnte ich bitte",
+     "eine Rechnung haben?"
+    ],
+    [
+     "Darf ich dich",
+     "zum Essen einladen?"
+    ],
+    [
+     "Haben Sie",
+     "gewählt?"
+    ],
+    [
+     "Hättest du Lust",
+     "auf Indisch?"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C6",
+   "ub": "C 6",
+   "sec": "Grammatik",
+   "tag": "konjunktiv2",
+   "t": "Konjunktiv II: haben und können",
+   "h": "Ergänzen Sie den Konjunktiv II.",
+   "en": "Fill in the subjunctive II.",
+   "fa": "Konjunktiv II را بنویسید.",
+   "rule": "hätte, hättest, hätte, hätten, hättet, hätten; könnte, könntest, könnte, könnten, könntet, könnten.",
+   "ruleFa": "hätte، hättest، hätte، hätten، hättet، hätten؛ könnte، könntest، könnte، könnten، könntet، könnten.",
+   "type": "gap",
+   "text": "ich {hätte}\ner {hätte}\nihr {hättet}\nich {könnte}\ndu {könntest}\nwir {könnten}",
+   "lines": true
+  },
+  {
+   "id": "ab-C7",
+   "ub": "C 7",
+   "sec": "Grammatik",
+   "tag": "konjunktiv2",
+   "t": "Immer höflich",
+   "h": "Ergänzen Sie die richtige Endung.",
+   "en": "Fill in the right ending.",
+   "fa": "پسوند درست را بنویسید.",
+   "rule": "Endungen: -e, -est, -e, -en, -et, -en.",
+   "ruleFa": "پسوندها: -e، -est، -e، -en، -et، -en.",
+   "type": "gap",
+   "text": "Ich hätt{e} gern eine Suppe.\nDu könnt{est} auch Fisch nehmen.\nWir hätt{en} gern Tee.\nIhr könnt{et} Saft trinken.\nKönnt{en} Sie bitte kommen?\nSie hätt{e} gern ein Eis.",
+   "lines": true
+  },
+  {
+   "id": "ab-C8a",
+   "ub": "C 8a",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Auf der Speisekarte",
+   "h": "Schreiben Sie die Wörter mit Artikel.",
+   "en": "Write the words with the article.",
+   "fa": "کلمه‌ها را با حرف تعریف بنویسید.",
+   "rule": "die Beilage, das Schnitzel, die Pommes frites, die Vorspeise, der Burger, die Hauptspeise, die Nachspeise.",
+   "ruleFa": "die Beilage، das Schnitzel، die Pommes frites، die Vorspeise، der Burger.",
+   "type": "gap",
+   "text": "{die} Beilage\n{das} Schnitzel\n{die} Vorspeise\n{der} Burger\n{die} Nachspeise\n{das} Steak",
+   "lines": true
+  },
+  {
+   "id": "ab-C8b",
+   "ub": "C 8b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Zu welcher Gruppe?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Vorspeise, Hauptspeise, Beilage, Nachspeise.",
+   "ruleFa": "Vorspeise، Hauptspeise، Beilage، Nachspeise.",
+   "type": "match",
+   "pairs": [
+    [
+     "die Vorspeise",
+     "die Tomatensuppe"
+    ],
+    [
+     "die Hauptspeise",
+     "das Schnitzel"
+    ],
+    [
+     "die Beilage",
+     "die Pommes frites"
+    ],
+    [
+     "die Nachspeise",
+     "das Zitroneneis"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C8c",
+   "ub": "C 8c",
+   "sec": "Schreiben",
+   "tag": "sprechen",
+   "t": "Dialog im Restaurant",
+   "h": "Schreiben Sie die Antwort wie im Beispiel.",
+   "en": "Write the answer like the example.",
+   "fa": "جواب را بنویسید.",
+   "rule": "Ich hätte gerne …",
+   "ruleFa": "Ich hätte gerne …",
+   "type": "build",
+   "items": [
+    [
+     "Schnitzel (der Gast)",
+     "Ich hätte gerne das Schnitzel"
+    ],
+    [
+     "Apfelkuchen (der Gast)",
+     "Ich hätte gerne den Apfelkuchen"
+    ],
+    [
+     "Suppe (der Gast)",
+     "Ich hätte gerne die Suppe"
+    ],
+    [
+     "Zitroneneis (der Gast)",
+     "Ich hätte gerne das Zitroneneis"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C8d",
+   "ub": "C 8d",
+   "sec": "Grammatik",
+   "tag": "konjunktiv2",
+   "t": "Im Restaurant: Konjunktiv",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "hätte, könnten, könnte, hätten.",
+   "ruleFa": "hätte، könnten، könnte، hätten.",
+   "type": "gap",
+   "text": "Was {könnten} Sie empfehlen?\nIch {hätte} gerne ein Steak.\n{Hätten} Sie gerne Pommes frites?\n{Könnte} ich bitte zahlen?\nWir {hätten} gerne die Rechnung.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C9a",
+   "ub": "C 9a",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Adjektive für Personen",
+   "h": "Welches Adjektiv ist richtig?",
+   "en": "Which adjective is right?",
+   "fa": "کدام صفت درست است؟",
+   "rule": "nett, freundlich, sympathisch, höflich, lustig, glücklich, kreativ.",
+   "ruleFa": "nett، freundlich، sympathisch، höflich، lustig، glücklich، kreativ.",
+   "type": "choice",
+   "text": "Er sagt immer Bitte und Danke. Er ist [höflich*|kreativ|traurig].\nSie lacht viel und erzählt Witze. Sie ist [lustig*|höflich|müde].\nSie hat tolle Ideen. Sie ist [kreativ*|lustig|nett].\nEr hilft allen. Er ist [nett*|blöd|müde].",
+   "lines": true
+  },
+  {
+   "id": "ab-C9b",
+   "ub": "C 9b",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Höflich oder nicht?",
+   "h": "Welche Sätze sind höflich?",
+   "en": "Which sentences are polite?",
+   "fa": "کدام جمله مؤدبانه است؟",
+   "rule": "Polite: Ich hätte gerne … / Könnte ich …?",
+   "ruleFa": "مؤدبانه: Ich hätte gerne … / Könnte ich …؟",
+   "type": "choice",
+   "text": "[Was hätten Sie gerne?*|Was wollen Sie?]\n[Könnte ich die Rechnung haben?*|Die Rechnung!]\n[Ich hätte gerne Tee.*|Ich nehme Tee.]\n[Könnten Sie das bitte wiederholen?*|Noch mal!]",
+   "lines": true
+  },
+  {
+   "id": "ab-C10",
+   "ub": "C 10",
+   "sec": "Schreiben",
+   "tag": "konjunktiv2",
+   "t": "Höflich ist besser",
+   "h": "Schreiben Sie höflich.",
+   "en": "Write politely.",
+   "fa": "مؤدبانه بنویسید.",
+   "rule": "Eine Pizza! → Ich hätte gerne eine Pizza. Zahlen! → Könnte ich bitte zahlen?",
+   "ruleFa": "Eine Pizza! ← Ich hätte gerne eine Pizza.",
+   "type": "build",
+   "items": [
+    [
+     "Eine Pizza!",
+     "Ich hätte gerne eine Pizza"
+    ],
+    [
+     "Die Speisekarte!",
+     "Könnte ich bitte die Speisekarte haben"
+    ],
+    [
+     "Ein Glas Wasser!",
+     "Ich hätte gerne ein Glas Wasser"
+    ],
+    [
+     "Die Rechnung!",
+     "Könnte ich bitte die Rechnung haben"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C11a",
+   "ub": "C 11a",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Wörter ordnen",
+   "h": "Zu welcher Gruppe gehört das Wort?",
+   "en": "Which group does the word belong to?",
+   "fa": "این کلمه به کدام گروه تعلق دارد؟",
+   "rule": "Geld: die Miete, das Trinkgeld. Berufe: der Kellner, die Friseurin. Lebensmittel: das Steak, das Gemüse.",
+   "ruleFa": "پول: die Miete، das Trinkgeld. شغل: der Kellner، die Friseurin. غذا: das Steak، das Gemüse.",
+   "type": "choice",
+   "text": "die Miete [Geld*|Beruf|Lebensmittel]\nder Kellner [Beruf*|Geld|Lebensmittel]\ndas Steak [Lebensmittel*|Geld|Beruf]\ndas Trinkgeld [Geld*|Beruf|Lebensmittel]\ndie Friseurin [Beruf*|Lebensmittel|Geld]\ndas Gemüse [Lebensmittel*|Beruf|Geld]",
+   "lines": true
+  },
+  {
+   "id": "ab-C11b",
+   "ub": "C 11b",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Wörter bilden",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Abend + essen = das Abendessen. The last word decides the article.",
+   "ruleFa": "Abend + essen = das Abendessen. حرف تعریف از کلمه آخر است.",
+   "type": "match",
+   "pairs": [
+    [
+     "Abend-",
+     "-essen"
+    ],
+    [
+     "Trink-",
+     "-geld"
+    ],
+    [
+     "Kartoffel-",
+     "-salat"
+    ],
+    [
+     "Vor-",
+     "-speise"
+    ],
+    [
+     "Speise-",
+     "-karte"
+    ],
+    [
+     "Zitronen-",
+     "-eis"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C11c",
+   "ub": "C 11c",
+   "sec": "Schreiben",
+   "tag": "wortbildung",
+   "t": "Meine Wörter",
+   "h": "Schreiben Sie zwei Sätze mit Wörtern aus 11b.",
+   "en": "Write two sentences with words from 11b.",
+   "fa": "دو جمله با کلمه‌های 11b بنویسید.",
+   "rule": "Ich gebe immer Trinkgeld.",
+   "ruleFa": "Ich gebe immer Trinkgeld.",
+   "type": "write",
+   "model": "Zum Abendessen esse ich gern Kartoffelsalat. Ich gebe immer Trinkgeld.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "Abendessen/Trinkgeld/Salat/Eis",
+     "Abendessen|Trinkgeld|salat|Vorspeise|Speisekarte|eis"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C12",
+   "ub": "C 12",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Trinkgeld",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Trinkgeld, beraten, überall, geben, Service, circa.",
+   "ruleFa": "Trinkgeld، beraten، überall، geben، Service، circa.",
+   "type": "gap",
+   "text": "Die Kellner {beraten} uns gut.\nDer {Service} war perfekt.\nNatürlich {geben} wir Trinkgeld.\nWir zahlen {circa} zehn Prozent.\n{Trinkgeld} ist wichtig für Kellner.\nDas ist {überall} so.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C13",
+   "ub": "C 13",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Im Eiscafé",
+   "h": "Lesen Sie und wählen Sie.",
+   "en": "Read and choose.",
+   "fa": "بخوانید و انتخاب کنید.",
+   "rule": "viel, wenig, nichts, etwas.",
+   "ruleFa": "viel، wenig، nichts، etwas.",
+   "type": "choice",
+   "text": "Anna hat nichts gegessen, denn sie hatte keinen Hunger. Tom hat wenig Eis gegessen, nur eine Kugel. Elisa hat viel Schokoladeneis gegessen, vier Kugeln.\nWer hat nichts gegessen? [Anna*|Tom|Elisa]\nWer hat wenig gegessen? [Tom*|Anna|Elisa]\nWer hat viel gegessen? [Elisa*|Tom|Anna]",
+   "lines": true
+  },
+  {
+   "id": "ab-C14a",
+   "ub": "C 14a",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Langes und kurzes i",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "ie is long; i before double consonant is short.",
+   "ruleFa": "ie کشیده است؛ i قبل از دو صامت کوتاه است.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "Wien. Chips. lieber. Schnitzel. viele. bisschen. hier. nichts."
+    ]
+   ],
+   "text": "Wien: i ist [lang*|kurz]\nChips: i ist [kurz*|lang]\nlieber: ie ist [lang*|kurz]\nSchnitzel: i ist [kurz*|lang]\nviele: ie ist [lang*|kurz]\nbisschen: i ist [kurz*|lang]",
+   "lines": true
+  },
+  {
+   "id": "ab-C14b",
+   "ub": "C 14b",
+   "sec": "Sprechen",
+   "tag": "hoeren",
+   "t": "ie nachsprechen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "ie is always long.",
+   "ruleFa": "ie همیشه کشیده است.",
+   "type": "repeat",
+   "items": [
+    "Selbstbedienung",
+    "Trinkgeld",
+    "Chips",
+    "lieber",
+    "hier",
+    "Birne",
+    "Schnitzel",
+    "Mineralwasser",
+    "Wien",
+    "viele",
+    "stimmt",
+    "reservieren",
+    "Papier",
+    "Plastik",
+    "nichts",
+    "bisschen"
+   ]
+  }
+ ]
 }
