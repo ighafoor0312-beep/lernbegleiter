@@ -2615,5 +2615,1552 @@
     ]
    }
   ]
- }
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Plan B"
+  ],
+  [
+   "B",
+   "Schule"
+  ],
+  [
+   "C",
+   "Jobs"
+  ],
+  [
+   "D",
+   "Traumjob"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1",
+   "ub": "Starten wir! 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Verb und Nomen",
+   "h": "Welches Verb passt?",
+   "en": "Which verb fits?",
+   "fa": "کدام فعل مناسب است؟",
+   "rule": "ein Studium abschließen, ein Gehalt bekommen, ein Praktikum machen, eine Prüfung bestehen.",
+   "ruleFa": "ein Studium abschließen یعنی تمام کردن تحصیل؛ ein Gehalt bekommen یعنی حقوق گرفتن.",
+   "type": "choice",
+   "text": "ein Studium [abschließen*|bestellen|pressen]\nein Gehalt [bekommen*|verschieben|lernen]\nein Praktikum [machen*|gewinnen|stattfinden]\neine Prüfung [schreiben*|verdienen|besichtigen]",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2",
+   "ub": "Starten wir! 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Lücken im Text",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Plan, Studium, Spaß.",
+   "ruleFa": "Plan، Studium، Spaß.",
+   "type": "gap",
+   "text": "Was ist dein {Plan} für die Zukunft? – Ich möchte mein {Studium} gut beenden und im Job viel {Spaß} haben.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-SW3",
+   "ub": "Starten wir! 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was ist das?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "die 40-Stunden-Woche, das Gehalt, das Studium, die Weltreise.",
+   "ruleFa": "die 40-Stunden-Woche یعنی چهل ساعت کار در هفته؛ das Gehalt یعنی حقوق.",
+   "type": "match",
+   "pairs": [
+    [
+     "Man arbeitet vierzig Stunden pro Woche.",
+     "die 40-Stunden-Woche"
+    ],
+    [
+     "Man bekommt es jeden Monat von der Firma.",
+     "das Gehalt"
+    ],
+    [
+     "Das macht man an der Uni.",
+     "das Studium"
+    ],
+    [
+     "Man fährt in viele Länder.",
+     "die Weltreise"
+    ]
+   ]
+  },
+  {
+   "id": "ab-SW4",
+   "ub": "Starten wir! 4",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Lesen: Ein Blog",
+   "h": "Lesen Sie und wählen Sie.",
+   "en": "Read and choose.",
+   "fa": "بخوانید و انتخاب کنید.",
+   "rule": "Read the short text and find the answers.",
+   "ruleFa": "متن کوتاه را بخوانید و پاسخ را پیدا کنید.",
+   "type": "choice",
+   "text": "Ich heiße Sara. Nach der Schule habe ich zuerst ein Praktikum in einem Hotel gemacht, weil ich Geld verdienen wollte. Danach habe ich zwei Monate Spanien besucht und viele Leute kennengelernt. Im Herbst beginne ich ein Studium. Eine Stelle mit festen Zeiten ist nichts für mich, ich möchte später lieber selbstständig arbeiten.\nSara hat ein Praktikum gemacht. [richtig*|falsch]\nSie war zwei Monate in Spanien. [richtig*|falsch]\nSie hat ihr Studium schon abgeschlossen. [falsch*|richtig]\nSie möchte später gern einen Chef haben. [falsch*|richtig]",
+   "lines": true
+  },
+  {
+   "id": "ab-A1",
+   "ub": "A 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Verb und Nomen",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Typische Kombinationen: eine Prüfung machen, einen Traum haben.",
+   "ruleFa": "ترکیب‌های رایج: eine Prüfung machen، einen Traum haben.",
+   "type": "choice",
+   "text": "um die Welt [reisen*|einschlafen]\nein Studium [abschließen*|stattfinden]\nGeld [verdienen*|präsentieren]\nein Praktikum [machen*|nehmen]\neinen Traum [haben*|ausgeben]\neine Ausbildung [machen*|bestellen]",
+   "lines": true
+  },
+  {
+   "id": "ab-A2a",
+   "ub": "A 2a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Lenas Weltreise",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Weltreise, Nomaden, Ideen, eigener, weit weg.",
+   "ruleFa": "Weltreise، Nomaden، Ideen، eigener، weit weg.",
+   "type": "gap",
+   "text": "Lena und ihr Freund haben eine {Weltreise} gemacht.\nSie haben digitale {Nomaden} interviewt.\nLena hat viele Interessen und viele {Ideen}.\nJetzt ist sie ihr {eigener} Boss.\nSie waren ganz allein und {weit weg} von zu Hause.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A2b",
+   "ub": "A 2b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was passt nicht?",
+   "h": "Was passt nicht?",
+   "en": "What does not fit?",
+   "fa": "کدام نمی‌خواند؟",
+   "rule": "Look for the word with a different meaning.",
+   "ruleFa": "کلمه‌ای را پیدا کنید که معنی متفاوتی دارد.",
+   "type": "choice",
+   "text": "Chef – Boss – [Land*|Leiter]\nonline – digital – [selbstständig*|im Internet]\nbald – in kurzer Zeit – [global*|gleich]\nAusbildung – Lehre – [Nomadin*|Berufsausbildung]",
+   "lines": true
+  },
+  {
+   "id": "ab-A2c",
+   "ub": "A 2c",
+   "sec": "Schreiben",
+   "tag": "sprechen",
+   "t": "Dialog entschlüsseln",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the dialogue in the right order.",
+   "fa": "گفت‌وگو را مرتب کنید.",
+   "rule": "Question first, then answer, then thanks.",
+   "ruleFa": "اول سوال، بعد جواب، بعد تشکر.",
+   "type": "order",
+   "items": [
+    "Du machst eine Weltreise? Wie geht das denn?",
+    "Das erkläre ich dir gern.",
+    "Ich arbeite online und verdiene dabei Geld.",
+    "Ach so, danke, das klingt gut."
+   ]
+  },
+  {
+   "id": "ab-A3",
+   "ub": "A 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Ausdrücke mit weil",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "einen Flug buchen, einen Termin vereinbaren, den Job kündigen, eine Party organisieren.",
+   "ruleFa": "einen Flug buchen یعنی پرواز رزرو کردن؛ den Job kündigen یعنی استعفا دادن.",
+   "type": "match",
+   "pairs": [
+    [
+     "einen Flug",
+     "buchen"
+    ],
+    [
+     "einen Termin beim Arzt",
+     "vereinbaren"
+    ],
+    [
+     "den Job",
+     "kündigen"
+    ],
+    [
+     "eine Party",
+     "organisieren"
+    ],
+    [
+     "mein eigener Boss",
+     "sein"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A3b",
+   "ub": "A 3b",
+   "sec": "Schreiben",
+   "tag": "kausal",
+   "t": "Sätze mit weil",
+   "h": "Schreiben Sie Sätze mit weil.",
+   "en": "Write sentences with weil.",
+   "fa": "جمله با weil بنویسید.",
+   "rule": "weil: Das Verb steht am Ende.",
+   "ruleFa": "weil: فعل در آخر می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Ich buche einen Flug / ich will nach Kanada",
+     "Ich buche einen Flug weil ich nach Kanada will"
+    ],
+    [
+     "Er kündigt den Job / er möchte reisen",
+     "Er kündigt den Job weil er reisen möchte"
+    ],
+    [
+     "Wir organisieren eine Party / Mia hat Geburtstag",
+     "Wir organisieren eine Party weil Mia Geburtstag hat"
+    ],
+    [
+     "Sie vereinbart einen Termin / sie ist krank",
+     "Sie vereinbart einen Termin weil sie krank ist"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A4",
+   "ub": "A 4",
+   "sec": "Grammatik",
+   "tag": "possessiv",
+   "t": "Ja, aber ich bin mein eigener Boss",
+   "h": "Ergänzen Sie das Verb sein.",
+   "en": "Fill in the verb sein.",
+   "fa": "فعل sein را بنویسید.",
+   "rule": "Ja, aber ich bin mein eigener Boss. Ja, aber er ist sein eigener Boss.",
+   "ruleFa": "Ja، aber ich bin mein eigener Boss. Ja، aber er ist sein eigener Boss.",
+   "type": "gap",
+   "text": "Du musst alles allein machen! – Ja, aber ich {bin} mein eigener Boss.\nEr hat nie im Sommer Urlaub! – Ja, aber er {ist} sein eigener Boss.\nSie bekommt nicht jeden Monat Gehalt! – Ja, aber sie {ist} ihr eigener Boss.\nDu musst alle Termine allein planen! – Ja, aber du {bist} dein eigener Boss.",
+   "lines": true
+  },
+  {
+   "id": "ab-A5",
+   "ub": "A 5",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Verb und Nomen",
+   "h": "Ergänzen Sie das Nomen mit Artikel.",
+   "en": "Fill in the noun with article.",
+   "fa": "اسم را با حرف تعریف بنویسید.",
+   "rule": "träumen → der Traum; planen → der Plan; senden → die Sendung.",
+   "ruleFa": "träumen ← der Traum؛ planen ← der Plan؛ senden ← die Sendung.",
+   "type": "gap",
+   "text": "reisen → {die Reise}\nplanen → {der Plan}\nsenden → {die Sendung}\nstudieren → {das Studium}\nbesuchen → {der Besuch}\nreinigen → {die Reinigung}",
+   "lines": true
+  },
+  {
+   "id": "ab-A6",
+   "ub": "A 6",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Mit und ohne",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "ohne + Akkusativ: ohne einen Freund; mit + Dativ: mit einem Freund.",
+   "ruleFa": "ohne + Akkusativ: ohne einen Freund؛ mit + Dativ: mit einem Freund.",
+   "type": "choice",
+   "text": "Ich fahre nie ohne [einen*|einem] Freund.\nIch fahre immer mit [einem*|einen] Freund.\nSie geht ohne [ein*|einem] Auto zur Arbeit.\nEr fährt mit [einem*|ein] Auto.\nWir reisen ohne [eine*|einer] Kollegin.\nWir reisen mit [einer*|eine] Kollegin.",
+   "lines": true
+  },
+  {
+   "id": "ab-A7a",
+   "ub": "A 7a",
+   "sec": "Grammatik",
+   "tag": "possessiv",
+   "t": "Ich reise nie ohne mein …",
+   "h": "Schreiben Sie die richtige Form von mein.",
+   "en": "Write the right form of mein.",
+   "fa": "شکل درست mein را بنویسید.",
+   "rule": "ohne + Akkusativ: m → meinen; n → mein; f → meine; Pl. → meine.",
+   "ruleFa": "ohne + Akkusativ: m ← meinen؛ n ← mein؛ f ← meine؛ جمع ← meine.",
+   "type": "gap",
+   "text": "ohne {meinen} Rucksack (m)\nohne {mein} Handy (n)\nohne {meine} Familie (f)\nohne {meine} Freundinnen (Pl.)\nohne {meinen} Hund (m)\nohne {meine} Schuhe (Pl.)",
+   "lines": true
+  },
+  {
+   "id": "ab-A7b",
+   "ub": "A 7b",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Taschen und Koffer",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "der Koffer, die Tüte, die Handtasche, der Rucksack, die Geldbörse.",
+   "ruleFa": "der Koffer، die Tüte، die Handtasche، der Rucksack، die Geldbörse.",
+   "type": "match",
+   "pairs": [
+    [
+     "Man trägt ihn auf dem Rücken.",
+     "der Rucksack"
+    ],
+    [
+     "Darin ist das Geld.",
+     "die Geldbörse"
+    ],
+    [
+     "Damit reist man mit viel Gepäck.",
+     "der Koffer"
+    ],
+    [
+     "Sie ist aus Plastik und leicht.",
+     "die Tüte"
+    ],
+    [
+     "Frauen tragen sie oft über der Schulter.",
+     "die Handtasche"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A8a",
+   "ub": "A 8a",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Dativ: diesem, einem, meiner",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Dativ: m/n → -em; f → -er; Plural → -en.",
+   "ruleFa": "Dativ: m و n ← em؛ f ← er؛ جمع ← en.",
+   "type": "choice",
+   "text": "Mit dies[em*|er|en] Studium kann man Geld verdienen. (n)\nIch war mit mein[er*|em|en] Familie am See. (f)\nBei ein[em*|er|en] Praktikum lernt man viel. (n)\nHast du mit unser[em*|er|en] Chef gesprochen? (m)\nIch wohne bei mein[en*|em|er] Eltern. (Pl.)",
+   "lines": true
+  },
+  {
+   "id": "ab-A8b",
+   "ub": "A 8b",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Dativ Plural",
+   "h": "Was ist richtig?",
+   "en": "What is right?",
+   "fa": "کدام درست است؟",
+   "rule": "Dativ Plural: -n am Nomen: mit den Freunden.",
+   "ruleFa": "Dativ جمع: n آخر اسم: mit den Freunden.",
+   "type": "choice",
+   "text": "mit den [Freunden*|Freund]\nmit den [Lehrern*|Lehrer]\nmit den [Büchern*|Bücher]\nmit meinen [Schuhen*|Schuhe]\nmit ihren [Stiefeln*|Stiefel]\nmit unseren [Kindern*|Kind]",
+   "lines": true
+  },
+  {
+   "id": "ab-A8c",
+   "ub": "A 8c",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "mit oder ohne?",
+   "h": "Ergänzen Sie mit oder ohne.",
+   "en": "Fill in mit or ohne.",
+   "fa": "mit یا ohne را بنویسید.",
+   "rule": "mit = together with; ohne = without.",
+   "ruleFa": "mit یعنی همراه؛ ohne یعنی بدون.",
+   "type": "gap",
+   "text": "Jonas geht gern {mit} seinem Bruder joggen.\nMia kann {ohne} ihr Handy nicht leben, sie hat es immer dabei.\nOmid trinkt Tee {ohne} Zucker, denn er mag es nicht süß.\nWir fahren {mit} unseren Kindern ans Meer.",
+   "lines": true
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Welche Träume?",
+   "h": "Was ist Ihr Traum? Schreiben Sie zwei Sätze.",
+   "en": "What is your dream? Write two sentences.",
+   "fa": "رویای شما چیست؟ دو جمله بنویسید.",
+   "rule": "Ich träume von … Ich möchte …",
+   "ruleFa": "Ich träume von … Ich möchte …",
+   "type": "write",
+   "model": "Ich träume von einer Weltreise. Ich möchte viele Länder sehen und nie wieder Stress haben.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "Traum",
+     "träum|möchte|will|wünsche"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B1",
+   "ub": "B 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "In der Schule",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Verben rund um die Schule.",
+   "ruleFa": "فعل‌های مربوط به مدرسه.",
+   "type": "match",
+   "pairs": [
+    [
+     "Man hört dem Lehrer zu.",
+     "zuhören"
+    ],
+    [
+     "Man schreibt eine Zahl an die Tafel.",
+     "rechnen"
+    ],
+    [
+     "Man liest laut vor.",
+     "vorlesen"
+    ],
+    [
+     "Man lernt Wörter.",
+     "studieren"
+    ],
+    [
+     "Man sagt etwas auf Französisch.",
+     "sprechen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B2a",
+   "ub": "B 2a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Schulfächer",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Religion, Chemie, Biologie, Mathematik, Physik, Latein, Geografie, Geschichte, Sozialkunde.",
+   "ruleFa": "Religion، Chemie، Biologie، Mathematik، Physik، Latein، Geografie، Geschichte، Sozialkunde.",
+   "type": "match",
+   "pairs": [
+    [
+     "Man macht Experimente mit Stoffen.",
+     "Chemie"
+    ],
+    [
+     "Man lernt über Pflanzen und Tiere.",
+     "Biologie"
+    ],
+    [
+     "Man rechnet mit Zahlen.",
+     "Mathematik"
+    ],
+    [
+     "Man lernt Länder und Karten.",
+     "Geografie"
+    ],
+    [
+     "Man lernt über die Vergangenheit.",
+     "Geschichte"
+    ],
+    [
+     "Man lernt eine alte Sprache.",
+     "Latein"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B2b",
+   "ub": "B 2b",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Schulwörter",
+   "h": "Schreiben Sie den Artikel.",
+   "en": "Write the article.",
+   "fa": "حرف تعریف را بنویسید.",
+   "rule": "die Klasse, die Grundschule, das Gymnasium.",
+   "ruleFa": "die Klasse، die Grundschule، das Gymnasium.",
+   "type": "gap",
+   "text": "{die} Klasse\n{die} Grundschule\n{das} Gymnasium\n{der} Unterricht\n{die} Prüfung\n{das} Fach",
+   "lines": true
+  },
+  {
+   "id": "ab-B3",
+   "ub": "B 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Fächer auf Deutsch",
+   "h": "Schreiben Sie das Fach auf Deutsch.",
+   "en": "Write the subject in German.",
+   "fa": "درس را به آلمانی بنویسید.",
+   "rule": "chemistry = Chemie, history = Geschichte.",
+   "ruleFa": "chemistry یعنی Chemie؛ history یعنی Geschichte.",
+   "type": "gap",
+   "text": "chemistry → {Chemie}\nbiology → {Biologie}\nmathematics → {Mathematik}\nphysics → {Physik}\ngeography → {Geografie}\nhistory → {Geschichte}",
+   "lines": true
+  },
+  {
+   "id": "ab-B4a",
+   "ub": "B 4a",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Lieblingsfach",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the dialogue in the right order.",
+   "fa": "گفت‌وگو را مرتب کنید.",
+   "rule": "Was war dein Lieblingsfach? – Mein Lieblingsfach war …",
+   "ruleFa": "Was war dein Lieblingsfach؟ – Mein Lieblingsfach war …",
+   "type": "order",
+   "items": [
+    "Was war dein Lieblingsfach in der Schule?",
+    "Mein Lieblingsfach war Biologie.",
+    "Warum denn Biologie?",
+    "Weil ich Tiere und Pflanzen liebe."
+   ]
+  },
+  {
+   "id": "ab-B4b",
+   "ub": "B 4b",
+   "sec": "Schreiben",
+   "tag": "praeteritum",
+   "t": "Und Ihr Lieblingsfach?",
+   "h": "Was war Ihr Lieblingsfach? Schreiben Sie.",
+   "en": "What was your favourite subject? Write.",
+   "fa": "درس مورد علاقهٔ شما چه بود؟ بنویسید.",
+   "rule": "Mein Lieblingsfach war …",
+   "ruleFa": "Mein Lieblingsfach war …",
+   "type": "write",
+   "model": "Mein Lieblingsfach war Mathematik, weil der Lehrer sehr nett war.",
+   "min": 5,
+   "max": 30,
+   "checks": [
+    [
+     "war",
+     "\\bwar\\b"
+    ],
+    [
+     "Fach",
+     "Lieblingsfach|Fach"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B5",
+   "ub": "B 5",
+   "sec": "Sprechen",
+   "tag": "praeteritum",
+   "t": "Wie warst du in …?",
+   "h": "Wie war er? Wählen Sie.",
+   "en": "How was he? Choose.",
+   "fa": "او چگونه بود؟ انتخاب کنید.",
+   "rule": "sehr gut, ganz gut, nicht schlecht, sehr schlecht.",
+   "ruleFa": "sehr gut، ganz gut، nicht schlecht، sehr schlecht.",
+   "type": "choice",
+   "text": "Tom hatte immer eine Eins in Sport. Er war [sehr gut*|sehr schlecht] in Sport.\nMia hatte in Mathe eine Fünf. Sie war [sehr schlecht*|sehr gut] in Mathe.\nOmid hatte in Englisch eine Drei. Er war [ganz gut*|sehr schlecht] in Englisch.\nLena bekam in Physik eine Zwei. Sie war [gut*|schlecht] in Physik.",
+   "lines": true
+  },
+  {
+   "id": "ab-B6",
+   "ub": "B 6",
+   "sec": "Schreiben",
+   "tag": "praeteritum",
+   "t": "Und Sie?",
+   "h": "Wie waren Sie in zwei Fächern? Schreiben Sie.",
+   "en": "How were you in two subjects? Write.",
+   "fa": "در دو درس چگونه بودید؟ بنویسید.",
+   "rule": "In Mathematik war ich …",
+   "ruleFa": "In Mathematik war ich …",
+   "type": "write",
+   "model": "In Mathematik war ich ganz gut. In Sport war ich sehr schlecht.",
+   "min": 8,
+   "max": 30,
+   "checks": [
+    [
+     "war ich",
+     "war ich"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B7",
+   "ub": "B 7",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter und Definitionen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "die Grundschule, die Fächer, zuhören, am Ende, das Lieblingsfach.",
+   "ruleFa": "die Grundschule، die Fächer، zuhören، am Ende، das Lieblingsfach.",
+   "type": "match",
+   "pairs": [
+    [
+     "Dort lernen Kinder von sechs bis zehn Jahren.",
+     "die Grundschule"
+    ],
+    [
+     "Chemie, Physik, Kunst …",
+     "die Fächer"
+    ],
+    [
+     "nicht am Anfang",
+     "am Ende"
+    ],
+    [
+     "Ich höre meiner Freundin gern aufmerksam",
+     "zuhören"
+    ],
+    [
+     "Das mag ich in der Schule am liebsten.",
+     "das Lieblingsfach"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B8a",
+   "ub": "B 8a",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Meine Lieblingslehrerin",
+   "h": "Ergänzen Sie sein und haben im Präteritum.",
+   "en": "Fill in sein and haben in the simple past.",
+   "fa": "sein و haben را در گذشتهٔ ساده بنویسید.",
+   "rule": "ich war / hatte; du warst / hattest; er war / hatte; wir waren / hatten.",
+   "ruleFa": "ich war / hatte؛ du warst / hattest؛ er war / hatte؛ wir waren / hatten.",
+   "type": "gap",
+   "text": "Meine Lehrerin {war} Frau Keller.\nAm Anfang {hatte} ich Angst vor ihr.\nAber sie {war} sehr nett.\nWir {hatten} viel Spaß im Unterricht.\nDu {warst} damals auch in der Klasse.\nIhr {hattet} immer gute Laune.",
+   "lines": true
+  },
+  {
+   "id": "ab-B8b",
+   "ub": "B 8b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Lena und der Unterricht",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Lieblingsfach, Unterricht, Themen, Fehler, zuhören.",
+   "ruleFa": "Lieblingsfach، Unterricht، Themen، Fehler، zuhören.",
+   "type": "gap",
+   "text": "Sozialkunde war mein {Lieblingsfach}.\nDer {Unterricht} war immer interessant.\nWir sprachen über spannende {Themen}.\nIch durfte auch mal einen {Fehler} machen.\nHerr Lohr konnte gut {zuhören}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B9a",
+   "ub": "B 9a",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Modalverben im Präteritum",
+   "h": "Ergänzen Sie die Präteritumformen.",
+   "en": "Fill in the simple past forms.",
+   "fa": "شکل‌های گذشتهٔ ساده را بنویسید.",
+   "rule": "müssen → musste; können → konnte; dürfen → durfte; wollen → wollte.",
+   "ruleFa": "müssen ← musste؛ können ← konnte؛ dürfen ← durfte؛ wollen ← wollte.",
+   "type": "gap",
+   "text": "ich (müssen): ich {musste}\ner (können): er {konnte}\nsie (dürfen): sie {durfte}\nich (wollen): ich {wollte}\nwir (müssen): wir {mussten}\nihr (können): ihr {konntet}\nsie (Pl., dürfen): sie {durften}\ndu (wollen): du {wolltest}",
+   "lines": true
+  },
+  {
+   "id": "ab-B9b",
+   "ub": "B 9b",
+   "sec": "Grammatik",
+   "tag": "modal",
+   "t": "Modalverben im Satz",
+   "h": "Ergänzen Sie die Modalverben im Präteritum.",
+   "en": "Fill in the modal verbs in the simple past.",
+   "fa": "فعل‌های کمکی را در گذشتهٔ ساده بنویسید.",
+   "rule": "wollte, musste, konnte, wollten, durften.",
+   "ruleFa": "wollte، musste، konnte، wollten، durften.",
+   "type": "gap",
+   "text": "Tom {wollte} Französisch lernen.\nAber er {musste} erst aufräumen.\nSara {konnte} nicht kommen, denn sie war krank.\nWir {wollten} ins Kino gehen.\nDie Kinder {durften} nicht so lange fernsehen.",
+   "lines": true
+  },
+  {
+   "id": "ab-B10",
+   "ub": "B 10",
+   "sec": "Schreiben",
+   "tag": "modal",
+   "t": "Satzstellung mit Modalverb",
+   "h": "Schreiben Sie die Sätze richtig.",
+   "en": "Write the sentences correctly.",
+   "fa": "جمله‌ها را درست بنویسید.",
+   "rule": "Modalverb auf Position 2, Vollverb am Ende.",
+   "ruleFa": "فعل کمکی در جایگاه دوم، فعل اصلی در آخر.",
+   "type": "build",
+   "items": [
+    [
+     "Herr Wolf / gut Singen / konnte",
+     "Herr Wolf konnte gut singen"
+    ],
+    [
+     "wollte / Lena / Medizin / studieren",
+     "Lena wollte Medizin studieren"
+    ],
+    [
+     "musste / Gestern / ich / früh aufstehen",
+     "Gestern musste ich früh aufstehen"
+    ],
+    [
+     "durfte / Warum / er / nicht kommen",
+     "Warum durfte er nicht kommen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B11",
+   "ub": "B 11",
+   "sec": "Lesen",
+   "tag": "praeteritum",
+   "t": "Traumschule?",
+   "h": "Traumschule oder nicht? Wählen Sie.",
+   "en": "Dream school or not? Choose.",
+   "fa": "مدرسهٔ رویایی یا نه؟ انتخاب کنید.",
+   "rule": "Personally judge: kein Stress = positive.",
+   "ruleFa": "داوری شخصی: بدون استرس یعنی مثبت.",
+   "type": "choice",
+   "text": "Die Schüler mussten jeden Tag fünf Stunden Hausaufgaben machen. [nicht schön*|Traumschule]\nDie Lehrer waren freundlich und lustig. [Traumschule*|nicht schön]\nDie Schüler durften nie sprechen. [nicht schön*|Traumschule]\nSie konnten viel Sport machen. [Traumschule*|nicht schön]",
+   "lines": true
+  },
+  {
+   "id": "ab-B12",
+   "ub": "B 12",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "müssen oder dürfen?",
+   "h": "Ergänzen Sie müssen oder dürfen im Präteritum.",
+   "en": "Fill in müssen or dürfen in the simple past.",
+   "fa": "müssen یا dürfen را در گذشتهٔ ساده بنویسید.",
+   "rule": "In meiner Schule … wir immer Hausaufgaben machen = Pflicht (mussten). … wir singen = Erlaubnis (durften).",
+   "ruleFa": "mussten برای اجبار؛ durften برای اجازه.",
+   "type": "gap",
+   "text": "In meiner Schule {mussten} wir immer viele Hausaufgaben machen.\nWir {durften} in Englisch auch Fehler machen.\nWir {mussten} immer gut zuhören.\nWir {durften} Jazz und Rockmusik hören.\nWir {durften} natürlich kein Bier trinken, das war verboten.\nWir {mussten} die Vokabeln sehr oft lernen.",
+   "lines": true
+  },
+  {
+   "id": "ab-B13",
+   "ub": "B 13",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Berufe",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Berufe: Sängerin, IT-Ingenieur, Trainerin, Erzieher, Verkäuferin, Taxifahrer.",
+   "ruleFa": "شغل‌ها: Sängerin، IT-Ingenieur، Trainerin، Erzieher، Verkäuferin، Taxifahrer.",
+   "type": "match",
+   "pairs": [
+    [
+     "Sie singt und gibt Konzerte.",
+     "die Sängerin"
+    ],
+    [
+     "Er programmiert am Computer.",
+     "der IT-Ingenieur"
+    ],
+    [
+     "Sie arbeitet im Fitness-Studio.",
+     "die Trainerin"
+    ],
+    [
+     "Er arbeitet mit Kindern im Kindergarten.",
+     "der Erzieher"
+    ],
+    [
+     "Sie arbeitet in einem Geschäft.",
+     "die Verkäuferin"
+    ],
+    [
+     "Er steht oft im Stau.",
+     "der Taxifahrer"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B14",
+   "ub": "B 14",
+   "sec": "Schreiben",
+   "tag": "praeteritum",
+   "t": "Als Kind wollte ich …",
+   "h": "Schreiben Sie Sätze im Präteritum.",
+   "en": "Write sentences in the simple past.",
+   "fa": "جمله‌ها را در گذشتهٔ ساده بنویسید.",
+   "rule": "wollen: Als Kind wollte ich ... werden; sollen: Meine Eltern wollten, dass ich ...",
+   "ruleFa": "wollen: Als Kind wollte ich ... werden.",
+   "type": "build",
+   "items": [
+    [
+     "Als Kind / ich / Pilotin / werden / wollte",
+     "Als Kind wollte ich Pilotin werden"
+    ],
+    [
+     "Er / Lehrer / werden / wollte",
+     "Er wollte Lehrer werden"
+    ],
+    [
+     "Wir / Arzt / werden / wollten",
+     "Wir wollten Arzt werden"
+    ],
+    [
+     "Sie / Sängerin / werden / wollte",
+     "Sie wollte Sängerin werden"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B15a",
+   "ub": "B 15a",
+   "sec": "Schreiben",
+   "tag": "praeteritum",
+   "t": "Als Kind wollte ich …",
+   "h": "Und Sie? Was wollten Sie als Kind werden? Schreiben Sie.",
+   "en": "And you? What did you want to be as a child? Write.",
+   "fa": "شما چطور؟ در کودکی می‌خواستید چه شوید؟ بنویسید.",
+   "rule": "Als Kind wollte ich … Jetzt bin ich …",
+   "ruleFa": "Als Kind wollte ich … Jetzt bin ich …",
+   "type": "write",
+   "model": "Als Kind wollte ich Pilot werden. Jetzt bin ich Student.",
+   "min": 6,
+   "max": 30,
+   "checks": [
+    [
+     "wollte",
+     "wollte"
+    ],
+    [
+     "jetzt",
+     "[Jj]etzt"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B15b",
+   "ub": "B 15b",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "u oder ü?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "u ist dunkel, ü ist mit gerundeten Lippen vorn.",
+   "ruleFa": "u تیره است، ü با لب‌های گرد در جلو.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "Mutter. Mütter. Bruder. Brüder. Kuchen. Küche."
+    ]
+   ],
+   "text": "Mutter: [u*|ü]\nMütter: [ü*|u]\nBruder: [u*|ü]\nBrüder: [ü*|u]\nKuchen: [u*|ü]\nKüche: [ü*|u]",
+   "lines": true
+  },
+  {
+   "id": "ab-B15c",
+   "ub": "B 15c",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Wörter hören und wiederholen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "o und ö: Lippen rund, ö ist vorn.",
+   "ruleFa": "o و ö: لب‌ها گرد، ö در جلو.",
+   "type": "repeat",
+   "items": [
+    "Sohn",
+    "Söhne",
+    "Ofen",
+    "Öfen",
+    "Tochter",
+    "Töchter",
+    "schon",
+    "schön"
+   ]
+  },
+  {
+   "id": "ab-C1",
+   "ub": "C 1",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Jobwörter",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Zusammengesetzte Wörter: Arbeitsplatz, Ausbildung, selbstständig, Projektleiterin, Gehalt, Erfolg.",
+   "ruleFa": "کلمه‌های مرکب: Arbeitsplatz، Ausbildung، selbstständig، Projektleiterin، Gehalt، Erfolg.",
+   "type": "match",
+   "pairs": [
+    [
+     "Dort arbeite ich.",
+     "der Arbeitsplatz"
+    ],
+    [
+     "Ich lerne einen Beruf.",
+     "die Ausbildung"
+    ],
+    [
+     "Sie kontrolliert Projekte.",
+     "die Projektleiterin"
+    ],
+    [
+     "Ich bin mein eigener Boss.",
+     "selbstständig"
+    ],
+    [
+     "Das bekomme ich jeden Monat von der Firma.",
+     "das Gehalt"
+    ],
+    [
+     "Ich bin sehr gut in meinem Job.",
+     "erfolgreich"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C2",
+   "ub": "C 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Zeugnis, Stelle, Bewerbung",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "das Zeugnis, die Stelle, die Bewerbung, der Mitarbeiter.",
+   "ruleFa": "das Zeugnis یعنی کارنامه؛ die Stelle یعنی موقعیت شغلی؛ die Bewerbung یعنی درخواست کار.",
+   "type": "match",
+   "pairs": [
+    [
+     "Am Ende des Schuljahres bekommt man es.",
+     "das Zeugnis"
+    ],
+    [
+     "Ich habe einen Arbeitsplatz.",
+     "die Stelle"
+    ],
+    [
+     "Ich suche einen Job und schreibe sie.",
+     "die Bewerbung"
+    ],
+    [
+     "Er arbeitet bei einer Firma.",
+     "der Mitarbeiter"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C3a",
+   "ub": "C 3a",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Wer tut was?",
+   "h": "Wer tut das? Mitarbeiter oder Kunden?",
+   "en": "Who does that? Employees or customers?",
+   "fa": "چه کسی این کار را می‌کند؟ کارمندان یا مشتریان؟",
+   "rule": "Mitarbeiter verkaufen und beraten; Kunden kaufen und zahlen.",
+   "ruleFa": "کارمندان می‌فروشند و مشاوره می‌دهند؛ مشتریان می‌خرند و پرداخت می‌کنند.",
+   "type": "choice",
+   "text": "… verkaufen die Produkte. [Mitarbeiter*|Kunden]\n… kaufen etwas. [Kunden*|Mitarbeiter]\n… beraten die Leute. [Mitarbeiter*|Kunden]\n… zahlen an der Kasse. [Kunden*|Mitarbeiter]\n… arbeiten im Team. [Mitarbeiter*|Kunden]\n… fragen nach dem Preis. [Kunden*|Mitarbeiter]",
+   "lines": true
+  },
+  {
+   "id": "ab-C3b",
+   "ub": "C 3b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Anzeigen ergänzen",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Verkäufer, Bewerbung, Zeugnissen, Technik, Kasse, Verkauf.",
+   "ruleFa": "Verkäufer، Bewerbung، Zeugnissen، Technik، Kasse، Verkauf.",
+   "type": "gap",
+   "text": "Sie verkaufen gern? Arbeiten Sie bei uns als {Verkäufer}!\nSchicken Sie uns Ihre {Bewerbung} mit Lebenslauf und {Zeugnissen}.\nWir suchen Mitarbeiter im {Verkauf} und an der {Kasse}.\nSie lieben {Technik}? Kommen Sie zu uns!",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C4a",
+   "ub": "C 4a",
+   "sec": "Sprechen",
+   "tag": "fragen",
+   "t": "Fragen im Interview",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Fragen im Vorstellungsgespräch.",
+   "ruleFa": "سوال‌ها در مصاحبهٔ کاری.",
+   "type": "match",
+   "pairs": [
+    [
+     "Und warum",
+     "möchten Sie bei uns arbeiten?"
+    ],
+    [
+     "Wie viele Mitarbeiter",
+     "hat die Firma?"
+    ],
+    [
+     "Was haben Sie",
+     "gemacht?"
+    ],
+    [
+     "Und was ist",
+     "wichtig für Sie?"
+    ],
+    [
+     "Wie ist",
+     "die Arbeitszeit?"
+    ],
+    [
+     "Und das",
+     "Gehalt?"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C4b",
+   "ub": "C 4b",
+   "sec": "Lesen",
+   "tag": "fragen",
+   "t": "Das Interview",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Wie ist die Arbeitszeit, Was haben Sie gemacht, Warum möchten Sie bei uns arbeiten, Wie viele Mitarbeiter hat die Firma.",
+   "ruleFa": "سوال‌های مصاحبه.",
+   "type": "gap",
+   "text": "Herr Keller sagt: Nach der Schule war ich ein Jahr im Ausland. – {Was haben Sie gemacht}?\nIch möchte gern im Team arbeiten. – {Warum möchten Sie bei uns arbeiten}?\nWir arbeiten 38 Stunden pro Woche. – {Wie ist die Arbeitszeit}?\nEs sind über 500. – {Wie viele Mitarbeiter hat die Firma}?",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C5a",
+   "ub": "C 5a",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Präposition und Artikel",
+   "h": "Ergänzen Sie die Präposition und den Artikel.",
+   "en": "Fill in the preposition and the article.",
+   "fa": "حرف اضافه و حرف تعریف را بنویسید.",
+   "rule": "sich freuen auf + Akk.; sich bewerben um + Akk.; informieren über + Akk.",
+   "ruleFa": "sich freuen auf + Akk.؛ sich bewerben um + Akk.؛ informieren über + Akk.",
+   "type": "gap",
+   "text": "Er freut sich {auf den} Deutschkurs.\nDer Verkäufer informiert {über das} Produkt.\nIch bewerbe mich {um die} Stelle.\nWir freuen uns {auf die} Ferien.\nSie bewirbt sich {um den} Job.",
+   "lines": true
+  },
+  {
+   "id": "ab-C5b",
+   "ub": "C 5b",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "sich richtig",
+   "h": "Ergänzen Sie sich in der richtigen Form.",
+   "en": "Fill in the reflexive pronoun.",
+   "fa": "ضمیر بازتابی را بنویسید.",
+   "rule": "ich mich, du dich, er sich, wir uns, ihr euch.",
+   "ruleFa": "ich mich، du dich، er sich، wir uns، ihr euch.",
+   "type": "gap",
+   "text": "Ich freue {mich} auf die Party.\nWir freuen {uns} auf die Ferien.\nEr bewirbt {sich} um den Job.\nFreut ihr {euch} auf den Urlaub?\nFreust du {dich} auch auf den Kurs?\nHaben Sie {sich} schon beworben, Frau Hartmann?",
+   "lines": true
+  },
+  {
+   "id": "ab-C6a",
+   "ub": "C 6a",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "formell oder informell?",
+   "h": "Formell oder informell?",
+   "en": "Formal or informal?",
+   "fa": "رسمی یا غیررسمی؟",
+   "rule": "formell: Mit freundlichen Grüßen. informell: Liebe Grüße.",
+   "ruleFa": "رسمی: Mit freundlichen Grüßen. غیررسمی: Liebe Grüße.",
+   "type": "choice",
+   "text": "Mit freundlichen Grüßen [formell*|informell]\nLiebe Grüße [informell*|formell]\nHallo [informell*|formell]\nSehr geehrte Frau Berger [formell*|informell]\nViele Grüße [informell*|formell]",
+   "lines": true
+  },
+  {
+   "id": "ab-C6b",
+   "ub": "C 6b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Bewerbungsschreiben",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Sehr geehrte, Stelle, Ausbildung, Team, bewerben, Mit freundlichen Grüßen.",
+   "ruleFa": "Sehr geehrte، Stelle، Ausbildung، Team، bewerben، Mit freundlichen Grüßen.",
+   "type": "gap",
+   "text": "{Sehr geehrte} Frau Schnirch,\nich möchte mich um die {Stelle} als Mitarbeiter im Büro {bewerben}.\nIch habe eine {Ausbildung} als Kaufmann gemacht.\nIch arbeite sehr gern im {Team}.\n{Mit freundlichen Grüßen}\nJonas Weber",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C7",
+   "ub": "C 7",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Zusammengesetzte Nomen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Arbeits+platz, Aus+bildung, Stellen+anzeige, Kauf+mann, Lebens+lauf, Personal+chef.",
+   "ruleFa": "Arbeits+platz، Aus+bildung، Stellen+anzeige، Kauf+mann، Lebens+lauf، Personal+chef.",
+   "type": "match",
+   "pairs": [
+    [
+     "Arbeits-",
+     "platz"
+    ],
+    [
+     "Aus-",
+     "bildung"
+    ],
+    [
+     "Stellen-",
+     "anzeige"
+    ],
+    [
+     "Kauf-",
+     "mann"
+    ],
+    [
+     "Lebens-",
+     "lauf"
+    ],
+    [
+     "Personal-",
+     "chef"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C8",
+   "ub": "C 8",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "deshalb",
+   "h": "Ergänzen Sie deshalb und das Verb.",
+   "en": "Fill in the verb after deshalb.",
+   "fa": "فعل را بعد از deshalb بنویسید.",
+   "rule": "deshalb steht auf Position 1, danach kommt das Verb: deshalb mache ich …",
+   "ruleFa": "deshalb در جایگاه ۱ است، بعد فعل می‌آید.",
+   "type": "gap",
+   "text": "Ich habe den Job bekommen, deshalb {mache} ich eine Party.\nSein Abitur ist gut genug, deshalb {studiert} er Medizin.\nOma hat uns Geld geschenkt, deshalb {gehen} wir ins Kino.\nWir haben Zeit, deshalb {kommen} wir gern.\nIch habe mein Geld vergessen, deshalb {kann} ich nicht ins Restaurant gehen.",
+   "lines": true
+  },
+  {
+   "id": "ab-C9",
+   "ub": "C 9",
+   "sec": "Schreiben",
+   "tag": "konnektor",
+   "t": "Sätze mit deshalb",
+   "h": "Schreiben Sie Sätze mit deshalb.",
+   "en": "Write sentences with deshalb.",
+   "fa": "جمله با deshalb بنویسید.",
+   "rule": "Hauptsatz + deshalb + Verb + Subjekt.",
+   "ruleFa": "جملهٔ اصلی + deshalb + فعل + فاعل.",
+   "type": "build",
+   "items": [
+    [
+     "Die Firma braucht Mitarbeiter / deshalb / sie / haben eine Anzeige",
+     "Die Firma braucht Mitarbeiter deshalb hat sie eine Anzeige"
+    ],
+    [
+     "Tom hat keinen Job / deshalb / lesen / er die Stellenanzeigen",
+     "Tom hat keinen Job deshalb liest er die Stellenanzeigen"
+    ],
+    [
+     "Sie hat Interesse / deshalb / bewerben / sie sich",
+     "Sie hat Interesse deshalb bewirbt sie sich"
+    ],
+    [
+     "Er war pünktlich / deshalb / bekommen / er die Stelle",
+     "Er war pünktlich deshalb bekommt er die Stelle"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C10",
+   "ub": "C 10",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Eine Bewerbung schreiben",
+   "h": "Sie suchen einen Job als Verkäuferin. Schreiben Sie eine kurze Bewerbung.",
+   "en": "You are looking for a job as a salesperson. Write a short application.",
+   "fa": "شما دنبال کار فروشندگی هستید. یک درخواست کوتاه بنویسید.",
+   "rule": "Sehr geehrter Herr …, ich bewerbe mich um die Stelle … Mit freundlichen Grüßen",
+   "ruleFa": "Sehr geehrter Herr …، ich bewerbe mich um die Stelle … Mit freundlichen Grüßen",
+   "type": "write",
+   "model": "Sehr geehrter Herr Lang, ich bewerbe mich um die Stelle als Verkäuferin. Ich habe eine Ausbildung als Kauffrau gemacht und spreche gut Englisch. Ich arbeite gern im Team und kann sofort beginnen. Mit freundlichen Grüßen Sara Weber",
+   "min": 25,
+   "max": 80,
+   "checks": [
+    [
+     "Anrede",
+     "Sehr geehrte"
+    ],
+    [
+     "bewerben",
+     "bewerb"
+    ],
+    [
+     "Stelle",
+     "Stelle|Job"
+    ],
+    [
+     "Gruß",
+     "Gr(ü|ue)ßen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D1a",
+   "ub": "D 1a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Kontinente",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Kontinente: Amerika, Europa, Asien, Australien, Afrika.",
+   "ruleFa": "قاره‌ها: Amerika، Europa، Asien، Australien، Afrika.",
+   "type": "match",
+   "pairs": [
+    [
+     "Dort liegt Brasilien.",
+     "Amerika"
+    ],
+    [
+     "Dort liegt Deutschland.",
+     "Europa"
+    ],
+    [
+     "Dort liegt China.",
+     "Asien"
+    ],
+    [
+     "Dort liegt Kenia.",
+     "Afrika"
+    ],
+    [
+     "Dort liegt Neuseeland in der Nähe.",
+     "Australien"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D2",
+   "ub": "D 2",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Berufe",
+   "h": "Ergänzen Sie den Beruf mit -er.",
+   "en": "Fill in the job with -er.",
+   "fa": "شغل را با er بنویسید.",
+   "rule": "fotografieren → der Fotograf; kochen → der Koch; singen → der Sänger; verkaufen → der Verkäufer.",
+   "ruleFa": "fotografieren ← der Fotograf؛ kochen ← der Koch؛ singen ← der Sänger؛ verkaufen ← der Verkäufer.",
+   "type": "gap",
+   "text": "fotografieren: der {Fotograf}\nkochen: der {Koch}\nsingen: der {Sänger}\nTaxi fahren: der {Taxifahrer}\ntrainieren: der {Trainer}\nverkaufen: der {Verkäufer}",
+   "lines": true
+  },
+  {
+   "id": "ab-D3",
+   "ub": "D 3",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "Sätze mit wenn",
+   "h": "Schreiben Sie wenn-Sätze.",
+   "en": "Write wenn sentences.",
+   "fa": "جمله با wenn بنویسید.",
+   "rule": "wenn: Das Verb steht am Ende.",
+   "ruleFa": "wenn: فعل در آخر می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Schreib mir / wenn / du fertig bist",
+     "Schreib mir wenn du fertig bist"
+    ],
+    [
+     "Ich mache ein Praktikum / wenn / ich mein Abitur habe",
+     "Ich mache ein Praktikum wenn ich mein Abitur habe"
+    ],
+    [
+     "Komm mit ins Kino / wenn / du Lust hast",
+     "Komm mit ins Kino wenn du Lust hast"
+    ],
+    [
+     "Wir kaufen einen Laptop / wenn / wir Geld haben",
+     "Wir kaufen einen Laptop wenn wir Geld haben"
+    ],
+    [
+     "Schreib eine Bewerbung / wenn / du den Job willst",
+     "Schreib eine Bewerbung wenn du den Job willst"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D4",
+   "ub": "D 4",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "Wenn-Satz ergänzen",
+   "h": "Welcher Satzteil passt?",
+   "en": "Which part fits?",
+   "fa": "کدام بخش مناسب است؟",
+   "rule": "Many answers are possible; choose the logical one.",
+   "ruleFa": "چند پاسخ ممکن است؛ منطقی‌ترین را انتخاب کنید.",
+   "type": "choice",
+   "text": "Kommen Sie zu uns, wenn Sie [die Welt sehen möchten*|keinen Job suchen].\nSchicken Sie Ihre Bewerbung, wenn Sie [Interesse an dem Job haben*|keine Zeit haben].\nFrag den Chef, wenn du mehr [Gehalt bekommen möchtest*|essen willst].\nIch finde bestimmt einen Job, wenn ich [Deutsch und Englisch spreche*|nicht arbeiten will].",
+   "lines": true
+  },
+  {
+   "id": "ab-D5",
+   "ub": "D 5",
+   "sec": "Schreiben",
+   "tag": "konnektor",
+   "t": "Sätze bilden",
+   "h": "Sortieren Sie und bilden Sie einen Satz.",
+   "en": "Sort and form a sentence.",
+   "fa": "مرتب کنید و جمله بسازید.",
+   "rule": "Interesse haben, keine Zeit haben, keine Lust haben.",
+   "ruleFa": "Interesse haben، keine Zeit haben، keine Lust haben.",
+   "type": "build",
+   "items": [
+    [
+     "er / Interesse haben",
+     "Er hat Interesse"
+    ],
+    [
+     "ihr / keine Zeit haben",
+     "Ihr habt keine Zeit"
+    ],
+    [
+     "wir / keine Lust haben",
+     "Wir haben keine Lust"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D6",
+   "ub": "D 6",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Dialog ordnen",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the dialogue in the right order.",
+   "fa": "گفت‌وگو را مرتب کنید.",
+   "rule": "Ich denke, er sollte sich informieren.",
+   "ruleFa": "Ich denke، er sollte sich informieren.",
+   "type": "order",
+   "items": [
+    "Ich denke, er sollte sich über das Studium informieren.",
+    "Das macht er auch, wenn er Zeit und Lust hat.",
+    "Dann soll er heute noch anfangen.",
+    "Ja, ich sage es ihm."
+   ]
+  },
+  {
+   "id": "ab-D7",
+   "ub": "D 7",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Jürgens Angebot",
+   "h": "Hören Sie und ergänzen Sie.",
+   "en": "Listen and fill in the gaps.",
+   "fa": "گوش کنید و جاهای خالی را پر کنید.",
+   "rule": "Ich biete: Webdesign, Fotografie, Musik; ich suche: Projekte, Ideen.",
+   "ruleFa": "من ارائه می‌دهم: Webdesign، Fotografie، Musik.",
+   "type": "gap",
+   "say": [
+    [
+     "T",
+     "Hallo, ich bin Jürgen Müller. Ich biete Webdesign, Fotografie, Musik und Workshops an. Ich suche Projekte, Ideen und andere Musiker."
+    ]
+   ],
+   "text": "Ich biete Webdesign, {Fotografie}, {Musik} und {Workshops} an.",
+   "lines": true
+  },
+  {
+   "id": "ab-D8",
+   "ub": "D 8",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Jürgens Profil",
+   "h": "Lesen Sie und wählen Sie.",
+   "en": "Read and choose.",
+   "fa": "بخوانید و انتخاب کنید.",
+   "rule": "Read the short profile carefully.",
+   "ruleFa": "پروفایل کوتاه را با دقت بخوانید.",
+   "type": "choice",
+   "text": "Ich bin Noah. Ich mache seit zehn Jahren Musik und spiele Gitarre. Ich habe auf einer langen Reise viele Länder gesehen und Straßenmusik gemacht. Mit 19 habe ich eine Ausbildung als Koch begonnen, aber danach habe ich Musik studiert. Heute gebe ich Workshops. Am wichtigsten ist mir, dass ich kreativ bin und mit anderen im Team arbeite.\nNoah macht seit zehn Jahren Musik. [richtig*|falsch]\nEr hat viele Länder gesehen. [richtig*|falsch]\nEr gibt Workshops. [richtig*|falsch]\nEr arbeitet nicht gern im Team. [falsch*|richtig]\nEr ist nicht kreativ. [falsch*|richtig]",
+   "lines": true
+  },
+  {
+   "id": "ab-D9",
+   "ub": "D 9",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Eine Nachricht an Jürgen",
+   "h": "Schreiben Sie eine kurze Nachricht an Jürgen.",
+   "en": "Write a short message to Jürgen.",
+   "fa": "یک پیام کوتاه به Jürgen بنویسید.",
+   "rule": "Hallo Jürgen, mein Name ist … Ich komme aus … Ich suche …",
+   "ruleFa": "Hallo Jürgen، mein Name ist … Ich komme aus … Ich suche …",
+   "type": "write",
+   "model": "Hallo Jürgen, mein Name ist Santiago. Ich komme aus Spanien und wohne seit einem Jahr in München. Ich arbeite als Fotograf und suche ein Studio. Vielleicht können wir zusammen ein Projekt machen. Viele Grüße Santiago",
+   "min": 20,
+   "max": 70,
+   "checks": [
+    [
+     "Anrede",
+     "Hallo"
+    ],
+    [
+     "komme aus",
+     "komme aus"
+    ],
+    [
+     "suche",
+     "such"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D10",
+   "ub": "D 10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Kreuzworträtsel",
+   "h": "Ergänzen Sie das Wort.",
+   "en": "Fill in the word.",
+   "fa": "کلمه را بنویسید.",
+   "rule": "unbekannt, Fotograf, Kontinente, Nomadin, Fehler, Bewerbung, vergessen, Studio, Anzeigen.",
+   "ruleFa": "unbekannt، Fotograf، Kontinente، Nomadin، Fehler، Bewerbung.",
+   "type": "gap",
+   "text": "Das kenne ich nicht: Es ist {unbekannt}.\nEr fotografiert. Das ist sein Beruf: {Fotograf}.\nAfrika, Asien, Amerika sind {Kontinente}.\nSie arbeitet überall und online. Sie ist eine digitale {Nomadin}.\nDas ist nicht richtig, das ist ein {Fehler}.\nIch möchte einen Job. Ich schreibe eine {Bewerbung}.",
+   "lines": true
+  },
+  {
+   "id": "ab-D11",
+   "ub": "D 11",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "Dass-Sätze",
+   "h": "Schreiben Sie dass-Sätze.",
+   "en": "Write dass sentences.",
+   "fa": "جمله با dass بنویسید.",
+   "rule": "dass: Das Verb steht am Ende.",
+   "ruleFa": "dass: فعل در آخر می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Ich finde es wichtig / dass / mein Sohn Klavier spielt",
+     "Ich finde es wichtig dass mein Sohn Klavier spielt"
+    ],
+    [
+     "Ich finde es wichtig / dass / du zum Arzt gehst",
+     "Ich finde es wichtig dass du zum Arzt gehst"
+    ],
+    [
+     "Ich finde es wichtig / dass / meine Arbeit Spaß macht",
+     "Ich finde es wichtig dass meine Arbeit Spaß macht"
+    ],
+    [
+     "Ich finde es wichtig / dass / ich viel Geld verdiene",
+     "Ich finde es wichtig dass ich viel Geld verdiene"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D12",
+   "ub": "D 12",
+   "sec": "Schreiben",
+   "tag": "konnektor",
+   "t": "Was findet er super?",
+   "h": "Schreiben Sie Sätze mit Er findet es super, dass …",
+   "en": "Write sentences with Er findet es super, dass …",
+   "fa": "جمله بنویسید با Er findet es super, dass …",
+   "rule": "dass-Satz: Das Verb steht am Ende.",
+   "ruleFa": "dass-Satz: فعل در آخر می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "seine Kollegen / sympathisch sein",
+     "Er findet es super dass seine Kollegen sympathisch sind"
+    ],
+    [
+     "die Arbeit / interessant sein",
+     "Er findet es super dass die Arbeit interessant ist"
+    ],
+    [
+     "er / viel Urlaub haben",
+     "Er findet es super dass er viel Urlaub hat"
+    ],
+    [
+     "sein Chef / freundlich sein",
+     "Er findet es super dass sein Chef freundlich ist"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D13",
+   "ub": "D 13",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Satzmelodie",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Vor einem Nebensatz bleibt die Melodie gleich.",
+   "ruleFa": "قبل از جملهٔ فرعی آهنگ جمله ثابت می‌ماند.",
+   "type": "repeat",
+   "items": [
+    "Ich finde bestimmt einen Job, wenn ich gut Deutsch spreche.",
+    "Schreiben Sie uns, wenn Sie Interesse haben.",
+    "Für mich ist wichtig, dass die Kollegen nett sind.",
+    "Ich finde es super, dass deine Oma Nachrichten schreibt."
+   ]
+  },
+  {
+   "id": "ab-D14",
+   "ub": "D 14",
+   "sec": "Schreiben",
+   "tag": "konnektor",
+   "t": "Was ist bei der Arbeit wichtig?",
+   "h": "Was ist für Sie bei der Arbeit wichtig? Schreiben Sie drei Sätze.",
+   "en": "What is important for you at work? Write three sentences.",
+   "fa": "چه چیزی برای شما در کار مهم است؟ سه جمله بنویسید.",
+   "rule": "Für mich ist wichtig, dass …",
+   "ruleFa": "Für mich ist wichtig، dass …",
+   "type": "write",
+   "model": "Für mich ist wichtig, dass die Kollegen nett sind. Für mich ist wichtig, dass ich genug Geld verdiene. Ich finde es auch wichtig, dass die Arbeit Spaß macht.",
+   "min": 12,
+   "max": 60,
+   "checks": [
+    [
+     "dass",
+     "\\bdass\\b"
+    ],
+    [
+     "wichtig",
+     "wichtig"
+    ]
+   ]
+  }
+ ]
 }
