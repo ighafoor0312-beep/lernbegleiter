@@ -2174,5 +2174,1486 @@
     ]
    }
   ]
- }
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Wichtiger als Geld?"
+  ],
+  [
+   "B",
+   "Die etwas andere Bank"
+  ],
+  [
+   "C",
+   "Mein Konto, dein Konto"
+  ],
+  [
+   "D",
+   "Sie haben Post"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1",
+   "ub": "Starten wir! 1",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Ein Lottogewinn",
+   "h": "Sie haben viel Geld gewonnen. Was möchten Sie machen? Schreiben Sie zwei Sätze.",
+   "en": "You have won a lot of money. What would you like to do? Write two sentences.",
+   "fa": "شما پول زیادی برده‌اید. چه کاری می‌خواهید بکنید؟ دو جمله بنویسید.",
+   "rule": "Ich möchte … kaufen. Ich möchte … machen.",
+   "ruleFa": "Ich möchte … kaufen. Ich möchte … machen.",
+   "type": "write",
+   "model": "Ich möchte ein Haus kaufen. Ich möchte eine lange Reise machen.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "möchte",
+     "möchte"
+    ]
+   ]
+  },
+  {
+   "id": "ab-SW2",
+   "ub": "Starten wir! 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Geld! Geld!",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "sparen, ausgeben, leihen, wechseln, überweisen, verdienen, gewinnen, verlieren.",
+   "ruleFa": "sparen، ausgeben، leihen، wechseln، überweisen، verdienen، gewinnen، verlieren.",
+   "type": "gap",
+   "text": "Ich will ein Auto kaufen und muss jeden Monat Geld {sparen}.\nLena hat im Spiel zehn Euro {gewonnen}.\nOmid hat seine Geldbörse {verloren}.\nHerr Wolf möchte Dollar in Euro {wechseln}.\nBitte {überweisen} Sie die Miete bis zum Fünften.\nIn einer Bank kann man Geld {leihen}.\nTom hat im Urlaub zu viel Geld {ausgegeben}.\nSara hat in ihrer Firma gut {verdient}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-SW3a",
+   "ub": "Starten wir! 3a",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Präteritum",
+   "h": "Schreiben Sie die Präteritumsformen mit er.",
+   "en": "Write the simple past forms with er.",
+   "fa": "شکل گذشتهٔ ساده را با er بنویسید.",
+   "rule": "sparen → er sparte; verlieren → er verlor; ausgeben → er gab aus.",
+   "ruleFa": "sparen ← er sparte؛ verlieren ← er verlor؛ ausgeben ← er gab aus.",
+   "type": "build",
+   "items": [
+    [
+     "sparen",
+     "er sparte"
+    ],
+    [
+     "verlieren",
+     "er verlor"
+    ],
+    [
+     "überweisen",
+     "er überwies"
+    ],
+    [
+     "wechseln",
+     "er wechselte"
+    ],
+    [
+     "ausgeben",
+     "er gab aus"
+    ],
+    [
+     "gewinnen",
+     "er gewann"
+    ]
+   ]
+  },
+  {
+   "id": "ab-SW3b",
+   "ub": "Starten wir! 3b",
+   "sec": "Grammatik",
+   "tag": "perfekt",
+   "t": "Perfekt",
+   "h": "Schreiben Sie das Perfekt mit er.",
+   "en": "Write the present perfect with er.",
+   "fa": "حال کامل را با er بنویسید.",
+   "rule": "haben + Partizip: er hat gespart, er hat verloren, er hat ausgegeben.",
+   "ruleFa": "haben + اسم مفعول: er hat gespart، er hat verloren، er hat ausgegeben.",
+   "type": "build",
+   "items": [
+    [
+     "sparen",
+     "er hat gespart"
+    ],
+    [
+     "verlieren",
+     "er hat verloren"
+    ],
+    [
+     "gewinnen",
+     "er hat gewonnen"
+    ],
+    [
+     "ausgeben",
+     "er hat ausgegeben"
+    ],
+    [
+     "wechseln",
+     "er hat gewechselt"
+    ],
+    [
+     "überweisen",
+     "er hat überwiesen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A1",
+   "ub": "A 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Eine Fernsehsendung",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "die Fernsehsendung, die Clips, die Partnerschaft, es geht um, finden, sich erinnern.",
+   "ruleFa": "die Fernsehsendung، die Clips، die Partnerschaft، es geht um، finden، sich erinnern.",
+   "type": "gap",
+   "text": "Das ist eine {Fernsehsendung}, die man auch im Internet sehen kann.\nDie kurzen {Clips} dauern nur zwei Minuten.\nIn der Folge {geht es um} Freundschaft und Arbeit.\nIch {finde} die Idee sehr gut.\nIch {erinnere} mich gern an die erste Folge.\nIn einer guten {Partnerschaft} spricht man über alles.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A2",
+   "ub": "A 2",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Was kann man nicht kaufen?",
+   "h": "Was kann man mit Geld nicht kaufen? Schreiben Sie einen Satz mit drei Dingen.",
+   "en": "What can't you buy with money? Write a sentence with three things.",
+   "fa": "با پول چه چیزهایی را نمی‌شود خرید؟ یک جمله با سه چیز بنویسید.",
+   "rule": "Man kann … nicht kaufen.",
+   "ruleFa": "Man kann … nicht kaufen.",
+   "type": "write",
+   "model": "Man kann Liebe, Zeit und Gesundheit nicht kaufen.",
+   "min": 5,
+   "max": 30,
+   "checks": [
+    [
+     "nicht kaufen",
+     "nicht kaufen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A3",
+   "ub": "A 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Geld und Geschenke",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "tot, Geld, Geschenke, glücklich, es geht weiter, es kommt von Herzen.",
+   "ruleFa": "tot، Geld، Geschenke، glücklich، es geht weiter، es kommt von Herzen.",
+   "type": "gap",
+   "text": "Sein Opa ist seit zwei Jahren {tot}.\nWir haben nicht viel {Geld}.\nZu Weihnachten kaufe ich nur kleine {Geschenke}.\nDas Geschenk ist klein, aber es {kommt von Herzen}.\nAuch nach einem Streit {geht es weiter}.\nMit Freunden bin ich {glücklich}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A4",
+   "ub": "A 4",
+   "sec": "Sprechen",
+   "tag": "pronomen",
+   "t": "Sie oder du?",
+   "h": "Schreiben Sie die du-Form.",
+   "en": "Write the du-form.",
+   "fa": "شکل du را بنویسید.",
+   "rule": "Können Sie → Kannst du; Wissen Sie → Weißt du.",
+   "ruleFa": "Können Sie ← Kannst du؛ Wissen Sie ← Weißt du.",
+   "type": "build",
+   "items": [
+    [
+     "Können Sie uns sagen",
+     "Kannst du uns sagen"
+    ],
+    [
+     "Wissen Sie",
+     "Weißt du"
+    ],
+    [
+     "Können Sie uns erklären",
+     "Kannst du uns erklären"
+    ],
+    [
+     "Können Sie mir zeigen",
+     "Kannst du mir zeigen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A5",
+   "ub": "A 5",
+   "sec": "Grammatik",
+   "tag": "indirekt",
+   "t": "Indirekte Fragen",
+   "h": "Bilden Sie indirekte Fragesätze.",
+   "en": "Form indirect questions.",
+   "fa": "جمله‌های پرسشی غیرمستقیم بسازید.",
+   "rule": "Im Nebensatz steht das Verb am Ende.",
+   "ruleFa": "در جملهٔ فرعی فعل در آخر می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Wo wohnt Tom? / Weißt du",
+     "Weißt du wo Tom wohnt"
+    ],
+    [
+     "Wann kommt der Zug? / Kannst du mir sagen",
+     "Kannst du mir sagen wann der Zug kommt"
+    ],
+    [
+     "Was bedeutet das Wort? / Können Sie uns erklären",
+     "Können Sie uns erklären was das Wort bedeutet"
+    ],
+    [
+     "Was lädt Mia herunter? / Weißt du",
+     "Weißt du was Mia herunterlädt"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A6",
+   "ub": "A 6",
+   "sec": "Sprechen",
+   "tag": "indirekt",
+   "t": "Direkt oder indirekt?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Direkte Frage → indirekte Frage mit Kannst du mir sagen, …",
+   "ruleFa": "پرسش مستقیم ← پرسش غیرمستقیم با Kannst du mir sagen, …",
+   "type": "match",
+   "pairs": [
+    [
+     "Was kostet der Kurs?",
+     "Kannst du mir sagen, was der Kurs kostet?"
+    ],
+    [
+     "Wo ist die Bank?",
+     "Kannst du mir sagen, wo die Bank ist?"
+    ],
+    [
+     "Wie lange dauert die Fahrt?",
+     "Kannst du mir sagen, wie lange die Fahrt dauert?"
+    ],
+    [
+     "Was hat Jonas gestern gekauft?",
+     "Kannst du mir sagen, was Jonas gestern gekauft hat?"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A7",
+   "ub": "A 7",
+   "sec": "Grammatik",
+   "tag": "possessiv",
+   "t": "Possessivartikel",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "ich → mein, du → dein, er → sein, sie → ihr, wir → unser, ihr → euer.",
+   "ruleFa": "ich ← mein، du ← dein، er ← sein، sie ← ihr، wir ← unser، ihr ← euer.",
+   "type": "gap",
+   "text": "Omid hat {seinen} Schlüssel vergessen.\nLena sucht {ihre} Jacke.\nWir fahren mit {unserem} Auto nach Hause.\nHabt ihr {euer} Haus verkauft?\nHast du {deine} Tasche dabei?\nTom und Mia lieben {ihren} Hund.",
+   "lines": true
+  },
+  {
+   "id": "ab-A8a",
+   "ub": "A 8a",
+   "sec": "Grammatik",
+   "tag": "possessiv",
+   "t": "Die Formen von Ihr",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Ihr (m, n), Ihre (f, Plural); Akkusativ m: Ihren; Dativ: Ihrem, Ihrer, Ihren.",
+   "ruleFa": "Ihr برای مذکر و خنثی، Ihre برای مؤنث و جمع؛ مفعولی مذکر: Ihren؛ دادی: Ihrem، Ihrer، Ihren.",
+   "type": "choice",
+   "text": "Ist das [Ihr*|Ihre|Ihren] Bruder?\nSind das [Ihre*|Ihr|Ihrer] Verwandten?\nKaufen Sie das für [Ihren*|Ihr|Ihrem] Bruder?\nKaufen Sie das für [Ihr*|Ihre|Ihren] Baby?\nReisen Sie mit [Ihrem*|Ihren|Ihre] Bruder?\nReisen Sie mit [Ihrer*|Ihre|Ihrem] Mutter?\nReisen Sie mit [Ihren*|Ihre|Ihrer] Verwandten?",
+   "lines": true
+  },
+  {
+   "id": "ab-A8b",
+   "ub": "A 8b",
+   "sec": "Grammatik",
+   "tag": "possessiv",
+   "t": "Ihr, Ihre, Ihrem …",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Ihr/Ihre/Ihren/Ihrem/Ihrer: wie mein, dein, sein.",
+   "ruleFa": "Ihr/Ihre/Ihren/Ihrem/Ihrer: مثل mein، dein، sein.",
+   "type": "choice",
+   "text": "Haben Sie [Ihr*|Ihre|Ihren] Auto schon verkauft?\nWohnen [Ihre*|Ihr|Ihren] Kinder noch hier?\nHaben Sie mit [Ihrer*|Ihre|Ihrem] ganzen Familie gefeiert?\nWie geht es [Ihrem*|Ihr|Ihrer] Hund?\nIst das [Ihre*|Ihr|Ihren] Tasche?",
+   "lines": true
+  },
+  {
+   "id": "ab-A8c",
+   "ub": "A 8c",
+   "sec": "Lesen",
+   "tag": "possessiv",
+   "t": "Eine Werbung",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Ihr Profil, Ihre Chance, Ihren Partner, Ihrem Humor.",
+   "ruleFa": "Ihr Profil، Ihre Chance، Ihren Partner، Ihrem Humor.",
+   "type": "gap",
+   "text": "Ist {Ihr} Alltag langweilig? Wir helfen Ihnen!\nMachen Sie noch heute {Ihr} Profil.\nFinden Sie {Ihren} Traumpartner.\nDas ist {Ihre} Chance auf das große Glück.\nMit {Ihrem} Humor sind Sie bei uns richtig.",
+   "lines": true
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Sprechen",
+   "tag": "fragen",
+   "t": "Fragen zum Geld",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Wie viel …? Was bezahlst du …?",
+   "ruleFa": "Wie viel …؟ Was bezahlst du …؟",
+   "type": "match",
+   "pairs": [
+    [
+     "Was kostet",
+     "das Ticket nach Berlin?"
+    ],
+    [
+     "Wie viel Geld hast",
+     "du in der Geldbörse?"
+    ],
+    [
+     "Was bezahlst du im Monat",
+     "für dein Handy?"
+    ],
+    [
+     "Wie viel verdienen",
+     "Sie im Jahr?"
+    ],
+    [
+     "Können Sie hundert",
+     "Euro wechseln?"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A10a",
+   "ub": "A 10a",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Eine Reportage",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "die Reportage, tabu, folgend, das Geld, verdienen.",
+   "ruleFa": "die Reportage، tabu، folgend، das Geld، verdienen.",
+   "type": "gap",
+   "text": "Meine {Reportage} handelt von Tabus. In manchen Ländern sind {folgenden} Fragen {tabu}: Wie viel {Geld} hast du? Was {verdienst} du?",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A10b",
+   "ub": "A 10b",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "folgend- mit Endung",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the verb endings.",
+   "fa": "آخر فعل‌ها را بنویسید.",
+   "rule": "folgend + Endung wie bei Adjektiven: der folgende, die folgenden …",
+   "ruleFa": "folgend + پایانه مثل صفت‌ها: der folgende، die folgenden …",
+   "type": "gap",
+   "text": "Der folgend{e} Satz ist falsch.\nDie folgend{en} Wörter sind neu.\nIch lese den folgend{en} Text.\nMit der folgend{en} Regel kann man es verstehen.\nDas folgend{e} Beispiel ist einfach.",
+   "lines": true
+  },
+  {
+   "id": "ab-B1",
+   "ub": "B 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was passt zu Geld?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Zu Geld passen: das Gehalt, die Kasse, überweisen, bezahlen, die Quittung.",
+   "ruleFa": "به پول می‌خورند: das Gehalt، die Kasse، überweisen، bezahlen، die Quittung.",
+   "type": "choice",
+   "text": "[Gehalt*|Umfrage|Charakter]\n[Kasse*|Zeugnis|Verpackung]\n[überweisen*|verschieben|Bewerbung]\n[Quittung*|Spruch|Kosten]\n[bezahlen*|verpacken|beschriften]",
+   "lines": true
+  },
+  {
+   "id": "ab-B2",
+   "ub": "B 2",
+   "sec": "Schreiben",
+   "tag": "konnektor",
+   "t": "Ist Geld wichtig?",
+   "h": "Ist Geld wichtig? Schreiben Sie einen Satz mit weil.",
+   "en": "Is money important? Write a sentence with weil.",
+   "fa": "آیا پول مهم است؟ یک جمله با weil بنویسید.",
+   "rule": "Geld ist wichtig, weil …",
+   "ruleFa": "Geld ist wichtig، weil …",
+   "type": "write",
+   "model": "Im Leben ist Geld wichtig, weil man Essen und eine Wohnung bezahlen muss.",
+   "min": 6,
+   "max": 35,
+   "checks": [
+    [
+     "weil",
+     "weil"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B3a",
+   "ub": "B 3a",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Fragewörter",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Wer? Wen? Wem? Was? Wie viel? Warum?",
+   "ruleFa": "Wer؟ Wen؟ Wem؟ Was؟ Wie viel؟ Warum؟",
+   "type": "gap",
+   "text": "{Wem} gehört das Fahrrad? – Meiner Schwester.\n{Wer} kommt heute? – Omid.\n{Wen} rufst du an? – Meinen Bruder.\n{Wie viel} kostet die Jacke? – Fünfzig Euro.\n{Warum} bist du müde? – Weil ich wenig geschlafen habe.\n{Was} bedeutet das Wort? – Es bedeutet „Gehalt“.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B3b",
+   "ub": "B 3b",
+   "sec": "Schreiben",
+   "tag": "fragen",
+   "t": "Fragen schreiben",
+   "h": "Schreiben Sie die Fragen.",
+   "en": "Write the questions.",
+   "fa": "پرسش‌ها را بنویسید.",
+   "rule": "Wem + Dativ: Wem gehört …? Wem schenkst du …?",
+   "ruleFa": "Wem + دادی: Wem gehört …؟ Wem schenkst du …؟",
+   "type": "build",
+   "items": [
+    [
+     "gehören / Fahrrad (Antwort: Meiner Schwester)",
+     "Wem gehört das Fahrrad"
+    ],
+    [
+     "schenken / du / Buch (Antwort: Meinem Vater)",
+     "Wem schenkst du das Buch"
+    ],
+    [
+     "kaufen / du / Blumen (Antwort: Meinen Eltern)",
+     "Wem kaufst du die Blumen"
+    ],
+    [
+     "gefallen / Tablet (Antwort: Lena)",
+     "Wem gefällt das Tablet"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B3c",
+   "ub": "B 3c",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Personalpronomen im Dativ",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "ich → mir, du → dir, er → ihm, sie → ihr, wir → uns, Sie → Ihnen, sie (Plural) → ihnen.",
+   "ruleFa": "ich ← mir، du ← dir، er ← ihm، sie ← ihr، wir ← uns، Sie ← Ihnen، sie جمع ← ihnen.",
+   "type": "gap",
+   "text": "Ich schenke {dir} (du) ein Buch.\nDu kaufst {ihm} (er) einen Computer.\nWir empfehlen {ihnen} (die Kunden) ein Restaurant.\nEr schenkt {ihr} (Mia) Blumen.\nMein Mann kauft {mir} (ich) ein Parfüm.\nIhr empfehlt {uns} (wir) einen Film.\nWas kann ich {Ihnen} (Sie) anbieten?",
+   "lines": true
+  },
+  {
+   "id": "ab-B3d",
+   "ub": "B 3d",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter erklären",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "das Ding = der Gegenstand; abwechselnd = erst du, dann ich.",
+   "ruleFa": "das Ding = der Gegenstand؛ abwechselnd = اول تو، بعد من.",
+   "type": "match",
+   "pairs": [
+    [
+     "das Ding",
+     "der Gegenstand"
+    ],
+    [
+     "ein Spruch",
+     "ein kurzer, bekannter Satz"
+    ],
+    [
+     "abwechselnd",
+     "erst du, dann ich, dann wieder du"
+    ],
+    [
+     "leeren",
+     "alles herausnehmen"
+    ],
+    [
+     "mischen",
+     "Karten durcheinanderbringen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B4",
+   "ub": "B 4",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Englisch und Deutsch",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "bank → die Bank; rich → reich; to save → sparen.",
+   "ruleFa": "bank ← die Bank؛ rich ← reich؛ to save ← sparen.",
+   "type": "match",
+   "pairs": [
+    [
+     "bank",
+     "die Bank"
+    ],
+    [
+     "rich",
+     "reich"
+    ],
+    [
+     "purse / wallet",
+     "die Geldbörse"
+    ],
+    [
+     "to save",
+     "sparen"
+    ],
+    [
+     "account number",
+     "die Kontonummer"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B5a",
+   "ub": "B 5a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter richtig schreiben",
+   "h": "Schreiben Sie die Wörter richtig.",
+   "en": "Write the words correctly.",
+   "fa": "کلمه‌ها را درست بنویسید.",
+   "rule": "das Konto, der Kredit, der Vertrag, die Kasse, der Server.",
+   "ruleFa": "das Konto، der Kredit، der Vertrag، die Kasse، der Server.",
+   "type": "gap",
+   "text": "toKno = {Konto}\ntKedri = {Kredit}\ngreVtra = {Vertrag}\nsKase = {Kasse}\nveSerr = {Server}",
+   "lines": true
+  },
+  {
+   "id": "ab-B5b",
+   "ub": "B 5b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Erklärungen zuordnen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "unterschreiben, der Kredit, die Kuh, der Vertrag, aufbauen.",
+   "ruleFa": "unterschreiben، der Kredit، die Kuh، der Vertrag، aufbauen.",
+   "type": "match",
+   "pairs": [
+    [
+     "Ein Formular muss man ausfüllen und",
+     "unterschreiben"
+    ],
+    [
+     "Ich leihe mir Geld von der Bank:",
+     "ein Kredit"
+    ],
+    [
+     "Dieses Tier gibt Milch:",
+     "die Kuh"
+    ],
+    [
+     "Wer ein Haus kauft, macht einen",
+     "Vertrag"
+    ],
+    [
+     "Ich bin jung und möchte eine Firma",
+     "aufbauen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B6",
+   "ub": "B 6",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Wer ist das?",
+   "h": "Stellen Sie sich eine Person vor. Schreiben Sie Name, Alter und Beruf in ganzen Sätzen.",
+   "en": "Imagine a person. Write name, age and job in full sentences.",
+   "fa": "یک شخص را تصور کنید. نام، سن و شغل را در جمله‌های کامل بنویسید.",
+   "rule": "Das ist …. Er ist … Jahre alt und arbeitet als …",
+   "ruleFa": "Das ist …. Er ist … Jahre alt und arbeitet als …",
+   "type": "write",
+   "model": "Das ist Herr Wolf. Er ist 35 Jahre alt und arbeitet als Lehrer in einer Schule.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "Alter",
+     "Jahre"
+    ],
+    [
+     "Beruf",
+     "arbeitet|Lehrer|ist"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B7",
+   "ub": "B 7",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Zahlen und Adressen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Zahlen und Internetadressen sprechen.",
+   "ruleFa": "خواندن عددها و آدرس‌های اینترنتی.",
+   "type": "repeat",
+   "items": [
+    "97 Prozent",
+    "32 Prozent",
+    "1983",
+    "2017",
+    "www.deutschlernen.de",
+    "info@buch.de"
+   ]
+  },
+  {
+   "id": "ab-B8",
+   "ub": "B 8",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Eine kleine Bank",
+   "h": "Lesen Sie den Text und wählen Sie richtig oder falsch.",
+   "en": "Read the text and choose true or false.",
+   "fa": "متن را بخوانید و درست یا نادرست را انتخاب کنید.",
+   "rule": "richtig oder falsch? Lesen Sie genau.",
+   "ruleFa": "درست یا نادرست؟ دقیق بخوانید.",
+   "type": "choice",
+   "text": "Eine kleine Bank in einem Dorf gibt Menschen mit wenig Geld einen Kredit. Zuerst muss man einen Vertrag unterschreiben. Mit dem Geld kauft eine Frau zum Beispiel eine Kuh und verkauft die Milch. Nach einem Jahr bekommt die Bank das Geld zurück.\nDie Bank gibt nur reichen Menschen Kredite. [richtig|falsch*]\nMit dem Kredit kauft die Frau eine Kuh. [richtig*|falsch]\nMan muss einen Vertrag unterschreiben. [richtig*|falsch]\nDas Geld bleibt für immer bei den Kunden. [richtig|falsch*]\nDie Frau verkauft die Milch. [richtig*|falsch]",
+   "lines": true
+  },
+  {
+   "id": "ab-B9",
+   "ub": "B 9",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "mit oder ohne?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "mit + Dativ = zusammen; ohne + Akkusativ = nicht zusammen.",
+   "ruleFa": "mit + دادی = همراه؛ ohne + مفعولی = بدون.",
+   "type": "gap",
+   "text": "{Mit} einem Kredit kann man ein Geschäft aufbauen.\n{Ohne} Arbeit hat man kein Gehalt.\nMan kann nicht {ohne} Geld einkaufen.\nWir feiern {mit} Freunden im Garten.\nEr kommt {ohne} Schlüssel nicht ins Haus.",
+   "lines": true
+  },
+  {
+   "id": "ab-B10",
+   "ub": "B 10",
+   "sec": "Grammatik",
+   "tag": "indirekt",
+   "t": "Indirekte Fragen mit der Bank",
+   "h": "Bilden Sie indirekte Fragesätze.",
+   "en": "Form indirect questions.",
+   "fa": "جمله‌های پرسشی غیرمستقیم بسازید.",
+   "rule": "Nebensatz: das Verb steht am Ende.",
+   "ruleFa": "جملهٔ فرعی: فعل در آخر است.",
+   "type": "build",
+   "items": [
+    [
+     "Wie arbeitet die Bank? / Können Sie mir sagen",
+     "Können Sie mir sagen wie die Bank arbeitet"
+    ],
+    [
+     "Wo ist die Bank? / Ich möchte gerne wissen",
+     "Ich möchte gerne wissen wo die Bank ist"
+    ],
+    [
+     "Wie viele Kunden hat die Bank? / Weißt du",
+     "Weißt du wie viele Kunden die Bank hat"
+    ],
+    [
+     "Wem gehört die Bank? / Kannst du mir sagen",
+     "Kannst du mir sagen wem die Bank gehört"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B11",
+   "ub": "B 11",
+   "sec": "Grammatik",
+   "tag": "indirekt",
+   "t": "Über Omid wissen",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Indirekte Frage: Das Verb steht am Ende.",
+   "ruleFa": "پرسش غیرمستقیم: فعل در آخر است.",
+   "type": "gap",
+   "text": "Omid kauft in einem Geschäft ein Tablet für seine Tochter. Sie hat heute Geburtstag.\nIch möchte wissen, wo Omid das Tablet {kauft}.\nWeißt du, für wen er das Tablet {kauft}?\nKannst du mir sagen, wann seine Tochter Geburtstag {hat}?\nIch frage mich, was das Tablet {kostet}.",
+   "lines": true
+  },
+  {
+   "id": "ab-B12",
+   "ub": "B 12",
+   "sec": "Schreiben",
+   "tag": "indirekt",
+   "t": "Das Formular",
+   "h": "Was möchte der Bankberater wissen? Schreiben Sie.",
+   "en": "What does the bank clerk want to know? Write.",
+   "fa": "مشاور بانک چه چیزی می‌خواهد بداند؟ بنویسید.",
+   "rule": "Er möchte wissen, wie Sie heißen.",
+   "ruleFa": "Er möchte wissen، wie Sie heißen.",
+   "type": "build",
+   "items": [
+    [
+     "Vorname, Name / wie / heißen",
+     "Er möchte wissen wie Sie heißen"
+    ],
+    [
+     "Postleitzahl, Ort / wo / wohnen",
+     "Er möchte wissen wo Sie wohnen"
+    ],
+    [
+     "Geburtsdatum / wann / geboren",
+     "Er möchte wissen wann Sie geboren sind"
+    ],
+    [
+     "Geburtsort / wo / geboren",
+     "Er möchte wissen wo Sie geboren sind"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B13a",
+   "ub": "B 13a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Bankwörter erklären",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "die Kontonummer, das Formular, die Kundin, der Kredit.",
+   "ruleFa": "die Kontonummer، das Formular، die Kundin، der Kredit.",
+   "type": "match",
+   "pairs": [
+    [
+     "die Kontonummer",
+     "steht bei jedem Konto"
+    ],
+    [
+     "das Formular",
+     "füllt man mit Name und Adresse aus"
+    ],
+    [
+     "die Kundin",
+     "kauft im Geschäft ein"
+    ],
+    [
+     "der Kredit",
+     "ist geliehenes Geld"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B13b",
+   "ub": "B 13b",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "In der Bank",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "der Kredit, die Kundin, die Kontonummer, das Formular.",
+   "ruleFa": "der Kredit، die Kundin، die Kontonummer، das Formular.",
+   "type": "gap",
+   "text": "Ich möchte einen {Kredit} für ein neues Fahrrad.\nSind Sie schon {Kundin} bei uns?\nMeine {Kontonummer} steht auf der Karte.\nBitte füllen Sie dieses {Formular} aus.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C1",
+   "ub": "C 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Geldwörter: Vokale",
+   "h": "Ergänzen Sie die Buchstaben.",
+   "en": "Fill in the missing letters.",
+   "fa": "حرف‌های جاافتاده را بنویسید.",
+   "rule": "das Konto, sparen, zahlen, der Vertrag, wechseln, der Kredit.",
+   "ruleFa": "das Konto، sparen، zahlen، der Vertrag، wechseln، der Kredit.",
+   "type": "gap",
+   "text": "K{o}nt{o}\nsp{a}r{e}n\nz{a}hl{e}n\nV{e}rtr{a}g\nw{e}chs{e}ln\nKr{e}d{i}t",
+   "lines": true
+  },
+  {
+   "id": "ab-C2",
+   "ub": "C 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Geld im Paar",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "teilen, klar, der Wunsch, die Regel, ausgeben.",
+   "ruleFa": "teilen، klar، der Wunsch، die Regel، ausgeben.",
+   "type": "gap",
+   "text": "Sollen Paare ihr Geld {teilen}?\nEs muss {klar} sein, wer was bezahlt.\nJeder hat einen anderen {Wunsch}.\nMit {Regeln} weiß man, wie viel man {ausgeben} darf.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C3",
+   "ub": "C 3",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Das gemeinsame Konto",
+   "h": "Lesen Sie und wählen Sie richtig oder falsch.",
+   "en": "Read and choose true or false.",
+   "fa": "بخوانید و درست یا نادرست را انتخاب کنید.",
+   "rule": "richtig oder falsch?",
+   "ruleFa": "درست یا نادرست؟",
+   "type": "choice",
+   "text": "Frau Keller und ihr Mann haben ein gemeinsames Konto. Beide zahlen dort Geld ein und bezahlen davon Miete und Essen. Jeder hat auch etwas Taschengeld für eigene Wünsche. Streit gibt es selten, weil sie klare Regeln haben.\nSie haben ein gemeinsames Konto. [richtig*|falsch]\nNur der Mann zahlt Geld ein. [richtig|falsch*]\nEs gibt oft Streit. [richtig|falsch*]\nJeder hat Taschengeld. [richtig*|falsch]\nDie Familie hat klare Regeln. [richtig*|falsch]",
+   "lines": true
+  },
+  {
+   "id": "ab-C4",
+   "ub": "C 4",
+   "sec": "Grammatik",
+   "tag": "indirekt",
+   "t": "Indirekte Fragen mit ob",
+   "h": "Bilden Sie indirekte Fragesätze mit ob.",
+   "en": "Form indirect questions with ob.",
+   "fa": "با ob جمله‌های پرسشی غیرمستقیم بسازید.",
+   "rule": "Ja-Nein-Frage → ob; das Verb steht am Ende.",
+   "ruleFa": "پرسش بله/نه ← ob؛ فعل در آخر است.",
+   "type": "build",
+   "items": [
+    [
+     "Ist das Konto sicher? / Weißt du",
+     "Weißt du ob das Konto sicher ist"
+    ],
+    [
+     "Brauchen Kinder ein Konto? / Ich wollte fragen",
+     "Ich wollte fragen ob Kinder ein Konto brauchen"
+    ],
+    [
+     "Hat Tom ein Auto gekauft? / Sara möchte wissen",
+     "Sara möchte wissen ob Tom ein Auto gekauft hat"
+    ],
+    [
+     "Muss Lena den Vertrag unterschreiben? / Ich möchte wissen",
+     "Ich möchte wissen ob Lena den Vertrag unterschreiben muss"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C5",
+   "ub": "C 5",
+   "sec": "Grammatik",
+   "tag": "fragen",
+   "t": "Ja-Nein-Frage oder W-Frage?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Ja-Nein-Frage: Verb an Position 1. W-Frage: Fragewort + Verb.",
+   "ruleFa": "پرسش بله/نه: فعل در جایگاه اول. پرسش W: کلمهٔ پرسشی + فعل.",
+   "type": "choice",
+   "text": "Hast du ein eigenes Konto? [Ja-Nein-Frage*|W-Frage]\nWann kommt Bernd nach München? [Ja-Nein-Frage|W-Frage*]\nSind Geldgeschäfte im Internet sicher? [Ja-Nein-Frage*|W-Frage]\nWarum hat Katja kein Konto? [Ja-Nein-Frage|W-Frage*]\nMöchtest du Geld für den Urlaub sparen? [Ja-Nein-Frage*|W-Frage]\nWie viel Geld gibst du aus? [Ja-Nein-Frage|W-Frage*]",
+   "lines": true
+  },
+  {
+   "id": "ab-C6",
+   "ub": "C 6",
+   "sec": "Grammatik",
+   "tag": "indirekt",
+   "t": "ob oder Fragewort?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Ja-Nein-Frage → ob; W-Frage → wer, was, wann, warum, wo, wie viel.",
+   "ruleFa": "پرسش بله/نه ← ob؛ پرسش W ← wer، was، wann، warum، wo، wie viel.",
+   "type": "gap",
+   "text": "Weißt du, {wie viel} die Miete kostet? – 600 Euro.\nIch möchte wissen, {ob} Tom ein Konto hat.\nKannst du mir sagen, {wann} der Zug kommt? – Um acht Uhr.\nWeißt du, {warum} Mia müde ist? – Weil sie wenig geschlafen hat.\nKönnen Sie mir sagen, {wo} die Bank ist? – Neben dem Bahnhof.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C7",
+   "ub": "C 7",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter sortieren",
+   "h": "Zu welchem Thema gehört das Wort? Wählen Sie.",
+   "en": "Which topic does the word belong to? Choose.",
+   "fa": "این کلمه به کدام موضوع تعلق دارد؟ انتخاب کنید.",
+   "rule": "Geld, Familie und Freunde, Wohnen.",
+   "ruleFa": "Geld، Familie und Freunde، Wohnen.",
+   "type": "choice",
+   "text": "das Konto [Geld*|Familie und Freunde|Wohnen]\ndie Freundschaft [Geld|Familie und Freunde*|Wohnen]\ndie Miete [Geld|Familie und Freunde|Wohnen*]\ndas Paar [Geld|Familie und Freunde*|Wohnen]\ndas Budget [Geld*|Familie und Freunde|Wohnen]\ndas Zimmer [Geld|Familie und Freunde|Wohnen*]",
+   "lines": true
+  },
+  {
+   "id": "ab-C8a",
+   "ub": "C 8a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was passt nicht?",
+   "h": "Welches Verb passt NICHT? Wählen Sie.",
+   "en": "Which verb does NOT fit? Choose.",
+   "fa": "کدام فعل نمی‌خورد؟ انتخاب کنید.",
+   "rule": "Konto: führen, abfragen, prüfen. Miete: zahlen, überweisen.",
+   "ruleFa": "Konto: führen، abfragen، prüfen. Miete: zahlen، überweisen.",
+   "type": "choice",
+   "text": "das Konto [führen|abfragen|putzen*|prüfen]\ndas Budget [haben|planen|essen*|prüfen]\ndie Miete [zahlen|überweisen|reinigen*]\ndas Geld [sparen|überweisen|waschen*]",
+   "lines": true
+  },
+  {
+   "id": "ab-C8b",
+   "ub": "C 8b",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Bankgeschäfte per App",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Bankgeschäfte machen, das Konto abfragen, Geld überweisen, der Schalter, der Mausklick.",
+   "ruleFa": "Bankgeschäfte machen، das Konto abfragen، Geld überweisen، der Schalter، der Mausklick.",
+   "type": "gap",
+   "text": "Ich mache meine {Bankgeschäfte} nur noch per App.\nIch kann mein Konto {abfragen}.\nIch kann Geld {überweisen}.\nDas ist oft günstiger als am {Schalter}.\nMit einem {Mausklick} bezahle ich die Rechnung.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C9a",
+   "ub": "C 9a",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Online-Banking: Ja oder Nein?",
+   "h": "Online-Banking: Ja oder Nein? Schreiben Sie zwei Sätze.",
+   "en": "Online banking: yes or no? Write two sentences.",
+   "fa": "بانکداری آنلاین: بله یا نه؟ دو جمله بنویسید.",
+   "rule": "Ich denke, Online-Banking ist … Es kann aber auch … sein.",
+   "ruleFa": "Ich denke، Online-Banking ist … Es kann aber auch … sein.",
+   "type": "write",
+   "model": "Ich denke, Online-Banking ist bequem und schnell. Es kann aber auch gefährlich sein.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "Online-Banking",
+     "Online-Banking"
+    ],
+    [
+     "aber",
+     "aber"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C10",
+   "ub": "C 10",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Kurze und lange Vokale",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Vokal + mehrere Konsonanten → kurz; Vokal + ein Konsonant → lang.",
+   "ruleFa": "مصوت + چند همخوان ← کوتاه؛ مصوت + یک همخوان ← بلند.",
+   "type": "repeat",
+   "items": [
+    "helfen",
+    "lesen",
+    "das Budget",
+    "der Mensch",
+    "der Trend",
+    "wenig",
+    "leeren",
+    "die Regel",
+    "wechseln",
+    "das Geld"
+   ]
+  },
+  {
+   "id": "ab-C11",
+   "ub": "C 11",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Gedicht und Wandel",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "das Gedicht, die Zeile, ähnlich, im Chor lesen, der Wandel.",
+   "ruleFa": "das Gedicht، die Zeile، ähnlich، im Chor lesen، der Wandel.",
+   "type": "match",
+   "pairs": [
+    [
+     "Ein kurzer, schöner Text:",
+     "das Gedicht"
+    ],
+    [
+     "Eine Reihe von Wörtern im Text:",
+     "die Zeile"
+    ],
+    [
+     "Zwei Dinge sind fast gleich:",
+     "ähnlich"
+    ],
+    [
+     "Alle lesen zusammen:",
+     "im Chor lesen"
+    ],
+    [
+     "Die Welt ändert sich = die Welt im",
+     "Wandel"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D1",
+   "ub": "D 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was passt nicht?",
+   "h": "Welches Wort passt NICHT? Wählen Sie.",
+   "en": "Which word does NOT fit? Choose.",
+   "fa": "کدام کلمه نمی‌خورد؟ انتخاب کنید.",
+   "rule": "Post, Brief, Nachricht gehören zusammen.",
+   "ruleFa": "Post، Brief، Nachricht با هم می‌خورند.",
+   "type": "choice",
+   "text": "[Brief|Nachricht|Miete*]\n[Gedicht|Zeile|Schalter*]\n[Kredit|Konto|Briefmarke*]\n[Postfach|Briefkasten|Geldautomat*]\n[verteilen|sortieren|lachen*]",
+   "lines": true
+  },
+  {
+   "id": "ab-D2",
+   "ub": "D 2",
+   "sec": "Wortschatz",
+   "tag": "zahlen",
+   "t": "Zahlen in Worten",
+   "h": "Schreiben Sie die Zahlen in Worten.",
+   "en": "Write the numbers in words.",
+   "fa": "عددها را با حروف بنویسید.",
+   "rule": "1.000 = eintausend; 1.000.000 = eine Million.",
+   "ruleFa": "1.000 = eintausend؛ 1.000.000 = eine Million.",
+   "type": "build",
+   "items": [
+    [
+     "1.000",
+     "eintausend"
+    ],
+    [
+     "10.000",
+     "zehntausend"
+    ],
+    [
+     "100.000",
+     "hunderttausend"
+    ],
+    [
+     "1.000.000",
+     "eine Million"
+    ],
+    [
+     "1.000.000.000",
+     "eine Milliarde"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D3",
+   "ub": "D 3",
+   "sec": "Grammatik",
+   "tag": "passiv",
+   "t": "Passiv: das Partizip",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Passiv: werden + Partizip Perfekt am Ende.",
+   "ruleFa": "مجهول: werden + اسم مفعول در آخر.",
+   "type": "gap",
+   "text": "Die Briefe werden am Morgen {verteilt} (verteilen).\nDie Nachricht wird schnell {geschrieben} (schreiben).\nDas Paket wird morgen {geliefert} (liefern).\nDie Adresse wird zuerst {geprüft} (prüfen).\nDie Bilder werden auf dem Handy {gespeichert} (speichern).\nDer Brief wird noch nicht {gelesen} (lesen).",
+   "lines": true
+  },
+  {
+   "id": "ab-D4",
+   "ub": "D 4",
+   "sec": "Grammatik",
+   "tag": "passiv",
+   "t": "Position 2 und Ende",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Im Passivsatz: werden auf Position 2, das Partizip am Ende.",
+   "ruleFa": "در جملهٔ مجهول: werden در جایگاه دوم، اسم مفعول در آخر.",
+   "type": "gap",
+   "text": "Die Bilder {werden} auf dem Server {gespeichert}.\nDas Paket {wird} morgen {geliefert}.\nDie Karten {werden} heute {verschickt}.\nDer Brief {wird} sofort {geschrieben}.",
+   "lines": true
+  },
+  {
+   "id": "ab-D5a",
+   "ub": "D 5a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter richtig schreiben",
+   "h": "Sortieren Sie die Buchstaben.",
+   "en": "Sort the letters.",
+   "fa": "حرف‌ها را مرتب کنید.",
+   "rule": "der Server, das Postfach, weltweit, der Weg.",
+   "ruleFa": "der Server، das Postfach، weltweit، der Weg.",
+   "type": "gap",
+   "text": "veSerr = {Server}\nfachPost = {Postfach}\ntleweitw = {weltweit}\ngeW = {Weg}",
+   "lines": true
+  },
+  {
+   "id": "ab-D5b",
+   "ub": "D 5b",
+   "sec": "Lesen",
+   "tag": "passiv",
+   "t": "Eine E-Mail reist",
+   "h": "Lesen Sie den Text und wählen Sie.",
+   "en": "Read the text and choose.",
+   "fa": "متن را بخوانید و انتخاب کنید.",
+   "rule": "Passiv: Die E-Mail wird geschickt.",
+   "ruleFa": "مجهول: Die E-Mail wird geschickt.",
+   "type": "choice",
+   "text": "Omid schreibt eine E-Mail an Lena. Die E-Mail wird zuerst zum Server von Omid geschickt. Dann wird sie zum Server von Lena transportiert. Sie wird im Postfach gespeichert. Lena kann sie am Handy lesen.\nWer schreibt die E-Mail? [Omid*|Lena|der Server]\nWohin wird die E-Mail zuerst geschickt? [zum Server von Omid*|zum Server von Lena|zu Lena]\nWo wird die E-Mail gespeichert? [im Postfach*|im Briefkasten|auf Papier]",
+   "lines": true
+  },
+  {
+   "id": "ab-D6a",
+   "ub": "D 6a",
+   "sec": "Grammatik",
+   "tag": "passiv",
+   "t": "wird oder werden?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Singular: wird; Plural: werden.",
+   "ruleFa": "مفرد: wird؛ جمع: werden.",
+   "type": "choice",
+   "text": "Das Postfach [wird*|werden] morgen geleert.\nWann [wird*|werden] der Brief abgeholt?\nDie E-Mails [werden*|wird] gespeichert.\nDie Post [wird*|werden] heute noch gelesen.\nViele Briefe [werden*|wird] täglich geschrieben.\nDer Artikel [wird*|werden] morgen geschrieben.",
+   "lines": true
+  },
+  {
+   "id": "ab-D6b",
+   "ub": "D 6b",
+   "sec": "Schreiben",
+   "tag": "passiv",
+   "t": "Passivsätze sortieren",
+   "h": "Sortieren Sie die Wörter.",
+   "en": "Put the words in the right order.",
+   "fa": "کلمه‌ها را به ترتیب درست بچینید.",
+   "rule": "werden steht auf Position 2.",
+   "ruleFa": "werden در جایگاه دوم است.",
+   "type": "build",
+   "items": [
+    [
+     "werden / Die Karten / heute / verschickt",
+     "Die Karten werden heute verschickt"
+    ],
+    [
+     "wird / später / Die Post / verteilt",
+     "Die Post wird später verteilt"
+    ],
+    [
+     "gespeichert / Die Bilder / werden / noch",
+     "Die Bilder werden noch gespeichert"
+    ],
+    [
+     "geleert / Die Mülleimer / werden / heute",
+     "Die Mülleimer werden heute geleert"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D7",
+   "ub": "D 7",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Der Brief",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "der Empfänger, der Absender, der Briefumschlag, die Briefmarke.",
+   "ruleFa": "der Empfänger، der Absender، der Briefumschlag، die Briefmarke.",
+   "type": "match",
+   "pairs": [
+    [
+     "Die Person, die den Brief bekommt:",
+     "der Empfänger"
+    ],
+    [
+     "Die Person, die den Brief schickt:",
+     "der Absender"
+    ],
+    [
+     "Darin liegt der Brief:",
+     "der Briefumschlag"
+    ],
+    [
+     "Sie klebt oben rechts auf dem Brief:",
+     "die Briefmarke"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D8",
+   "ub": "D 8",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Adjektive mit Endung",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "Das Adjektiv bekommt eine Endung vor dem Nomen.",
+   "ruleFa": "صفت قبل از اسم پایانه می‌گیرد.",
+   "type": "gap",
+   "text": "Im Laden gibt es sehr {günstige} (günstig) Handys.\nDie {folgenden} (folgend) Themen sind wichtig.\nSchreiben Sie die {korrekte} (korrekt) Adresse auf den Umschlag.\nIn einer Familie muss es {klare} (klar) Regeln geben.",
+   "lines": true
+  },
+  {
+   "id": "ab-D9",
+   "ub": "D 9",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "malen, zeichnen, beschriften",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "malen = mit Farbe; zeichnen = mit Stift; beschriften = Text schreiben.",
+   "ruleFa": "malen = با رنگ؛ zeichnen = با مداد؛ beschriften = متن نوشتن.",
+   "type": "choice",
+   "text": "Mit Pinsel und Farbe ein Bild [zeichnen|malen*|beschriften]\nEinen Umschlag mit der Adresse [zeichnen|malen|beschriften*]\nMit dem Bleistift ein Gesicht [zeichnen*|malen|beschriften]\nEin Paket mit dem Namen [zeichnen|malen|beschriften*]",
+   "lines": true
+  },
+  {
+   "id": "ab-D10a",
+   "ub": "D 10a",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Wörter mit Brief",
+   "h": "Bilden Sie Wörter mit Brief- oder -brief. Schreiben Sie mit Artikel.",
+   "en": "Form words with Brief- or -brief. Write them with the article.",
+   "fa": "کلمه‌هایی با Brief- یا brief- بسازید. با حرف تعریف بنویسید.",
+   "rule": "Brief + Nomen: der Briefkasten; Nomen + Brief: der Liebesbrief.",
+   "ruleFa": "Brief + اسم: der Briefkasten؛ اسم + Brief: der Liebesbrief.",
+   "type": "build",
+   "items": [
+    [
+     "Umschlag für einen Brief",
+     "der Briefumschlag"
+    ],
+    [
+     "Marke für einen Brief",
+     "die Briefmarke"
+    ],
+    [
+     "Kasten für Briefe",
+     "der Briefkasten"
+    ],
+    [
+     "Brief voller Liebe",
+     "der Liebesbrief"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D10b",
+   "ub": "D 10b",
+   "sec": "Grammatik",
+   "tag": "partizip",
+   "t": "Welches Wort ist ein Partizip?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Partizip Perfekt: sortiert, gespeichert, gelesen.",
+   "ruleFa": "اسم مفعول: sortiert، gespeichert، gelesen.",
+   "type": "choice",
+   "text": "Die Post wird … [verteilt*|verteilen|Verteiler]\nDie Mails werden … [gespeichert*|speichern|Speicher]\nDie Briefe werden … [transportiert*|transportieren|Transport]\nDer Text wird … [gelesen*|lesen|Leser]",
+   "lines": true
+  },
+  {
+   "id": "ab-D10c",
+   "ub": "D 10c",
+   "sec": "Grammatik",
+   "tag": "partizip",
+   "t": "Vom Partizip zum Infinitiv",
+   "h": "Schreiben Sie den Infinitiv.",
+   "en": "Write the infinitive.",
+   "fa": "مصدر را بنویسید.",
+   "rule": "sortiert → sortieren; ausgetragen → austragen.",
+   "ruleFa": "sortiert ← sortieren؛ ausgetragen ← austragen.",
+   "type": "build",
+   "items": [
+    [
+     "sortiert",
+     "sortieren"
+    ],
+    [
+     "ausgetragen",
+     "austragen"
+    ],
+    [
+     "transportiert",
+     "transportieren"
+    ],
+    [
+     "verteilt",
+     "verteilen"
+    ],
+    [
+     "gespeichert",
+     "speichern"
+    ],
+    [
+     "geschrieben",
+     "schreiben"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D11",
+   "ub": "D 11",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "zu, zum oder an?",
+   "h": "Ergänzen Sie.",
+   "en": "Fill in the gaps.",
+   "fa": "جاهای خالی را پر کنید.",
+   "rule": "zum Geburtstag, zu Weihnachten, an + Person.",
+   "ruleFa": "zum Geburtstag، zu Weihnachten، an + شخص.",
+   "type": "gap",
+   "text": "Ich schreibe {zum} Geburtstag eine Karte.\nNur {zu} Ostern schicke ich einen Brief.\nEine Postkarte schicke ich {an} meinen Onkel.\nIch schreibe oft {an} meine Oma.",
+   "lines": true
+  },
+  {
+   "id": "ab-D12",
+   "ub": "D 12",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Betonung im Passivsatz",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Die Betonung liegt auf der wichtigen Information.",
+   "ruleFa": "تکیه روی اطلاعات مهم است.",
+   "type": "repeat",
+   "items": [
+    "Die Briefe werden verteilt.",
+    "Alle E-Mails werden gespeichert.",
+    "Der Briefkasten wird heute geleert.",
+    "Das Paket wird morgen geliefert."
+   ]
+  },
+  {
+   "id": "ab-D13",
+   "ub": "D 13",
+   "sec": "Grammatik",
+   "tag": "passiv",
+   "t": "Aktiv oder Passiv?",
+   "h": "Aktiv (A) oder Passiv (P)? Wählen Sie.",
+   "en": "Active (A) or passive (P)? Choose.",
+   "fa": "معلوم A یا مجهول P؟ انتخاب کنید.",
+   "rule": "Passiv: werden + Partizip.",
+   "ruleFa": "مجهول: werden + اسم مفعول.",
+   "type": "choice",
+   "text": "Katja schickt eine Nachricht. [A*|P]\nDie SMS wird geschrieben. [A|P*]\nAnne liest ein Buch. [A*|P]\nDie Briefe werden transportiert. [A|P*]\nIch zahle die Rechnung. [A*|P]\nDie Rechnung wird bezahlt. [A|P*]",
+   "lines": true
+  },
+  {
+   "id": "ab-D14a",
+   "ub": "D 14a",
+   "sec": "Grammatik",
+   "tag": "passiv",
+   "t": "Von Aktiv zu Passiv",
+   "h": "Schreiben Sie den Passivsatz.",
+   "en": "Write the passive sentence.",
+   "fa": "جملهٔ مجهول را بنویسید.",
+   "rule": "Das Akkusativobjekt wird Subjekt: Ich lese den Text → Der Text wird gelesen.",
+   "ruleFa": "مفعول جمله فاعل می‌شود: Ich lese den Text ← Der Text wird gelesen.",
+   "type": "build",
+   "items": [
+    [
+     "Maria schickt einen Brief.",
+     "Ein Brief wird geschickt"
+    ],
+    [
+     "Wir kaufen das Tablet.",
+     "Das Tablet wird gekauft"
+    ],
+    [
+     "Jan liest den Liebesbrief.",
+     "Der Liebesbrief wird gelesen"
+    ],
+    [
+     "Die Mitarbeiter sortieren die Post.",
+     "Die Post wird sortiert"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D14b",
+   "ub": "D 14b",
+   "sec": "Schreiben",
+   "tag": "passiv",
+   "t": "Vor der Reise",
+   "h": "Was passiert vor einer Reise? Schreiben Sie zwei Passivsätze.",
+   "en": "What happens before a trip? Write two passive sentences.",
+   "fa": "پیش از سفر چه اتفاقی می‌افتد؟ دو جملهٔ مجهول بنویسید.",
+   "rule": "Der Flug wird gebucht. Die Koffer werden gepackt.",
+   "ruleFa": "Der Flug wird gebucht. Die Koffer werden gepackt.",
+   "type": "write",
+   "model": "Der Flug wird gebucht. Die Koffer werden gepackt.",
+   "min": 6,
+   "max": 30,
+   "checks": [
+    [
+     "Passiv",
+     "wird|werden"
+    ],
+    [
+     "Partizip",
+     "ge\\w+t"
+    ]
+   ]
+  }
+ ]
 }
