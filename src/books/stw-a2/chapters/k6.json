@@ -2658,5 +2658,2289 @@
     ]
    }
   ]
- }
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Streetart"
+  ],
+  [
+   "B",
+   "Mit dem Rucksack"
+  ],
+  [
+   "C",
+   "Open-Air-Kino"
+  ],
+  [
+   "D",
+   "Poetry Slam"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1",
+   "ub": "Starten wir! 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Kunst und Künstler",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "die Kunst = art; der Künstler / die Künstlerin = artist.",
+   "ruleFa": "die Kunst یعنی هنر؛ der Künstler یعنی هنرمند.",
+   "type": "match",
+   "pairs": [
+    [
+     "Er malt Bilder.",
+     "der Maler"
+    ],
+    [
+     "Sie spielt Theater.",
+     "die Schauspielerin"
+    ],
+    [
+     "Er macht Fotos.",
+     "der Fotograf"
+    ],
+    [
+     "Sie singt Lieder.",
+     "die Sängerin"
+    ],
+    [
+     "Er sprüht Graffiti an die Wand.",
+     "der Sprayer"
+    ]
+   ]
+  },
+  {
+   "id": "ab-SW2",
+   "ub": "Starten wir! 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wer macht Kunst?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Maler, Schauspieler, Sängerin, Fotografin.",
+   "ruleFa": "Maler، Schauspieler، Sängerin، Fotografin.",
+   "type": "gap",
+   "text": "Omid malt Bilder. Er ist {Maler}.\nHerr Wolf spielt im Theater. Er ist {Schauspieler}.\nLena singt auf der Bühne. Sie ist {Sängerin}.\nMia macht tolle Fotos. Sie ist {Fotografin}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-SW3",
+   "ub": "Starten wir! 3",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Gefällt mir – gefällt mir nicht",
+   "h": "Positiv (+) oder negativ (–)?",
+   "en": "Positive (+) or negative (–)?",
+   "fa": "مثبت یا منفی؟",
+   "rule": "Ich finde das total cool = +. Das gefällt mir nicht = –.",
+   "ruleFa": "Ich finde das total cool یعنی مثبت. Das gefällt mir nicht یعنی منفی.",
+   "type": "choice",
+   "text": "Ich finde das total cool. [+*|–]\nMir gefällt das sehr. [+*|–]\nDas gefällt mir nicht. [–*|+]\nIch finde das total langweilig. [–*|+]\nIch mag lieber etwas anderes. [–*|+]\nDas ist wirklich toll! [+*|–]",
+   "lines": true
+  },
+  {
+   "id": "ab-A1",
+   "ub": "A 1",
+   "sec": "Schreiben",
+   "tag": "sprechen",
+   "t": "Ein Gespräch ordnen",
+   "h": "Bringen Sie das Gespräch in die richtige Reihenfolge.",
+   "en": "Put the conversation in the right order.",
+   "fa": "گفت‌وگو را مرتب کنید.",
+   "rule": "Setz dich doch! Du erinnerst dich, oder?",
+   "ruleFa": "Setz dich doch! Du erinnerst dich, oder؟",
+   "type": "order",
+   "items": [
+    "Hallo, Sara. Komm herein, bitte.",
+    "Danke. Wie fühlst du dich heute?",
+    "Sehr gut. Und du, Tom?",
+    "Auch gut. Setz dich doch!"
+   ]
+  },
+  {
+   "id": "ab-A2",
+   "ub": "A 2",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "Reflexive Verben: Bilder",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Reflexive Verben brauchen sich: ich setze mich, ich ärgere mich.",
+   "ruleFa": "فعل‌های بازتابی ضمیر sich می‌خواهند: ich setze mich، ich ärgere mich.",
+   "type": "match",
+   "pairs": [
+    [
+     "Jonas steht auf und nimmt einen Stuhl.",
+     "Er setzt sich."
+    ],
+    [
+     "Mia hat schlechte Laune und schimpft.",
+     "Sie ärgert sich."
+    ],
+    [
+     "Lena denkt an früher.",
+     "Sie erinnert sich."
+    ],
+    [
+     "Der Chef ist krank im Bett.",
+     "Er fühlt sich schlecht."
+    ],
+    [
+     "Die Sonne scheint und Omid lacht.",
+     "Er freut sich."
+    ]
+   ]
+  },
+  {
+   "id": "ab-A3",
+   "ub": "A 3",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Das Gegenteil",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Gegenteile: Anfang ↔ Ende, Stadt ↔ Land, sauber ↔ schmutzig.",
+   "ruleFa": "ضدها: Anfang ضد Ende، Stadt ضد Land، sauber ضد schmutzig.",
+   "type": "match",
+   "pairs": [
+    [
+     "der Anfang",
+     "das Ende"
+    ],
+    [
+     "die Stadt",
+     "das Land"
+    ],
+    [
+     "sauber",
+     "schmutzig"
+    ],
+    [
+     "schön",
+     "hässlich"
+    ],
+    [
+     "lustig",
+     "traurig"
+    ],
+    [
+     "sich freuen",
+     "sich ärgern"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A4a",
+   "ub": "A 4a",
+   "sec": "Sprechen",
+   "tag": "reflexiv",
+   "t": "Sprechblasen",
+   "h": "Was sagt die Person? Wählen Sie.",
+   "en": "What does the person say? Choose.",
+   "fa": "این شخص چه می‌گوید؟ انتخاب کنید.",
+   "rule": "Reflexive pronouns: ich → mich; wir → uns.",
+   "ruleFa": "ضمیرهای بازتابی: ich ← mich؛ wir ← uns.",
+   "type": "choice",
+   "text": "Sara sieht ihre Urlaubsfotos an: Ich [erinnere mich*|erinnerst dich|erinnern uns] so gut.\nHerr Wolf und seine Frau bekommen Besuch: Wir [freuen uns*|freue mich|freut sich] so.\nLena wartet seit einer Stunde: Ich [ärgere mich*|ärgert sich|ärgern uns].",
+   "lines": true
+  },
+  {
+   "id": "ab-A4b",
+   "ub": "A 4b",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "Reflexivpronomen",
+   "h": "Ergänzen Sie die Reflexivpronomen.",
+   "en": "Fill in the reflexive pronouns.",
+   "fa": "ضمیرهای بازتابی را بنویسید.",
+   "rule": "ich mich, du dich, er/es/sie sich, wir uns, ihr euch, sie/Sie sich.",
+   "ruleFa": "ich mich، du dich، er/es/sie sich، wir uns، ihr euch، sie/Sie sich.",
+   "type": "gap",
+   "text": "ich → {mich}\ndu → {dich}\ner → {sich}\nes → {sich}\nsie → {sich}\nwir → {uns}\nihr → {euch}\nsie (Pl.) → {sich}\nSie → {sich}",
+   "lines": true
+  },
+  {
+   "id": "ab-A4c",
+   "ub": "A 4c",
+   "sec": "Schreiben",
+   "tag": "reflexiv",
+   "t": "Was tun die Leute?",
+   "h": "Schreiben Sie Sätze.",
+   "en": "Write sentences.",
+   "fa": "جمله بنویسید.",
+   "rule": "Die Leute beschweren sich. Das Verb steht auf Position 2, sich folgt.",
+   "ruleFa": "Die Leute beschweren sich. فعل در جایگاه دوم و بعد sich می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Die Leute / sich ärgern",
+     "Die Leute ärgern sich"
+    ],
+    [
+     "Die Kinder / sich freuen",
+     "Die Kinder freuen sich"
+    ],
+    [
+     "Die Gäste / sich setzen",
+     "Die Gäste setzen sich"
+    ],
+    [
+     "Die Kollegen / sich erinnern",
+     "Die Kollegen erinnern sich"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A4d",
+   "ub": "A 4d",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "Welches Reflexivpronomen?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Das Reflexivpronomen passt zum Subjekt.",
+   "ruleFa": "ضمیر بازتابی با فاعل جور است.",
+   "type": "choice",
+   "text": "Ich glaube, du freust [dich*|sich|mich] nicht. – Doch, ich freue [mich*|dich|sich] sehr.\nWarum freuen Sie [sich*|mich|uns] nicht? – Aber ich freue [mich*|sich|dich] doch.\nBitte, setzen Sie [sich*|mich|dich]. – Danke.\nIhr erinnert [euch*|sich|uns] nicht? – Aber klar, wir erinnern [uns*|euch|sich] gut.\nWarum ärgert ihr [euch*|sich|uns]? – Wir? Wir ärgern [uns*|euch|sich] doch nicht.",
+   "lines": true
+  },
+  {
+   "id": "ab-A4e",
+   "ub": "A 4e",
+   "sec": "Grammatik",
+   "tag": "imperativ",
+   "t": "Imperativ mit du und ihr",
+   "h": "Schreiben Sie im Imperativ.",
+   "en": "Write in the imperative.",
+   "fa": "به شکل امری بنویسید.",
+   "rule": "du: Freu dich! ihr: Freut euch!",
+   "ruleFa": "du: Freu dich! ihr: Freut euch!",
+   "type": "gap",
+   "text": "sich freuen (du): {Freu} dich doch!\nsich setzen (du): {Setz} dich bitte!\nsich ärgern (ihr): Ärgert {euch} nicht!\nsich beschweren (ihr): Beschwert {euch} doch nicht!\nsich erinnern (du): {Erinner} dich doch!\nsich freuen (ihr): {Freut} euch doch!",
+   "lines": true
+  },
+  {
+   "id": "ab-A4f",
+   "ub": "A 4f",
+   "sec": "Grammatik",
+   "tag": "imperativ",
+   "t": "Imperativ mit Sie",
+   "h": "Schreiben Sie im Imperativ mit Sie.",
+   "en": "Write in the imperative with Sie.",
+   "fa": "با Sie به شکل امری بنویسید.",
+   "rule": "Sie: Verb + Sie + sich: Setzen Sie sich!",
+   "ruleFa": "Sie: فعل + Sie + sich: Setzen Sie sich!",
+   "type": "build",
+   "items": [
+    [
+     "sich freuen / doch",
+     "Freuen Sie sich doch"
+    ],
+    [
+     "sich setzen / bitte",
+     "Setzen Sie sich bitte"
+    ],
+    [
+     "sich erinnern / doch",
+     "Erinnern Sie sich doch"
+    ],
+    [
+     "sich ärgern / nicht",
+     "Ärgern Sie sich nicht"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A5a",
+   "ub": "A 5a",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "Wie geht es dir?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "freue mich, ärgere mich, freuen uns, ärgern uns.",
+   "ruleFa": "freue mich، ärgere mich، freuen uns، ärgern uns.",
+   "type": "gap",
+   "text": "Wie geht's, Omid? – Gut, ich {freue mich}, denn morgen ist Samstag.\nSeid ihr zufrieden? – Nein, wir {ärgern uns}, denn der Zug hat Verspätung.\nGeht es dir gut, Mia? – Nein, ich {ärgere mich}, denn mein Handy ist kaputt.\nWie geht's euch? – Super, wir {freuen uns}, denn die Ferien beginnen.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A5b",
+   "ub": "A 5b",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Lesen: Ein Blog",
+   "h": "Lesen Sie und wählen Sie.",
+   "en": "Read and choose.",
+   "fa": "بخوانید و انتخاب کنید.",
+   "rule": "Reflexivpronomen: mich, dich, sich, uns, euch.",
+   "ruleFa": "ضمیرهای بازتابی: mich، dich، sich، uns، euch.",
+   "type": "choice",
+   "text": "Jonas arbeitet mit seiner Kollegin Mia. Mia war krank, aber jetzt fühlt sie sich besser. Morgens setzen sie sich an den Tisch und trinken Tee. Manchmal ärgert sich Jonas ein bisschen über die vielen E-Mails. Aber Mia und er beschweren sich eigentlich nie.\nMia fühlt [sich*|mich|dich] besser.\nMorgens setzen Jonas und Mia [sich*|uns|euch] an den Tisch.\nJonas ärgert [sich*|dich|mich] über die E-Mails.\nMia und Jonas beschweren [sich*|uns|euch] eigentlich nie.",
+   "lines": true
+  },
+  {
+   "id": "ab-A5c",
+   "ub": "A 5c",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "Fragen und Antworten",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Ja-/Nein-Fragen mit Reflexivpronomen.",
+   "ruleFa": "پرسش‌های بله و نه با ضمیر بازتابی.",
+   "type": "match",
+   "pairs": [
+    [
+     "Freut ihr euch auf die Party?",
+     "Ja, wir freuen uns sehr."
+    ],
+    [
+     "Erinnern Sie sich an den Film?",
+     "Nein, ich erinnere mich nicht."
+    ],
+    [
+     "Setzen wir uns hierher?",
+     "Ja gern, hier ist es ruhig."
+    ],
+    [
+     "Ärgert er sich oft?",
+     "Ja, er ärgert sich über den Lärm."
+    ],
+    [
+     "Fühlst du dich gut?",
+     "Ja, danke."
+    ]
+   ]
+  },
+  {
+   "id": "ab-A5d",
+   "ub": "A 5d",
+   "sec": "Schreiben",
+   "tag": "reflexiv",
+   "t": "Sätze bauen",
+   "h": "Schreiben Sie Sätze.",
+   "en": "Write sentences.",
+   "fa": "جمله بنویسید.",
+   "rule": "Verb auf Position 2, dann das Subjekt und sich/mich/uns.",
+   "ruleFa": "فعل در جایگاه دوم، سپس فاعل و ضمیر بازتابی.",
+   "type": "build",
+   "items": [
+    [
+     "Ich / jeden Morgen / ärgere mich",
+     "Ich ärgere mich jeden Morgen"
+    ],
+    [
+     "Er / immer / beschwert sich",
+     "Er beschwert sich immer"
+    ],
+    [
+     "Wir / freuen uns / heute",
+     "Wir freuen uns heute"
+    ],
+    [
+     "Sie / vielleicht / freut sich",
+     "Sie freut sich vielleicht"
+    ],
+    [
+     "Ich / jetzt / erinnere mich",
+     "Ich erinnere mich jetzt"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A5e",
+   "ub": "A 5e",
+   "sec": "Schreiben",
+   "tag": "reflexiv",
+   "t": "Satzanfang ändern",
+   "h": "Beginnen Sie mit dem Wort in Klammern.",
+   "en": "Begin with the word in brackets.",
+   "fa": "جمله را با کلمهٔ داخل کمان شروع کنید.",
+   "rule": "Position 1 kann ein Zeitwort sein, dann kommt das Verb und danach das Subjekt.",
+   "ruleFa": "جایگاه اول می‌تواند قید زمان باشد، بعد فعل و بعد فاعل می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Ich ärgere mich jeden Tag. (Jeden Tag)",
+     "Jeden Tag ärgere ich mich"
+    ],
+    [
+     "Wir freuen uns oft. (Oft)",
+     "Oft freuen wir uns"
+    ],
+    [
+     "Sie erinnert sich jetzt. (Jetzt)",
+     "Jetzt erinnert sie sich"
+    ],
+    [
+     "Er beschwert sich immer. (Immer)",
+     "Immer beschwert er sich"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A6a",
+   "ub": "A 6a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Kreuzworträtsel",
+   "h": "Ergänzen Sie das Wort.",
+   "en": "Fill in the word.",
+   "fa": "کلمه را بنویسید.",
+   "rule": "Künstlerin, hässlich, Tabu, kaputt, geschlossen, Brücke.",
+   "ruleFa": "Künstlerin، hässlich، Tabu، kaputt، geschlossen، Brücke.",
+   "type": "gap",
+   "text": "Eine Frau macht Kunst. Sie ist Künstlerin → die {Künstlerin}\nschrecklich = {hässlich}\nDas ist verboten, man spricht nicht darüber: das {Tabu}\nDer Computer funktioniert nicht. Er ist {kaputt}.\nDas Geschäft ist nicht geöffnet. Es ist {geschlossen}.\nÜber den Fluss geht man auf der {Brücke}.",
+   "lines": true
+  },
+  {
+   "id": "ab-A6b",
+   "ub": "A 6b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Lösungswort",
+   "h": "Schreiben Sie das Lösungswort.",
+   "en": "Write the solution word.",
+   "fa": "کلمهٔ جواب را بنویسید.",
+   "rule": "Kunst macht unser Leben schöner.",
+   "ruleFa": "Kunst زندگی ما را زیباتر می‌کند.",
+   "type": "gap",
+   "text": "Man malt ein Bild mit Farbe und {Pinsel}.\nIn einem {Museum} kann man Kunst ansehen.\nEin Bild an der Wand ist ein {Gemälde}.",
+   "lines": true
+  },
+  {
+   "id": "ab-A7a",
+   "ub": "A 7a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter und Bilder",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Die Hauptstadt, die Mauer, der Pinsel, die Welt, das Bild, die Farbe, der Künstler.",
+   "ruleFa": "die Hauptstadt، die Mauer، der Pinsel، die Welt، das Bild، die Farbe، der Künstler.",
+   "type": "match",
+   "pairs": [
+    [
+     "die Hauptstadt",
+     "Berlin ist ein Beispiel."
+    ],
+    [
+     "die Mauer",
+     "Sie steht zwischen zwei Häusern."
+    ],
+    [
+     "der Pinsel",
+     "Damit malt man."
+    ],
+    [
+     "die Welt",
+     "Alle Länder zusammen."
+    ],
+    [
+     "das Bild",
+     "Es hängt an der Wand."
+    ],
+    [
+     "die Farbe",
+     "Rot, Blau oder Gelb."
+    ]
+   ]
+  },
+  {
+   "id": "ab-A7b",
+   "ub": "A 7b",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Präpositionen: Streetart",
+   "h": "Welche Präposition passt?",
+   "en": "Which preposition fits?",
+   "fa": "کدام حرف اضافه مناسب است؟",
+   "rule": "aus der Welt, in Berlin, nach Berlin, auf der Straße.",
+   "ruleFa": "aus der Welt، in Berlin، nach Berlin، auf der Straße.",
+   "type": "choice",
+   "text": "Künstler kommen [aus*|nach|auf] der ganzen Welt.\nSie malen [auf*|in|aus] Mauern und Brücken.\nOmid fährt [nach*|in|auf] Hamburg.\nWir wohnen [in*|aus|nach] einer Stadt am Meer.\nWas sagen die Leute [auf*|in|nach] der Straße?\nViele Touristen kommen [nach*|auf|aus] Wien.",
+   "lines": true
+  },
+  {
+   "id": "ab-A8",
+   "ub": "A 8",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "dieser, diesem, diese",
+   "h": "Ergänzen Sie den Artikel und die Präposition mit diesem/dieser.",
+   "en": "Fill in the article and the preposition with diesem/dieser.",
+   "fa": "حرف تعریف و حرف اضافه را با diesem/dieser بنویسید.",
+   "rule": "In + Dativ: in diesem (m/n), in dieser (f).",
+   "ruleFa": "in + Dativ: in diesem برای m و n، in dieser برای f.",
+   "type": "gap",
+   "text": "der Garten – Wo? → In {diesem} Garten.\ndas Haus – Wo? → In {diesem} Haus.\ndie Stadt – Wo? → In {dieser} Stadt.\nder Baum – Wo? → Auf {diesem} Baum.\ndie Brücke – Wo? → Auf {dieser} Brücke.\ndas Dach – Wo? → Auf {diesem} Dach.",
+   "lines": true
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Schreiben",
+   "tag": "kasus",
+   "t": "Ja, wo denn?",
+   "h": "Antworten Sie mit auf oder in.",
+   "en": "Answer with auf or in.",
+   "fa": "با auf یا in جواب بدهید.",
+   "rule": "Wo? → Dativ: auf diesem Tisch, in dieser Tasche.",
+   "ruleFa": "Wo؟ ← Dativ: auf diesem Tisch، in dieser Tasche.",
+   "type": "build",
+   "items": [
+    [
+     "Dach / Auf",
+     "Auf diesem Dach"
+    ],
+    [
+     "Brücke / Auf",
+     "Auf dieser Brücke"
+    ],
+    [
+     "Wagen / In",
+     "In diesem Wagen"
+    ],
+    [
+     "Bank / Auf",
+     "Auf dieser Bank"
+    ],
+    [
+     "Schrank / In",
+     "In diesem Schrank"
+    ],
+    [
+     "Buch / In",
+     "In diesem Buch"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A10",
+   "ub": "A 10",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "-em oder -er?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "Dativ: m/n → diesem; f → dieser.",
+   "ruleFa": "Dativ: m و n ← diesem؛ f ← dieser.",
+   "type": "choice",
+   "text": "Wir wünschen uns mehr Farbe in dies[er*|em] Stadt.\nWar sie auch auf dies[er*|em] Party?\nJoggt er oft in dies[em*|er] Park?\nIch trainiere in dies[em*|er] Fitness-Studio.\nAuf dies[em*|er] Bild sehe ich nichts.\nDas Auto steht in dies[er*|em] Garage.\nIn dies[em*|er] Land ist alles teuer.",
+   "lines": true
+  },
+  {
+   "id": "ab-A11",
+   "ub": "A 11",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was passt nicht?",
+   "h": "Was passt nicht? Wählen Sie.",
+   "en": "What does not fit? Choose.",
+   "fa": "کدام نمی‌خواند؟ انتخاب کنید.",
+   "rule": "Look for the verb from another group.",
+   "ruleFa": "فعل گروه دیگر را پیدا کنید.",
+   "type": "choice",
+   "text": "laufen – gehen – joggen – [kaufen*|rennen]\nwollen – möchten – sollen – [wünschen*|dürfen]\nsprechen – reden – sagen – [laufen*|erzählen]\nfühlen – sehen – hören – [kaufen*|riechen]\ndenken – meinen – glauben – [kochen*|finden]\nbleiben – stehen – liegen – [kochen*|sitzen]",
+   "lines": true
+  },
+  {
+   "id": "ab-A12",
+   "ub": "A 12",
+   "sec": "Schreiben",
+   "tag": "kausal",
+   "t": "Was wünschen Sie sich?",
+   "h": "Was wünschen Sie sich? Schreiben Sie zwei Sätze mit weil.",
+   "en": "What do you wish for? Write two sentences with weil.",
+   "fa": "چه آرزویی دارید؟ دو جمله با weil بنویسید.",
+   "rule": "Ich wünsche mir …, weil …",
+   "ruleFa": "Ich wünsche mir …, weil …",
+   "type": "write",
+   "model": "Ich wünsche mir mehr Zeit, weil ich viel arbeite. Wir wünschen uns weniger Lärm, weil wir schlafen wollen.",
+   "min": 10,
+   "max": 50,
+   "checks": [
+    [
+     "wünschen",
+     "wünsch"
+    ],
+    [
+     "weil",
+     "\\bweil\\b"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A13",
+   "ub": "A 13",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Das r hören",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "r am Anfang und im Wort hört man; am Ende des Wortes hört man es kaum.",
+   "ruleFa": "r در اول و وسط کلمه شنیده می‌شود؛ در آخر کلمه تقریباً نه.",
+   "type": "repeat",
+   "items": [
+    "Rosi und Rudi",
+    "ein Rezept für Renate",
+    "auf dieser Mauer",
+    "über dem Schrank",
+    "der Rucksack",
+    "mehr Farbe"
+   ]
+  },
+  {
+   "id": "ab-B1",
+   "ub": "B 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Länder in Europa",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Länder und ihre Hauptstädte.",
+   "ruleFa": "کشورها و پایتخت‌هایشان.",
+   "type": "match",
+   "pairs": [
+    [
+     "Deutschland",
+     "Berlin"
+    ],
+    [
+     "Frankreich",
+     "Paris"
+    ],
+    [
+     "Spanien",
+     "Madrid"
+    ],
+    [
+     "Italien",
+     "Rom"
+    ],
+    [
+     "Österreich",
+     "Wien"
+    ],
+    [
+     "Polen",
+     "Warschau"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B2a",
+   "ub": "B 2a",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Welche Länder?",
+   "h": "Welche Länder möchten Sie kennenlernen? Schreiben Sie drei Länder.",
+   "en": "Which countries would you like to get to know? Write three countries.",
+   "fa": "می‌خواهید کدام کشورها را بشناسید؟ سه کشور بنویسید.",
+   "rule": "Ich möchte … kennenlernen.",
+   "ruleFa": "Ich möchte … kennenlernen.",
+   "type": "write",
+   "model": "Ich möchte Italien, Spanien und Norwegen kennenlernen.",
+   "min": 5,
+   "max": 30,
+   "checks": [
+    [
+     "möchte",
+     "möchte"
+    ],
+    [
+     "kennenlernen",
+     "kennenlernen|besuchen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B2b",
+   "ub": "B 2b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Ländernamen sortieren",
+   "h": "Welches Land passt nicht?",
+   "en": "Which country does not fit?",
+   "fa": "کدام کشور نمی‌خواند؟",
+   "rule": "Look at the continent: Europe or not.",
+   "ruleFa": "به قاره نگاه کنید: اروپا یا نه.",
+   "type": "choice",
+   "text": "Spanien – Italien – Polen – [Brasilien*|Norwegen]\nFrankreich – Schweiz – Österreich – [Japan*|Belgien]\nPortugal – Griechenland – Ungarn – [Kanada*|Dänemark]",
+   "lines": true
+  },
+  {
+   "id": "ab-B3",
+   "ub": "B 3",
+   "sec": "Schreiben",
+   "tag": "fragen",
+   "t": "Fragen sortieren",
+   "h": "Sortieren Sie und schreiben Sie die Fragen.",
+   "en": "Sort and write the questions.",
+   "fa": "کلمه‌ها را مرتب کنید و سوال را بنویسید.",
+   "rule": "W-Frage: Fragewort, Verb, Subjekt.",
+   "ruleFa": "سوال با W: کلمهٔ پرسشی، فعل، فاعل.",
+   "type": "build",
+   "items": [
+    [
+     "alt / Wie / sind / die Gäste",
+     "Wie alt sind die Gäste"
+    ],
+    [
+     "Länder / Wie viele / besuchen / die Reisenden",
+     "Wie viele Länder besuchen die Reisenden"
+    ],
+    [
+     "Zeit / Wie viel / haben / die Gruppen",
+     "Wie viel Zeit haben die Gruppen"
+    ],
+    [
+     "wohnen / Wo / die Studenten",
+     "Wo wohnen die Studenten"
+    ],
+    [
+     "reisen / Wie / die Freunde",
+     "Wie reisen die Freunde"
+    ],
+    [
+     "Jobs / Welche / machen / die Leute",
+     "Welche Jobs machen die Leute"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B4a",
+   "ub": "B 4a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Lesen: Eine Reise",
+   "h": "Lesen Sie und wählen Sie.",
+   "en": "Read and choose.",
+   "fa": "بخوانید و انتخاب کنید.",
+   "rule": "Reading: find the answer in the short text.",
+   "ruleFa": "پاسخ را در متن کوتاه پیدا کنید.",
+   "type": "choice",
+   "text": "Lena und Omid reisen vier Wochen mit dem Rucksack durch Europa. Sie sind 22 und 25 Jahre alt. Sie fahren mit dem Zug oder per Anhalter. Sie schlafen im Zelt oder bei Freunden. Auch die Umwelt ist ihnen wichtig, deshalb fliegen sie nicht.\nWie lange reisen sie? [Vier Wochen*|Vier Tage|Vier Monate]\nWie reisen sie? [Mit dem Zug oder per Anhalter*|Mit dem Flugzeug|Mit dem Schiff]\nWo schlafen sie? [Im Zelt oder bei Freunden*|Im Hotel|Im Auto]\nWarum fliegen sie nicht? [Die Umwelt ist wichtig*|Es ist zu teuer|Sie haben Angst]",
+   "lines": true
+  },
+  {
+   "id": "ab-B4b",
+   "ub": "B 4b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter und Sprachen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Internationale Wörter: europäisch = European.",
+   "ruleFa": "کلمه‌های بین‌المللی: europäisch یعنی European.",
+   "type": "match",
+   "pairs": [
+    [
+     "europäisch",
+     "European"
+    ],
+    [
+     "der Rucksack",
+     "backpack"
+    ],
+    [
+     "die Emission",
+     "emission"
+    ],
+    [
+     "das Bankkonto",
+     "bank account"
+    ],
+    [
+     "das Solarpanel",
+     "solar panel"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B4c",
+   "ub": "B 4c",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Reisewörter",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Ziel = goal; Tempo = speed; per Anhalter = hitchhiking.",
+   "ruleFa": "Ziel یعنی مقصد؛ Tempo یعنی سرعت؛ per Anhalter یعنی با اتوستاپ.",
+   "type": "match",
+   "pairs": [
+    [
+     "Man steht an der Straße und hebt den Daumen.",
+     "per Anhalter"
+    ],
+    [
+     "Dort will man ankommen.",
+     "das Ziel"
+    ],
+    [
+     "Das Auto fährt 120 km pro Stunde.",
+     "das Tempo"
+    ],
+    [
+     "Man schläft draußen.",
+     "das Zelt"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B5",
+   "ub": "B 5",
+   "sec": "Schreiben",
+   "tag": "kausal",
+   "t": "Sätze mit weil",
+   "h": "Schreiben Sie Sätze mit weil.",
+   "en": "Write sentences with weil.",
+   "fa": "جمله با weil بنویسید.",
+   "rule": "weil: Das Verb steht am Ende.",
+   "ruleFa": "weil: فعل در آخر می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Ich reise gern mit Tom / er ist so lustig",
+     "Ich reise gern mit Tom weil er so lustig ist"
+    ],
+    [
+     "Wir gewinnen oft / wir trainieren viel",
+     "Wir gewinnen oft weil wir viel trainieren"
+    ],
+    [
+     "Sie kommt später / sie plant schlecht",
+     "Sie kommt später weil sie schlecht plant"
+    ],
+    [
+     "Er fährt Zug / er mag keine Flugzeuge",
+     "Er fährt Zug weil er keine Flugzeuge mag"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B6",
+   "ub": "B 6",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was bedeutet das?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "ausgeben, reinigen, die Reise, wahrscheinlich.",
+   "ruleFa": "ausgeben، reinigen، die Reise، wahrscheinlich.",
+   "type": "match",
+   "pairs": [
+    [
+     "Geld ausgeben",
+     "Man bezahlt etwas."
+    ],
+    [
+     "den Pullover reinigen",
+     "Man macht ihn sauber."
+    ],
+    [
+     "die Reise",
+     "Man fährt von A nach B."
+    ],
+    [
+     "wahrscheinlich",
+     "Vielleicht, aber nicht sicher."
+    ]
+   ]
+  },
+  {
+   "id": "ab-B7",
+   "ub": "B 7",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Verb und Nomen: -er",
+   "h": "Ergänzen Sie die Nomen.",
+   "en": "Fill in the nouns.",
+   "fa": "اسم‌ها را بنویسید.",
+   "rule": "Verb + -er = Person: fahren → der Fahrer.",
+   "ruleFa": "فعل + er = شخص: fahren ← der Fahrer.",
+   "type": "gap",
+   "text": "fahren → der {Fahrer}\nhelfen → der {Helfer}\njoggen → der {Jogger}\nspielen → der {Spieler}\ngewinnen → der {Gewinner}\nlehren → der {Lehrer}",
+   "lines": true
+  },
+  {
+   "id": "ab-B8a",
+   "ub": "B 8a",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Verb und Nomen: -ung",
+   "h": "Ergänzen Sie die Nomen.",
+   "en": "Fill in the nouns.",
+   "fa": "اسم‌ها را بنویسید.",
+   "rule": "Verb + -ung = die ...ung: wohnen → die Wohnung.",
+   "ruleFa": "فعل + ung = اسم مؤنث: wohnen ← die Wohnung.",
+   "type": "gap",
+   "text": "übernachten → die {Übernachtung}\nsenden → die {Sendung}\nreinigen → die {Reinigung}\nwohnen → die {Wohnung}\nverpacken → die {Verpackung}\neinladen → die {Einladung}",
+   "lines": true
+  },
+  {
+   "id": "ab-B8b",
+   "ub": "B 8b",
+   "sec": "Wortbildung",
+   "tag": "wortbildung",
+   "t": "Nomen im Satz",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Wohnung, Reinigung, Einladung, Sendung, Verpackung.",
+   "ruleFa": "Wohnung، Reinigung، Einladung، Sendung، Verpackung.",
+   "type": "gap",
+   "text": "Was kostet Ihre {Wohnung}? – Die Miete ist hoch.\nDer Mantel ist schmutzig. Ja, er muss in die {Reinigung}.\nHat Eva dich eingeladen? – Nein, ich habe keine {Einladung} bekommen.\nWann kommt die {Sendung} im Radio? – In einer Stunde.\nDie {Verpackung} ist aus Papier.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B9a",
+   "ub": "B 9a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Pünktlich sein",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "pünktlich, zu spät, Termin, halten.",
+   "ruleFa": "pünktlich، zu spät، Termin، halten.",
+   "type": "gap",
+   "text": "Der Zug fährt um acht. Wir müssen {pünktlich} sein.\nDer Bus kam nicht. Ich bin {zu spät} gekommen.\nHerr Wolf muss den {Termin} verschieben.\nAn der roten Ampel muss das Auto {halten}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B9b",
+   "ub": "B 9b",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Höflicher mit leider",
+   "h": "Schreiben Sie höflicher mit leider.",
+   "en": "Write more politely with leider.",
+   "fa": "با leider مؤدبانه‌تر بنویسید.",
+   "rule": "leider = unfortunately; steht oft nach dem Verb.",
+   "ruleFa": "leider یعنی متأسفانه؛ اغلب بعد از فعل می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Ich kann morgen nicht",
+     "Ich kann morgen leider nicht"
+    ],
+    [
+     "Ich habe heute keine Zeit",
+     "Ich habe heute leider keine Zeit"
+    ],
+    [
+     "Ich muss den Termin verschieben",
+     "Ich muss den Termin leider verschieben"
+    ],
+    [
+     "Wir haben die Karten nicht",
+     "Wir haben die Karten leider nicht"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B10",
+   "ub": "B 10",
+   "sec": "Schreiben",
+   "tag": "adjektiv",
+   "t": "geehrte oder geehrter?",
+   "h": "Sehr geehrte oder sehr geehrter? Wählen Sie.",
+   "en": "Sehr geehrte or sehr geehrter? Choose.",
+   "fa": "Sehr geehrte یا sehr geehrter؟ انتخاب کنید.",
+   "rule": "Frau → geehrte; Herr → geehrter.",
+   "ruleFa": "Frau ← geehrte؛ Herr ← geehrter.",
+   "type": "choice",
+   "text": "Sehr [geehrte*|geehrter] Frau Keller,\nSehr [geehrter*|geehrte] Herr Wolf,\nSehr [geehrter*|geehrte] Herr Berger,\nSehr [geehrte*|geehrter] Frau Schneider,",
+   "lines": true
+  },
+  {
+   "id": "ab-B11a",
+   "ub": "B 11a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter in der E-Mail",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Treffpunkt, Gespräch, Uhrzeit, Projektleiterin.",
+   "ruleFa": "Treffpunkt، Gespräch، Uhrzeit، Projektleiterin.",
+   "type": "gap",
+   "text": "Wir treffen uns am Bahnhof. Das ist unser {Treffpunkt}.\nIch spreche mit dir. Wir haben ein {Gespräch}.\nSchau auf die Uhr, da siehst du die {Uhrzeit}.\nFrau Keller plant das Projekt. Sie ist die {Projektleiterin}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B11b",
+   "ub": "B 11b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Welches Verb passt?",
+   "h": "Welches Verb passt?",
+   "en": "Which verb fits?",
+   "fa": "کدام فعل می‌خواند؟",
+   "rule": "Typical verb + noun pairs.",
+   "ruleFa": "ترکیب‌های رایج فعل و اسم.",
+   "type": "choice",
+   "text": "die Bluse und den Anzug [reinigen*|gewinnen|besichtigen]\nden Treffpunkt und die Uhrzeit [verschieben*|spielen|fahren]\ndas Fußballspiel [gewinnen*|buchen|reinigen]\nein Hotel [buchen*|nennen|spielen]\ndas Schloss [besichtigen*|reinigen|entschuldigen]\nsich beim Lehrer [entschuldigen*|freuen|setzen]",
+   "lines": true
+  },
+  {
+   "id": "ab-B11c",
+   "ub": "B 11c",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Eine E-Mail ergänzen",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "geehrter, Termin, leider, vielleicht, freundlichen.",
+   "ruleFa": "geehrter، Termin، leider، vielleicht، freundlichen.",
+   "type": "gap",
+   "text": "Sehr {geehrter} Herr Berger,\nich stehe im Stau und komme {leider} zu spät.\nKönnen wir unseren {Termin} verschieben?\n{Vielleicht} können wir uns um 16 Uhr treffen.\nMit {freundlichen} Grüßen\nOmid Rahimi",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B11d",
+   "ub": "B 11d",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "E-Mail an die Ärztin",
+   "h": "Sie können nicht kommen. Schreiben Sie eine kurze E-Mail an Frau Dr. Meyer.",
+   "en": "You cannot come. Write a short email to Dr. Meyer.",
+   "fa": "شما نمی‌توانید بیایید. یک ایمیل کوتاه به Dr. Meyer بنویسید.",
+   "rule": "Sehr geehrte Frau …, leider kann ich nicht kommen, weil … Mit freundlichen Grüßen",
+   "ruleFa": "Sehr geehrte Frau …، leider kann ich nicht kommen، weil … Mit freundlichen Grüßen",
+   "type": "write",
+   "model": "Sehr geehrte Frau Dr. Meyer, leider kann ich am Montag nicht kommen, weil mein Sohn krank ist. Bitte entschuldigen Sie. Können wir einen neuen Termin am Mittwoch um 10 Uhr machen? Mit freundlichen Grüßen Sara Rahimi",
+   "min": 25,
+   "max": 80,
+   "checks": [
+    [
+     "Anrede",
+     "Sehr geehrte"
+    ],
+    [
+     "leider",
+     "leider"
+    ],
+    [
+     "Termin/Tag",
+     "Termin|Mittwoch|Dienstag|Donnerstag|Freitag|Montag"
+    ],
+    [
+     "Gruß",
+     "Gr(ü|ue)ßen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B11e",
+   "ub": "B 11e",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "z hören und sprechen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "z, tz und t vor -ion spricht man z.",
+   "ruleFa": "z، tz و t قبل از ion مثل z خوانده می‌شود.",
+   "type": "repeat",
+   "items": [
+    "Polizei",
+    "zwei",
+    "kurz",
+    "Uhrzeit",
+    "zuerst",
+    "setzen",
+    "Mütze",
+    "jetzt",
+    "Portion",
+    "Information",
+    "Station",
+    "international"
+   ]
+  },
+  {
+   "id": "ab-C1",
+   "ub": "C 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter zusammensetzen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Ein zusammengesetztes Wort hat zwei Teile.",
+   "ruleFa": "کلمهٔ مرکب دو بخش دارد.",
+   "type": "match",
+   "pairs": [
+    [
+     "Fitness-",
+     "studio"
+    ],
+    [
+     "Deutsch-",
+     "kurs"
+    ],
+    [
+     "Open-Air-",
+     "kino"
+    ],
+    [
+     "Rad-",
+     "tour"
+    ],
+    [
+     "Sprach-",
+     "schule"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C2",
+   "ub": "C 2",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Open-Air",
+   "h": "Was kann man als Open-Air machen?",
+   "en": "What can you do open-air?",
+   "fa": "چه چیزی را می‌توان در فضای باز انجام داد؟",
+   "rule": "Open-Air = outdoors. Several answers are possible; choose the one that fits best.",
+   "ruleFa": "Open-Air یعنی فضای باز. بهترین گزینه را انتخاب کنید.",
+   "type": "choice",
+   "text": "Open-Air-Konzert: Das Konzert ist [draußen*|im Keller|im Bett].\nOpen-Air-Kino: Man sieht den Film [im Park*|in der Küche|im Aufzug].\nOpen-Air-Theater: Die Bühne steht [unter freiem Himmel*|in der Garage|im Schrank].",
+   "lines": true
+  },
+  {
+   "id": "ab-C3a",
+   "ub": "C 3a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Das Gegenteil",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "langweilig, zuletzt, mit Freunden, einmal.",
+   "ruleFa": "langweilig، zuletzt، mit Freunden، einmal.",
+   "type": "gap",
+   "text": "War der Film spannend? – Nein, er war eher {langweilig}.\nHaben Sie den Film zuerst gezeigt? – Nein, er kam {zuletzt}.\nHast du den Film mehrmals gesehen? – Nein, nur {einmal}.\nKommt sie allein? – Nein, sie kommt {mit Freunden}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C3b",
+   "ub": "C 3b",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Was finden Sie wie?",
+   "h": "Schreiben Sie Sätze mit finden.",
+   "en": "Write sentences with finden.",
+   "fa": "جمله با finden بنویسید.",
+   "rule": "Akkusativ vorne: Den Film finde ich spannend.",
+   "ruleFa": "Akkusativ در ابتدا: Den Film finde ich spannend.",
+   "type": "build",
+   "items": [
+    [
+     "den Film / spannend",
+     "Den Film finde ich spannend"
+    ],
+    [
+     "das Konzert / schön",
+     "Das Konzert finde ich schön"
+    ],
+    [
+     "den Kurs / langweilig",
+     "Den Kurs finde ich langweilig"
+    ],
+    [
+     "die Sendung / lustig",
+     "Die Sendung finde ich lustig"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C4a",
+   "ub": "C 4a",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Genitiv-s bei während",
+   "h": "Ergänzen Sie den Artikel.",
+   "en": "Fill in the article.",
+   "fa": "حرف تعریف را بنویسید.",
+   "rule": "während + Genitiv: des (m, n), der (f, Pl.).",
+   "ruleFa": "während + Genitiv: des برای m و n، der برای f و جمع.",
+   "type": "gap",
+   "text": "während {des} Films\nwährend {des} Konzerts\nwährend {der} Arbeit\nwährend {der} Sendungen\nwährend {des} Urlaubs\nwährend {der} Prüfung",
+   "lines": true
+  },
+  {
+   "id": "ab-C4b",
+   "ub": "C 4b",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Brauchen wir -s?",
+   "h": "Ergänzen Sie -s, wo nötig.",
+   "en": "Add -s where needed.",
+   "fa": "جایی که لازم است s اضافه کنید.",
+   "rule": "Das Genitiv-s steht nur bei der und das.",
+   "ruleFa": "Genitiv-s فقط برای der و das است.",
+   "type": "choice",
+   "text": "während des Film[s*|-]\nwährend der Sendung[-*|s]\nwährend des Gespräch[s*|-]\nwährend des Ausflug[s*|-]\nwährend der Prüfung[-*|s]\nwährend des Termin[s*|-]",
+   "lines": true
+  },
+  {
+   "id": "ab-C4c",
+   "ub": "C 4c",
+   "sec": "Schreiben",
+   "tag": "kasus",
+   "t": "Und wann war das?",
+   "h": "Schreiben Sie mit während.",
+   "en": "Write with während.",
+   "fa": "با während بنویسید.",
+   "rule": "während + des/der + Nomen.",
+   "ruleFa": "während + des/der + اسم.",
+   "type": "build",
+   "items": [
+    [
+     "Frühstück",
+     "während des Frühstücks"
+    ],
+    [
+     "Arbeit",
+     "während der Arbeit"
+    ],
+    [
+     "Konzert",
+     "während des Konzerts"
+    ],
+    [
+     "Urlaub",
+     "während des Urlaubs"
+    ],
+    [
+     "Stadtrundgang",
+     "während des Stadtrundgangs"
+    ],
+    [
+     "Besuch",
+     "während des Besuchs"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C5a",
+   "ub": "C 5a",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Eine gute Idee?",
+   "h": "Ergänzen Sie während + Genitiv.",
+   "en": "Fill in während + genitive.",
+   "fa": "während + Genitiv را بنویسید.",
+   "rule": "während der Ausbildung, des Essens, des Trainings, des Urlaubs, der Ferien, der Prüfung.",
+   "ruleFa": "während der Ausbildung، des Essens، des Trainings، des Urlaubs، der Ferien، der Prüfung.",
+   "type": "gap",
+   "text": "Er hat {während der} Ausbildung geheiratet.\nSie hat {während des} Essens geraucht.\nEr hat {während des} Trainings nichts getrunken.\nSie hat {während des} Urlaubs gearbeitet.\nEr hat {während der} Ferien jeden Tag gespielt.\nSie hat {während der} Prüfung eine SMS geschrieben.",
+   "lines": true
+  },
+  {
+   "id": "ab-C5b",
+   "ub": "C 5b",
+   "sec": "Schreiben",
+   "tag": "kasus",
+   "t": "Was machen Sie während …?",
+   "h": "Was machen Sie während …? Schreiben Sie zwei Sätze.",
+   "en": "What do you do during …? Write two sentences.",
+   "fa": "در طول … چه می‌کنید؟ دو جمله بنویسید.",
+   "rule": "Während der Arbeit trinke ich Tee.",
+   "ruleFa": "Während der Arbeit trinke ich Tee.",
+   "type": "write",
+   "model": "Während der Arbeit trinke ich Tee. Während der Ferien besuche ich meine Familie.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "während",
+     "[Ww]ährend (der|des)"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C6",
+   "ub": "C 6",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Ins Kino gehen",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Gute Idee, schlägst du vor, Meinst du, Ich weiß nicht, Ich glaube.",
+   "ruleFa": "Gute Idee، schlägst du vor، Meinst du، Ich weiß nicht، Ich glaube.",
+   "type": "gap",
+   "text": "Gehen wir heute ins Kino? – {Gute Idee}!\nWas sehen wir? Was {schlägst du vor}?\nHaben wir den Film schon gesehen? – {Ich glaube}, ja.\nOder wir bleiben zu Hause. – {Meinst du}?\nWollen wir noch Pizza essen? – {Ich weiß nicht}, ich habe keinen Hunger.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C7a",
+   "ub": "C 7a",
+   "sec": "Wortschatz",
+   "tag": "trennbar",
+   "t": "Trennbare Verben",
+   "h": "Wie lautet das Verb? Wählen Sie die Präfix.",
+   "en": "What is the prefix? Choose.",
+   "fa": "پیشوند فعل را انتخاب کنید.",
+   "rule": "aufstehen: auf + stehen; einschlafen: ein + schlafen.",
+   "ruleFa": "aufstehen: auf + stehen؛ einschlafen: ein + schlafen.",
+   "type": "choice",
+   "text": "aufstehen: Präfix [auf*|steh|stehen]\neinschlafen: Präfix [ein*|schlaf|schlafen]\nvorschlagen: Präfix [vor*|schlag|schlagen]\nausfüllen: Präfix [aus*|füll|füllen]\neinkaufen: Präfix [ein*|kauf|kaufen]\nauswählen: Präfix [aus*|wähl|wählen]",
+   "lines": true
+  },
+  {
+   "id": "ab-C7b",
+   "ub": "C 7b",
+   "sec": "Grammatik",
+   "tag": "trennbar",
+   "t": "Viele Fragen",
+   "h": "Ergänzen Sie das Präfix.",
+   "en": "Fill in the prefix.",
+   "fa": "پیشوند را بنویسید.",
+   "rule": "Das Präfix steht am Satzende.",
+   "ruleFa": "پیشوند در آخر جمله می‌آید.",
+   "type": "gap",
+   "text": "Wann steht sie {auf}?\nWas schlägt er {vor}?\nWas füllt er {aus}?\nWen wählt sie {aus}?\nWann schläft er {ein}?\nWas kauft sie {ein}?",
+   "lines": true
+  },
+  {
+   "id": "ab-C7c",
+   "ub": "C 7c",
+   "sec": "Schreiben",
+   "tag": "sprechen",
+   "t": "Endlich!",
+   "h": "Schreiben Sie Sätze mit endlich.",
+   "en": "Write sentences with endlich.",
+   "fa": "جمله با endlich بنویسید.",
+   "rule": "endlich = finally.",
+   "ruleFa": "endlich یعنی سرانجام.",
+   "type": "build",
+   "items": [
+    [
+     "Wann kommt der Bus?",
+     "Wann kommt der Bus endlich"
+    ],
+    [
+     "Da bist du ja!",
+     "Da bist du ja endlich"
+    ],
+    [
+     "Jetzt iss doch!",
+     "Jetzt iss doch endlich"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C7d",
+   "ub": "C 7d",
+   "sec": "Wortschatz",
+   "tag": "temporal",
+   "t": "Zeiteinheiten ordnen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Eine Minute ist kürzer als eine Stunde.",
+   "ruleFa": "یک دقیقه کوتاه‌تر از یک ساعت است.",
+   "type": "match",
+   "pairs": [
+    [
+     "60 Sekunden",
+     "eine Minute"
+    ],
+    [
+     "60 Minuten",
+     "eine Stunde"
+    ],
+    [
+     "7 Tage",
+     "eine Woche"
+    ],
+    [
+     "12 Monate",
+     "ein Jahr"
+    ],
+    [
+     "15 Minuten",
+     "eine Viertelstunde"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C7e",
+   "ub": "C 7e",
+   "sec": "Grammatik",
+   "tag": "temporal",
+   "t": "einem oder einer?",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "In + Dativ: einem Monat, einem Jahr (m, n); einer Stunde, einer Woche (f).",
+   "ruleFa": "in + Dativ: einem Monat، einem Jahr؛ einer Stunde، einer Woche.",
+   "type": "choice",
+   "text": "Wann? In [einem*|einer] Monat.\nWann? In [einem*|einer] Jahr.\nWann? In [einer*|einem] Stunde.\nWann? In [einer*|einem] Woche.\nWann? In [einer*|einem] Minute.\nWann? In [einem*|einer] Tag.",
+   "lines": true
+  },
+  {
+   "id": "ab-C8a",
+   "ub": "C 8a",
+   "sec": "Schreiben",
+   "tag": "temporal",
+   "t": "in einer Stunde, in drei Tagen",
+   "h": "Ergänzen Sie die Zeitangabe.",
+   "en": "Fill in the time expression.",
+   "fa": "قید زمان را بنویسید.",
+   "rule": "in einer Stunde, in drei Tagen, in einem Monat, in zwei Jahren.",
+   "ruleFa": "in einer Stunde، in drei Tagen، in einem Monat، in zwei Jahren.",
+   "type": "gap",
+   "text": "Tom kommt in {einer} Stunde.\nSie kommt in drei {Tagen}.\nWir fahren in {einem} Monat.\nEr kommt in zwei {Jahren} zurück.\nDer Film beginnt in fünf {Minuten}.",
+   "lines": true
+  },
+  {
+   "id": "ab-C8b",
+   "ub": "C 8b",
+   "sec": "Schreiben",
+   "tag": "temporal",
+   "t": "Wann kommt Max?",
+   "h": "Antworten Sie: Wann kommt Max wieder nach Hause?",
+   "en": "Answer: When does Max come home again?",
+   "fa": "جواب دهید: Max کی دوباره به خانه می‌آید؟",
+   "rule": "in + Dativ: in einer Woche, in drei Monaten.",
+   "ruleFa": "in + Dativ: in einer Woche، in drei Monaten.",
+   "type": "build",
+   "items": [
+    [
+     "(3 Monate)",
+     "In drei Monaten"
+    ],
+    [
+     "(1 Woche)",
+     "In einer Woche"
+    ],
+    [
+     "(2 Jahre)",
+     "In zwei Jahren"
+    ],
+    [
+     "(1 Stunde)",
+     "In einer Stunde"
+    ],
+    [
+     "(5 Minuten)",
+     "In fünf Minuten"
+    ],
+    [
+     "(1 Jahr)",
+     "In einem Jahr"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C8c",
+   "ub": "C 8c",
+   "sec": "Grammatik",
+   "tag": "temporal",
+   "t": "in, seit, am, um, vor, nach",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "in = future; seit = since; am + Tag; um + Uhrzeit; vor/nach.",
+   "ruleFa": "in برای آینده؛ seit یعنی از؛ am + روز؛ um + ساعت؛ vor و nach.",
+   "type": "choice",
+   "text": "Fahren wir bald in Urlaub? – Ja, [in*|seit] zwei Wochen.\nBist du schon lange in Wien? – Ja, [seit*|in] zwei Monaten.\nWann fängt der Kurs an? – [Um*|Am] sechs Uhr.\nWann fängt der Kurs an? – [Am*|Um] Montag.\nHast du [nach*|vor] dem Kurs Zeit? – Nein, danach muss ich arbeiten.\nSehen wir uns [vor*|seit] dem Kino? – Ja, um fünf.",
+   "lines": true
+  },
+  {
+   "id": "ab-C9",
+   "ub": "C 9",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Kino, Theater, Kunst oder Essen?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Wortfelder: Kino, Theater, Kunst und Essen.",
+   "ruleFa": "حوزه‌های واژگانی: سینما، تئاتر، هنر و غذا.",
+   "type": "match",
+   "pairs": [
+    [
+     "das Museum",
+     "Kunst"
+    ],
+    [
+     "die Komödie",
+     "Kino"
+    ],
+    [
+     "der Schauspieler",
+     "Theater"
+    ],
+    [
+     "das Rezept",
+     "Kochen"
+    ],
+    [
+     "der Kuchen",
+     "Essen"
+    ],
+    [
+     "das Graffiti",
+     "Straße"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C10",
+   "ub": "C 10",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Adjektive für Filme",
+   "h": "Welches Adjektiv passt?",
+   "en": "Which adjective fits?",
+   "fa": "کدام صفت مناسب است؟",
+   "rule": "spannend, langweilig, komisch, aufregend, fantastisch, traurig, romantisch, witzig.",
+   "ruleFa": "spannend، langweilig، komisch، aufregend، fantastisch، traurig، romantisch، witzig.",
+   "type": "choice",
+   "text": "Man lacht viel: Der Film ist [witzig*|traurig|langweilig].\nMan weint: Der Film ist [traurig*|witzig|spannend].\nNichts passiert: Der Film ist [langweilig*|spannend|aufregend].\nMan will wissen, wie es endet: Der Film ist [spannend*|langweilig|traurig].\nZwei Menschen verlieben sich: Der Film ist [romantisch*|langweilig|schmutzig].",
+   "lines": true
+  },
+  {
+   "id": "ab-C11a",
+   "ub": "C 11a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Verb und Nomen kombinieren",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Typische Kombinationen.",
+   "ruleFa": "ترکیب‌های رایج.",
+   "type": "match",
+   "pairs": [
+    [
+     "einen Film",
+     "sehen"
+    ],
+    [
+     "Sushi",
+     "bestellen"
+    ],
+    [
+     "Bücher",
+     "lesen"
+    ],
+    [
+     "den Termin",
+     "verschieben"
+    ],
+    [
+     "das Spiel",
+     "gewinnen"
+    ],
+    [
+     "ins Kino",
+     "gehen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C11b",
+   "ub": "C 11b",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Drei Sätze",
+   "h": "Schreiben Sie drei Sätze mit Wörtern aus 11a.",
+   "en": "Write three sentences with words from 11a.",
+   "fa": "سه جمله با کلمه‌های 11a بنویسید.",
+   "rule": "Ich möchte heute Abend einen Film sehen.",
+   "ruleFa": "Ich möchte heute Abend einen Film sehen.",
+   "type": "write",
+   "model": "Ich möchte heute Abend einen Film sehen. Wir bestellen Sushi. Am Freitag gehen wir ins Kino.",
+   "min": 10,
+   "max": 50,
+   "checks": [
+    [
+     "Film/Sushi/Kino/Buch",
+     "Film|Sushi|Kino|Bücher|Termin|Spiel"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C12",
+   "ub": "C 12",
+   "sec": "Schreiben",
+   "tag": "sprechen",
+   "t": "Dialog entschlüsseln",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the dialogue in the right order.",
+   "fa": "گفت‌وگو را مرتب کنید.",
+   "rule": "Wollen wir …? – Gute Idee, aber …",
+   "ruleFa": "Wollen wir …؟ – Gute Idee، aber …",
+   "type": "order",
+   "items": [
+    "Wollen wir heute ins Kino gehen?",
+    "Gute Idee, aber ich möchte mich erst informieren. Was schlägst du vor?",
+    "Ich interessiere mich für den neuen Film von Wim Wenders.",
+    "Wirklich? Den habe ich auch schon gesehen."
+   ]
+  },
+  {
+   "id": "ab-C13",
+   "ub": "C 13",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Das e am Ende",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Das e in der letzten Silbe hört man oft fast nicht.",
+   "ruleFa": "e در هجای آخر اغلب تقریباً شنیده نمی‌شود.",
+   "type": "repeat",
+   "items": [
+    "viele",
+    "Titel",
+    "dunkel",
+    "leider",
+    "Keller",
+    "Brücke",
+    "Bruder",
+    "Viertel",
+    "Vokabel"
+   ]
+  },
+  {
+   "id": "ab-C14",
+   "ub": "C 14",
+   "sec": "Schreiben",
+   "tag": "kausal",
+   "t": "Sätze mit weil",
+   "h": "Schreiben Sie Sätze mit weil.",
+   "en": "Write sentences with weil.",
+   "fa": "جمله با weil بنویسید.",
+   "rule": "weil: Verb am Ende.",
+   "ruleFa": "weil: فعل در آخر.",
+   "type": "build",
+   "items": [
+    [
+     "Ich lese das Buch / es ist so lustig",
+     "Ich lese das Buch weil es so lustig ist"
+    ],
+    [
+     "Mir gefällt der Film / er ist spannend",
+     "Mir gefällt der Film weil er spannend ist"
+    ],
+    [
+     "Ich mag das Bild / es ist schön",
+     "Ich mag das Bild weil es schön ist"
+    ],
+    [
+     "Wir sehen die Komödie / sie ist witzig",
+     "Wir sehen die Komödie weil sie witzig ist"
+    ],
+    [
+     "Er sieht den Thriller / er ist aufregend",
+     "Er sieht den Thriller weil er aufregend ist"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D1a",
+   "ub": "D 1a",
+   "sec": "Wortschatz",
+   "tag": "reflexiv",
+   "t": "Gefühle und Beziehungen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "sich streiten = to argue; sich lieben = to love each other.",
+   "ruleFa": "sich streiten یعنی دعوا کردن؛ sich lieben یعنی همدیگر را دوست داشتن.",
+   "type": "match",
+   "pairs": [
+    [
+     "Zwei Menschen küssen sich.",
+     "sich lieben"
+    ],
+    [
+     "Zwei Menschen schreien sich an.",
+     "sich streiten"
+    ],
+    [
+     "Eine Person hat schlechte Laune.",
+     "sich ärgern"
+    ],
+    [
+     "Eine Person lacht und tanzt.",
+     "sich freuen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D1b",
+   "ub": "D 1b",
+   "sec": "Sprechen",
+   "tag": "reflexiv",
+   "t": "Was machen die beiden?",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "sich lieben, sich streiten, sich freuen, sich ärgern.",
+   "ruleFa": "sich lieben، sich streiten، sich freuen، sich ärgern.",
+   "type": "gap",
+   "text": "Ich glaube, die beiden lieben sich. – Meinst du? Ich denke, sie {streiten sich}.\nMia und Tom lachen und tanzen. – Ja, sie {freuen sich}.\nOmid hat seinen Schlüssel verloren. – Er {ärgert sich}.\nFrau Keller und ihr Mann sind verheiratet. – Sie {lieben sich}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-D2a",
+   "ub": "D 2a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Liebespaar, Kollegen oder Nachbarn?",
+   "h": "Wer sind sie? Wählen Sie.",
+   "en": "Who are they? Choose.",
+   "fa": "آنها چه کسانی هستند؟ انتخاب کنید.",
+   "rule": "das Liebespaar = couple; die Kollegen = colleagues; die Nachbarn = neighbours.",
+   "ruleFa": "das Liebespaar یعنی زوج عاشق؛ die Kollegen یعنی همکاران؛ die Nachbarn یعنی همسایه‌ها.",
+   "type": "choice",
+   "text": "Jonas und Mia arbeiten in derselben Firma. Sie sind [Kollegen*|Nachbarn|ein Liebespaar].\nSara und Tom wohnen im Haus nebenan. Sie sind [Nachbarn*|Kollegen|ein Liebespaar].\nLena und Omid gehen Hand in Hand und küssen sich. Sie sind [ein Liebespaar*|Nachbarn|Kollegen].",
+   "lines": true
+  },
+  {
+   "id": "ab-D2b",
+   "ub": "D 2b",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Ein Liebesblog",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "seit, beiden, verliebt, vielleicht.",
+   "ruleFa": "seit، beiden، verliebt، vielleicht.",
+   "type": "gap",
+   "text": "Jonas und Mia sind {seit} vielen Jahren Kollegen.\nDie {beiden} arbeiten bei einer Firma in Köln.\nUnd sie sind {verliebt}!\nWer weiß, {vielleicht} heiraten sie bald.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-D3",
+   "ub": "D 3",
+   "sec": "Lesen",
+   "tag": "reflexiv",
+   "t": "Was ist richtig?",
+   "h": "Was ist richtig? Wählen Sie.",
+   "en": "What is right? Choose.",
+   "fa": "کدام درست است؟ انتخاب کنید.",
+   "rule": "denken an + Akkusativ; sich ärgern über; sich verlieben in.",
+   "ruleFa": "denken an + Akkusativ؛ sich ärgern über؛ sich verlieben in.",
+   "type": "choice",
+   "text": "Es ist gleich neun. Wir müssen [ins*|in den|im] Büro.\nAlle beschweren [sich*|mich|uns] über den Chef.\nDu, was [hast*|habe|haben] du denn?\n[Wen*|Was|Warum] meinst du? Den Chef?\nIch [ärgere*|ärgert|ärgerst] mich nur noch über diesen Kollegen.",
+   "lines": true
+  },
+  {
+   "id": "ab-D4a",
+   "ub": "D 4a",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Welche Präposition?",
+   "h": "Welche Präposition passt?",
+   "en": "Which preposition fits?",
+   "fa": "کدام حرف اضافه مناسب است؟",
+   "rule": "denken an, sich ärgern über, sich verlieben in, sich beschweren über.",
+   "ruleFa": "denken an، sich ärgern über، sich verlieben in، sich beschweren über.",
+   "type": "choice",
+   "text": "denken [an*|über|in]\nsich ärgern [über*|an|in]\nsich verlieben [in*|über|an]\nsich beschweren [über*|in|an]\nsich erinnern [an*|über|in]\nsich freuen [auf*|an|in]",
+   "lines": true
+  },
+  {
+   "id": "ab-D4b",
+   "ub": "D 4b",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "Verben im Satz",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "beschwert sich, denkt, ärgern uns, verliebt sich.",
+   "ruleFa": "beschwert sich، denkt، ärgern uns، verliebt sich.",
+   "type": "gap",
+   "text": "Wir {ärgern uns} über die hohen Preise.\nIch glaube, Jonas {verliebt sich} gerade in seine Kollegin.\nWas hat denn Mia? – Sie {denkt} an ihren Freund.\nTom {beschwert sich} über die Kollegin.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-D4c",
+   "ub": "D 4c",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "Reflexivpronomen und über",
+   "h": "Ergänzen Sie das Reflexivpronomen.",
+   "en": "Fill in the reflexive pronoun.",
+   "fa": "ضمیر بازتابی را بنویسید.",
+   "rule": "Das Reflexivpronomen passt zum Subjekt.",
+   "ruleFa": "ضمیر بازتابی با فاعل جور است.",
+   "type": "gap",
+   "text": "Kim ärgert {sich} manchmal über ihren Mann.\nIch ärgere {mich} immer über meine Nachbarn.\nÄrgerst du {dich} denn auch über deine Nachbarn?\nCarl ärgert {sich} oft über seine Familie.\nÄrgern Sie {sich} nie über Ihren Chef?\nWir ärgern {uns} oft über unsere Chefin.\nÄrgert ihr {euch} denn nicht über die Preise?\nLena und Harry ärgern {sich} manchmal auch über ihre Freunde.",
+   "lines": true
+  },
+  {
+   "id": "ab-D4d",
+   "ub": "D 4d",
+   "sec": "Grammatik",
+   "tag": "reflexiv",
+   "t": "Alle beschweren sich",
+   "h": "Ergänzen Sie die Reflexivpronomen.",
+   "en": "Fill in the reflexive pronouns.",
+   "fa": "ضمیرهای بازتابی را بنویسید.",
+   "rule": "ich mich, du dich, er sich, wir uns.",
+   "ruleFa": "ich mich، du dich، er sich، wir uns.",
+   "type": "gap",
+   "text": "Er beschwert {sich} nie über die Kollegen.\nNein, ich beschwere {mich} ja auch nicht.\nNa ja, manchmal beschwerst du {dich} aber auch.\nWir beschweren {uns} ja alle mal, oder?\nIhr beschwert {euch} oft über das Essen.\nSie beschweren {sich} über den Lärm.",
+   "lines": true
+  },
+  {
+   "id": "ab-D5a",
+   "ub": "D 5a",
+   "sec": "Schreiben",
+   "tag": "sprechen",
+   "t": "Den Dialog schreiben",
+   "h": "Bringen Sie den Dialog in die richtige Reihenfolge.",
+   "en": "Put the dialogue in the right order.",
+   "fa": "گفت‌وگو را مرتب کنید.",
+   "rule": "Ich glaube, … – Wirklich? – Ja, …",
+   "ruleFa": "Ich glaube، … – Wirklich؟ – Ja، …",
+   "type": "order",
+   "items": [
+    "Ich glaube, Mia hat sich verliebt.",
+    "In wen? In Tom?",
+    "Nein, in Jonas, den Kollegen.",
+    "Wirklich? Das wusste ich nicht."
+   ]
+  },
+  {
+   "id": "ab-D5b",
+   "ub": "D 5b",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Präpositionen ergänzen",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "über, über, an, in.",
+   "ruleFa": "über، über، an، in.",
+   "type": "gap",
+   "text": "Habt ihr wieder Probleme mit dem Chef? – Alle beschweren sich doch {über} ihn.\nDenkst du noch {an} ihn? – Ja, sehr oft.\nIch glaube, du hast dich {in} sie verliebt. – Ja, das stimmt.\nWart ihr wieder im Urlaub? – Ja, aber wir haben uns ein bisschen {über} das Wetter geärgert.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-D5c",
+   "ub": "D 5c",
+   "sec": "Schreiben",
+   "tag": "praeposition",
+   "t": "Sätze sortieren",
+   "h": "Sortieren Sie und schreiben Sie.",
+   "en": "Sort and write.",
+   "fa": "مرتب کنید و بنویسید.",
+   "rule": "Verb auf Position 2; Reflexivpronomen und Präposition beachten.",
+   "ruleFa": "فعل در جایگاه دوم؛ به ضمیر بازتابی و حرف اضافه توجه کنید.",
+   "type": "build",
+   "items": [
+    [
+     "ärgern uns / Wir / auf dem Fest / über den Lärm",
+     "Wir ärgern uns auf dem Fest über den Lärm"
+    ],
+    [
+     "an meine Mutter / denke / oft / Ich",
+     "Ich denke oft an meine Mutter"
+    ],
+    [
+     "Jetzt / über sie / die Nachbarn / beschweren sich",
+     "Jetzt beschweren sich die Nachbarn über sie"
+    ],
+    [
+     "verliebt sie sich / Wahrscheinlich / in den Lehrer",
+     "Wahrscheinlich verliebt sie sich in den Lehrer"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D5d",
+   "ub": "D 5d",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Akkusativ nach Präposition",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "den, dich, mich, ihn, die.",
+   "ruleFa": "den، dich، mich، ihn، die.",
+   "type": "gap",
+   "text": "Ich habe mich in {den} Deutschlehrer verliebt.\nEr hat sich über {dich} beschwert. – Was? Über {mich}? Das glaube ich nicht.\nIch habe mich sehr über {ihn} geärgert.\nDenkst du manchmal an {die} Schülerin aus Brasilien?",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-D5e",
+   "ub": "D 5e",
+   "sec": "Schreiben",
+   "tag": "fragen",
+   "t": "Fragen mit Präposition",
+   "h": "Schreiben Sie Fragen mit wen oder was.",
+   "en": "Write questions with wen or was.",
+   "fa": "سوال با wen یا was بنویسید.",
+   "rule": "Person: in wen, an wen, über wen. Sache: worüber? Hier: über wen?",
+   "ruleFa": "برای شخص: in wen، an wen، über wen.",
+   "type": "build",
+   "items": [
+    [
+     "Ich habe mich in den Lehrer verliebt (in)",
+     "In wen"
+    ],
+    [
+     "Er hat sich über den Chef geärgert (über)",
+     "Über wen"
+    ],
+    [
+     "Sie denkt an ihre Oma (an)",
+     "An wen"
+    ],
+    [
+     "Wir beschweren uns über die Nachbarn (über)",
+     "Über wen"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D6",
+   "ub": "D 6",
+   "sec": "Schreiben",
+   "tag": "fragen",
+   "t": "Oliver: Fragen",
+   "h": "Schreiben Sie Fragen zu Oliver.",
+   "en": "Write questions about Oliver.",
+   "fa": "سوال دربارهٔ Oliver بنویسید.",
+   "rule": "Wie alt, Wie ist, In wen, Wer.",
+   "ruleFa": "Wie alt، Wie ist، In wen، Wer.",
+   "type": "build",
+   "items": [
+    [
+     "Oliver ist 22 Jahre alt",
+     "Wie alt ist Oliver"
+    ],
+    [
+     "Seine Familie ist reich",
+     "Wie ist seine Familie"
+    ],
+    [
+     "Er verliebt sich in Jenny",
+     "In wen verliebt er sich"
+    ],
+    [
+     "Sein Vater ärgert sich über ihn",
+     "Wer ärgert sich über ihn"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D7",
+   "ub": "D 7",
+   "sec": "Schreiben",
+   "tag": "fragen",
+   "t": "Jenny: Fragen",
+   "h": "Schreiben Sie Fragen zu Jenny.",
+   "en": "Write questions about Jenny.",
+   "fa": "سوال دربارهٔ Jenny بنویسید.",
+   "rule": "Wie alt, Woher, In wen.",
+   "ruleFa": "Wie alt، Woher، In wen.",
+   "type": "build",
+   "items": [
+    [
+     "Jenny ist 20 Jahre alt",
+     "Wie alt ist Jenny"
+    ],
+    [
+     "Ihre Familie kommt aus Italien",
+     "Woher kommt ihre Familie"
+    ],
+    [
+     "Sie verliebt sich in Oliver",
+     "In wen verliebt sie sich"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D8",
+   "ub": "D 8",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Filmwörter",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Viele Wörter sind in Deutsch und Englisch ähnlich.",
+   "ruleFa": "بسیاری از کلمه‌ها در آلمانی و انگلیسی شبیه‌اند.",
+   "type": "match",
+   "pairs": [
+    [
+     "die Komödie",
+     "comedy"
+    ],
+    [
+     "das Liebespaar",
+     "lovers"
+    ],
+    [
+     "der Film",
+     "movie"
+    ],
+    [
+     "der Titel",
+     "title"
+    ],
+    [
+     "die Geschichte",
+     "story"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D9a",
+   "ub": "D 9a",
+   "sec": "Schreiben",
+   "tag": "praeposition",
+   "t": "Woher kommen sie?",
+   "h": "Schreiben Sie mit aus, aus der oder aus den.",
+   "en": "Write with aus, aus der or aus den.",
+   "fa": "با aus، aus der یا aus den بنویسید.",
+   "rule": "Länder ohne Artikel: aus Italien. Mit Artikel: aus der Schweiz, aus den USA.",
+   "ruleFa": "کشورهای بدون حرف تعریف: aus Italien. با حرف تعریف: aus der Schweiz، aus den USA.",
+   "type": "build",
+   "items": [
+    [
+     "Deutschland",
+     "Aus Deutschland"
+    ],
+    [
+     "Schweiz",
+     "Aus der Schweiz"
+    ],
+    [
+     "USA",
+     "Aus den USA"
+    ],
+    [
+     "Spanien",
+     "Aus Spanien"
+    ],
+    [
+     "Türkei",
+     "Aus der Türkei"
+    ],
+    [
+     "Österreich",
+     "Aus Österreich"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D9b",
+   "ub": "D 9b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Zu welcher Gruppe?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Feiern: die Disco, die Kneipe, der Club. Arbeit und Geld: das Bankkonto, die Rechnung, der Chef.",
+   "ruleFa": "جشن: die Disco، die Kneipe. کار و پول: das Bankkonto، die Rechnung.",
+   "type": "match",
+   "pairs": [
+    [
+     "die Disco",
+     "Feiern"
+    ],
+    [
+     "die Kneipe",
+     "Abends Bier trinken"
+    ],
+    [
+     "das Bankkonto",
+     "Geld"
+    ],
+    [
+     "die Rechnung",
+     "Man muss sie zahlen."
+    ],
+    [
+     "die Projektleiterin",
+     "Arbeit"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D10",
+   "ub": "D 10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Gegenteile",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "pünktlich ↔ zu spät; lachen ↔ weinen; stark ↔ schwach.",
+   "ruleFa": "pünktlich ضد zu spät؛ lachen ضد weinen؛ stark ضد schwach.",
+   "type": "match",
+   "pairs": [
+    [
+     "lachen",
+     "weinen"
+    ],
+    [
+     "hassen",
+     "lieben"
+    ],
+    [
+     "wichtig",
+     "egal"
+    ],
+    [
+     "stark",
+     "schwach"
+    ],
+    [
+     "pünktlich",
+     "zu spät"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D11",
+   "ub": "D 11",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Kurze und lange Vokale",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Kurz: Rucksack, Kuchen. Lang: Buch, nehmen.",
+   "ruleFa": "کوتاه: Rucksack، Kuchen. بلند: Buch، nehmen.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "Buch. Kuchen. nehmen. Treppe. Glück. schön. Stück. Lösung."
+    ]
+   ],
+   "text": "Buch: Vokal ist [lang*|kurz]\nKuchen: Vokal ist [kurz*|lang]\nnehmen: Vokal ist [lang*|kurz]\nTreppe: Vokal ist [kurz*|lang]\nGlück: Vokal ist [kurz*|lang]\nschön: Vokal ist [lang*|kurz]",
+   "lines": true
+  },
+  {
+   "id": "ab-D12",
+   "ub": "D 12",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Was passt?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Antwort und Situation zuordnen.",
+   "ruleFa": "پاسخ را به موقعیت وصل کنید.",
+   "type": "match",
+   "pairs": [
+    [
+     "Die Prüfung ist nicht einfach.",
+     "Ich habe ein bisschen Angst."
+    ],
+    [
+     "Ich möchte mit Freunden etwas trinken.",
+     "Wir gehen in die Kneipe."
+    ],
+    [
+     "Er spielt Lotto und gewinnt oft.",
+     "Er hat Glück."
+    ],
+    [
+     "Wir kennen uns gut und machen alles zusammen.",
+     "Wir haben eine super Freundschaft."
+    ],
+    [
+     "Das ist doch typisch Mann!",
+     "Ach, dass ich nicht lache!"
+    ]
+   ]
+  },
+  {
+   "id": "ab-D13",
+   "ub": "D 13",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Welches Verb passt?",
+   "h": "Welches Verb passt?",
+   "en": "Which verb fits?",
+   "fa": "کدام فعل می‌خواند؟",
+   "rule": "Glück haben; egal sein; eine Umfrage machen; sich stark fühlen.",
+   "ruleFa": "Glück haben؛ egal sein؛ eine Umfrage machen؛ sich stark fühlen.",
+   "type": "choice",
+   "text": "Glück [haben*|liegen|sein]\nDas ist mir [egal*|Glück|Mann]\neine Umfrage [machen*|gehen|sagen]\nsich stark [fühlen*|lieben|freuen]",
+   "lines": true
+  },
+  {
+   "id": "ab-D14",
+   "ub": "D 14",
+   "sec": "Schreiben",
+   "tag": "wortschatz",
+   "t": "Ist mir wichtig – ist mir egal",
+   "h": "Was ist Ihnen wichtig, was ist Ihnen egal? Schreiben Sie vier Sätze.",
+   "en": "What is important or unimportant to you? Write four sentences.",
+   "fa": "چه چیزی برای شما مهم و چه چیزی بی‌اهمیت است؟ چهار جمله بنویسید.",
+   "rule": "Meine Familie ist mir wichtig. Ein super Auto ist mir egal.",
+   "ruleFa": "Meine Familie ist mir wichtig. Ein super Auto ist mir egal.",
+   "type": "write",
+   "model": "Meine Familie ist mir wichtig. Gute Freunde sind mir wichtig. Ein super Auto ist mir egal. Viel Geld ist mir nicht so wichtig.",
+   "min": 10,
+   "max": 60,
+   "checks": [
+    [
+     "wichtig",
+     "wichtig"
+    ],
+    [
+     "egal",
+     "egal"
+    ]
+   ]
+  }
+ ]
 }
