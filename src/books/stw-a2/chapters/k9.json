@@ -2316,5 +2316,1353 @@
     ]
    }
   ]
- }
+ },
+ "abParts": [
+  [
+   "Starten wir!",
+   "Starten wir!"
+  ],
+  [
+   "A",
+   "Fernsehen heute"
+  ],
+  [
+   "B",
+   "Lieblings-App"
+  ],
+  [
+   "C",
+   "Lieblingstag"
+  ]
+ ],
+ "ab": [
+  {
+   "id": "ab-SW1",
+   "ub": "Starten wir! 1",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Fernsehen ist …",
+   "h": "Was passt? Wählen Sie.",
+   "en": "Choose the right option.",
+   "fa": "گزینهٔ درست را انتخاب کنید.",
+   "rule": "spannend, langweilig, lustig, interessant: Adjektive zum Fernsehen.",
+   "ruleFa": "spannend، langweilig، lustig، interessant: صفت‌هایی برای تلویزیون.",
+   "type": "choice",
+   "text": "Ein Krimi ist oft [spannend*|lecker|pünktlich].\nEine Comedyshow ist [lustig*|höflich|heiß].\nDie Sendung dauert drei Stunden und nichts passiert. Sie ist [langweilig*|kreativ|genial].\nIch lerne viel in der Dokumentation. Sie ist [interessant*|blöd|unsympathisch].\nDer Moderator grüßt jeden freundlich. Er ist [nett*|verrückt|kalt].",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2a",
+   "ub": "Starten wir! 2a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter richtig schreiben",
+   "h": "Schreiben Sie die Wörter richtig.",
+   "en": "Write the words correctly.",
+   "fa": "کلمه‌ها را درست بنویسید.",
+   "rule": "Krimi, Show, Serie, Film, Nachrichten.",
+   "ruleFa": "Krimi، Show، Serie، Film، Nachrichten.",
+   "type": "gap",
+   "text": "mrikiK = {Krimi}\niresE = {Serie}\nwohS = {Show}\nlimF = {Film}\nrichtaNchnet = {Nachrichten}",
+   "lines": true
+  },
+  {
+   "id": "ab-SW2b",
+   "ub": "Starten wir! 2b",
+   "sec": "Grammatik",
+   "tag": "artikel",
+   "t": "Plural",
+   "h": "Ergänzen Sie die Endungen im Plural.",
+   "en": "Fill in the plural endings.",
+   "fa": "پایانهٔ جمع را بنویسید.",
+   "rule": "die Krimis, die Shows, die Filme, die Serien.",
+   "ruleFa": "die Krimis، die Shows، die Filme، die Serien.",
+   "type": "gap",
+   "text": "ein Krimi → zwei Krimi{s}\neine Show → zwei Show{s}\nein Film → zwei Film{e}\neine Serie → zwei Serie{n}",
+   "lines": true
+  },
+  {
+   "id": "ab-A1a",
+   "ub": "A 1a",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Wo liegt der Akzent?",
+   "h": "Hören Sie und wählen Sie.",
+   "en": "Listen and choose.",
+   "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
+   "rule": "Bei ZDF, SMS … liegt der Akzent auf dem letzten Buchstaben.",
+   "ruleFa": "در ZDF، SMS … تکیه روی آخرین حرف است.",
+   "type": "choice",
+   "say": [
+    [
+     "T",
+     "ZDF. ARD. SMS. BMW. USA."
+    ]
+   ],
+   "text": "ZDF: [Z|D|F*]\nARD: [A|R|D*]\nSMS: [S|M|S*]\nBMW: [B|M|W*]\nUSA: [U|S|A*]",
+   "lines": true
+  },
+  {
+   "id": "ab-A1b",
+   "ub": "A 1b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Sendungen",
+   "h": "Ergänzen Sie die Buchstaben.",
+   "en": "Fill in the missing letters.",
+   "fa": "حرف‌های جاافتاده را بنویسید.",
+   "rule": "der Krimi, die Comedyshow, der Liebesfilm, der Thriller, die Nachrichten.",
+   "ruleFa": "der Krimi، die Comedyshow، der Liebesfilm، der Thriller، die Nachrichten.",
+   "type": "gap",
+   "text": "K{r}imi\nComedysh{o}w\nLieb{e}sfilm\nThr{i}ller\nNachr{i}chten",
+   "lines": true
+  },
+  {
+   "id": "ab-A2a",
+   "ub": "A 2a",
+   "sec": "Schreiben",
+   "tag": "temporal",
+   "t": "Was läuft im Fernsehen?",
+   "h": "Schreiben Sie die Antworten.",
+   "en": "Write the answers.",
+   "fa": "جواب‌ها را بنویسید.",
+   "rule": "um Viertel nach acht = 20.15 Uhr; um halb neun = 20.30 Uhr.",
+   "ruleFa": "um Viertel nach acht یعنی 20.15؛ um halb neun یعنی 20.30.",
+   "type": "build",
+   "items": [
+    [
+     "Um Viertel nach acht / kommen / die Nachrichten",
+     "Um Viertel nach acht kommen die Nachrichten"
+    ],
+    [
+     "Um halb neun / läuft / ein Krimi",
+     "Um halb neun läuft ein Krimi"
+    ],
+    [
+     "Um zehn Uhr / kommt / eine Comedyshow",
+     "Um zehn Uhr kommt eine Comedyshow"
+    ],
+    [
+     "Um elf Uhr / läuft / ein Liebesfilm",
+     "Um elf Uhr läuft ein Liebesfilm"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A2b",
+   "ub": "A 2b",
+   "sec": "Grammatik",
+   "tag": "konnektor",
+   "t": "Sätze mit dann",
+   "h": "Schreiben Sie Sätze mit dann.",
+   "en": "Write sentences with dann.",
+   "fa": "با dann جمله بنویسید.",
+   "rule": "dann steht auf Position 1 oder 3. Nach dann kommt das Verb: ... und dann esse ich.",
+   "ruleFa": "dann در جایگاه ۱ یا ۳. بعد از dann فعل می‌آید.",
+   "type": "build",
+   "items": [
+    [
+     "Lena / zuerst / einen Film sehen / dann / Tom anrufen",
+     "Lena sieht zuerst einen Film und dann ruft sie Tom an"
+    ],
+    [
+     "Ich / ins Café gehen / dann / nach Hause fahren",
+     "Ich gehe ins Café und dann fahre ich nach Hause"
+    ],
+    [
+     "Omid / Nachrichten sehen / dann / ein Buch lesen",
+     "Omid sieht Nachrichten und dann liest er ein Buch"
+    ],
+    [
+     "Sara und Jonas / einkaufen / dann / kochen",
+     "Sara und Jonas kaufen ein und dann kochen sie"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A2c",
+   "ub": "A 2c",
+   "sec": "Schreiben",
+   "tag": "konnektor",
+   "t": "Ein Ausflug",
+   "h": "Beschreiben Sie einen Ausflug mit zuerst, dann, und dann, zum Schluss.",
+   "en": "Describe a trip with zuerst, dann, und dann, zum Schluss.",
+   "fa": "یک گردش را با zuerst، dann، und dann، zum Schluss توصیف کنید.",
+   "rule": "Zuerst …, dann …, und dann …, zum Schluss …",
+   "ruleFa": "Zuerst …, dann …, und dann …, zum Schluss …",
+   "type": "write",
+   "model": "Wir haben einen Ausflug an den See gemacht. Zuerst sind wir lange gewandert. Dann haben wir ein Picknick gemacht. Und dann sind wir im See geschwommen. Zum Schluss sind wir müde nach Hause gefahren.",
+   "min": 15,
+   "max": 70,
+   "checks": [
+    [
+     "zuerst",
+     "[Zz]uerst"
+    ],
+    [
+     "dann",
+     "[Dd]ann"
+    ],
+    [
+     "Schluss",
+     "Schluss"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A3",
+   "ub": "A 3",
+   "sec": "Sprechen",
+   "tag": "fragen",
+   "t": "Fernsehen und Mia",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Fragen und passende Antworten.",
+   "ruleFa": "سوال‌ها و جواب‌های مناسب.",
+   "type": "match",
+   "pairs": [
+    [
+     "Mia, siehst du gerne Krimis?",
+     "Nein, die sind mir zu spannend."
+    ],
+    [
+     "Siehst du lieber allein oder mit Freunden?",
+     "Am liebsten mit meiner Familie."
+    ],
+    [
+     "Wer ist dein Lieblingsschauspieler?",
+     "Tom Hanks."
+    ],
+    [
+     "Wann siehst du Sport?",
+     "Jeden Sonntag."
+    ],
+    [
+     "Was magst du am liebsten?",
+     "Sendungen über Tiere."
+    ]
+   ]
+  },
+  {
+   "id": "ab-A4",
+   "ub": "A 4",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Fernsehen und Sie",
+   "h": "Fernsehen und Sie: Schreiben Sie zwei bis drei Sätze.",
+   "en": "TV and you: write two or three sentences.",
+   "fa": "تلویزیون و شما: دو یا سه جمله بنویسید.",
+   "rule": "Ich sehe gerne … Am liebsten …",
+   "ruleFa": "Ich sehe gerne … Am liebsten …",
+   "type": "write",
+   "model": "Ich sehe gerne Krimis und Comedyshows. Am liebsten sehe ich fern mit meiner Familie. Nachrichten sehe ich jeden Tag.",
+   "min": 10,
+   "max": 50,
+   "checks": [
+    [
+     "gern",
+     "gern"
+    ],
+    [
+     "Sendung",
+     "Krimi|Serie|Show|Film|Nachricht|Sport"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A5a",
+   "ub": "A 5a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter richtig schreiben",
+   "h": "Schreiben Sie die Wörter richtig.",
+   "en": "Write the words correctly.",
+   "fa": "کلمه‌ها را درست بنویسید.",
+   "rule": "die Sendung, das Programm, der Fernseher, die Serie.",
+   "ruleFa": "die Sendung، das Programm، der Fernseher، die Serie.",
+   "type": "gap",
+   "text": "gnudsen = {Sendung}\ngrampmro = {Programm}\nherfenrse = {Fernseher}\nersie = {Serie}",
+   "lines": true
+  },
+  {
+   "id": "ab-A5b",
+   "ub": "A 5b",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Fernsehen online",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "auswählen, unterwegs, nonstop, Mediathek.",
+   "ruleFa": "auswählen، unterwegs، nonstop، Mediathek.",
+   "type": "gap",
+   "text": "Ich sehe meine Sendungen am liebsten in der {Mediathek}. Dort kann ich {nonstop} Filme sehen, auch wenn ich {unterwegs} bin. Ich kann das Programm selbst {auswählen}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-A6",
+   "ub": "A 6",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Technik und Medien",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "das Gerät, herunterladen, speichern, fernsehen, das TV-Studio.",
+   "ruleFa": "das Gerät، herunterladen، speichern، fernsehen، das TV-Studio.",
+   "type": "match",
+   "pairs": [
+    [
+     "Man lädt eine Datei aus dem Internet auf das Handy.",
+     "herunterladen"
+    ],
+    [
+     "Man legt Fotos und Daten ab.",
+     "speichern"
+    ],
+    [
+     "Ein Tablet oder ein Computer.",
+     "das Gerät"
+    ],
+    [
+     "Man sieht eine Sendung auf dem Sofa.",
+     "fernsehen"
+    ],
+    [
+     "Dort arbeiten Kameras und Moderatoren.",
+     "das TV-Studio"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A7a",
+   "ub": "A 7a",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Sätze zuordnen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Passende Satzteile finden.",
+   "ruleFa": "قسمت‌های جمله را پیدا کنید.",
+   "type": "match",
+   "pairs": [
+    [
+     "Herr Wolf arbeitet viel und kommt",
+     "erst spät nach Hause."
+    ],
+    [
+     "Samstagabend ist für Lena",
+     "Fernsehabend mit Freunden."
+    ],
+    [
+     "Wir haben einen",
+     "sehr großen Monitor."
+    ],
+    [
+     "Wenn Fußball läuft,",
+     "kommen auch die Nachbarn."
+    ],
+    [
+     "Der Krimi um 20.15 Uhr",
+     "ist mein Lieblingskrimi."
+    ]
+   ]
+  },
+  {
+   "id": "ab-A7b",
+   "ub": "A 7b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was passt nicht?",
+   "h": "Was passt nicht? Wählen Sie.",
+   "en": "What does not fit? Choose.",
+   "fa": "کدام نمی‌خورد؟ انتخاب کنید.",
+   "rule": "Wortfelder: Geräte, Sendungen, Internet.",
+   "ruleFa": "حوزهٔ واژگانی: دستگاه‌ها، برنامه‌ها، اینترنت.",
+   "type": "choice",
+   "text": "Tablet, Monitor, Handy, Banane: [Tablet|Monitor|Handy|Banane*]\nKrimi, Talkshow, Nachrichten, Tisch: [Krimi|Talkshow|Nachrichten|Tisch*]\nspeichern, herunterladen, ausdrucken, schlafen: [speichern|herunterladen|ausdrucken|schlafen*]\nSerie, Film, Show, Besuch: [Serie|Film|Show|Besuch*]",
+   "lines": true
+  },
+  {
+   "id": "ab-A8",
+   "ub": "A 8",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Adjektivendungen im Akkusativ",
+   "h": "Ergänzen Sie die Adjektivendungen.",
+   "en": "Fill in the adjective endings.",
+   "fa": "پایانهٔ صفت‌ها را بنویسید.",
+   "rule": "Akkusativ: einen + m: -en; eine + f: -e; ein + n: -es; Plural: -e.",
+   "ruleFa": "Akkusativ: einen + مذکر: en؛ eine + مؤنث: e؛ ein + خنثی: es؛ جمع: e.",
+   "type": "gap",
+   "text": "Wir kaufen einen neu{en} Fernseher.\nHeute Abend sehe ich einen spannend{en} Film.\nIhr habt ein klein{es} Radio.\nSie liest gern ein lustig{es} Buch.\nAuf RTL kommt heute eine nett{e} Komödie.\nOmid feiert oft große Partys. Er trinkt nur frisch{e} Säfte.",
+   "lines": true
+  },
+  {
+   "id": "ab-A9",
+   "ub": "A 9",
+   "sec": "Schreiben",
+   "tag": "adjektiv",
+   "t": "Was machen sie gern?",
+   "h": "Bilden Sie Sätze.",
+   "en": "Form sentences.",
+   "fa": "جمله بسازید.",
+   "rule": "Sie sehen gerne einen spannenden Krimi.",
+   "ruleFa": "Sie sehen gerne einen spannenden Krimi.",
+   "type": "build",
+   "items": [
+    [
+     "sehen gerne / Krimi / spannend",
+     "Sie sehen gerne einen spannenden Krimi"
+    ],
+    [
+     "lesen gerne / Buch / schön",
+     "Sie lesen gerne ein schönes Buch"
+    ],
+    [
+     "essen gerne / Pizza / groß",
+     "Sie essen gerne eine große Pizza"
+    ],
+    [
+     "haben / Freunde / nett",
+     "Sie haben nette Freunde"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A10",
+   "ub": "A 10",
+   "sec": "Lesen",
+   "tag": "adjektiv",
+   "t": "Anna und Tom erzählen",
+   "h": "Lesen Sie und ergänzen Sie die Endungen im Akkusativ.",
+   "en": "Read and fill in the accusative endings.",
+   "fa": "بخوانید و پایانه‌ها را در حالت مفعولی بنویسید.",
+   "rule": "einen langweilig-en Film, eine lustig-e Show, ein spannend-es Buch.",
+   "ruleFa": "einen langweilig-en Film، eine lustig-e Show، ein spannend-es Buch.",
+   "type": "gap",
+   "text": "Anna: Heute Abend sehe ich einen toll{en} Film. Gestern habe ich eine langweilig{e} Show gesehen.\nTom: Am Wochenende lese ich ein dick{es} Buch. Ich habe auch einen groß{en} Monitor gekauft.",
+   "lines": true
+  },
+  {
+   "id": "ab-A11a",
+   "ub": "A 11a",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Gegenteile",
+   "h": "Was ist das Gegenteil? Wählen Sie.",
+   "en": "What is the opposite? Choose.",
+   "fa": "ضد کدام است؟ انتخاب کنید.",
+   "rule": "lustig ↔ langweilig, groß ↔ klein, alt ↔ neu, leicht ↔ schwer.",
+   "ruleFa": "lustig ↔ langweilig، groß ↔ klein، alt ↔ neu، leicht ↔ schwer.",
+   "type": "choice",
+   "text": "Wir haben gestern eine lustige Show gesehen. ↔ Wir haben eine [langweilige*|lustige|schnelle] Show gesehen.\nIch bin in ein großes Theater gegangen. ↔ Ich bin in ein [kleines*|großes|neues] Theater gegangen.\nNina hat eine alte Wohnung angesehen. ↔ Nina hat eine [neue*|alte|dunkle] Wohnung angesehen.\nEr hat einen leichten Koffer gekauft. ↔ Er hat einen [schweren*|leichten|kleinen] Koffer gekauft.",
+   "lines": true
+  },
+  {
+   "id": "ab-A11b",
+   "ub": "A 11b",
+   "sec": "Schreiben",
+   "tag": "adjektiv",
+   "t": "Und Sie?",
+   "h": "Was haben Sie gestern gemacht oder gekauft? Schreiben Sie zwei Sätze.",
+   "en": "What did you do or buy yesterday? Write two sentences.",
+   "fa": "دیروز چه کار کردید یا چه خریدید؟ دو جمله بنویسید.",
+   "rule": "Ich habe einen langen Spaziergang gemacht.",
+   "ruleFa": "Ich habe einen langen Spaziergang gemacht.",
+   "type": "write",
+   "model": "Ich habe gestern einen neuen Pullover gekauft. Danach habe ich einen langen Spaziergang gemacht.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "Perfekt",
+     "habe .*(gekauft|gemacht|gesehen|gelesen|gegessen|getrunken)"
+    ],
+    [
+     "Adjektiv",
+     "(einen|eine|ein) \\w+(en|e|es) "
+    ]
+   ]
+  },
+  {
+   "id": "ab-A12",
+   "ub": "A 12",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Gegenteile ordnen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "schwer ↔ leicht, kurz ↔ lang, warm ↔ kalt.",
+   "ruleFa": "schwer ↔ leicht، kurz ↔ lang، warm ↔ kalt.",
+   "type": "match",
+   "pairs": [
+    [
+     "Eine Feder ist",
+     "leicht"
+    ],
+    [
+     "Ein Schrank ist",
+     "schwer"
+    ],
+    [
+     "Ein Zopf ist",
+     "lang"
+    ],
+    [
+     "Ein Streichholz ist",
+     "kurz"
+    ],
+    [
+     "Eis ist",
+     "kalt"
+    ],
+    [
+     "Ein Sommertag ist",
+     "warm"
+    ]
+   ]
+  },
+  {
+   "id": "ab-A13",
+   "ub": "A 13",
+   "sec": "Sprechen",
+   "tag": "negation",
+   "t": "gar nicht",
+   "h": "Schreiben Sie die Antworten mit gar nicht.",
+   "en": "Write the answers with gar nicht.",
+   "fa": "جواب‌ها را با gar nicht بنویسید.",
+   "rule": "doch gar nicht = überhaupt nicht.",
+   "ruleFa": "doch gar nicht یعنی اصلاً نه.",
+   "type": "build",
+   "items": [
+    [
+     "Ein kleines Tablet / brauche / ich / doch gar nicht",
+     "Ein kleines Tablet brauche ich doch gar nicht"
+    ],
+    [
+     "Eine große Tasche / brauche / ich / doch gar nicht",
+     "Eine große Tasche brauche ich doch gar nicht"
+    ],
+    [
+     "Einen leichten Monitor / brauche / ich / doch gar nicht",
+     "Einen leichten Monitor brauche ich doch gar nicht"
+    ],
+    [
+     "Ein kleines Smartphone / brauche / ich / doch gar nicht",
+     "Ein kleines Smartphone brauche ich doch gar nicht"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B1",
+   "ub": "B 1",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Meine Lieblings-App",
+   "h": "Was ist Ihre Lieblings-App? Schreiben Sie.",
+   "en": "What is your favourite app? Write.",
+   "fa": "اپ مورد علاقهٔ شما چیست؟ بنویسید.",
+   "rule": "Meine Lieblings-App ist …",
+   "ruleFa": "Meine Lieblings-App ist …",
+   "type": "write",
+   "model": "Meine Lieblings-App ist eine Wetter-App. Ich sehe jeden Morgen nach, wie das Wetter wird.",
+   "min": 8,
+   "max": 40,
+   "checks": [
+    [
+     "Lieblings-App",
+     "Lieblings-?[Aa]pp"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B2",
+   "ub": "B 2",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Das intelligente Zuhause",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Lieblingslied, echt gut, witzigen, Chat-Partner.",
+   "ruleFa": "Lieblingslied، echt gut، witzigen، Chat-Partner.",
+   "type": "gap",
+   "text": "Mein Handy ist wie ein {Chat-Partner}. Ich frage es alles und es gibt mir {witzigen} Antworten. Abends spielt es mein {Lieblingslied}. Ich finde die App {echt gut}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B3a",
+   "ub": "B 3a",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Wie wär's mit …?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Dativ nach mit: einem + m/n; einer + f; Plural: -en.",
+   "ruleFa": "Dativ بعد از mit: einem برای مذکر و خنثی؛ einer برای مؤنث؛ جمع: en.",
+   "type": "match",
+   "pairs": [
+    [
+     "Wie wär's mit einem warmen",
+     "Pullover?"
+    ],
+    [
+     "Wie wär's mit einer schnellen",
+     "Kamera?"
+    ],
+    [
+     "Wie wär's mit einem lustigen",
+     "Hörbuch?"
+    ],
+    [
+     "Wie wär's mit neuen",
+     "Schuhen?"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B3b",
+   "ub": "B 3b",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Nominativ, Akkusativ, Dativ",
+   "h": "Ergänzen Sie die Endungen.",
+   "en": "Fill in the endings.",
+   "fa": "پایانه‌ها را بنویسید.",
+   "rule": "m: ein -er / einen -en / einem -en; f: eine -e / eine -e / einer -en.",
+   "ruleFa": "مذکر: ein er / einen en / einem en؛ مؤنث: eine e / eine e / einer en.",
+   "type": "gap",
+   "text": "Das ist ein klein{er} Laptop. Ich habe einen klein{en} Laptop. Wie wär's mit einem klein{en} Laptop?\nDas ist eine neu{e} Maus. Ich habe eine neu{e} Maus. Wie wär's mit einer neu{en} Maus?",
+   "lines": true
+  },
+  {
+   "id": "ab-B4",
+   "ub": "B 4",
+   "sec": "Schreiben",
+   "tag": "adjektiv",
+   "t": "Wie wär's mit …?",
+   "h": "Schreiben Sie Vorschläge.",
+   "en": "Write suggestions.",
+   "fa": "پیشنهاد بنویسید.",
+   "rule": "Wie wär's mit einem neuen Laptop?",
+   "ruleFa": "Wie wär's mit einem neuen Laptop?",
+   "type": "build",
+   "items": [
+    [
+     "Wie wär's mit / Handy / schnell",
+     "Wie wär's mit einem schnellen Handy"
+    ],
+    [
+     "Wie wär's mit / Tasche / groß",
+     "Wie wär's mit einer großen Tasche"
+    ],
+    [
+     "Wie wär's mit / Buch / spannend",
+     "Wie wär's mit einem spannenden Buch"
+    ],
+    [
+     "Wie wär's mit / Serien / lustig",
+     "Wie wär's mit lustigen Serien"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B5",
+   "ub": "B 5",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Dativ nach mit, in, von",
+   "h": "Ergänzen Sie die richtige Form im Dativ.",
+   "en": "Fill in the right dative form.",
+   "fa": "شکل درست دادی را بنویسید.",
+   "rule": "mit/in/von + Dativ: einem (m, n), einer (f), -en am Adjektiv.",
+   "ruleFa": "mit/in/von + دادی: einem برای مذکر و خنثی، einer برای مؤنث، en در صفت.",
+   "type": "gap",
+   "text": "Die Fotos habe ich mit ein{em} neu{en} Handy gemacht.\nIch habe die Serie in ein{er} groß{en} Mediathek gefunden.\nWir laden das E-Book von ein{er} sicher{en} Webseite herunter.\nSie schreibt mit ein{em} klein{en} Laptop.",
+   "lines": true
+  },
+  {
+   "id": "ab-B6a",
+   "ub": "B 6a",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wo? Wohin?",
+   "h": "Akkusativ oder Dativ? Wählen Sie.",
+   "en": "Accusative or dative? Choose.",
+   "fa": "مفعولی یا دادی؟ انتخاب کنید.",
+   "rule": "Wohin? → Akkusativ; Wo? → Dativ.",
+   "ruleFa": "Wohin؟ ← مفعولی؛ Wo؟ ← دادی.",
+   "type": "choice",
+   "text": "Wohin? in + [Akkusativ*|Dativ]\nWo? in + [Dativ*|Akkusativ]\nLena geht in [ein Café*|einem Café]. \nSie sitzt in [einem Café*|ein Café].",
+   "lines": true
+  },
+  {
+   "id": "ab-B6b",
+   "ub": "B 6b",
+   "sec": "Grammatik",
+   "tag": "praeposition",
+   "t": "Wohin geht Sara? Wo ist Sara?",
+   "h": "Ergänzen Sie die Formen.",
+   "en": "Fill in the forms.",
+   "fa": "شکل‌ها را بنویسید.",
+   "rule": "Wohin? in ein schönes Café. Wo? in einem schönen Café.",
+   "ruleFa": "Wohin؟ in ein schönes Café. Wo؟ in einem schönen Café.",
+   "type": "gap",
+   "text": "Wohin? Sara geht in ein schön{es} Café.\nWo? Sie sitzt in ein{em} schön{en} Café.\nWohin? Tom geht in ein{en} groß{en} Park.\nWo? Er läuft in ein{em} groß{en} Park.",
+   "lines": true
+  },
+  {
+   "id": "ab-B7",
+   "ub": "B 7",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Was hat Kerstin gemacht?",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "ein Hotelzimmer reservieren, ein E-Book herunterladen, eine E-Mail schreiben.",
+   "ruleFa": "ein Hotelzimmer reservieren، ein E-Book herunterladen، eine E-Mail schreiben.",
+   "type": "match",
+   "pairs": [
+    [
+     "ein Hotelzimmer",
+     "reservieren"
+    ],
+    [
+     "ein E-Book",
+     "herunterladen"
+    ],
+    [
+     "die Aussprache",
+     "trainieren"
+    ],
+    [
+     "eine E-Mail",
+     "schreiben"
+    ],
+    [
+     "Kinokarten",
+     "kaufen"
+    ],
+    [
+     "ein Handy",
+     "finden"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B8",
+   "ub": "B 8",
+   "sec": "Hören",
+   "tag": "schreiben",
+   "t": "Diktat: Meine App",
+   "h": "Hören Sie und schreiben Sie die Sätze.",
+   "en": "Listen and write the sentences.",
+   "fa": "گوش کنید و جمله‌ها را بنویسید.",
+   "rule": "Meine Lieblings-App hilft mir jeden Tag.",
+   "ruleFa": "Meine Lieblings-App hilft mir jeden Tag.",
+   "type": "dict",
+   "items": [
+    "Meine Lieblings-App ist sehr praktisch.",
+    "Mit ihr kaufe ich Karten für das Kino.",
+    "Ich finde die neue Technik echt toll."
+   ]
+  },
+  {
+   "id": "ab-B9a",
+   "ub": "B 9a",
+   "sec": "Lesen",
+   "tag": "lesen",
+   "t": "Welche App passt?",
+   "h": "Lesen Sie die Anzeigen und wählen Sie die passende App.",
+   "en": "Read the ads and choose the right app.",
+   "fa": "آگهی‌ها را بخوانید و اپ مناسب را انتخاب کنید.",
+   "rule": "Read the short ads and find the right app.",
+   "ruleFa": "آگهی‌های کوتاه را بخوانید و اپ مناسب را پیدا کنید.",
+   "type": "choice",
+   "text": "Wetterfuchs: Scheint morgen die Sonne? Diese App sagt es Ihnen. – SprachFix: Lernen Sie Spanisch, wann Sie wollen, ohne Kurs. – SendungPlus: Keine Sendung mehr verpassen, alles in der Mediathek. – HandyWeg: Handy verloren? Diese App findet es.\nOmid hat sein Handy verloren. [HandyWeg*|Wetterfuchs|SprachFix|SendungPlus]\nMia möchte ohne Kurs Spanisch lernen. [SprachFix*|HandyWeg|Wetterfuchs|SendungPlus]\nHerr Wolf möchte wissen, ob morgen die Sonne scheint. [Wetterfuchs*|SendungPlus|SprachFix|HandyWeg]\nFrau Keller arbeitet abends und möchte ihre Sendung später sehen. [SendungPlus*|Wetterfuchs|HandyWeg|SprachFix]",
+   "lines": true
+  },
+  {
+   "id": "ab-B9b",
+   "ub": "B 9b",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Kurze Dialoge",
+   "h": "Hören Sie und ergänzen Sie.",
+   "en": "Listen and fill in the gaps.",
+   "fa": "گوش کنید و جاهای خالی را پر کنید.",
+   "rule": "verlieren, finden, immer, kostet nichts.",
+   "ruleFa": "verlieren، finden، immer، kostet nichts.",
+   "type": "gap",
+   "say": [
+    [
+     "T",
+     "Was, du hast dein Handy verloren? Kein Stress, mit dieser App findest du es. Du gehst ins Internet. Da kannst du immer Nachrichten lesen."
+    ]
+   ],
+   "text": "Was, du hast dein Handy {verloren}? Kein Stress, mit dieser App {findest} du es.\nDu gehst ins Internet. Da kannst du {immer} Nachrichten lesen.",
+   "lines": true
+  },
+  {
+   "id": "ab-B10",
+   "ub": "B 10",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Wörter ergänzen",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "klug, verliere, die Definition, verpasse.",
+   "ruleFa": "klug، verliere، die Definition، verpasse.",
+   "type": "gap",
+   "text": "Ich {verliere} oft meinen Schlüssel.\nWas ist {die Definition} von Mediathek?\nIch {verpasse} nie eine Sendung.\nTom ist sehr {klug}. Er weiß fast alles.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-B11",
+   "ub": "B 11",
+   "sec": "Wortschatz",
+   "tag": "adjektiv",
+   "t": "Adjektive erkennen",
+   "h": "Welches Wort ist ein Adjektiv?",
+   "en": "Which word is an adjective?",
+   "fa": "کدام کلمه صفت است؟",
+   "rule": "toll, super, klasse, interessant, verrückt.",
+   "ruleFa": "toll، super، klasse، interessant، verrückt.",
+   "type": "choice",
+   "text": "[toll*|Tablet|Montag]\n[Handy|super*|Sendung]\n[Mediathek|Woche|interessant*]\n[verrückt*|Zimmer|Serie]\n[Kamera|Programm|klasse*]",
+   "lines": true
+  },
+  {
+   "id": "ab-B12a",
+   "ub": "B 12a",
+   "sec": "Schreiben",
+   "tag": "kausal",
+   "t": "Warum? Weil …",
+   "h": "Antworten Sie mit ganzen Sätzen und begründen Sie.",
+   "en": "Answer with full sentences and give a reason.",
+   "fa": "با جمله‌های کامل جواب بدهید و دلیل بیاورید.",
+   "rule": "Ich buche Hotels im Internet, weil sie da billiger sind.",
+   "ruleFa": "Ich buche Hotels im Internet, weil sie da billiger sind.",
+   "type": "write",
+   "model": "Ich gehe gern am Wochenende ins Kino, weil ich da Zeit habe. Ich treffe meine Freunde oft im Café, weil es dort gemütlich ist.",
+   "min": 12,
+   "max": 60,
+   "checks": [
+    [
+     "weil",
+     "weil"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B12b",
+   "ub": "B 12b",
+   "sec": "Schreiben",
+   "tag": "fragen",
+   "t": "Drei Fragen",
+   "h": "Schreiben Sie drei Fragen zum Thema Technik und Internet.",
+   "en": "Write three questions about technology and the internet.",
+   "fa": "سه سوال دربارهٔ تکنولوژی و اینترنت بنویسید.",
+   "rule": "Hast du einen großen Monitor?",
+   "ruleFa": "Hast du einen großen Monitor?",
+   "type": "write",
+   "model": "Hast du einen großen Monitor? Welche App findest du am besten? Wo lädst du Filme herunter?",
+   "min": 8,
+   "max": 50,
+   "checks": [
+    [
+     "Fragezeichen",
+     "\\?.*\\?.*\\?"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B13",
+   "ub": "B 13",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Dativ oder Akkusativ?",
+   "h": "Ergänzen Sie die Endungen im Dativ oder Akkusativ.",
+   "en": "Fill in the dative or accusative endings.",
+   "fa": "پایانه‌ها را در دادی یا مفعولی بنویسید.",
+   "rule": "mit einem + m: -en; mit einer + f: -en; einen + m: -en.",
+   "ruleFa": "mit einem + مذکر: en؛ mit einer + مؤنث: en؛ einen + مذکر: en.",
+   "type": "gap",
+   "text": "Wie wär's mit einem frisch{en} Saft?\nWie wär's mit einer modern{en} Kamera? – Nein, ich liebe meine alt{e} Kamera.\nWie wär's mit einem leicht{en} Tablet?\nWie wär's mit einer lustig{en} Show? – Nein, ich möchte lieber einen spannend{en} Krimi sehen.",
+   "lines": true
+  },
+  {
+   "id": "ab-B14",
+   "ub": "B 14",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Anbieten und annehmen",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Was darf ich dir anbieten? Ein Glas Wasser wäre nicht schlecht.",
+   "ruleFa": "Was darf ich dir anbieten؟ Ein Glas Wasser wäre nicht schlecht.",
+   "type": "match",
+   "pairs": [
+    [
+     "Was darf ich dir",
+     "anbieten?"
+    ],
+    [
+     "Ein Glas Wasser",
+     "wäre nicht schlecht."
+    ],
+    [
+     "Nein, danke, im",
+     "Moment nicht."
+    ],
+    [
+     "Einen Espresso hätte",
+     "ich gerne."
+    ],
+    [
+     "Kann ich dir noch",
+     "etwas bringen?"
+    ]
+   ]
+  },
+  {
+   "id": "ab-B15",
+   "ub": "B 15",
+   "sec": "Sprechen",
+   "tag": "sprechen",
+   "t": "Gast oder Gastgeber?",
+   "h": "Wer sagt das? Wählen Sie.",
+   "en": "Who says this? Choose.",
+   "fa": "چه کسی این را می‌گوید؟ انتخاب کنید.",
+   "rule": "Gastgeber bietet an; Gast antwortet oder bittet.",
+   "ruleFa": "میزبان پیشنهاد می‌دهد؛ مهمان جواب می‌دهد یا درخواست می‌کند.",
+   "type": "choice",
+   "text": "Was darf ich dir anbieten? [Gastgeber*|Gast]\nEinen Espresso hätte ich gerne. [Gast*|Gastgeber]\nKann ich dir noch etwas bringen? [Gastgeber*|Gast]\nNein, danke, im Moment nicht. [Gast*|Gastgeber]\nEin Glas Wasser wäre nicht schlecht. [Gast*|Gastgeber]",
+   "lines": true
+  },
+  {
+   "id": "ab-C1",
+   "ub": "C 1",
+   "sec": "Grammatik",
+   "tag": "adjektiv",
+   "t": "Passende Adjektive",
+   "h": "Antworten Sie. Ergänzen Sie die Endungen.",
+   "en": "Answer. Fill in the endings.",
+   "fa": "جواب بدهید. پایانه‌ها را بنویسید.",
+   "rule": "Akkusativ: einen + m: -en; eine + f: -e; ein + n: -es.",
+   "ruleFa": "Akkusativ: einen + مذکر: en؛ eine + مؤنث: e؛ ein + خنثی: es.",
+   "type": "gap",
+   "text": "Was möchtest du heute Abend sehen? – Einen lustig{en} Film.\nWas essen wir morgen? – Eine lecker{e} Lasagne.\nWas möchtest du kaufen? – Eine warm{e} Hose.\nWohin gehen wir später? – In eine gemütlich{e} Bar.",
+   "lines": true
+  },
+  {
+   "id": "ab-C2a",
+   "ub": "C 2a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Feiern",
+   "h": "Welches Wort passt nicht?",
+   "en": "Which word does not fit?",
+   "fa": "کدام کلمه نمی‌خورد؟",
+   "rule": "feiern, einladen, anbieten, vorbereiten.",
+   "ruleFa": "feiern، einladen، anbieten، vorbereiten.",
+   "type": "choice",
+   "text": "Was kann ich feiern? Fest, Party, Gast: [Fest|Party|Gast*]\nWen kann ich einladen? Gäste, Torte, Freunde: [Gäste|Torte*|Freunde]\nWas kann ich anbieten? Drucker, Kuchen, Getränke: [Drucker*|Kuchen|Getränke]\nWas mache ich vor dem Fest? planen, besuchen, einkaufen: [planen|besuchen*|einkaufen]",
+   "lines": true
+  },
+  {
+   "id": "ab-C2b",
+   "ub": "C 2b",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Feste",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Ostern, Weihnachten, Silvester.",
+   "ruleFa": "Ostern، Weihnachten، Silvester.",
+   "type": "gap",
+   "text": "Zu {Ostern} suchen die Kinder Eier im Garten.\nAn {Weihnachten} singt die ganze Familie und es gibt Geschenke.\nAn {Silvester} sieht man um Mitternacht ein Feuerwerk.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C3a",
+   "ub": "C 3a",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Glückwünsche",
+   "h": "Hören Sie und ergänzen Sie.",
+   "en": "Listen and fill in the gaps.",
+   "fa": "گوش کنید و جاهای خالی را پر کنید.",
+   "rule": "Frohes Fest! Frohe Ostern! Ein frohes neues Jahr! Schönen Feiertag! Frohe Weihnachten!",
+   "ruleFa": "Frohes Fest! Frohe Ostern! Ein frohes neues Jahr! Schönen Feiertag! Frohe Weihnachten!",
+   "type": "gap",
+   "say": [
+    [
+     "T",
+     "Frohes Fest! Frohe Ostern! Ein frohes neues Jahr! Schönen Feiertag! Frohe Weihnachten!"
+    ]
+   ],
+   "text": "Fr{o}hes F{e}st!\nFroh{e} {O}stern!\nEin frohes neu{e}s J{a}hr!\nSch{ö}nen Feiert{a}g!\nFrohe W{e}ihnachten!",
+   "lines": true
+  },
+  {
+   "id": "ab-C3b",
+   "ub": "C 3b",
+   "sec": "Hören",
+   "tag": "hoeren",
+   "t": "Glückwünsche wiederholen",
+   "h": "Hören und wiederholen Sie.",
+   "en": "Listen and repeat.",
+   "fa": "گوش کنید و تکرار کنید.",
+   "rule": "Frohes Fest! = Happy holiday!",
+   "ruleFa": "Frohes Fest! یعنی جشن مبارک!",
+   "type": "repeat",
+   "items": [
+    "Frohes Fest!",
+    "Frohe Ostern!",
+    "Ein frohes neues Jahr!",
+    "Schönen Feiertag!",
+    "Frohe Weihnachten!"
+   ]
+  },
+  {
+   "id": "ab-C4a",
+   "ub": "C 4a",
+   "sec": "Wortschatz",
+   "tag": "artikel",
+   "t": "Tage und Feste",
+   "h": "Ergänzen Sie den Artikel.",
+   "en": "Fill in the article.",
+   "fa": "حرف تعریف را بنویسید.",
+   "rule": "der Heiligabend, der Arbeitstag, der Feiertag, das Feuerwerk.",
+   "ruleFa": "der Heiligabend، der Arbeitstag، der Feiertag، das Feuerwerk.",
+   "type": "gap",
+   "text": "Der 24. Dezember ist {der} Heiligabend.\nMontag ist für viele {der} Arbeitstag.\nWeihnachten ist {der} Feiertag.\nAn Silvester sieht man {das} Feuerwerk.",
+   "lines": true
+  },
+  {
+   "id": "ab-C4b",
+   "ub": "C 4b",
+   "sec": "Grammatik",
+   "tag": "praeteritum",
+   "t": "Lieblingsfeste im Präteritum",
+   "h": "Setzen Sie die Verben ins Präteritum.",
+   "en": "Put the verbs into the past tense.",
+   "fa": "فعل‌ها را به گذشته ساده ببرید.",
+   "rule": "sein → war; kommen → kam; geben → gab; gehen → ging; dürfen → durfte.",
+   "ruleFa": "sein → war؛ kommen → kam؛ geben → gab؛ gehen → ging؛ dürfen → durfte.",
+   "type": "gap",
+   "text": "Als Kind {war} Lena an Silvester immer lange wach.\nAm Nachmittag {kamen} die Großeltern zu Besuch.\nAm Abend {gingen} wir in die Kirche.\nDanach {gab} es Geschenke.\nWir Kinder {durften} bis Mitternacht aufbleiben.",
+   "lines": true
+  },
+  {
+   "id": "ab-C4c",
+   "ub": "C 4c",
+   "sec": "Schreiben",
+   "tag": "praeteritum",
+   "t": "Opas Geburtstag",
+   "h": "Bringen Sie die Sätze in die richtige Reihenfolge.",
+   "en": "Put the sentences in the right order.",
+   "fa": "جمله‌ها را به ترتیب درست بچینید.",
+   "rule": "Chronologie: zuerst, dann, danach, am nächsten Tag.",
+   "ruleFa": "ترتیب زمانی: zuerst، dann، danach، am nächsten Tag.",
+   "type": "order",
+   "items": [
+    "Am Morgen kam mein Onkel aus Kanada.",
+    "Es gab viele Geschenke und einen großen Kuchen.",
+    "Nach dem Essen gingen wir alle in den Garten.",
+    "Am nächsten Tag aßen die Kinder noch viel Kuchen."
+   ]
+  },
+  {
+   "id": "ab-C5",
+   "ub": "C 5",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Feste und Bräuche",
+   "h": "Was passt zusammen? Ordnen Sie zu.",
+   "en": "Match the parts.",
+   "fa": "قسمت‌ها را با هم وصل کنید.",
+   "rule": "Weihnachten, Silvester, Ostern, Karneval, Thanksgiving.",
+   "ruleFa": "Weihnachten، Silvester، Ostern، Karneval، Thanksgiving.",
+   "type": "match",
+   "pairs": [
+    [
+     "Man sucht Eier im Garten.",
+     "Ostern"
+    ],
+    [
+     "Man sieht um Mitternacht ein Feuerwerk.",
+     "Silvester"
+    ],
+    [
+     "Man singt Lieder und packt Geschenke aus.",
+     "Weihnachten"
+    ],
+    [
+     "Man trägt lustige Kleidung und feiert auf der Straße.",
+     "Karneval"
+    ],
+    [
+     "In den USA isst man einen großen Truthahn.",
+     "Thanksgiving"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C6a",
+   "ub": "C 6a",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Feste in aller Welt",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Karneval, Thanksgiving, Ramadan-Fest, Nationalfeiertag.",
+   "ruleFa": "Karneval، Thanksgiving، Ramadan-Fest، Nationalfeiertag.",
+   "type": "gap",
+   "text": "Am 3. Oktober ist in Deutschland {Nationalfeiertag}.\nNach dem Fasten feiert man das {Ramadan-Fest}.\nIn Köln und Rio feiert man im Winter {Karneval}.\nIn den USA isst man an {Thanksgiving} Truthahn.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C6b",
+   "ub": "C 6b",
+   "sec": "Schreiben",
+   "tag": "schreiben",
+   "t": "Ein schönes Fest",
+   "h": "Was finden Sie für ein schönes Fest wichtig? Schreiben Sie zwei Sätze.",
+   "en": "What is important to you for a nice party? Write two sentences.",
+   "fa": "برای یک جشن خوب چه چیزی مهم است؟ دو جمله بنویسید.",
+   "rule": "Für ein schönes Fest finde ich wichtig, dass …",
+   "ruleFa": "Für ein schönes Fest finde ich wichtig, dass …",
+   "type": "write",
+   "model": "Für ein schönes Fest finde ich wichtig, dass viele Freunde kommen. Aber am wichtigsten finde ich, dass es gutes Essen gibt.",
+   "min": 12,
+   "max": 50,
+   "checks": [
+    [
+     "dass",
+     "dass"
+    ],
+    [
+     "wichtig",
+     "wichtig"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C7",
+   "ub": "C 7",
+   "sec": "Schreiben",
+   "tag": "kausal",
+   "t": "Mein Lieblingsfest",
+   "h": "Was ist Ihr Lieblingsfest? Warum? Schreiben Sie.",
+   "en": "What is your favourite festival? Why? Write.",
+   "fa": "جشن مورد علاقهٔ شما چیست؟ چرا؟ بنویسید.",
+   "rule": "Mein Lieblingsfest ist …, weil …",
+   "ruleFa": "Mein Lieblingsfest ist …, weil …",
+   "type": "write",
+   "model": "Mein Lieblingsfest ist Nowruz, weil die ganze Familie zusammen ist. Wir kochen viel und besuchen unsere Freunde.",
+   "min": 10,
+   "max": 60,
+   "checks": [
+    [
+     "Lieblingsfest",
+     "Lieblingsfest"
+    ],
+    [
+     "weil",
+     "weil"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C8",
+   "ub": "C 8",
+   "sec": "Wortschatz",
+   "tag": "wortschatz",
+   "t": "Geschenke",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Blumen, Uhrzeit, Tablet, Geschenk.",
+   "ruleFa": "Blumen، Uhrzeit، Tablet، Geschenk.",
+   "type": "gap",
+   "text": "Ich schenke meiner Mutter {Blumen}.\nIch kaufe meinem Vater ein {Tablet}.\nIch erkläre meinem Sohn die {Uhrzeit}.\nIch gebe meiner Tochter ein {Geschenk}.",
+   "lines": true,
+   "bank": true
+  },
+  {
+   "id": "ab-C9",
+   "ub": "C 9",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Dativendungen",
+   "h": "Ergänzen Sie die Dativendungen.",
+   "en": "Fill in the dative endings.",
+   "fa": "پایانه‌های دادی را بنویسید.",
+   "rule": "mein + Dativ: meinem (m, n), meiner (f), meinen (Plural).",
+   "ruleFa": "mein + دادی: meinem برای مذکر و خنثی، meiner برای مؤنث، meinen برای جمع.",
+   "type": "gap",
+   "text": "Ich gebe mein{em} Vater ein Buch.\nIch schenke mein{er} Freundin ein Parfüm.\nIch kaufe mein{em} Kind einen Ball.\nIch empfehle mein{en} Eltern einen Film.",
+   "lines": true
+  },
+  {
+   "id": "ab-C10",
+   "ub": "C 10",
+   "sec": "Grammatik",
+   "tag": "kasus",
+   "t": "Dativ oder Akkusativ?",
+   "h": "Dativ oder Akkusativ? Wählen Sie.",
+   "en": "Dative or accusative? Choose.",
+   "fa": "دادی یا مفعولی؟ انتخاب کنید.",
+   "rule": "Wem? → Dativ (Person); Was? → Akkusativ (Sache).",
+   "ruleFa": "Wem؟ ← دادی؛ Was؟ ← مفعولی.",
+   "type": "choice",
+   "text": "Anna kauft ihrer Oma ein Buch. ihrer Oma = [Dativ*|Akkusativ]\nAnna kauft ihrer Oma ein Buch. ein Buch = [Akkusativ*|Dativ]\nEr schenkt seiner Frau Schmuck. seiner Frau = [Dativ*|Akkusativ]\nEr schenkt seiner Frau Schmuck. Schmuck = [Akkusativ*|Dativ]",
+   "lines": true
+  },
+  {
+   "id": "ab-C11a",
+   "ub": "C 11a",
+   "sec": "Schreiben",
+   "tag": "kasus",
+   "t": "Wer gibt wem was?",
+   "h": "Sortieren Sie die Sätze.",
+   "en": "Put the words in order.",
+   "fa": "کلمه‌ها را مرتب کنید.",
+   "rule": "Subjekt + Verb + Dativ (wem?) + Akkusativ (was?).",
+   "ruleFa": "فاعل + فعل + دادی + مفعولی.",
+   "type": "build",
+   "items": [
+    [
+     "geben / Wir / Schokoladeneier / unseren Kindern",
+     "Wir geben unseren Kindern Schokoladeneier"
+    ],
+    [
+     "seinem Freund / schenkt / Konzertkarten / Er",
+     "Er schenkt seinem Freund Konzertkarten"
+    ],
+    [
+     "Ich / meinem Sohn / empfehle / einen neuen Laptop",
+     "Ich empfehle meinem Sohn einen neuen Laptop"
+    ],
+    [
+     "zeigt / Sie / ihren Eltern / eine App",
+     "Sie zeigt ihren Eltern eine App"
+    ],
+    [
+     "erklärt / eurer Tante / den Film / Ihr",
+     "Ihr erklärt eurer Tante den Film"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C11b",
+   "ub": "C 11b",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "ihm, ihr oder ihnen?",
+   "h": "Ersetzen Sie den Dativ durch ihm, ihr oder ihnen.",
+   "en": "Replace the dative with ihm, ihr or ihnen.",
+   "fa": "دادی را با ihm، ihr یا ihnen عوض کنید.",
+   "rule": "ihm (er, es), ihr (sie Singular), ihnen (sie Plural).",
+   "ruleFa": "ihm برای مذکر و خنثی، ihr برای مؤنث، ihnen برای جمع.",
+   "type": "gap",
+   "text": "Wir geben unseren Kindern Eier. → Wir geben {ihnen} Eier.\nEr schenkt seinem Freund Karten. → Er schenkt {ihm} Karten.\nSie kauft ihrer Mutter ein Handy. → Sie kauft {ihr} ein Handy.\nIch zeige meinen Eltern die App. → Ich zeige {ihnen} die App.",
+   "lines": true
+  },
+  {
+   "id": "ab-C11c",
+   "ub": "C 11c",
+   "sec": "Grammatik",
+   "tag": "pronomen",
+   "t": "Dativobjekt durch Pronomen",
+   "h": "Ersetzen Sie das Dativobjekt durch ein Pronomen und schreiben Sie den Satz.",
+   "en": "Replace the dative object with a pronoun and write the sentence.",
+   "fa": "مفعول دادی را با ضمیر عوض کنید و جمله را بنویسید.",
+   "rule": "Sie schenkt ihrer Mutter ein Handy → Sie schenkt ihr ein Handy.",
+   "ruleFa": "Sie schenkt ihrer Mutter ein Handy → Sie schenkt ihr ein Handy.",
+   "type": "build",
+   "items": [
+    [
+     "Karla empfiehlt / ihrem Vater / ein Tablet → ihm",
+     "Karla empfiehlt ihm ein Tablet"
+    ],
+    [
+     "Oma kauft / der Nachbarin / Blumen → ihr",
+     "Oma kauft ihr Blumen"
+    ],
+    [
+     "Ich gebe / meinen Großeltern / die Karten → ihnen",
+     "Ich gebe ihnen die Karten"
+    ],
+    [
+     "Die Verkäuferin empfiehlt / dem Kunden / ein Buch → ihm",
+     "Die Verkäuferin empfiehlt ihm ein Buch"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C12",
+   "ub": "C 12",
+   "sec": "Schreiben",
+   "tag": "pronomen",
+   "t": "Dativ und Akkusativ",
+   "h": "Schreiben Sie Sätze mit Dativ- und Akkusativobjekt.",
+   "en": "Write sentences with dative and accusative objects.",
+   "fa": "جمله با مفعول دادی و مفعولی بنویسید.",
+   "rule": "Ich zeige meinen Großeltern die Stadt → Ich zeige ihnen die Stadt.",
+   "ruleFa": "Ich zeige meinen Großeltern die Stadt → Ich zeige ihnen die Stadt.",
+   "type": "build",
+   "items": [
+    [
+     "Ich schenke / Freundin / Fotos → ihr",
+     "Ich schenke ihr Fotos"
+    ],
+    [
+     "Ich kaufe / Nachbar / Blumen → ihm",
+     "Ich kaufe ihm Blumen"
+    ],
+    [
+     "Ich erkläre / Kinder / Projekt → ihnen",
+     "Ich erkläre ihnen das Projekt"
+    ],
+    [
+     "Ich gebe / Hund / Pullover → ihm",
+     "Ich gebe ihm einen Pullover"
+    ]
+   ]
+  },
+  {
+   "id": "ab-C13",
+   "ub": "C 13",
+   "sec": "Lesen",
+   "tag": "wortschatz",
+   "t": "Tag der Liebe",
+   "h": "Ergänzen Sie die Wörter aus dem Kasten.",
+   "en": "Fill in the words from the box.",
+   "fa": "کلمه‌های داخل جعبه را در جاهای خالی بنویسید.",
+   "rule": "Valentinstag, E-Reader, Uhr, Fest.",
+   "ruleFa": "Valentinstag، E-Reader، Uhr، Fest.",
+   "type": "gap",
+   "text": "Heute ist der 14. Februar, der {Valentinstag}. Ich schenke Tom einen {E-Reader}, denn er liest viel. Er kommt oft zu spät und bekommt von mir vielleicht eine schöne {Uhr}. Heute feiern wir das {Fest} der Liebe.",
+   "lines": true,
+   "bank": true
+  }
+ ]
 }
