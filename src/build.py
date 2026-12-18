@@ -27,7 +27,9 @@ for b in books:
     cfg.setdefault("level", b["level"]); cfg.setdefault("book", b["title"])
     body = f"NW.global={dump(g)};\nNW.list={dump(manifest)};\nNW.cfg={dump(cfg)};\n"
     ver = hashlib.sha1(body.encode() + b"".join(open(f, "rb").read() for f in sorted(glob.glob(f"{out}/k*.js")))).hexdigest()[:10]
-    open(f"{out}/global.js", "w", encoding="utf-8").write(body + f"NW.ver={json.dumps(ver)};\n")
+    au = sorted(os.path.basename(f)[:-4] for f in glob.glob(f"{ROOT}/books/{b['id']}/audio/*.mp3"))
+    mb = round(sum(os.path.getsize(f) for f in glob.glob(f"{ROOT}/books/{b['id']}/audio/*.mp3")) / 1e6)
+    open(f"{out}/global.js", "w", encoding="utf-8").write(body + f"NW.ver={json.dumps(ver)};\nNW.au={dump(au)};NW.auMB={mb};\n")
     b["v"], b["n"] = ver, len(manifest)
     print(b["id"], "chapters:", [m["n"] for m in manifest], "audio ok:", [m["n"] for m in manifest if m["audio"]])
 open(f"{ROOT}/books.js", "w", encoding="utf-8").write(f"NW.books={dump(books)};\n")
@@ -35,3 +37,6 @@ html = open(f"{SRC}/app.html", encoding="utf-8").read()
 v = hashlib.sha1(html.encode() + open(f"{ROOT}/books.js", "rb").read()).hexdigest()[:10]
 html = html.replace('src="books.js"', f'src="books.js?v={v}"')
 open(f"{ROOT}/index.html", "w", encoding="utf-8").write(html)
+import re
+sw = open(f"{ROOT}/sw.js", encoding="utf-8").read()
+open(f"{ROOT}/sw.js", "w", encoding="utf-8").write(re.sub(r'const V = "[^"]*";', f'const V = "{v}";', sw))

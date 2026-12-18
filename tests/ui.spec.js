@@ -33,7 +33,7 @@ test("every section renders without script errors (chapters 1 and 12)", async ({
 
 test("grouped navigation shows the right sections", async ({ page, isMobile }) => {
   await open(page);
-  const groups = isMobile ? page.locator("#bnav a") : page.locator("#groups a");
+  const groups = isMobile ? page.locator("#bnav a") : page.locator("#side .sgh");
   await expect(groups).toHaveCount(5);
   await groups.filter({ hasText: "Üben" }).click();
   await expect(page.locator("#subnav a")).toHaveText(["Übungen", "Hören", "Schreiben", "Sprechen"]);
@@ -159,7 +159,7 @@ test("Sprechen has a third level and each item appears once", async ({ page, isM
   await page.click("#subsub a:has-text('Dialogtraining')");
   await expect(page.locator("#subnav a.on")).toHaveText("Sprechen");
   await expect(page.locator("#subsub a.on")).toHaveText("Dialogtraining");
-  const groups = isMobile ? "#bnav a" : "#groups a";
+  const groups = isMobile ? "#bnav a" : "#side .sgh";
   await page.locator(groups).filter({ hasText: "Werkzeuge" }).click();
   await expect(page.locator("#subnav a")).toHaveText(["KI-Tutor", "Satzlabor", "Dari-Hilfe", "Einstellungen"]);
   // the chapter path is a tracker: no repeated menu links, only one "Weiter" link
@@ -169,7 +169,7 @@ test("Sprechen has a third level and each item appears once", async ({ page, isM
 
 test("switching main groups returns to the page you were on", async ({ page, isMobile }) => {
   await open(page);
-  const groups = isMobile ? "#bnav a" : "#groups a";
+  const groups = isMobile ? "#bnav a" : "#side .sgh";
   await page.locator(groups).filter({ hasText: "Lernen" }).click();
   await page.click("#subnav a:has-text('Grammatik')");
   await page.locator(groups).filter({ hasText: "Üben" }).click();
@@ -409,5 +409,61 @@ test("start page: three key numbers, more on demand; progress page shows this we
   await go(page, "fortschritt");
   await expect(page.locator("#app")).toContainText("This week");
   await expect(page.locator("#app")).toContainText("How are these numbers calculated?");
+  expect(errors).toEqual([]);
+});
+
+test("laptop width shows a compact icon side menu; tablet width keeps the top menu", async ({ page, isMobile }) => {
+  test.skip(isMobile, "desktop only");
+  const errors = await open(page, { hash: "hoeren" });
+  await expect(page.locator("#side")).toBeVisible();
+  await expect(page.locator("#side .ss").first()).toBeHidden();
+  await expect(page.locator("#subnav a.on")).toHaveText("Hören");
+  await page.setViewportSize({ width: 900, height: 800 });
+  await expect(page.locator("#side")).toBeHidden();
+  await expect(page.locator("#groups")).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test("search: arrow keys choose a result, Enter opens it, Tab stays inside, Escape closes", async ({ page }) => {
+  const errors = await open(page, { hash: "start" });
+  await page.keyboard.press("Control+k");
+  await page.locator("#gsq").fill("Familie");
+  await expect(page.locator(".gsi.sel")).toHaveCount(1);
+  const second = await page.locator(".gsi").nth(1).innerText();
+  await page.keyboard.press("ArrowDown");
+  await expect(page.locator(".gsi").nth(1)).toHaveClass(/sel/);
+  for (let i = 0; i < 30; i++) await page.keyboard.press("Tab");
+  expect(await page.evaluate(() => !!document.activeElement.closest(".ovl"))).toBe(true);
+  await page.locator("#gsq").focus();
+  await page.keyboard.press("Escape");
+  await expect(page.locator(".ovl.gs")).toHaveCount(0);
+  await page.keyboard.press("Control+k");
+  await page.locator("#gsq").fill("Familie");
+  await page.keyboard.press("ArrowDown");
+  await page.keyboard.press("Enter");
+  await expect(page.locator(".ovl.gs")).toHaveCount(0);
+  expect(second.length).toBeGreaterThan(0);
+  expect(errors).toEqual([]);
+});
+
+test("start page explains each recommendation and shows this week; progress shows trends", async ({ page }) => {
+  const errors = await open(page, { hash: "start" });
+  await expect(page.locator("#plan .why1").first()).toContainText("Why:");
+  await expect(page.locator("#app")).toContainText("This week:");
+  await go(page, "fortschritt");
+  await expect(page.locator("#app")).toContainText("Activity over time");
+  await expect(page.locator("#app")).toContainText("Proficiency over time");
+  await expect(page.locator(".chart")).toHaveCount(2);
+  expect(errors).toEqual([]);
+});
+
+test("settings: lesson audio can be saved for offline use and deleted", async ({ page, isMobile }) => {
+  test.skip(isMobile, "desktop is enough");
+  const errors = await open(page, { hash: "einstellungen" });
+  await page.locator("#oflL").click();
+  await expect(page.locator("#oflmsg")).toContainText("Saved", { timeout: 30000 });
+  await expect(page.locator("#offst")).not.toContainText(/^0 of/);
+  await page.locator("#oflD").click();
+  await expect(page.locator("#offst")).toContainText(/^0 of/);
   expect(errors).toEqual([]);
 });
