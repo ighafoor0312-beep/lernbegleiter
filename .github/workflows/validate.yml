@@ -14,6 +14,8 @@ jobs:
       - name: Validate every book's chapters (incl. reading and dialog)
         run: |
           for b in src/books/*/; do python3 src/validate.py --addon $b/chapters/k*.json || exit 1; done
+      - name: Content quality (answer keys, duplicates, audio in sync, typography)
+        run: python3 src/lint_content.py
       - name: Global content is valid JSON
         run: python3 -c "import json,glob; [json.load(open(p)) for p in ['src/books.json']+glob.glob('src/books/*/global.json')]"
       - name: Generated files are up to date

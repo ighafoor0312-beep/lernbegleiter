@@ -3273,29 +3273,9 @@
    "fa": "عددها را با حروف بنویسید.",
    "rule": "1.000 = eintausend; 1.000.000 = eine Million.",
    "ruleFa": "1.000 = eintausend؛ 1.000.000 = eine Million.",
-   "type": "build",
-   "items": [
-    [
-     "1.000",
-     "eintausend"
-    ],
-    [
-     "10.000",
-     "zehntausend"
-    ],
-    [
-     "100.000",
-     "hunderttausend"
-    ],
-    [
-     "1.000.000",
-     "eine Million"
-    ],
-    [
-     "1.000.000.000",
-     "eine Milliarde"
-    ]
-   ]
+   "type": "gap",
+   "text": "1.000 = {eintausend/tausend}\n10.000 = {zehntausend}\n100.000 = {hunderttausend}\n1.000.000 = {eine Million}\n1.000.000.000 = {eine Milliarde}",
+   "lines": true
   },
   {
    "id": "ab-D3",
@@ -3521,33 +3501,9 @@
    "fa": "مصدر را بنویسید.",
    "rule": "sortiert → sortieren; ausgetragen → austragen.",
    "ruleFa": "sortiert ← sortieren؛ ausgetragen ← austragen.",
-   "type": "build",
-   "items": [
-    [
-     "sortiert",
-     "sortieren"
-    ],
-    [
-     "ausgetragen",
-     "austragen"
-    ],
-    [
-     "transportiert",
-     "transportieren"
-    ],
-    [
-     "verteilt",
-     "verteilen"
-    ],
-    [
-     "gespeichert",
-     "speichern"
-    ],
-    [
-     "geschrieben",
-     "schreiben"
-    ]
-   ]
+   "type": "gap",
+   "text": "sortiert → {sortieren}\nausgetragen → {austragen}\ntransportiert → {transportieren}\nverteilt → {verteilen}\ngespeichert → {speichern}\ngeschrieben → {schreiben}",
+   "lines": true
   },
   {
    "id": "ab-D11",

@@ -467,3 +467,36 @@ test("settings: lesson audio can be saved for offline use and deleted", async ({
   await expect(page.locator("#offst")).toContainText(/^0 of/);
   expect(errors).toEqual([]);
 });
+
+test("grader: exact = correct, punctuation/capitals/umlaut spelling = almost, other letters = wrong", async ({ page }) => {
+  const errors = await open(page, { hash: "start" });
+  const g = (y, a) => page.evaluate(([y, a]) => grade(y, a).r, [y, a]);
+  expect(await g("Ich komme aus Berlin", ["Ich komme aus Berlin."])).toBe("ok");
+  expect(await g("  Ich  komme aus Berlin. ", ["Ich komme aus Berlin."])).toBe("ok");
+  expect(await g("nimmst", ["nimmst", "nimmt"])).toBe("ok");
+  expect(await g("Ja das stimmt", ["Ja, das stimmt."])).toBe("near");
+  expect(await g("ich komme aus berlin", ["Ich komme aus Berlin."])).toBe("near");
+  expect(await g("Muenchen", ["München"])).toBe("near");
+  expect(await g("Strasse", ["Straße"])).toBe("near");
+  expect(await g("den", ["dem"])).toBe("no");
+  expect(await g("Ich gehe morgen in Schule.", ["Ich gehe morgen in die Schule."])).toBe("no");
+  expect(await g("Berlin aus komme ich", ["Ich komme aus Berlin"])).toBe("no");
+  expect(await g("", ["Hallo"])).toBe("no");
+  expect(await g("Hallo", [""])).toBe("no");
+  expect(errors).toEqual([]);
+});
+
+test("a gap with only a capital-letter slip is marked 'almost' with the reason", async ({ page }) => {
+  const errors = await open(page, { hash: "uebungen", state: { ch: 1 } });
+  const id = await page.evaluate(() => NW.ch[1].exercises.find(e => e.type === "gap" && /\{[A-ZÄÖÜ]/.test(e.text)).id);
+  await page.locator(`#exnav [data-e="${id}"]`).click();
+  const box = page.locator("#exbox");
+  await box.locator('[data-x="sol"]').click();
+  const gaps = box.locator(".gap");
+  const n = await gaps.count();
+  for (let i = 0; i < n; i++) { const v = await gaps.nth(i).inputValue(); if (/^[A-ZÄÖÜ]/.test(v)) { await gaps.nth(i).fill(v.toLowerCase()); break; } }
+  await box.locator('[data-x="chk"]').click();
+  await expect(box.locator(".gap.near")).toHaveCount(1);
+  await expect(box.locator(".result")).toContainText("Check the capital letters");
+  expect(errors).toEqual([]);
+});

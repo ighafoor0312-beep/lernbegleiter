@@ -24,9 +24,9 @@ X("Starten wir! 2b", "Plural", "Grammatik", "artikel", "gap",
 
 # ---------------- A Fernsehen heute ----------------
 X("A 1a", "Wo liegt der Akzent?", "Hören", "hoeren", "choice", I["listen_choose"],
-  "Bei ZDF, SMS … liegt der Akzent auf dem letzten Buchstaben.", "در ZDF، SMS … تکیه روی آخرین حرف است.",
-  say=[["T", "ZDF. ARD. SMS. BMW. USA."]],
-  text="ZDF: [Z|D|F*]\nARD: [A|R|D*]\nSMS: [S|M|S*]\nBMW: [B|M|W*]\nUSA: [U|S|A*]", lines=True),
+  "Bei ZDF, VHS … liegt der Akzent auf dem letzten Buchstaben.", "در ZDF، VHS … تکیه روی آخرین حرف است.",
+  say=[["T", "ZDF. ARD. VHS. BMW. USA."]],
+  text="ZDF: [Z|D|F*]\nARD: [A|R|D*]\nVHS: [V|H|S*]\nBMW: [B|M|W*]\nUSA: [U|S|A*]", lines=True),
 X("A 1b", "Sendungen", "Wortschatz", "wortschatz", "gap", I["letters"],
   "der Krimi, die Comedyshow, der Liebesfilm, der Thriller, die Nachrichten.", "der Krimi، die Comedyshow، der Liebesfilm، der Thriller، die Nachrichten.",
   text="K{r}imi\nComedysh{o}w\nLieb{e}sfilm\nThr{i}ller\nNachr{i}chten", lines=True),

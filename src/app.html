@@ -655,7 +655,20 @@ function vGram(el){const c=CH(S.ch);let gi=0;S.gv=S.gv||{};if(!S.gv[c.n]){S.gv[c
 const cmpHTML=x=>`<div class="cmp"><div><span class="lg">DE</span><b>${mark(x.de)}</b>${spk('t|0|0',x.de.replace(/\*/g,''))}</div><div><span class="lg">EN</span><span>${mark(x.en)}</span><span></span></div><div><span class="lg">DA</span><span class="fa">${mark(x.fa)}</span><span></span></div></div><p class="small">${S.lang!=='fa'?esc(x.note):''} ${S.lang!=='en'?`<span class="fa">${esc(x.noteFa)}</span>`:''}</p>`;
 
 /* ---------- ÜBUNGEN (engine) ---------- */
-const norm=s=>s.trim().replace(/\s+/g,' ').replace(/[.!?]$/,'');
+const norm=s=>s.trim().replace(/\s+/g,' ').replace(/[.!?]$/,'')
+/* One grader for every typed answer.
+   ok   = exactly an accepted answer (spaces and a final . ! ? do not matter)
+   near = only capital letters, punctuation, or ae/oe/ue/ss instead of ä/ö/ü/ß differ: half a point, with the reason
+   no   = anything else. Different letters are never accepted: in German one letter can change the grammar (den/dem). */
+const TRL=s=>s.replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/Ä/g,'Ae').replace(/Ö/g,'Oe').replace(/Ü/g,'Ue').replace(/ß/g,'ss');
+const PUN=s=>s.replace(/[.,!?;:„“”"'’‚‘«»()–-]/g,' ').replace(/\s+/g,' ').trim();
+function grade(your,acc){const y=norm(your||'');if(!y)return{r:'no',why:'No answer given.'};
+ for(const a of acc)if(norm(a)===y)return{r:'ok',why:''};
+ for(const a of acc){const b=norm(a);
+  if(PUN(b)===PUN(y))return{r:'near',why:'Only the punctuation is different.'};
+  if(PUN(b).toLowerCase()===PUN(y).toLowerCase())return{r:'near',why:'Check the capital letters.'};
+  if(TRL(PUN(b))===TRL(PUN(y))||TRL(PUN(b)).toLowerCase()===TRL(PUN(y)).toLowerCase())return{r:'near',why:'Write ä, ö, ü and ß, not ae, oe, ue or ss.'}}
+ return{r:'no',why:''}};
 const parseChoice=t=>t.replace(/\[([^\]]+)\]/g,'\u0001$1\u0001').split('\u0001');
 let exCur=null;
 function abAu(c){if(c._abAu)return c._abAu;const m={};let k=0;(c.ab||[]).forEach(e=>{m[e.id]=k;k+=(e.say||[]).length+(e.type==='repeat'||e.type==='dict'?e.items.length:0)});return c._abAu=m}
@@ -703,9 +716,9 @@ function renderEx(e,n,box,onDone,opt={}){
  if(e.type==='build'){st.draw=k=>{const s=st.b[k];q(`[data-b="${k}"]`).innerHTML=s.got.map((t,j)=>`<button data-g="${j}">${esc(t.w)}</button>`).join('');q(`[data-p="${k}"]`).innerHTML=s.pool.map((t,j)=>`<button data-t="${j}">${esc(t.w)}</button>`).join('');
   qq(`[data-b="${k}"] button`).forEach(b=>b.onclick=()=>{s.pool.push(s.got.splice(+b.dataset.g,1)[0]);q(`[data-b="${k}"]`).classList.remove('ok','no');st.draw(k)});
   qq(`[data-p="${k}"] button`).forEach(b=>b.onclick=()=>{s.got.push(s.pool.splice(+b.dataset.t,1)[0]);st.draw(k)})};e.items.forEach((_,k)=>st.draw(k))}
- const check=()=>{let ok=0,tot=0,near=0;const mk=(i,your,right,extra={})=>({key:`ex:${n}:${e.id}:${i}`,k:e.type,ch:n,tag:e.tag,eid:e.id,your,right,rule:e.rule,ruleFa:e.ruleFa,...extra});const ms=[],good=[];
-  if(e.type==='gap')qq('.gap').forEach((inp,i)=>{tot++;const a=st.ans[i].split('/');const v=norm(inp.value);inp.classList.remove('ok','no','near');
-   if(a.some(x=>norm(x)===v)){ok++;inp.classList.add('ok');good.push(i)}else if(a.some(x=>norm(x).toLowerCase()===v.toLowerCase())){near++;ok+=.5;inp.classList.add('near')}else{inp.classList.add('no');ms.push(mk(i,v||'–',a,{q:st.ctx[i]}))}});
+ const check=()=>{let ok=0,tot=0,near=0;const nearWhy=new Set();const mk=(i,your,right,extra={})=>({key:`ex:${n}:${e.id}:${i}`,k:e.type,ch:n,tag:e.tag,eid:e.id,your,right,rule:e.rule,ruleFa:e.ruleFa,...extra});const ms=[],good=[];
+  if(e.type==='gap')qq('.gap').forEach((inp,i)=>{tot++;const a=st.ans[i].split('/');const v=norm(inp.value),g=grade(v,a);inp.classList.remove('ok','no','near');inp.removeAttribute('title');
+   if(g.r==='ok'){ok++;inp.classList.add('ok');good.push(i)}else if(g.r==='near'){near++;ok+=.5;inp.classList.add('near');inp.title='Almost: '+g.why;nearWhy.add(g.why)}else{inp.classList.add('no');ms.push(mk(i,v||'–',a,{q:st.ctx[i]}))}});
   if(e.type==='choice')qq('.opt').forEach((o,i)=>{tot++;const s=$('.sel',o);$$('button',o).forEach(b=>b.classList.remove('ok','no'));if(s&&st.ans[i].includes(s.dataset.v)){ok++;s.classList.add('ok');good.push(i)}else{if(s)s.classList.add('no');ms.push(mk(i,s?s.dataset.v:'–',st.ans[i],{q:st.ctx[i],opts:st.opts[i]}))}});
   if(e.type==='match')qq('select').forEach((s,i)=>{tot++;s.classList.remove('ok','no');if(s.value===e.pairs[i][1]){ok++;s.classList.add('ok');good.push(i)}else{s.classList.add('no');ms.push(mk(i,s.value||'–',[e.pairs[i][1]],{q:e.pairs[i][0],opts:st.rights}))}});
   if(e.type==='order'){tot=e.items.length;st.res={};e.items.forEach((_,i)=>{const r=st.pick[i]===i;if(r)ok++;st.res[i]=st.pick.indexOf(i)===i});st.draw();if(ok<tot)ms.push(mk('all',st.pick.map(i=>e.items[i]).join(' / ')||'–',[e.items.join(' / ')],{q:e.h}));else good.push('all')}
@@ -713,7 +726,7 @@ function renderEx(e,n,box,onDone,opt={}){
   if(e.type==='write'){const v=q('[data-w]').value;const words=(v.match(/\S+/g)||[]).length;const res=e.checks.map(([lab,rx])=>{let r=false;try{r=new RegExp(rx,'i').test(v)}catch(_){}return[lab,r]});const lenOk=words>=e.min;tot=res.length+1;ok=res.filter(x=>x[1]).length+(lenOk?1:0);
    q('[data-wk]').innerHTML=res.concat([[`At least ${e.min} words`,lenOk]]).map(([l,r])=>`<div class="small" style="color:${r?'var(--ok)':'var(--bad,#c0392b)'}">${r?'✓':'✗'} ${esc(l)}</div>`).join('');q('[data-wm]').classList.remove('hide');if(ok===tot)good.push('w')}
   if(e.type==='repeat'){tot=1;ok=1;good.push('r')}
-  if(e.type==='dict')e.items.forEach((t,i)=>{tot++;const inp=q(`[data-di="${i}"]`),v=inp.value.trim(),r=v===t;q(`[data-dd="${i}"]`).innerHTML=diff(v,t);if(r){ok++;good.push(i)}else ms.push(mk(i,v||'–',[t],{q:'Diktat',k:'dict',au:auK((e.say||[]).length+i)}))});
+  if(e.type==='dict')e.items.forEach((t,i)=>{tot++;const inp=q(`[data-di="${i}"]`),v=inp.value.trim(),g=grade(v,[t]),r=g.r==='ok';q(`[data-dd="${i}"]`).innerHTML=diff(v,t)+(g.r==='near'?`<div class="small" style="background:var(--warnbg);border-radius:8px;padding:4px 8px;margin-top:4px">Almost: ${esc(g.why)}</div>`:'');if(r){ok++;good.push(i)}else if(g.r==='near'){near++;ok+=.5;nearWhy.add(g.why)}else ms.push(mk(i,v||'–',[t],{q:'Diktat',k:'dict',au:auK((e.say||[]).length+i)}))});
   qq('.fixsol').forEach(x=>x.remove());
   if(!opt.exam)ms.forEach(m=>{const i=m.key.split(':').pop();const right=Array.isArray(m.right)?m.right.map(x=>x.split('/')[0]).join(' / '):m.right;
    if(e.type==='gap'){const inp=qq('.gap')[+i];if(inp)inp.insertAdjacentHTML('afterend',`<span class="fixsol">→ ${esc(right)}</span>`)}
@@ -722,7 +735,7 @@ function renderEx(e,n,box,onDone,opt={}){
    else if(e.type==='build'){const so=q(`[data-s="${i}"]`);if(so)so.classList.remove('hide')}});
   const pct=Math.round(ok/tot*100);
   if(!opt.exam){S.ex[n+'-'+e.id]=Math.max(pct,S.ex[n+'-'+e.id]||0);ms.forEach(addMist);good.forEach(i=>solveMist(`ex:${n}:${e.id}:${i}`));if(e.type!=='repeat')for(let i=0;i<tot;i++)rec(e.tag,i<Math.round(ok));act('ex');save()}
-  const res=q('.result');if(res)res.innerHTML=e.type==='repeat'?'✓ Practised · speaking is not scored, only marked as done':`${Math.floor(ok)}${ok%1?'½':''} / ${tot} · ${pct}% ${pct===100?'– Super!':pct>=70?'– Gut gemacht!':''}${near?' <span class="mute">(yellow = check capital letters)</span>':''}`;
+  const res=q('.result');if(res)res.innerHTML=e.type==='repeat'?'✓ Practised · speaking is not scored, only marked as done':(e.type==='write'?'<span class="lbl est" style="margin:0 6px 0 0" title="The app checks the task points and length, not your grammar">estimated · compare with the model answer</span>':'')+`${Math.floor(ok)}${ok%1?'½':''} / ${tot} · ${pct}% ${pct===100?'– Super!':pct>=70?'– Gut gemacht!':''}${near?` <span class="mute">(yellow = almost right: ${esc([...nearWhy].join(' '))})</span>`:''}`;
   const rb=q('.rulebox');if(rb){rb.classList.toggle('hide',pct===100);rb.innerHTML=`<b>Rule:</b> ${S.lang!=='fa'?esc(e.rule):''} ${S.lang!=='en'?`<span class="fa">${esc(e.ruleFa)}</span>`:''}${ms.length&&!opt.exam?`<div class="small mute">${ms.length} item(s) saved to your Fehlerbuch. The correct answers are shown in green.</div>${['gap','choice','build','dict'].includes(e.type)?(()=>{const w=ms.slice(0,6).map(m=>{const r0=Array.isArray(m.right)?m.right[0]:m.right;const t=whyWrong(m.your,r0);return t?`<li><b>${esc(m.your)}</b> → <b>${esc(String(r0).split('/')[0])}</b>: ${esc(t)}</li>`:''}).join('');return w?`<ul class="why small">${w}</ul>`:''})():''}${gramFor(e.tag,n)?`<a class="small" href="#grammatik" data-gram="${gramFor(e.tag,n)}" style="color:var(--hi);display:inline-block;margin-top:6px">Grammar: ${esc(TAGN[e.tag]||e.tag)} ›</a><br>`:''}<button class="btn sea" data-retry="1" style="margin-top:8px">↻ Try the wrong ones again</button> <button class="btn ghost" data-aix="1" style="margin-top:8px">Explain my mistakes with AI</button>`:''}`;
    const gl=q('[data-gram]');if(gl)gl.onclick=ev=>{ev.preventDefault();gWant=e.tag;go('grammatik',+gl.dataset.gram)};
    const rt=q('[data-retry]');if(rt)rt.onclick=()=>{qq('.fixsol').forEach(x=>x.remove());
@@ -784,7 +797,7 @@ function vListen(el){const c=CH(S.ch);
  $('#lis').innerHTML=c.listen.map(L=>`<div>${trackHTML(L,c.n)}</div>`).join('');
  c.listen.forEach((L,i)=>wireTrack($('#lis').children[i],L,c.n));
  $('#dict').innerHTML=c.dict.map((d,i)=>`<div class="q"><div class="row">${spk(`${c.n}|d|${i}`,d,1)}<input type="text" data-di="${i}" style="flex:1 1 220px" autocomplete="off" spellcheck="false" aria-label="Sentence ${i+1}"><button class="btn sea" data-dc="${i}">Check</button></div><div class="diff" data-dd="${i}"></div></div>`).join('');
- $$('[data-dc]').forEach(b=>b.onclick=()=>{const i=+b.dataset.dc,val=$(`[data-di="${i}"]`).value.trim(),ok=val===c.dict[i];$(`[data-dd="${i}"]`).innerHTML=diff(val,c.dict[i]);rec('diktat',ok);act('listen');
+ $$('[data-dc]').forEach(b=>b.onclick=()=>{const i=+b.dataset.dc,val=$(`[data-di="${i}"]`).value.trim(),g=grade(val,[c.dict[i]]),ok=g.r==='ok';$(`[data-dd="${i}"]`).innerHTML=diff(val,c.dict[i])+(g.r==='near'?`<div class="small" style="background:var(--warnbg);border-radius:8px;padding:4px 8px;margin-top:4px">Almost: ${esc(g.why)}</div>`:'');rec('diktat',ok);act('listen');
   const mk=`dict:${c.n}:${i}`;if(ok)solveMist(mk);else addMist({key:mk,k:'dict',ch:c.n,tag:'diktat',q:'Dictation',your:val||'–',right:[c.dict[i]],au:`${c.n}|d|${i}`,rule:'Check capital letters on nouns, umlauts (ä ö ü), ß and verb endings.',ruleFa:'به حرف کلان در اول نام‌ها، به اوملاوت‌ها، به ß و به آخر فعل‌ها دقت کنید.'});save()})}
 function diff(a,b){const n=a.length,m=b.length;const d=Array.from({length:n+1},()=>new Array(m+1).fill(0));for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)d[i][j]=a[i]===b[j]?d[i+1][j+1]+1:Math.max(d[i+1][j],d[i][j+1]);
  let i=0,j=0,o='';while(i<n&&j<m){if(a[i]===b[j]){o+=esc(a[i]);i++;j++}else if(d[i+1][j]>=d[i][j+1]){o+=`<span class="x">${esc(a[i])}</span>`;i++}else{o+=`<span class="m">${esc(b[j])}</span>`;j++}}

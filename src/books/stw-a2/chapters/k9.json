@@ -2390,16 +2390,16 @@
    "h": "Hören Sie und wählen Sie.",
    "en": "Listen and choose.",
    "fa": "گوش کنید و گزینهٔ درست را انتخاب کنید.",
-   "rule": "Bei ZDF, SMS … liegt der Akzent auf dem letzten Buchstaben.",
-   "ruleFa": "در ZDF، SMS … تکیه روی آخرین حرف است.",
+   "rule": "Bei ZDF, VHS … liegt der Akzent auf dem letzten Buchstaben.",
+   "ruleFa": "در ZDF، VHS … تکیه روی آخرین حرف است.",
    "type": "choice",
    "say": [
     [
      "T",
-     "ZDF. ARD. SMS. BMW. USA."
+     "ZDF. ARD. VHS. BMW. USA."
     ]
    ],
-   "text": "ZDF: [Z|D|F*]\nARD: [A|R|D*]\nSMS: [S|M|S*]\nBMW: [B|M|W*]\nUSA: [U|S|A*]",
+   "text": "ZDF: [Z|D|F*]\nARD: [A|R|D*]\nVHS: [V|H|S*]\nBMW: [B|M|W*]\nUSA: [U|S|A*]",
    "lines": true
   },
   {
