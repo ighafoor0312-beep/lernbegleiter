@@ -266,7 +266,7 @@ for (const n of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) test(`Arbeitsbuch tab: 
     else if (e.type !== "repeat") await box.locator('[data-x="sol"]').click();
     await box.locator('[data-x="chk"]').click();
     const r = await box.locator(".result").textContent();
-    if (!/100%/.test(r)) bad.push(`${e.id}: ${r}`);
+    if (!(e.type === "repeat" ? /Practised/ : /100%/).test(r)) bad.push(`${e.id}: ${r}`);
   }
   expect(bad).toEqual([]);
   expect(errors).toEqual([]);
@@ -291,7 +291,7 @@ for (const n of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) test(`Arbeitsbuch tab: 
     else if (e.type !== "repeat") await box.locator('[data-x="sol"]').click();
     await box.locator('[data-x="chk"]').click();
     const r = await box.locator(".result").textContent();
-    if (!/100%/.test(r)) bad.push(`${e.id}: ${r}`);
+    if (!(e.type === "repeat" ? /Practised/ : /100%/).test(r)) bad.push(`${e.id}: ${r}`);
   }
   expect(bad).toEqual([]);
   expect(errors).toEqual([]);
@@ -308,4 +308,30 @@ test("choosing a book works even when the link names another book (?b=)", async 
   await expect(page.locator("#bkpick")).toContainText("Starten wir! A2");
   await expect(page.locator("#chsel option").first()).toContainText("Lektion 1");
   expect(await page.evaluate(() => NW.book.id)).toBe("stw-a2");
+});
+
+test("whole-book word list can show more than 300 words", async ({ page }) => {
+  const errors = await open(page, { hash: "woerter" });
+  await page.locator('[data-sc="book"]').click();
+  await expect(page.locator("#vgrid .vc")).toHaveCount(300);
+  await page.locator("#vmore").click();
+  expect(await page.locator("#vgrid .vc").count()).toBeGreaterThan(300);
+  expect(errors).toEqual([]);
+});
+
+test("after a wrong check, 'try the wrong ones again' clears only the wrong answers", async ({ page }) => {
+  const errors = await open(page, { hash: "uebungen", state: { ch: 1 } });
+  const id = await page.evaluate(() => NW.ch[1].exercises.find(e => e.type === "gap").id);
+  await page.locator(`#exnav [data-e="${id}"]`).click();
+  const box = page.locator("#exbox");
+  await box.locator('[data-x="sol"]').click();
+  await box.locator(".gap").first().fill("xyz");
+  await box.locator('[data-x="chk"]').click();
+  await expect(box.locator("[data-retry]")).toBeVisible();
+  await box.locator("[data-retry]").click();
+  await expect(box.locator(".gap").first()).toHaveValue("");
+  expect(await box.locator(".gap").nth(1).inputValue()).not.toBe("");
+  await expect(box.locator(".fixsol")).toHaveCount(0);
+  await expect(box.locator(".rulebox")).toBeHidden();
+  expect(errors).toEqual([]);
 });
