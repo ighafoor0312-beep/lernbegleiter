@@ -307,6 +307,7 @@ main:focus{outline:none}
 .tm.u{background:var(--sea2);align-self:flex-end;white-space:pre-wrap}.tm.m{background:var(--sand);align-self:flex-start}.tm.e{background:var(--badbg);color:var(--bad);align-self:flex-start}
 .tm .tools{display:flex;gap:6px;margin-top:6px}
 .mic.on{background:var(--red)!important;color:#fff}
+#tmic.on{background:var(--sun)!important;color:#10232b;box-shadow:0 0 0 3px #ffc53155}
 input[type=checkbox]{width:22px;height:22px;accent-color:var(--sea);flex:none;margin:0}
 label.row,label.chip{min-height:40px;cursor:pointer}
 .bookbtn{border:0;border-radius:99px;background:#0b4c60;color:#fff;font-weight:700;padding:6px 14px;min-height:36px;flex:none}.bookbtn.on{background:var(--sun);color:#10232b}
@@ -412,7 +413,7 @@ details.tools{margin:26px 0 8px}details.tools>summary{cursor:pointer;font-size:1
 <footer><div class="wrap" style="padding-block:22px"><span id="foot"></span></div></footer>
 <div class="toast" id="toast"></div>
 <script>window.NW={ch:{},add(d){this.ch[d.n]=d}};</script>
-<script src="books.js?v=6f1ab2cc51"></script>
+<script src="books.js?v=d7ccc3dc62"></script>
 <script>(function(){var q=new URLSearchParams(location.search).get('b'),id=q;try{id=q||localStorage.getItem('lb-book')}catch(e){}
 var b=NW.books.find(function(x){return x.id===id});if(!b){NW.pick=true;b=NW.books.find(function(x){return x.def})||NW.books[0]}
 else{try{localStorage.setItem('lb-book',b.id)}catch(e){}}
@@ -424,7 +425,8 @@ const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const SPK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
 const PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>';
-const COL=['#0e5f78','#c2410c','#7c3aed','#0f766e','#2f7d32','#1d4ed8','#be185d','#0369a1','#9333ea','#b45309','#475569','#a16207'];
+// one colour for every lesson (Lektion 1 teal)
+const COL=Array(12).fill('#0e5f78');
 const TAGN={wortschatz:'Vocabulary',artikel:'Articles der/die/das',lesen:'Reading',hoeren:'Listening',schreiben:'Writing',sprechen:'Speaking',verbpos:'Verb position',konnektor:'Connectors',modal:'Modal verbs',praeteritum:'Präteritum',perfekt:'Perfekt',plusquamperfekt:'Plusquamperfekt','zu-inf':'Infinitive with zu',wortbildung:'Word formation',relativ:'Relative clauses',konjunktiv2:'Konjunktiv II',passiv:'Passive',adjektiv:'Adjective endings',praeposition:'Prepositions',pronomen:'Pronouns',futur:'Futur I','n-dekl':'n-declension',komparativ:'Comparison',partizip:'Participles',reflexiv:'Reflexive verbs',temporal:'Time clauses',final:'Purpose (damit, um…zu)',kausal:'Reasons',indirekt:'Indirect questions',praesens:'Present tense',negation:'Negation (nicht/kein)',imperativ:'Imperative',possessiv:'Possessive articles',kasus:'Cases (Akk./Dat.)',fragen:'Questions',zahlen:'Numbers, time, dates',trennbar:'Separable verbs',other:'Other',diktat:'Dictation',aussprache:'Pronunciation'};
 
 /* ---------- state ---------- */
@@ -944,7 +946,7 @@ function vTutor(el){const url=tUrl();const c=CH(S.ch);const SR=window.SpeechReco
  <div class="card"><div class="tchat" id="tlog" aria-live="polite"></div>
   ${TSUG[tMode].length&&!TUT[tMode].length?`<div class="chips" style="margin-top:10px">${TSUG[tMode].map((x,i)=>`<button class="chip" data-sg="${i}">${esc(x)}</button>`).join('')}</div>`:''}
   <div class="row" style="margin-top:10px;align-items:flex-end"><textarea id="tin" style="flex:1 1 260px;min-height:${tMode==='write'?180:70}px" aria-label="Your message" placeholder="${tMode==='write'?'Paste or write your German text here…':tMode==='chat'?'Schreib auf Deutsch…':'Ask anything about German…'}"></textarea>
-  <div style="display:flex;flex-direction:column;gap:6px">${SR?`<button class="btn mic" id="tmic" aria-label="Speak">🎤 Speak</button>`:''}<button class="btn pri" id="tsend">Send</button></div></div>
+  <div style="display:flex;flex-direction:column;gap:6px">${SR?`<button class="btn pri" id="tmic" aria-label="Speak">Speak</button>`:''}<button class="btn pri" id="tsend">Send</button></div></div>
   <p class="mute small" style="margin-bottom:0">Answers come from Google Gemini and can contain mistakes. Check important things with your book or teacher. Don't type personal information (name, address, phone). ${SR?'Voice input uses your browser’s speech recognition, which may send audio to Google.':'Voice input is not supported in this browser (it works in Chrome).'}<span id="trem"></span></p></div></div></div>`;
  const log=$('#tlog');const draw=()=>{const h=TUT[tMode];log.innerHTML=(h.length?h.map((m,i)=>m.role==='user'?`<div class="tm u">${esc(m.text)}</div>`:m.err?`<div class="tm e">${esc(m.text)}${i===h.length-1?` <button class="btn ghost" data-rt="1" style="min-height:36px;margin-inline-start:6px">Try again</button>`:''}</div>`:`<div class="tm m">${md(m.text)}<div class="tools">${spk('t|0|0',m.text.split('✏️')[0])}<button class="btn ghost" data-cp="${i}" style="min-height:36px;padding:4px 10px">Copy</button></div></div>`).join(''):`<div class="mute" style="margin:auto;text-align:center">${tMode==='chat'?'Start a conversation in German. The tutor answers and corrects your mistakes.':tMode==='write'?'Paste a text you wrote (e.g. from Schreiben) to get corrections and scores.':`Ask anything: grammar, words, the ${B.level} exam, life in Germany.`}</div>`)+(tBusy?'<div class="tm m mute">…</div>':'');log.scrollTop=log.scrollHeight;
   const rt=$('[data-rt]',log);if(rt)rt.onclick=()=>{TUT[tMode].pop();post()};
@@ -966,7 +968,7 @@ function vTutor(el){const url=tUrl();const c=CH(S.ch);const SR=window.SpeechReco
  $('#tsend').onclick=send;inp.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&tMode!=='write'){e.preventDefault();send()}};
  const mic=$('#tmic');if(mic&&SR){let rec=null;mic.onclick=()=>{if(rec){rec.stop();return}try{rec=new SR();rec.lang=tMode==='ask'&&S.lang==='fa'?'fa-AF':'de-DE';rec.interimResults=false;rec.maxAlternatives=1;
    rec.onresult=ev=>{const t=ev.results[0][0].transcript;inp.value=(inp.value?inp.value+' ':'')+t};rec.onerror=ev=>toast(ev.error==='not-allowed'?'Microphone access was blocked':'Speech recognition error: '+ev.error);
-   rec.onend=()=>{rec=null;mic.classList.remove('on');mic.textContent='🎤 Speak';if(tMode==='chat'&&inp.value.trim())send()};rec.start();mic.classList.add('on');mic.textContent='■ Stop'}catch(e){toast('Speech recognition is not available here');rec=null}}}}
+   rec.onend=()=>{rec=null;mic.classList.remove('on');mic.textContent='Speak';if(tMode==='chat'&&inp.value.trim())send()};rec.start();mic.classList.add('on');mic.textContent='■ Stop'}catch(e){toast('Speech recognition is not available here');rec=null}}}}
 function askTutor(mode,text){tMode=mode;tDraft=text;tSave();go('tutor')}
 
 /* ---------- writing rubric ---------- */
