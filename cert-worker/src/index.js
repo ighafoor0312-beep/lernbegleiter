@@ -130,7 +130,7 @@ async function syncGet(req, code, env, h) {
 }
 
 // Shape checks for saved progress, so malformed or edited data cannot break teacher reports or the certificate check.
-const OBJ_FIELDS = ["st", "rc", "rd", "dg", "rub", "box", "due", "lapse", "star", "ex", "tags", "log", "min", "can", "draft", "lastEx", "lis", "rev"];
+const OBJ_FIELDS = ["st", "rc", "rd", "dg", "rub", "box", "due", "lapse", "star", "ex", "tags", "log", "min", "can", "draft", "lastEx", "lis", "rev", "wr", "gv"];
 const SCORE_FIELDS = ["ex", "lis", "rd"], MAX_KEYS = 20000, MAX_LIST = 2000;
 const isObj = o => o !== null && typeof o === "object" && !Array.isArray(o);
 function badProgress(st) {
@@ -144,6 +144,16 @@ function badProgress(st) {
   for (const f of ["box", "st", "min"]) for (const v of Object.values(st[f] || {}))
     if (v != null && !(typeof v === "number" && Number.isFinite(v) && v >= 0 && v <= 100000)) return f + " value";
   for (const f of ["mist", "exam"]) if (f in st && st[f] != null && (!Array.isArray(st[f]) || st[f].length > MAX_LIST)) return f;
+  const num = (v, max) => typeof v === "number" && Number.isFinite(v) && v >= 0 && v <= max;
+  for (const f of ["dg", "wr"]) for (const v of Object.values(st[f] || {})) if (v != null && !num(v, 100)) return f + " value";
+  for (const v of Object.values(st.rc || {}))   // review dates per word
+    if (!Array.isArray(v) || v.length > 400 || v.some(d => typeof d !== "string" || d.length > 30)) return "rc";
+  for (const v of Object.values(st.log || {}))  // study log: one entry per day
+    if (!(isObj(v) || typeof v === "number" || typeof v === "boolean") || (isObj(v) && Object.values(v).some(x => !num(x, 1e6)))) return "log";
+  for (const v of Object.values(st.tags || {}))  // grammar tags: answers and correct answers
+    if (!isObj(v) || !num(v.n, 1e7) || !num(v.ok, 1e7) || v.ok > v.n || (v.h != null && (!Array.isArray(v.h) || v.h.length > 200))) return "tags";
+  for (const e of st.exam || [])  // mock exams: [points, max] per part
+    if (!isObj(e) || (e.parts != null && (!isObj(e.parts) || Object.values(e.parts).some(x => !Array.isArray(x) || x.length !== 2 || !num(x[0], 1e4) || !num(x[1], 1e4) || x[0] > x[1])))) return "exam";
   return null;
 }
 async function syncPut(req, code, env, h) {
@@ -163,6 +173,27 @@ async function syncPut(req, code, env, h) {
   return json({ v: row.v, books: JSON.parse(row.data), updated: row.updated }, 409, h);
 }
 
+// One lesson's learning-path progress, the same 7 steps as steps() in the app (each 0..1).
+function lessonSteps(info, st, n) {
+  const fr = (a, b) => b ? Math.min(1, a / b) : 0, ex = st.ex || {}, sc = id => +ex[id] || 0;
+  const box = st.box || {}, s3 = st.st || {}, rc = st.rc || {}, lis = st.lis || {}, rd = st.rd || {};
+  const stage = id => { const s = +s3[id] || 0; if (s >= 3) { const d = Array.isArray(rc[id]) ? rc[id] : []; if (d.length >= 2 && (new Date(d[d.length - 1]) - new Date(d[0])) / 864e5 >= 3) return 4; if ((+box[id] || 0) >= 5) return 4; } return s; };
+  const P = info.path[n], nv = info.vocabBy[n] || 0, pre = n + "-";
+  let known = 0; for (let i = 0; i < nv; i++) if (stage(pre + i) >= 3) known++;
+  const L = info.lis.filter(id => id.startsWith(pre)), R = info.rd.filter(id => id.startsWith(pre));
+  const wr = (st.wr || {})[n], dg = (st.dg || {})[n];
+  return [
+    fr(known, nv * 0.6),
+    P.gx.length ? fr(P.gx.filter(id => sc(id) >= 70).length, P.gx.length) : ((st.gv || {})[n] ? 1 : 0),
+    fr(P.kb.filter(id => sc(id) >= 70).length, P.kb.length * 0.8),
+    fr(L.filter(id => (+lis[id] || 0) >= 60).length, L.length),
+    fr(R.filter(id => (+rd[id] || 0) >= 60).length, R.length),
+    wr != null ? Math.min(1, +wr / 0.6 || 0) : 0,
+    dg != null ? Math.min(1, +dg / 60 || 0) : 0,
+  ];
+}
+const lessonDone = (info, st, n) => lessonSteps(info, st, n).every(x => x >= 1);
+
 // Server-side eligibility: computed from the progress saved under the learner's personal code,
 // with the same rules as certReqs() in the app. The client's own numbers are not trusted.
 function checkProgress(info, st) {
@@ -173,7 +204,9 @@ function checkProgress(info, st) {
   const exams = (st && Array.isArray(st.exam) ? st.exam : []).filter(e => e && e.parts && e.parts.Lesen && e.parts["Hören"])
     .map(e => Math.round((e.parts.Lesen[0] / e.parts.Lesen[1] + e.parts["Hören"][0] / e.parts["Hören"][1]) / 2 * 100)).filter(Number.isFinite);
   const best = exams.length ? Math.max(...exams) : null;
+  const ns = Object.keys(info.path), lessons = ns.filter(n => lessonDone(info, st || {}, n)).length;
   const R = [
+    ["Lessons", lessons >= ns.length, `${lessons} / ${ns.length} lessons completed`],
     ["Vocabulary", seen >= info.vocab * 0.9, `${seen} / ${info.vocab} words practised`],
     ["Exercises", done.length >= info.ex.length && avg >= 60, `${done.length} / ${info.ex.length} exercises, ${Math.round(avg)}% average`],
     ["Listening", info.lis.every(id => (lis[id] || 0) >= 60), `${info.lis.filter(id => (lis[id] || 0) >= 60).length} / ${info.lis.length} listening tasks`],
@@ -304,15 +337,15 @@ const PARTS = ["ex", "words", "lis", "rd"];
 function hwProgress(info, hw, st) {
   st = st || {};
   const pre = hw.lesson + "-", has = (o, k) => o && Object.prototype.hasOwnProperty.call(o, k);
-  const out = {};
+  const out = {}; let pass = null;   // exercises scored 60%+ ("passed"), besides done
   for (const p of hw.parts) {
-    if (p === "ex") { const L = info.ex.filter(id => id.startsWith(pre)); out.ex = [L.filter(id => typeof (st.ex || {})[id] === "number").length, L.length]; }
+    if (p === "ex") { const L = info.ex.filter(id => id.startsWith(pre)), E = st.ex || {}; out.ex = [L.filter(id => typeof E[id] === "number").length, L.length]; pass = L.filter(id => typeof E[id] === "number" && E[id] >= 60).length; }
     if (p === "words") { const n = info.vocabBy[hw.lesson] || 0; let d = 0; for (let i = 0; i < n; i++) if (has(st.box, pre + i)) d++; out.words = [d, n]; }
     if (p === "lis") { const L = info.lis.filter(id => id.startsWith(pre)); out.lis = [L.filter(id => ((st.lis || {})[id] || 0) >= 60).length, L.length]; }
     if (p === "rd") { const L = info.rd.filter(id => id.startsWith(pre)); out.rd = [L.filter(id => ((st.rd || {})[id] || 0) >= 60).length, L.length]; }
   }
   const v = Object.values(out), done = v.reduce((a, x) => a + x[0], 0), tot = v.reduce((a, x) => a + x[1], 0);
-  return { parts: out, pct: tot ? Math.round(done / tot * 100) : 0 };
+  return { parts: out, pct: tot ? Math.round(done / tot * 100) : 0, ...(pass != null ? { exPass: pass } : {}) };
 }
 const hwRow = r => ({ id: r.id, book: r.book, lesson: r.lesson, parts: JSON.parse(r.parts), note: r.note || "", due: r.due, created: r.created });
 const realDate = d => { const t = new Date(d + "T00:00:00Z"); return !isNaN(t) && t.toISOString().slice(0, 10) === d; };

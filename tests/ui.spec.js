@@ -784,7 +784,7 @@ async function mockClasses(page, db) {
         { mid: "m1", name: "Sara K.", joined: 1, synced: Date.now(), books: { "stw-a2": { lessonsTouched: 3, lessonsTotal: 12, words: 120, mastered: 40, vocab: 1006, exDone: 80, exTotal: 950, avg: 84, lis: 5, lisTotal: 36, rd: 2, rdTotal: 24, days7: 4, min7: 95, weak: [{ tag: "dativ", pct: 41, n: 22 }], exam: 72, exams: [{ d: "2026-12-10", p: 72 }], cert: null, mistakes: 6 } } },
         { mid: "m2", name: "Omid R.", joined: 1, synced: Date.now() - 10 * 864e5, books: {} }],
         homework: [{ id: "HW-1", book: "stw-a2", lesson: 3, parts: ["ex", "words"], note: "Bring questions", due: "2026-01-05", created: 1, title: "Familie und Freunde",
-          students: { m1: { pct: 100, parts: { ex: [73, 73], words: [58, 58] } }, m2: { pct: 20, parts: { ex: [10, 73], words: [5, 58] } } } }] });
+          students: { m1: { pct: 100, parts: { ex: [73, 73], words: [58, 58] } }, m2: { pct: 20, parts: { ex: [10, 73], words: [5, 58] }, exPass: 4 } } }] });
     }
     return send(404, {});
   });
@@ -912,6 +912,7 @@ test("homework: teacher sets homework and sees who is done", async ({ page }) =>
   await expect(page.locator(".hw")).toContainText("1 late");
   await page.locator('[data-hwo="HW-1"]').click();
   await expect(page.locator(".hwr").first()).toContainText("Omid R.");          // least done first
+  await expect(page.locator(".hwr").first()).toContainText("Exercises 10/73 (4 passed)");
   await page.locator(".hwnew summary").click();
   await page.locator("#hwl").selectOption("4");
   await page.locator('.hwparts input[value="lis"]').check();

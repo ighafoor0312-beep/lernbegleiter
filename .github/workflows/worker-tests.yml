@@ -1,0 +1,17 @@
+name: Worker tests
+on:
+  push:
+    branches: [main]
+    paths: ["cert-worker/**", "package.json", ".github/workflows/worker-tests.yml"]
+  pull_request:
+    paths: ["cert-worker/**"]
+jobs:
+  api:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run test:worker
