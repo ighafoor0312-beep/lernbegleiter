@@ -774,7 +774,7 @@ async function mockClasses(page, db) {
     if (p.startsWith("/sync/")) { if (req.method() === "GET") return send(200, { v: db.v, books: db.books || {} }); const b = body(); db.v++; db.books = b.books; return send(200, { v: db.v }); }
     if (p === "/class/join") { const b = body(); if (b.class !== "KL-AB23") return send(404, { error: "Class not found" }); db.member = b; return send(200, { id: "KL-AB23", name: "A2 Abendkurs", display: b.name }); }
     if (p === "/class/leave") { db.member = null; return send(200, { ok: true }); }
-    if (p === "/class/KL-AB23/homework") return send(200, { homework: db.hw || [] });
+    if (p === "/class/KL-AB23/homework") { if (req.method() !== "POST" || !(body() || {}).code) return send(401, {}); db.hwCode = body().code; return send(200, { homework: db.hw || [] }); }
     if (p === "/t/classes/KL-AB23/homework") { if (req.headers()["authorization"] !== "Bearer good-key") return send(401, {}); db.newHw = body(); return send(201, { id: "HW-NEW", ...db.newHw }); }
     if (p.startsWith("/t/")) {
       if (req.headers()["authorization"] !== "Bearer good-key") return send(401, { error: "Teacher key needed" });
@@ -854,9 +854,12 @@ test("homework: students see it on Start with progress, and Start opens the less
     localStorage.setItem("lb-onb", "1"); localStorage.setItem("lb-book", "stw-a2");
     localStorage.setItem("lb-class", JSON.stringify({ id: "KL-AB23", name: "A2 Abendkurs", display: "Sara" }));
     localStorage.setItem("stwa2-v1", JSON.stringify({ box: { "3-0": 1, "3-1": 2 } }));
+    localStorage.setItem("lb-sync", JSON.stringify({ code: "LB-AAAA-BBBB", v: 1 }));
   });
   await page.goto("/#start");
   await expect(page.locator(".hwc")).toContainText("Homework");
+  expect(db.hwCode).toBe("LB-AAAA-BBBB");                                      // fetched with the personal code
+  await expect(page.locator(".hwc")).toContainText("Status unavailable");       // other book, never opened
   await expect(page.locator(".hwc")).toContainText("Words 2/");
   await expect(page.locator(".hwc")).toContainText("Bring questions");
   await expect(page.locator(".hwc")).toContainText("Starten wir! A1");          // other book
@@ -864,6 +867,38 @@ test("homework: students see it on Start with progress, and Start opens the less
   await page.locator('[data-hwgo="HW-1"]').click();
   await expect(page).toHaveURL(/#uebungen/);
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem("stwa2-v1")).ch)).toBe(3);
+});
+
+test("homework: finished homework from another book stays marked done", async ({ page }) => {
+  const db = { hw: [{ id: "HW-2", book: "stw-a1", lesson: 5, parts: ["lis"], note: "", due: "2000-01-01", created: 2 }] };
+  await mockClasses(page, db);
+  await page.addInitScript(() => {
+    localStorage.setItem("lb-onb", "1"); localStorage.setItem("lb-book", "stw-a2");
+    localStorage.setItem("lb-class", JSON.stringify({ id: "KL-AB23", name: "A2 Abendkurs", display: "Sara" }));
+    localStorage.setItem("lb-sync", JSON.stringify({ code: "LB-AAAA-BBBB", v: 1 }));
+    localStorage.setItem("lb-hwc", JSON.stringify({ "HW-2": { parts: { lis: [3, 3] }, pct: 100, at: 1 } }));   // saved while A1 was open
+  });
+  await page.goto("/#start");
+  await expect(page.locator(".hwc")).toContainText("all done");
+  await expect(page.locator(".hwc")).toContainText("Listening 3/3");
+  await expect(page.locator("[data-hwbook]")).toHaveCount(0);
+});
+
+test("homework: due labels use calendar days, whatever the time of day", async ({ page }) => {
+  const day = o => { const x = new Date(); x.setDate(x.getDate() + o); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
+  const db = { hw: [0, 1, -1].map((o, i) => ({ id: "HW-" + i, book: "stw-a2", lesson: 3 + i, parts: ["lis"], note: "", due: day(o), created: i })) };
+  await mockClasses(page, db);
+  await page.addInitScript(() => {
+    localStorage.setItem("lb-onb", "1"); localStorage.setItem("lb-book", "stw-a2");
+    localStorage.setItem("lb-class", JSON.stringify({ id: "KL-AB23", name: "A2 Abendkurs", display: "Sara" }));
+    localStorage.setItem("lb-sync", JSON.stringify({ code: "LB-AAAA-BBBB", v: 1 }));
+  });
+  await page.goto("/#start");
+  const items = page.locator(".hwi");
+  await expect(items).toHaveCount(3);
+  await expect(page.locator(".hwc")).toContainText("1 day late");
+  await expect(page.locator(".hwc")).toContainText("due today");
+  await expect(page.locator(".hwc")).toContainText("due tomorrow");
 });
 
 test("homework: teacher sets homework and sees who is done", async ({ page }) => {

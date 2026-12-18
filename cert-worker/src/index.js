@@ -129,6 +129,23 @@ async function syncGet(req, code, env, h) {
   return json({ v: row.v, books: JSON.parse(row.data), updated: row.updated }, 200, h);
 }
 
+// Shape checks for saved progress, so malformed or edited data cannot break teacher reports or the certificate check.
+const OBJ_FIELDS = ["st", "rc", "rd", "dg", "rub", "box", "due", "lapse", "star", "ex", "tags", "log", "min", "can", "draft", "lastEx", "lis", "rev"];
+const SCORE_FIELDS = ["ex", "lis", "rd"], MAX_KEYS = 20000, MAX_LIST = 2000;
+const isObj = o => o !== null && typeof o === "object" && !Array.isArray(o);
+function badProgress(st) {
+  if (!isObj(st)) return "book";
+  for (const f of OBJ_FIELDS) if (f in st && st[f] != null) {
+    if (!isObj(st[f])) return f;
+    if (Object.keys(st[f]).length > MAX_KEYS) return f + " too large";
+  }
+  for (const f of SCORE_FIELDS) for (const v of Object.values(st[f] || {}))
+    if (v != null && !(typeof v === "number" && Number.isFinite(v) && v >= 0 && v <= 100)) return f + " score";
+  for (const f of ["box", "st", "min"]) for (const v of Object.values(st[f] || {}))
+    if (v != null && !(typeof v === "number" && Number.isFinite(v) && v >= 0 && v <= 100000)) return f + " value";
+  for (const f of ["mist", "exam"]) if (f in st && st[f] != null && (!Array.isArray(st[f]) || st[f].length > MAX_LIST)) return f;
+  return null;
+}
 async function syncPut(req, code, env, h) {
   const len = +(req.headers.get("Content-Length") || 0);
   if (len > MAX_BYTES) return json({ error: "Progress too large" }, 413, h);
@@ -137,6 +154,7 @@ async function syncPut(req, code, env, h) {
   let b; try { b = JSON.parse(text); } catch { return json({ error: "Invalid JSON" }, 400, h); }
   if (!b || typeof b.books !== "object" || Array.isArray(b.books) || !Number.isInteger(b.base)) return json({ error: "Invalid body" }, 400, h);
   for (const k of Object.keys(b.books)) if (!/^[a-z0-9]{2,12}$/.test(k) || typeof b.books[k] !== "object") return json({ error: "Invalid book" }, 400, h);
+  for (const k of Object.keys(b.books)) { const bad = badProgress(b.books[k]); if (bad) return json({ error: "Invalid progress: " + bad }, 400, h); }
   const now = Date.now();
   const r = await env.DB.prepare("UPDATE sync SET v = v + 1, data = ?, updated = ? WHERE code = ? AND v = ?").bind(JSON.stringify(b.books), now, code, b.base).run();
   if (r.meta.changes) return json({ v: b.base + 1, updated: now }, 200, h);
@@ -170,6 +188,7 @@ async function sha(s) { const d = await crypto.subtle.digest("SHA-256", new Text
 
 // ---- Classes and the teacher panel ----
 // Students:  GET /class/<id> (class name) · POST /class/join {class, code, name} · POST /class/leave {class, code}
+//            POST /class/<id>/homework {code} (members only)
 // Teacher (Authorization: Bearer TEACHER_TOKEN):
 //   GET /t/classes · POST /t/classes {name} · GET /t/classes/<id> (students with progress summaries)
 //   POST /t/classes/<id>/remove {mid}
@@ -188,14 +207,15 @@ function summarize(info, st) {
     if ((d.length >= 2 && (new Date(d[d.length - 1]) - new Date(d[0])) / 864e5 >= 3) || (box[id] || 0) >= 5) mastered++;
   }
   const done = info.ex.filter(id => typeof ex[id] === "number");
-  const avg = done.length ? Math.round(done.reduce((a, id) => a + ex[id], 0) / done.length) : null;
+  const avg = done.length ? Math.round(done.reduce((a, id) => a + Math.max(0, Math.min(100, ex[id])), 0) / done.length) : null;
   const log = st.log || {}, min = st.min || {};
   const today = new Date(); let days7 = 0, min7 = 0;
   for (let i = 0; i < 7; i++) { const d = new Date(today); d.setUTCDate(d.getUTCDate() - i); const k = dkey(d); if (log[k]) days7++; min7 += +min[k] || 0; }
   const lastDay = Object.keys(log).sort().pop() || null;
   const tags = Object.entries(st.tags || {}).filter(([, t]) => t && t.n >= 4).map(([k, t]) => ({ tag: k, pct: Math.round(t.ok / t.n * 100), n: t.n })).sort((a, b) => a.pct - b.pct).slice(0, 3);
   const exams = (Array.isArray(st.exam) ? st.exam : []).filter(e => e && e.parts && e.parts.Lesen && e.parts["Hören"])
-    .map(e => ({ d: e.d, p: Math.round((e.parts.Lesen[0] / e.parts.Lesen[1] + e.parts["Hören"][0] / e.parts["Hören"][1]) / 2 * 100) }));
+    .map(e => ({ d: e.d, p: Math.round((e.parts.Lesen[0] / e.parts.Lesen[1] + e.parts["Hören"][0] / e.parts["Hören"][1]) / 2 * 100) }))
+    .filter(e => Number.isFinite(e.p) && e.p >= 0 && e.p <= 100);
   const lessons = new Set([...Object.keys(ex), ...Object.keys(box)].map(k => k.split("-")[0])).size;
   return {
     lessonsTouched: lessons, lessonsTotal: info.lessons,
@@ -295,8 +315,14 @@ function hwProgress(info, hw, st) {
   return { parts: out, pct: tot ? Math.round(done / tot * 100) : 0 };
 }
 const hwRow = r => ({ id: r.id, book: r.book, lesson: r.lesson, parts: JSON.parse(r.parts), note: r.note || "", due: r.due, created: r.created });
-async function classHomework(id, env, h) {
+const realDate = d => { const t = new Date(d + "T00:00:00Z"); return !isNaN(t) && t.toISOString().slice(0, 10) === d; };
+async function classHomework(req, id, env, h) {
   if (!CLASS_RE.test(id)) return json({ error: "Class not found" }, 404, h);
+  let b; try { b = await req.json(); } catch { return json({ error: "Invalid JSON" }, 400, h); }
+  const code = String(b.code || "").toUpperCase();
+  if (!CODE_RE.test(code)) return json({ error: "A personal code is needed." }, 401, h);
+  const mem = await env.DB.prepare("SELECT 1 FROM members WHERE class_id = ? AND code = ?").bind(id, code).first();
+  if (!mem) return json({ error: "Not a member of this class" }, 403, h);
   const r = await env.DB.prepare("SELECT * FROM homework WHERE class_id = ? ORDER BY due, created").bind(id).all();
   return json({ homework: r.results.map(hwRow) }, 200, h);
 }
@@ -310,7 +336,7 @@ async function tHomework(req, id, env, h) {
   if (!key) return json({ error: "Choose a book" }, 400, h);
   if (!(lesson >= 1 && lesson <= BOOKINFO[key].lessons)) return json({ error: "Choose a lesson" }, 400, h);
   if (!parts.length) return json({ error: "Choose at least one part" }, 400, h);
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(due)) return json({ error: "Choose a due date" }, 400, h);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(due) || !realDate(due)) return json({ error: "Choose a due date" }, 400, h);
   const hid = "HW-" + randomCode(6);
   await env.DB.prepare("INSERT INTO homework (id, class_id, book, lesson, parts, note, due, created) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
     .bind(hid, id, b.book, lesson, JSON.stringify(parts), note, due, Date.now()).run();
@@ -345,7 +371,7 @@ export default {
       if (req.method === "POST" && p === "/class/join") return await classJoin(req, env, h);
       if (req.method === "POST" && p === "/class/leave") return await classLeave(req, env, h);
       m = p.match(/^\/class\/([A-Za-z0-9-]+)\/homework$/);
-      if (req.method === "GET" && m) return await classHomework(m[1].toUpperCase(), env, h);
+      if (req.method === "POST" && m) return await classHomework(req, m[1].toUpperCase(), env, h);
       m = p.match(/^\/class\/([A-Za-z0-9-]+)$/);
       if (req.method === "GET" && m) return await classGet(m[1].toUpperCase(), env, h);
       if (p.startsWith("/t/")) {
