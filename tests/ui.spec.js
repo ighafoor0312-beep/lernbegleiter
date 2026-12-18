@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
 
 const ROUTES = ["start","woerter","karten","grammatik","uebungen","hoeren","lesen","schreiben","sprechen","dialog","tutor","satzlabor","aussprache","pruefung","fehlerbuch","fortschritt","persisch"];
 
@@ -499,4 +500,113 @@ test("a gap with only a capital-letter slip is marked 'almost' with the reason",
   await expect(box.locator(".gap.near")).toHaveCount(1);
   await expect(box.locator(".result")).toContainText("Check the capital letters");
   expect(errors).toEqual([]);
+});
+
+// Solve one exercise the way a learner would: from its data, without "Show solution".
+async function solveLikeLearner(box, e, skip = -1) {
+  const exact = s => new RegExp(`^${s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`);
+  if (e.type === "gap") { const a = [...e.text.matchAll(/\{([^}]+)\}/g)].map(m => m[1].split("/")[0]); for (let i = 0; i < a.length; i++) if (i !== skip) await box.locator(".gap").nth(i).fill(a[i]); }
+  else if (e.type === "choice") { const a = [...e.text.matchAll(/\[([^\]]+)\]/g)].map(m => m[1].split("|").find(o => o.endsWith("*")).slice(0, -1)); for (let i = 0; i < a.length; i++) if (i !== skip) await box.locator(".opt").nth(i).locator("button").filter({ hasText: exact(a[i]) }).first().click(); }
+  else if (e.type === "match") { for (let i = 0; i < e.pairs.length; i++) if (i !== skip) await box.locator("select").nth(i).selectOption(e.pairs[i][1]); }
+  else if (e.type === "order") { for (let i = 0; i < e.items.length; i++) await box.locator(`[data-o="${i}"]`).click(); }
+  else if (e.type === "build") { for (let k = 0; k < e.items.length; k++) for (const w of e.items[k][1].split(" ")) await box.locator(`[data-p="${k}"] button`).filter({ hasText: exact(w) }).first().click(); }
+  else if (e.type === "dict") { for (let i = 0; i < e.items.length; i++) if (i !== skip) await box.locator(`[data-di="${i}"]`).fill(e.items[i]); }
+  else if (e.type === "write") await box.locator("textarea").fill(e.model);
+}
+
+test("learner journey: every exercise type, from a fresh state, solved without 'Show solution', then wrong → retry → right", async ({ page }) => {
+  test.setTimeout(240000);
+  const errors = await open(page, { hash: "uebungen", state: { ch: 1, exTab: "ab" }, book: "stw-a2", key: "stwa2" });
+  const picks = await page.evaluate(() => { const out = {}; for (const n of Object.keys(NW.ch).map(Number).sort((a, b) => a - b)) for (const e of NW.ch[n].ab || []) if (!out[e.type]) out[e.type] = { n, e }; return out; });
+  expect(Object.keys(picks).sort()).toEqual(["build", "choice", "dict", "gap", "match", "order", "repeat", "write"]);
+  for (const [type, { n, e }] of Object.entries(picks)) {
+    await page.locator("#chsel").selectOption(String(n));
+    if (!(await page.locator('#extab [data-tab="ab"].on').count())) await page.locator('#extab [data-tab="ab"]').click();
+    await page.locator(`#exnav [data-e="${e.id}"]`).click();
+    const box = page.locator("#exbox");
+    await expect(box.locator(".sol:not(.hide), .fixsol")).toHaveCount(0);           // nothing revealed before checking
+    await solveLikeLearner(box, e);
+    await box.locator('[data-x="chk"]').click();
+    expect(await box.locator(".result").textContent(), `${type} ${e.id}`).toMatch(type === "repeat" ? /Practised/ : /100%/);
+    if (["gap", "choice", "match", "dict"].includes(type)) {
+      await box.locator('[data-x="rst"]').click();
+      await solveLikeLearner(box, e, 0);                                              // leave the first item empty = wrong
+      await box.locator('[data-x="chk"]').click();
+      expect(await box.locator(".result").textContent(), `${type} wrong`).not.toMatch(/100%/);
+      await box.locator("[data-retry]").click();
+      await solveLikeLearner(box, e);
+      await box.locator('[data-x="chk"]').click();
+      expect(await box.locator(".result").textContent(), `${type} after retry`).toMatch(/100%/);
+    }
+  }
+  expect(errors).toEqual([]);
+});
+
+test("grader: hyphens matter, apostrophes are only 'almost'", async ({ page }) => {
+  const errors = await open(page, { hash: "start" });
+  const g = (y, a) => page.evaluate(([y, a]) => grade(y, a).r, [y, a]);
+  expect(await g("Bahn fahrt", ["Bahn-Fahrt"])).toBe("no");
+  expect(await g("E Mail", ["E-Mail"])).toBe("no");
+  expect(await g("gehts", ["geht's"])).toBe("near");
+  expect(await g("E-Mail", ["E-Mail"])).toBe("ok");
+  expect(errors).toEqual([]);
+});
+
+test("certificate: locked until the book is finished, then claim and show it", async ({ page }) => {
+  const errors = await open(page, { hash: "fortschritt", book: "stw-a2", key: "stwa2" });
+  await expect(page.locator("#cert")).toContainText("Finish the whole book");
+  await expect(page.locator("#certc")).toHaveCount(0);
+  await page.evaluate(() => {
+    const S = JSON.parse(localStorage.getItem("stwa2-v1"));
+    Object.assign(S, { st: {}, rc: {}, box: {}, ex: {}, lis: {}, rd: {}, wr: {}, dg: {}, gv: {} });
+    for (const n of Object.keys(NW.ch)) {
+      const c = NW.ch[n];
+      c.vocab.forEach((v, i) => { const id = n + "-" + i; S.st[id] = 3; S.rc[id] = ["2026-11-01", "2026-11-10"]; S.box[id] = 5; });
+      c.exercises.concat(c.ab || []).forEach(e => { S.ex[n + "-" + e.id] = 97; });
+      c.listen.forEach(t => { S.lis[n + "-" + t.id] = 100; });
+      (c.reading || []).forEach(t => { S.rd[n + "-" + t.id] = 100; });
+      S.wr[n] = 1; S.dg[n] = 100; S.gv[n] = 1;
+    }
+    S.exam = [{ d: "2026-12-01", chs: "1,2", p: 85, parts: { Lesen: [9, 10], "Hören": [8, 10] }, min: 30 }];
+    localStorage.setItem("stwa2-v1", JSON.stringify(S));
+  });
+  await page.reload();
+  await page.waitForSelector("#cert");
+  await expect(page.locator("#cert")).toContainText("Book Excellence");
+  await expect(page.locator("#certc")).toBeDisabled();
+  await page.locator("#certn").fill("Abbas Testname");
+  await page.locator("#certc").click();
+  await expect(page.locator("#cert .czn")).toHaveText("Abbas Testname");
+  await expect(page.locator("#cert .czseal")).toContainText("Premium");
+    await expect(page.locator("#cert .czf")).toContainText("Not an official language certificate");
+  await expect(page.locator("#cert .czq svg")).toHaveCount(1);
+  expect(await page.locator("#cert .cz").innerText()).not.toMatch(/[\u0600-\u06FF]/);
+  await expect(page.locator("#certp")).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test("accessibility: no serious or critical axe violations on the main pages", async ({ page }) => {
+  test.setTimeout(120000);
+  await open(page, { hash: "start" });
+  const found = [];
+  for (const r of ["start", "woerter", "uebungen", "hoeren", "fortschritt", "einstellungen"]) {
+    await go(page, r);
+    const res = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa"]).analyze();
+    for (const v of res.violations.filter(v => ["serious", "critical"].includes(v.impact)))
+      found.push(`${r}: ${v.id} (${v.impact}) ×${v.nodes.length} · ${v.nodes.slice(0, 2).map(n => n.target.join(" ")).join(" | ")}`);
+  }
+  expect(found).toEqual([]);
+});
+
+test("certificate admin preview (?admin=1) shows a sample without issuing", async ({ page }) => {
+  await page.addInitScript(() => { localStorage.setItem("lb-onb", "1"); });
+  await page.goto("/?admin=1#fortschritt");
+  await page.waitForSelector("#cert");
+  await expect(page.locator("#cdv .czn")).toHaveText("Sample Learner");
+  await page.locator("#cdn").fill("Test Admin");
+  await page.locator("#cdl").selectOption("Excellence");
+  await expect(page.locator("#cdv .czn")).toHaveText("Test Admin");
+  await expect(page.locator("#cdv .czseal")).toContainText("Premium");
+  await expect(page.locator("#cdv .czq svg")).toHaveCount(1);
+  expect(await page.evaluate(() => (JSON.parse(localStorage.getItem("stwa1-v1") || "{}").cert) || null)).toBeNull();
 });
