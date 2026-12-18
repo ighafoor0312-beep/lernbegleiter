@@ -774,13 +774,17 @@ async function mockClasses(page, db) {
     if (p.startsWith("/sync/")) { if (req.method() === "GET") return send(200, { v: db.v, books: db.books || {} }); const b = body(); db.v++; db.books = b.books; return send(200, { v: db.v }); }
     if (p === "/class/join") { const b = body(); if (b.class !== "KL-AB23") return send(404, { error: "Class not found" }); db.member = b; return send(200, { id: "KL-AB23", name: "A2 Abendkurs", display: b.name }); }
     if (p === "/class/leave") { db.member = null; return send(200, { ok: true }); }
+    if (p === "/class/KL-AB23/homework") return send(200, { homework: db.hw || [] });
+    if (p === "/t/classes/KL-AB23/homework") { if (req.headers()["authorization"] !== "Bearer good-key") return send(401, {}); db.newHw = body(); return send(201, { id: "HW-NEW", ...db.newHw }); }
     if (p.startsWith("/t/")) {
       if (req.headers()["authorization"] !== "Bearer good-key") return send(401, { error: "Teacher key needed" });
       if (p === "/t/classes" && req.method() === "POST") return send(201, { id: "KL-NEW2", name: body().name, students: 0 });
       if (p === "/t/classes") return send(200, { classes: [{ id: "KL-AB23", name: "A2 Abendkurs", created: 1, students: 1 }] });
       if (p === "/t/classes/KL-AB23") return send(200, { id: "KL-AB23", name: "A2 Abendkurs", students: [
         { mid: "m1", name: "Sara K.", joined: 1, synced: Date.now(), books: { "stw-a2": { lessonsTouched: 3, lessonsTotal: 12, words: 120, mastered: 40, vocab: 1006, exDone: 80, exTotal: 950, avg: 84, lis: 5, lisTotal: 36, rd: 2, rdTotal: 24, days7: 4, min7: 95, weak: [{ tag: "dativ", pct: 41, n: 22 }], exam: 72, exams: [{ d: "2026-12-10", p: 72 }], cert: null, mistakes: 6 } } },
-        { mid: "m2", name: "Omid R.", joined: 1, synced: Date.now() - 10 * 864e5, books: {} }] });
+        { mid: "m2", name: "Omid R.", joined: 1, synced: Date.now() - 10 * 864e5, books: {} }],
+        homework: [{ id: "HW-1", book: "stw-a2", lesson: 3, parts: ["ex", "words"], note: "Bring questions", due: "2026-01-05", created: 1, title: "Familie und Freunde",
+          students: { m1: { pct: 100, parts: { ex: [73, 73], words: [58, 58] } }, m2: { pct: 20, parts: { ex: [10, 73], words: [5, 58] } } } }] });
     }
     return send(404, {});
   });
@@ -839,4 +843,45 @@ test("teacher panel: key needed, class overview, details, sorting", async ({ pag
   await expect(page.locator(".leg dl")).toContainText("Red after 7 days");
   await page.reload();                                                     // key remembered
   await expect(page.locator('[data-c="KL-AB23"]')).toBeVisible();
+});
+
+test("homework: students see it on Start with progress, and Start opens the lesson", async ({ page }) => {
+  const db = { hw: [
+    { id: "HW-1", book: "stw-a2", lesson: 3, parts: ["ex", "words"], note: "Bring questions", due: "2099-01-01", created: 1 },
+    { id: "HW-2", book: "stw-a1", lesson: 5, parts: ["lis"], note: "", due: "2000-01-01", created: 2 }] };
+  await mockClasses(page, db);
+  await page.addInitScript(() => {
+    localStorage.setItem("lb-onb", "1"); localStorage.setItem("lb-book", "stw-a2");
+    localStorage.setItem("lb-class", JSON.stringify({ id: "KL-AB23", name: "A2 Abendkurs", display: "Sara" }));
+    localStorage.setItem("stwa2-v1", JSON.stringify({ box: { "3-0": 1, "3-1": 2 } }));
+  });
+  await page.goto("/#start");
+  await expect(page.locator(".hwc")).toContainText("Homework");
+  await expect(page.locator(".hwc")).toContainText("Words 2/");
+  await expect(page.locator(".hwc")).toContainText("Bring questions");
+  await expect(page.locator(".hwc")).toContainText("Starten wir! A1");          // other book
+  await expect(page.locator("[data-hwbook]")).toBeVisible();
+  await page.locator('[data-hwgo="HW-1"]').click();
+  await expect(page).toHaveURL(/#uebungen/);
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("stwa2-v1")).ch)).toBe(3);
+});
+
+test("homework: teacher sets homework and sees who is done", async ({ page }) => {
+  const db = {};
+  await mockClasses(page, db);
+  await page.addInitScript(() => localStorage.setItem("lb-teacher", "good-key"));
+  await page.goto("/teacher.html");
+  await page.locator('[data-c="KL-AB23"]').click();
+  await expect(page.locator(".hw")).toContainText("Lektion 3 · Familie und Freunde");
+  await expect(page.locator(".hw")).toContainText("1 of 2 done");
+  await expect(page.locator(".hw")).toContainText("1 late");
+  await page.locator('[data-hwo="HW-1"]').click();
+  await expect(page.locator(".hwr").first()).toContainText("Omid R.");          // least done first
+  await page.locator(".hwnew summary").click();
+  await page.locator("#hwl").selectOption("4");
+  await page.locator('.hwparts input[value="lis"]').check();
+  await page.locator("#hwn").fill("Until Thursday");
+  await page.locator("#hwadd").click();
+  await expect.poll(() => db.newHw && db.newHw.lesson).toBe(4);
+  expect(db.newHw).toMatchObject({ book: "stw-a2", parts: ["ex", "words", "lis"], note: "Until Thursday" });
 });

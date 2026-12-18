@@ -263,11 +263,62 @@ async function tClass(id, env, h) {
     for (const k of Object.keys(BOOKINFO)) { const sm = summarize(BOOKINFO[k], books[k]); if (sm && (sm.words || sm.exDone)) per[BOOKINFO[k].id] = sm; }
     return { mid: m.mid, name: m.display, joined: m.joined, synced: m.updated || null, books: per };
   });
-  return json({ ...c, students }, 200, h);
+  const hr = await env.DB.prepare("SELECT * FROM homework WHERE class_id = ? ORDER BY due, created").bind(id).all();
+  const byMid = Object.fromEntries(r.results.map(m => [m.mid, m.data ? JSON.parse(m.data) : {}]));
+  const homework = hr.results.map(hwRow).map(hw => {
+    const key = Object.keys(BOOKINFO).find(k => BOOKINFO[k].id === hw.book);
+    return { ...hw, title: key ? BOOKINFO[key].titles[hw.lesson] || "" : "",
+      students: key ? Object.fromEntries(students.map(s => [s.mid, hwProgress(BOOKINFO[key], hw, byMid[s.mid][key])])) : {} };
+  });
+  return json({ ...c, students, homework }, 200, h);
 }
 async function tRemove(req, id, env, h) {
   let b; try { b = await req.json(); } catch { return json({ error: "Invalid JSON" }, 400, h); }
   await env.DB.prepare("DELETE FROM members WHERE class_id = ? AND mid = ?").bind(id, String(b.mid || "")).run();
+  return json({ ok: true }, 200, h);
+}
+
+// ---- Homework ----
+// parts: any of "ex" (all exercises of the lesson), "words" (all words practised), "lis" (listening ≥60%), "rd" (reading ≥60%)
+const PARTS = ["ex", "words", "lis", "rd"];
+function hwProgress(info, hw, st) {
+  st = st || {};
+  const pre = hw.lesson + "-", has = (o, k) => o && Object.prototype.hasOwnProperty.call(o, k);
+  const out = {};
+  for (const p of hw.parts) {
+    if (p === "ex") { const L = info.ex.filter(id => id.startsWith(pre)); out.ex = [L.filter(id => typeof (st.ex || {})[id] === "number").length, L.length]; }
+    if (p === "words") { const n = info.vocabBy[hw.lesson] || 0; let d = 0; for (let i = 0; i < n; i++) if (has(st.box, pre + i)) d++; out.words = [d, n]; }
+    if (p === "lis") { const L = info.lis.filter(id => id.startsWith(pre)); out.lis = [L.filter(id => ((st.lis || {})[id] || 0) >= 60).length, L.length]; }
+    if (p === "rd") { const L = info.rd.filter(id => id.startsWith(pre)); out.rd = [L.filter(id => ((st.rd || {})[id] || 0) >= 60).length, L.length]; }
+  }
+  const v = Object.values(out), done = v.reduce((a, x) => a + x[0], 0), tot = v.reduce((a, x) => a + x[1], 0);
+  return { parts: out, pct: tot ? Math.round(done / tot * 100) : 0 };
+}
+const hwRow = r => ({ id: r.id, book: r.book, lesson: r.lesson, parts: JSON.parse(r.parts), note: r.note || "", due: r.due, created: r.created });
+async function classHomework(id, env, h) {
+  if (!CLASS_RE.test(id)) return json({ error: "Class not found" }, 404, h);
+  const r = await env.DB.prepare("SELECT * FROM homework WHERE class_id = ? ORDER BY due, created").bind(id).all();
+  return json({ homework: r.results.map(hwRow) }, 200, h);
+}
+async function tHomework(req, id, env, h) {
+  const c = await env.DB.prepare("SELECT id FROM classes WHERE id = ?").bind(id).first();
+  if (!c) return json({ error: "Class not found" }, 404, h);
+  let b; try { b = await req.json(); } catch { return json({ error: "Invalid JSON" }, 400, h); }
+  const key = Object.keys(BOOKINFO).find(k => BOOKINFO[k].id === b.book);
+  const lesson = parseInt(b.lesson, 10), parts = Array.isArray(b.parts) ? PARTS.filter(p => b.parts.includes(p)) : [];
+  const due = String(b.due || ""), note = String(b.note || "").trim().slice(0, 300);
+  if (!key) return json({ error: "Choose a book" }, 400, h);
+  if (!(lesson >= 1 && lesson <= BOOKINFO[key].lessons)) return json({ error: "Choose a lesson" }, 400, h);
+  if (!parts.length) return json({ error: "Choose at least one part" }, 400, h);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(due)) return json({ error: "Choose a due date" }, 400, h);
+  const hid = "HW-" + randomCode(6);
+  await env.DB.prepare("INSERT INTO homework (id, class_id, book, lesson, parts, note, due, created) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
+    .bind(hid, id, b.book, lesson, JSON.stringify(parts), note, due, Date.now()).run();
+  return json({ id: hid, book: b.book, lesson, parts, note, due }, 201, h);
+}
+async function tHomeworkDel(req, id, env, h) {
+  let b; try { b = await req.json(); } catch { return json({ error: "Invalid JSON" }, 400, h); }
+  await env.DB.prepare("DELETE FROM homework WHERE class_id = ? AND id = ?").bind(id, String(b.id || "")).run();
   return json({ ok: true }, 200, h);
 }
 
@@ -293,6 +344,8 @@ export default {
       }
       if (req.method === "POST" && p === "/class/join") return await classJoin(req, env, h);
       if (req.method === "POST" && p === "/class/leave") return await classLeave(req, env, h);
+      m = p.match(/^\/class\/([A-Za-z0-9-]+)\/homework$/);
+      if (req.method === "GET" && m) return await classHomework(m[1].toUpperCase(), env, h);
       m = p.match(/^\/class\/([A-Za-z0-9-]+)$/);
       if (req.method === "GET" && m) return await classGet(m[1].toUpperCase(), env, h);
       if (p.startsWith("/t/")) {
@@ -300,6 +353,10 @@ export default {
         if (p === "/t/classes" && (req.method === "GET" || req.method === "POST")) return await tClasses(req, env, h);
         m = p.match(/^\/t\/classes\/([A-Za-z0-9-]+)$/);
         if (req.method === "GET" && m) return await tClass(m[1].toUpperCase(), env, h);
+        m = p.match(/^\/t\/classes\/([A-Za-z0-9-]+)\/homework$/);
+        if (req.method === "POST" && m) return await tHomework(req, m[1].toUpperCase(), env, h);
+        m = p.match(/^\/t\/classes\/([A-Za-z0-9-]+)\/homework\/delete$/);
+        if (req.method === "POST" && m) return await tHomeworkDel(req, m[1].toUpperCase(), env, h);
         m = p.match(/^\/t\/classes\/([A-Za-z0-9-]+)\/remove$/);
         if (req.method === "POST" && m) return await tRemove(req, m[1].toUpperCase(), env, h);
       }

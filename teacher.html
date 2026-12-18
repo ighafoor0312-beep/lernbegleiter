@@ -44,6 +44,11 @@ tr.det td{background:#fafcfd;white-space:normal}
 .dgrid h4{margin:0 0 6px;font:700 14px Inter}
 .empty{padding:26px;text-align:center;color:var(--mute)}
 .err{color:var(--bad)}
+.hw{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}.hwst{margin-top:8px;border-top:1px solid var(--line);padding-top:6px}
+.hwr{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:4px 0;font-size:14px}
+.hwnew{margin-top:10px}.hwnew summary{cursor:pointer;color:var(--sea)}.hwf{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.hwf label{display:flex;flex-direction:column;font-size:12.5px;color:var(--mute);gap:3px;flex:1 1 150px}
+select{font:inherit;padding:10px;border:1px solid var(--line);border-radius:10px;min-height:44px;background:#fff;color:var(--ink)}
+.hwparts{border:0;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:6px 16px}.hwparts legend{color:var(--mute);margin-bottom:4px}.hwparts label{display:flex;align-items:center;gap:6px;min-height:36px}
 .how summary{cursor:pointer;font-size:16px}.steps{margin:10px 0 6px;padding-inline-start:22px}.steps li{margin:6px 0}
 .msg{white-space:pre-wrap;unicode-bidi:plaintext;text-align:left;background:var(--bg);border-radius:12px;padding:12px;font:13.5px/1.5 Inter,sans-serif;max-width:560px;margin:10px auto}
 .leg{margin-top:12px}.leg summary{cursor:pointer}.leg dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:13.5px;margin:10px 0 0}.leg dt{font-weight:600}.leg dd{margin:0;color:var(--mute)}
@@ -107,6 +112,7 @@ function renderClass(){const el=$('#cls');if(!el||!CUR)return;const R=rows(),S=C
  el.innerHTML=`<div class="card"><div class="row" style="justify-content:space-between"><div><h2 style="margin:0">${esc(CUR.name)}</h2><div class="small mute">Class code <span class="code">${esc(CUR.id)}</span> · ${S.length} student${S.length===1?'':'s'}</div><div class="small" style="margin-top:4px">Join link: <a href="${esc(joinURL())}" target="_blank" rel="noopener">${esc(joinURL())}</a> <button class="btn ghost small" id="cpl" style="min-height:32px;padding:4px 10px">Copy</button></div></div>
  <div class="row"><button class="btn pri" id="cpm">📋 Copy message</button><button class="btn ghost" id="rf">↻ Refresh</button><button class="btn" id="csv">Export CSV</button></div></div>
  <div class="kpis"><div class="kpi"><b>${S.length}</b><span>students</span></div><div class="kpi"><b>${act}</b><span>active in the last 7 days</span></div><div class="kpi"><b style="color:${ina?'var(--bad)':'inherit'}">${ina}</b><span>inactive 7+ days</span></div><div class="kpi"><b>${avgs.length?Math.round(avgs.reduce((a,b)=>a+b,0)/avgs.length)+'%':'–'}</b><span>average exercise score</span></div><div class="kpi"><b>${certs}</b><span>certificates</span></div></div></div>
+ ${hwCard()}
  <div class="card">${S.length?`<div class="tw"><table><thead><tr>${H.map(([k,t])=>`<th ${k?`data-k="${k}" aria-sort="${SORT.k===k?(SORT.d>0?'ascending':'descending'):'none'}"`:''} scope="col" title="${esc(HT[t]||'')}">${t}</th>`).join('')}</tr></thead><tbody>
  ${R.map((r,i)=>{const m=r.m,key=r.s.mid+'|'+r.book,old=!r.s.synced||Date.now()-r.s.synced>=7*864e5;
   return `<tr class="st" data-r="${esc(key)}" tabindex="0" aria-expanded="${!!OPEN[key]}"><td><b>${esc(r.s.name)}</b></td><td>${r.book?esc(BT(r.book)):'<span class="mute">no progress yet</span>'}</td>
@@ -120,11 +126,39 @@ function renderClass(){const el=$('#cls');if(!el||!CUR)return;const R=rows(),S=C
  el.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;SORT=SORT.k===k?{k,d:-SORT.d}:{k,d:k==='name'||k==='book'?1:-1};renderClass()});
  el.querySelectorAll('tr.st').forEach(tr=>{const t=()=>{OPEN[tr.dataset.r]=!OPEN[tr.dataset.r];renderClass()};tr.onclick=t;tr.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}}});
  el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=async e=>{e.stopPropagation();if(!confirmRm(b))return;await api('/t/classes/'+CUR.id+'/remove',{method:'POST',body:JSON.stringify({mid:b.dataset.rm})});openClass(CUR.id);const c=CLS.find(x=>x.id===CUR.id);if(c)c.students--});
- $$('.cpm').forEach(b=>b.onclick=()=>copyMsg(b));$('#cpm').onclick=()=>copyMsg($('#cpm'));$('#rf').onclick=()=>openClass(CUR.id);$('#cpl').onclick=async()=>{try{await navigator.clipboard.writeText(joinURL());$('#cpl').textContent='Copied ✓'}catch(e){}};$('#csv').onclick=csv}
+ $$('.cpm').forEach(b=>b.onclick=()=>copyMsg(b));$('#cpm').onclick=()=>copyMsg($('#cpm'));wireHw();$('#rf').onclick=()=>openClass(CUR.id);$('#cpl').onclick=async()=>{try{await navigator.clipboard.writeText(joinURL());$('#cpl').textContent='Copied ✓'}catch(e){}};$('#csv').onclick=csv}
 
 function joinMsg(){return `Join our class “${CUR.name}” in Lernbegleiter:\n1. Tap this link: ${joinURL()}\n2. Type your name and tap Join.\n\nYour progress (words, exercises, scores, study time) is then shared with me, so I can help you. Your answers and notes stay private.\n\nبه کلاس «${CUR.name}» در Lernbegleiter بپیوندید:\n۱. روی این لینک بزنید: ${joinURL()}\n۲. نام خود را بنویسید و روی Join بزنید.\n\nپیشرفت شما (کلمات، تمرین‌ها، نمره‌ها، زمان مطالعه) با من به اشتراک گذاشته می‌شود تا بتوانم کمکتان کنم. جواب‌ها و یادداشت‌های شما خصوصی می‌مانند.`}
 function joinURL(){return new URL('./?class='+CUR.id,location.href).href}
 async function copyMsg(b){const t=b.textContent;try{await navigator.clipboard.writeText(joinMsg());b.textContent='Copied ✓ Paste it in your class group'}catch(e){prompt('Copy this message:',joinMsg());return}setTimeout(()=>b.textContent=t,3000)}
+const HWP={ex:'Exercises',words:'Words',lis:'Listening',rd:'Reading'};
+let HWOPEN={};
+function fmtDue(d){return new Date(d+'T12:00').toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'})}
+function hwCard(){const HW=CUR.homework||[],S=CUR.students;
+ const counts={};S.forEach(s=>Object.keys(s.books).forEach(b=>counts[b]=(counts[b]||0)+1));
+ const defB=Object.keys(counts).sort((a,b)=>counts[b]-counts[a])[0]||((NW.books||[])[0]||{}).id;
+ const d7=new Date(Date.now()+7*864e5).toISOString().slice(0,10),today=new Date().toISOString().slice(0,10);
+ return `<div class="card"><h2>📝 Homework</h2>
+ ${HW.length?HW.map(hw=>{const st=hw.students||{},n=S.length,done=S.filter(s=>(st[s.mid]||{}).pct>=100).length,late=hw.due<today?n-done:0,o=HWOPEN[hw.id];
+  return `<div class="hw"><div class="row" style="justify-content:space-between"><div style="flex:1 1 260px"><b>Lektion ${hw.lesson}${hw.title?' · '+esc(hw.title):''}</b> <span class="small mute">${esc(BT(hw.book))} · due ${esc(fmtDue(hw.due))}</span>
+   <div class="small">${hw.parts.map(p=>HWP[p]).join(' · ')}${hw.note?` · 💬 ${esc(hw.note)}`:''}</div></div>
+   <div class="row"><span class="pill ${done===n&&n?'p-ok':'p-mute'}">${done} of ${n} done</span>${late?`<span class="pill p-bad">${late} late</span>`:''}<button class="btn ghost" data-hwo="${esc(hw.id)}" aria-expanded="${!!o}" style="min-height:36px;padding:6px 12px">${o?'Hide':'Students'}</button><button class="btn ghost" data-hwdel="${esc(hw.id)}" style="min-height:36px;padding:6px 12px">Delete</button></div></div>
+   ${o?`<div class="hwst">${S.length?S.slice().sort((a,b)=>((st[a.mid]||{}).pct||0)-((st[b.mid]||{}).pct||0)).map(s=>{const x=st[s.mid]||{pct:0,parts:{}};return `<div class="hwr"><span style="flex:0 0 140px;overflow:hidden;text-overflow:ellipsis">${esc(s.name)}</span>${bar(x.pct,100)}<b style="flex:0 0 44px">${x.pct}%</b><span class="small mute">${Object.entries(x.parts).map(([p,v])=>`${HWP[p]} ${v[0]}/${v[1]}`).join(' · ')}</span>${x.pct>=100?'<span class="pill p-ok">done</span>':hw.due<today?'<span class="pill p-bad">late</span>':''}</div>`}).join(''):'<p class="small mute">No students yet.</p>'}</div>`:''}</div>`}).join(''):'<p class="mute small">No homework yet. Set the first one below: students see it on their Start page with a progress bar.</p>'}
+ <details class="hwnew" ${HW.length?'':'open'}><summary><b>+ Set homework</b></summary>
+ <div class="hwf"><label>Book<select id="hwb">${(NW.books||[]).map(b=>`<option value="${esc(b.id)}"${b.id===defB?' selected':''}>${esc(b.title)}</option>`).join('')}</select></label>
+ <label>Lesson<select id="hwl">${Array.from({length:12},(_,i)=>`<option value="${i+1}">Lektion ${i+1}</option>`).join('')}</select></label>
+ <label>Due date<input type="date" id="hwd" value="${d7}" min="${today}"></label></div>
+ <fieldset class="hwparts"><legend class="small">What students should do in this lesson</legend>${Object.entries({ex:'All exercises',words:'Practise all words',lis:'Listening tasks (60%+)',rd:'Reading texts (60%+)'}).map(([k,t])=>`<label><input type="checkbox" value="${k}"${k==='ex'||k==='words'?' checked':''}> ${t}</label>`).join('')}</fieldset>
+ <input id="hwn" maxlength="300" placeholder="Note for students (optional), e.g. “Bring your questions on Thursday”" aria-label="Note for students" style="width:100%;margin:8px 0">
+ <button class="btn pri" id="hwadd">Set homework</button> <span class="small err" id="hwm"></span></details></div>`}
+function wireHw(){
+ document.querySelectorAll('[data-hwo]').forEach(b=>b.onclick=()=>{HWOPEN[b.dataset.hwo]=!HWOPEN[b.dataset.hwo];renderClass()});
+ document.querySelectorAll('[data-hwdel]').forEach(b=>b.onclick=async()=>{if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to delete';setTimeout(()=>{delete b.dataset.sure;b.textContent='Delete'},4000);return}
+  await api('/t/classes/'+CUR.id+'/homework/delete',{method:'POST',body:JSON.stringify({id:b.dataset.hwdel})});openClass(CUR.id)});
+ const a=$('#hwadd');if(a)a.onclick=async()=>{const parts=[...document.querySelectorAll('.hwparts input:checked')].map(i=>i.value);
+  if(!parts.length){$('#hwm').textContent='Choose at least one part.';return}a.disabled=true;
+  try{await api('/t/classes/'+CUR.id+'/homework',{method:'POST',body:JSON.stringify({book:$('#hwb').value,lesson:+$('#hwl').value,due:$('#hwd').value,parts,note:$('#hwn').value})});openClass(CUR.id)}
+  catch(e){a.disabled=false;$('#hwm').textContent=e.message}}}
 function confirmRm(b){if(b.dataset.sure)return true;b.dataset.sure=1;b.textContent='Tap again to remove';setTimeout(()=>{delete b.dataset.sure;b.textContent='Remove from class'},4000);return false}
 
 function detail(r){const m=r.m;if(!m)return `<p class="mute">This student joined but has no synced progress yet.</p><button class="btn ghost small" data-rm="${esc(r.s.mid)}">Remove from class</button>`;

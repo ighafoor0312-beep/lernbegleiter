@@ -16,6 +16,8 @@ for (const b of ctx.NW.books) {
   out[b.key] = {
     id: b.id, level: b.level, lessons: ns.length,
     vocab: ns.flatMap(n => ch[n].vocab.map((_, i) => `${n}-${i}`)).length,
+    vocabBy: Object.fromEntries(ns.map(n => [n, ch[n].vocab.length])),
+    titles: Object.fromEntries(ns.map(n => [n, ch[n].title])),
     ex: ns.flatMap(n => ch[n].exercises.concat(ch[n].ab || []).filter(e => e.type !== "repeat" && e.type !== "write").map(e => `${n}-${e.id}`)),
     lis: ns.flatMap(n => (ch[n].listen || []).map(t => `${n}-${t.id}`)),
     rd: ns.flatMap(n => (ch[n].reading || []).map(t => `${n}-${t.id}`)),
