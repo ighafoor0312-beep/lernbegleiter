@@ -44,6 +44,10 @@ tr.det td{background:#fafcfd;white-space:normal}
 .dgrid h4{margin:0 0 6px;font:700 14px Inter}
 .empty{padding:26px;text-align:center;color:var(--mute)}
 .err{color:var(--bad)}
+.how summary{cursor:pointer;font-size:16px}.steps{margin:10px 0 6px;padding-inline-start:22px}.steps li{margin:6px 0}
+.msg{white-space:pre-wrap;unicode-bidi:plaintext;text-align:left;background:var(--bg);border-radius:12px;padding:12px;font:13.5px/1.5 Inter,sans-serif;max-width:560px;margin:10px auto}
+.leg{margin-top:12px}.leg summary{cursor:pointer}.leg dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:13.5px;margin:10px 0 0}.leg dt{font-weight:600}.leg dd{margin:0;color:var(--mute)}
+@media(max-width:600px){.leg dl{grid-template-columns:1fr}.leg dd{margin-bottom:6px}}
 @media(max-width:600px){h1{font-size:22px}main{padding:14px 10px 50px}.card{padding:14px}}
 </style>
 </head>
@@ -55,8 +59,9 @@ tr.det td{background:#fafcfd;white-space:normal}
 <script>
 (function(){
 const API='https://lernbegleiter-certs.ighafoor0312.workers.dev';
-const $=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const $$=s=>[...document.querySelectorAll(s)],$=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const TAGN={wortschatz:'Vocabulary',artikel:'Articles',lesen:'Reading',hoeren:'Listening',schreiben:'Writing',sprechen:'Speaking',verbpos:'Verb position',konnektor:'Connectors',modal:'Modal verbs',praeteritum:'Präteritum',perfekt:'Perfekt',plusquamperfekt:'Plusquamperfekt',dativ:'Dativ',akkusativ:'Akkusativ',genitiv:'Genitiv',adjektiv:'Adjective endings',praep:'Prepositions',passiv:'Passive',relativ:'Relative clauses',konjunktiv:'Konjunktiv II',komparativ:'Comparison',reflexiv:'Reflexive verbs',trennbar:'Separable verbs',imperativ:'Imperative',plural:'Plural'};
+const LEG=[['Words mastered','Words the student knows well: answered correctly over at least 3 days, or many times in a row. Out of all words in the book.'],['Exercises','Exercises done at least once, out of all exercises in the book (Kursbuch and Arbeitsbuch).'],['Average','Average score of the exercises done. Green 80%+, amber 60–79%, red below 60%.'],['Listening · Reading','Listening tasks and reading texts passed with 60% or more.'],['This week','Days with study activity and minutes studied in the last 7 days.'],['Mock exam','Best mock exam score (Lesen + Hören).'],['Last synced','When the student’s app last sent progress. Red after 7 days: the student may have stopped studying, or is offline.'],['Certificate','Silver (completed), Gold (80%+) or Premium (95%+), once the student claimed it.']];
 const MEDAL={Completed:'Silver',Achievement:'Gold',Excellence:'Premium'};
 const BT=id=>{const b=(NW.books||[]).find(x=>x.id===id);return b?b.title:id};
 let KEY='';try{KEY=localStorage.getItem('lb-teacher')||''}catch(e){}
@@ -75,7 +80,12 @@ function login(msg){$('#out').hidden=true;
 async function load(){const j=await api('/t/classes');CLS=j.classes;$('#out').hidden=false;home()}
 
 function home(){
- app.innerHTML=`<h1>Your classes</h1><p class="mute">Give students the class code. In the app they open <b>Einstellungen → Join a class</b>, type the code and their name.</p>
+ app.innerHTML=`<h1>Your classes</h1>
+ <details class="card how" ${CLS.length?'':'open'}><summary><b>How it works</b> <span class="small mute">(3 steps)</span></summary>
+ <ol class="steps"><li><b>Create a class</b> below, for example “A2 Abendkurs”. You get a class code like <span class="code">KL-AB23</span>.</li>
+ <li><b>Send the join message</b> to your students (WhatsApp, Telegram…). Open the class and tap <b>Copy message</b>. Students tap the link, type their name and tap <b>Join</b>.</li>
+ <li><b>Follow their progress</b> here. Numbers update when a student’s app syncs (a few seconds after studying, and when they open the app). Tap <b>↻ Refresh</b> to see the latest. Tap a student for details.</li></ol>
+ <p class="small mute">Students see exactly what is shared with you (“What does my teacher see?” in the app). You never see their personal code, answers or notes. They can leave the class at any time.</p><p class="small"><a href="guides/class-guide-students.pdf" target="_blank" rel="noopener">📄 Student guide (PDF, English + Persian)</a>: print it or send it with the join message.</p></details>
  <div class="card"><div class="classes">${CLS.map(c=>`<button class="cl${CUR&&CUR.id===c.id?' on':''}" data-c="${esc(c.id)}"><b>${esc(c.name)}</b><span class="code">${esc(c.id)}</span><div class="small mute" style="margin-top:6px">${c.students} student${c.students===1?'':'s'}</div></button>`).join('')||'<p class="mute">No classes yet.</p>'}</div>
  <div class="row" style="margin-top:14px"><input id="cn" placeholder="New class name, e.g. A2 Abendkurs" aria-label="New class name" style="flex:1 1 240px" maxlength="60"><button class="btn pri" id="cc">Create class</button></div><p class="small err" id="cm"></p></div>
  <div id="cls"></div>`;
@@ -93,11 +103,11 @@ function rows(){ // one row per student per book they use
 function renderClass(){const el=$('#cls');if(!el||!CUR)return;const R=rows(),S=CUR.students;
  const act=S.filter(s=>s.synced&&Date.now()-s.synced<7*864e5).length,ina=S.filter(s=>!s.synced||Date.now()-s.synced>=7*864e5).length;
  const avgs=R.filter(r=>r.m&&r.m.avg!=null).map(r=>r.m.avg),certs=R.filter(r=>r.m&&r.m.cert).length;
- const H=[['name','Student'],['book','Book'],['mastered','Words mastered'],['ex','Exercises'],['avg','Average'],['lis','Listening · Reading'],['week','This week'],['exam','Mock exam'],['last','Last synced'],['','Certificate']];
+ const H=[['name','Student'],['book','Book'],['mastered','Words mastered'],['ex','Exercises'],['avg','Average'],['lis','Listening · Reading'],['week','This week'],['exam','Mock exam'],['last','Last synced'],['','Certificate']];const HT=Object.fromEntries(LEG.map(x=>[x[0],x[1]]));
  el.innerHTML=`<div class="card"><div class="row" style="justify-content:space-between"><div><h2 style="margin:0">${esc(CUR.name)}</h2><div class="small mute">Class code <span class="code">${esc(CUR.id)}</span> · ${S.length} student${S.length===1?'':'s'}</div><div class="small" style="margin-top:4px">Join link: <a href="${esc(joinURL())}" target="_blank" rel="noopener">${esc(joinURL())}</a> <button class="btn ghost small" id="cpl" style="min-height:32px;padding:4px 10px">Copy</button></div></div>
- <div class="row"><button class="btn ghost" id="rf">↻ Refresh</button><button class="btn" id="csv">Export CSV</button></div></div>
+ <div class="row"><button class="btn pri" id="cpm">📋 Copy message</button><button class="btn ghost" id="rf">↻ Refresh</button><button class="btn" id="csv">Export CSV</button></div></div>
  <div class="kpis"><div class="kpi"><b>${S.length}</b><span>students</span></div><div class="kpi"><b>${act}</b><span>active in the last 7 days</span></div><div class="kpi"><b style="color:${ina?'var(--bad)':'inherit'}">${ina}</b><span>inactive 7+ days</span></div><div class="kpi"><b>${avgs.length?Math.round(avgs.reduce((a,b)=>a+b,0)/avgs.length)+'%':'–'}</b><span>average exercise score</span></div><div class="kpi"><b>${certs}</b><span>certificates</span></div></div></div>
- <div class="card">${S.length?`<div class="tw"><table><thead><tr>${H.map(([k,t])=>`<th ${k?`data-k="${k}" aria-sort="${SORT.k===k?(SORT.d>0?'ascending':'descending'):'none'}"`:''} scope="col">${t}</th>`).join('')}</tr></thead><tbody>
+ <div class="card">${S.length?`<div class="tw"><table><thead><tr>${H.map(([k,t])=>`<th ${k?`data-k="${k}" aria-sort="${SORT.k===k?(SORT.d>0?'ascending':'descending'):'none'}"`:''} scope="col" title="${esc(HT[t]||'')}">${t}</th>`).join('')}</tr></thead><tbody>
  ${R.map((r,i)=>{const m=r.m,key=r.s.mid+'|'+r.book,old=!r.s.synced||Date.now()-r.s.synced>=7*864e5;
   return `<tr class="st" data-r="${esc(key)}" tabindex="0" aria-expanded="${!!OPEN[key]}"><td><b>${esc(r.s.name)}</b></td><td>${r.book?esc(BT(r.book)):'<span class="mute">no progress yet</span>'}</td>
   <td>${m?bar(m.mastered,m.vocab)+m.mastered+' / '+m.vocab:''}</td><td>${m?bar(m.exDone,m.exTotal)+m.exDone+' / '+m.exTotal:''}</td>
@@ -105,14 +115,16 @@ function renderClass(){const el=$('#cls');if(!el||!CUR)return;const R=rows(),S=C
   <td>${m?`${m.lis}/${m.lisTotal} · ${m.rd}/${m.rdTotal}`:''}</td><td>${m?`${m.days7} day${m.days7===1?'':'s'} · ${m.min7} min`:''}</td>
   <td>${m&&m.exam!=null?m.exam+'%':'<span class="mute">–</span>'}</td><td><span class="pill ${old?'p-bad':'p-mute'}">${ago(r.s.synced)}</span></td>
   <td>${m&&m.cert?`<span class="pill p-${esc(m.cert.level)}">${esc(MEDAL[m.cert.level]||m.cert.level)}</span>`:'<span class="mute">–</span>'}</td></tr>
-  ${OPEN[key]?`<tr class="det"><td colspan="10">${detail(r)}</td></tr>`:''}`}).join('')}</tbody></table></div>`
- :`<div class="empty">No students yet. Share the class code <span class="code">${esc(CUR.id)}</span>: students join in the app under <b>Einstellungen → Join a class</b>.</div>`}</div>`;
+  ${OPEN[key]?`<tr class="det"><td colspan="10">${detail(r)}</td></tr>`:''}`}).join('')}</tbody></table></div><details class="leg"><summary class="small"><b>ⓘ What the columns mean</b></summary><dl>${LEG.map(x=>`<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl></details>`
+ :`<div class="empty"><p><b>No students yet.</b> Send this message to your class group:</p><pre class="msg">${esc(joinMsg())}</pre><button class="btn pri cpm">📋 Copy message</button><p class="small">Or give them the code <span class="code">${esc(CUR.id)}</span>: in the app, <b>Einstellungen → Join a class</b>.</p></div>`}</div>`;
  el.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;SORT=SORT.k===k?{k,d:-SORT.d}:{k,d:k==='name'||k==='book'?1:-1};renderClass()});
  el.querySelectorAll('tr.st').forEach(tr=>{const t=()=>{OPEN[tr.dataset.r]=!OPEN[tr.dataset.r];renderClass()};tr.onclick=t;tr.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}}});
  el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=async e=>{e.stopPropagation();if(!confirmRm(b))return;await api('/t/classes/'+CUR.id+'/remove',{method:'POST',body:JSON.stringify({mid:b.dataset.rm})});openClass(CUR.id);const c=CLS.find(x=>x.id===CUR.id);if(c)c.students--});
- $('#rf').onclick=()=>openClass(CUR.id);$('#cpl').onclick=async()=>{try{await navigator.clipboard.writeText(joinURL());$('#cpl').textContent='Copied ✓'}catch(e){}};$('#csv').onclick=csv}
+ $$('.cpm').forEach(b=>b.onclick=()=>copyMsg(b));$('#cpm').onclick=()=>copyMsg($('#cpm'));$('#rf').onclick=()=>openClass(CUR.id);$('#cpl').onclick=async()=>{try{await navigator.clipboard.writeText(joinURL());$('#cpl').textContent='Copied ✓'}catch(e){}};$('#csv').onclick=csv}
 
+function joinMsg(){return `Join our class “${CUR.name}” in Lernbegleiter:\n1. Tap this link: ${joinURL()}\n2. Type your name and tap Join.\n\nYour progress (words, exercises, scores, study time) is then shared with me, so I can help you. Your answers and notes stay private.\n\nبه کلاس «${CUR.name}» در Lernbegleiter بپیوندید:\n۱. روی این لینک بزنید: ${joinURL()}\n۲. نام خود را بنویسید و روی Join بزنید.\n\nپیشرفت شما (کلمات، تمرین‌ها، نمره‌ها، زمان مطالعه) با من به اشتراک گذاشته می‌شود تا بتوانم کمکتان کنم. جواب‌ها و یادداشت‌های شما خصوصی می‌مانند.`}
 function joinURL(){return new URL('./?class='+CUR.id,location.href).href}
+async function copyMsg(b){const t=b.textContent;try{await navigator.clipboard.writeText(joinMsg());b.textContent='Copied ✓ Paste it in your class group'}catch(e){prompt('Copy this message:',joinMsg());return}setTimeout(()=>b.textContent=t,3000)}
 function confirmRm(b){if(b.dataset.sure)return true;b.dataset.sure=1;b.textContent='Tap again to remove';setTimeout(()=>{delete b.dataset.sure;b.textContent='Remove from class'},4000);return false}
 
 function detail(r){const m=r.m;if(!m)return `<p class="mute">This student joined but has no synced progress yet.</p><button class="btn ghost small" data-rm="${esc(r.s.mid)}">Remove from class</button>`;

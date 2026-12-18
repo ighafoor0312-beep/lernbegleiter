@@ -799,10 +799,20 @@ test("class: a student joins with a class code from a link and can leave", async
   await expect(page.locator("#classcard")).toContainText("A2 Abendkurs");
   expect(db.member.code).toBe("LB-TEST-2345");      // a personal code was created and used
   await expect(page.locator("#synccard")).toContainText("LB-TEST-2345");
+  await page.goto("/#start");
+  await expect(page.locator("#klwhat")).toBeVisible();
+  await page.locator("#klwhat").click();
+  await expect(page.getByRole("dialog", { name: "What does my teacher see?" })).toContainText("Never shared");
+  await page.keyboard.press("Escape");
+  await expect(page.locator(".klm")).toHaveCount(0);
+  await page.goto("/#einstellungen");
   await page.locator("#cls-leave").click();
   await page.locator("#cls-leave").click();
   await expect(page.locator("#cls-join")).toBeVisible();
   expect(db.member).toBeNull();
+  await page.goto("/#start");
+  await page.locator("#kljoin").click();
+  await expect(page.locator("#cls-code")).toBeFocused();
 });
 
 test("teacher panel: key needed, class overview, details, sorting", async ({ page }) => {
@@ -823,6 +833,10 @@ test("teacher panel: key needed, class overview, details, sorting", async ({ pag
   await page.locator('th[data-k="avg"]').click();
   await expect(page.locator("tr.st").first()).toContainText("Sara K.");
   await expect(page.locator("#cls")).toContainText("?class=KL-AB23");
+  await expect(page.locator("#cpm")).toBeVisible();
+  expect(await page.evaluate(() => typeof joinMsg)).toBe("undefined");   // page code stays private to its scope
+  await page.locator(".leg summary").click();
+  await expect(page.locator(".leg dl")).toContainText("Red after 7 days");
   await page.reload();                                                     // key remembered
   await expect(page.locator('[data-c="KL-AB23"]')).toBeVisible();
 });
