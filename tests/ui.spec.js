@@ -884,6 +884,24 @@ test("homework: finished homework from another book stays marked done", async ({
   await expect(page.locator("[data-hwbook]")).toHaveCount(0);
 });
 
+test("homework: progress made in a book is remembered after switching to another book", async ({ page }) => {
+  const db = { hw: [{ id: "HW-9", book: "stw-a2", lesson: 3, parts: ["words"], note: "", due: "2099-01-01", created: 1 }] };
+  await mockClasses(page, db);
+  await page.addInitScript(() => {
+    localStorage.setItem("lb-onb", "1"); localStorage.setItem("lb-book", "stw-a2");
+    localStorage.setItem("lb-class", JSON.stringify({ id: "KL-AB23", name: "A2 Abendkurs", display: "Sara" }));
+    localStorage.setItem("lb-sync", JSON.stringify({ code: "LB-AAAA-BBBB", v: 1 }));
+    localStorage.setItem("lb-hw", JSON.stringify({ at: Date.now(), list: [{ id: "HW-9", book: "stw-a2", lesson: 3, parts: ["words"], note: "", due: "2099-01-01", created: 1 }] }));
+  });
+  await page.addInitScript(() => localStorage.setItem("stwa2-v1", JSON.stringify({ ch: 3, deck: "all" })));
+  await page.goto("/#karten");                       // straight to practice, never via Start
+  await page.waitForTimeout(500);
+  await page.keyboard.press("Space");
+  await page.keyboard.press("3");
+
+  await expect.poll(async () => page.evaluate(() => { const c = JSON.parse(localStorage.getItem("lb-hwc") || "{}")["HW-9"]; return c ? c.parts.words[0] : -1; })).toBeGreaterThan(0);
+});
+
 test("homework: due labels use calendar days, whatever the time of day", async ({ page }) => {
   const day = o => { const x = new Date(); x.setDate(x.getDate() + o); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
   const db = { hw: [0, 1, -1].map((o, i) => ({ id: "HW-" + i, book: "stw-a2", lesson: 3 + i, parts: ["lis"], note: "", due: day(o), created: i })) };

@@ -423,7 +423,7 @@ const B=NW.book,KEY=B.key+'-v1';
 let S={dev:'',st:{},rc:{},rd:{},dg:{},rub:{},lastExport:0,v:1,lang:'both',ch:1,mode:'flip',deck:'due',auto:false,box:{},due:{},lapse:{},rev:{n:0,ok:0},star:{},ex:{},tags:{},log:{},mist:[],can:{},draft:{},exam:[],lastEx:{},lis:{}};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 if(!S.dev)S.dev=Math.random().toString(36).slice(2,10);
-const save=()=>{S.mt=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(typeof syncSoon==='function')syncSoon()};
+const save=()=>{S.mt=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(typeof syncSoon==='function')syncSoon();if(typeof hwCacheSoon==='function')hwCacheSoon()};
 const dstr=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const act=(k,n=1)=>{const d=dstr();S.log[d]=S.log[d]||{};S.log[d][k]=(S.log[d][k]||0)+n};
 const rec=(tag,ok)=>{if(!tag)return;const t=S.tags[tag]||(S.tags[tag]={n:0,ok:0,h:[]});t.n++;if(ok)t.ok++;t.h=(t.h||[]).concat(ok?1:0).slice(-20)};
@@ -1278,6 +1278,8 @@ async function hwFetch(){if(!KL)return;try{if(!SY||!SY.code)return;const r=await
 const hwDays=d=>{const t=new Date();return Math.round((Date.UTC(+d.slice(0,4),+d.slice(5,7)-1,+d.slice(8,10))-Date.UTC(t.getFullYear(),t.getMonth(),t.getDate()))/864e5)};
 // last known progress per homework, so homework from another book keeps its status after switching books
 let HWC={};try{HWC=JSON.parse(localStorage.getItem('lb-hwc')||'{}')||{}}catch(e){}
+// keep the saved status of this book's homework up to date after every change (not only when Start is shown)
+let hwCT=0;function hwCacheSoon(){if(!HW||!HW.list||!HW.list.some(h=>h.book===B.id))return;clearTimeout(hwCT);hwCT=setTimeout(()=>{try{HW.list.filter(h=>h.book===B.id).forEach(hwPr)}catch(e){}},400)}
 function hwPr(hw){if(hw.book===B.id){const pr=hwLocal(hw);if(pr){HWC[hw.id]={...pr,at:Date.now()};try{localStorage.setItem('lb-hwc',JSON.stringify(HWC))}catch(e){}}return pr}const c=HWC[hw.id];return c?{...c,old:true}:null}
 function hwDue(d){const n=hwDays(d);return n<0?`<span class="hwp hwp-bad">${-n} day${n===-1?'':'s'} late</span>`:n===0?'<span class="hwp hwp-warn">due today</span>':n===1?'<span class="hwp hwp-warn">due tomorrow</span>':`<span class="small mute">due ${new Date(d+'T12:00').toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'})}</span>`}
 function hwHTML(){if(!KL||!HW||!HW.list.length)return'';

@@ -98,7 +98,9 @@ function home(){
  $('#cc').onclick=async()=>{const n=$('#cn').value.trim();if(n.length<2){$('#cm').textContent='Give the class a name.';return}try{const c=await api('/t/classes',{method:'POST',body:JSON.stringify({name:n})});CLS.unshift(c);home();openClass(c.id)}catch(e){$('#cm').textContent=e.message}};
  if(CUR)renderClass()}
 
-async function openClass(id){$('#cls')&&( $('#cls').innerHTML='<p class="mute">Loading class…</p>');try{CUR=await api('/t/classes/'+id);OPEN={};document.querySelectorAll('.cl').forEach(b=>b.classList.toggle('on',b.dataset.c===id));renderClass()}catch(e){if(e.auth)return login('Please sign in again.');$('#cls').innerHTML='<p class="err">'+esc(e.message)+'</p>'}}
+// keep the student count on the class card in step with the class just loaded
+function syncCount(){const k=CLS.find(c=>c.id===CUR.id),n=CUR.students.length;if(!k||k.students===n)return;k.students=n;const el=document.querySelector(`[data-c="${CUR.id}"] .small`);if(el)el.textContent=`${n} student${n===1?'':'s'}`}
+async function openClass(id){$('#cls')&&( $('#cls').innerHTML='<p class="mute">Loading class…</p>');try{CUR=await api('/t/classes/'+id);OPEN={};syncCount();document.querySelectorAll('.cl').forEach(b=>b.classList.toggle('on',b.dataset.c===id));renderClass()}catch(e){if(e.auth)return login('Please sign in again.');$('#cls').innerHTML='<p class="err">'+esc(e.message)+'</p>'}}
 
 function rows(){ // one row per student per book they use
  const out=[];for(const s of CUR.students){const bs=Object.entries(s.books);if(!bs.length)out.push({s,book:null,m:null});for(const [b,m] of bs)out.push({s,book:b,m})}
