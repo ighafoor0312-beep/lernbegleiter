@@ -400,6 +400,20 @@ test("feedback explains a wrong ending and links to the grammar", async ({ page 
   expect(errors).toEqual([]);
 });
 
+test("start page: greeting, daily goal bar, three plan steps up front", async ({ page }) => {
+  const errors = await open(page, { hash: "start" });
+  await expect(page.locator(".hero .kicker")).toContainText("Starten wir!");
+  await expect(page.locator(".hero .stat .mbar")).toHaveCount(1);
+  const open3 = page.locator("#plan > .pl");
+  expect(await open3.count()).toBeLessThanOrEqual(3);
+  await expect(page.locator("#plan > .pl .num").first()).toHaveText("1");
+  if (await page.locator(".plmore").count()) {
+    await page.locator(".plmore summary").click();
+    await expect(page.locator(".plmore .pl").first()).toBeVisible();
+  }
+  expect(errors).toEqual([]);
+});
+
 test("start page: three key numbers, more on demand; progress page shows this week", async ({ page }) => {
   const errors = await open(page, { hash: "start" });
   await expect(page.locator(".hero .stats.s3").first().locator(".stat")).toHaveCount(3);
