@@ -610,3 +610,22 @@ test("certificate admin preview (?admin=1) shows a sample without issuing", asyn
   await expect(page.locator("#cdv .czq svg")).toHaveCount(1);
   expect(await page.evaluate(() => (JSON.parse(localStorage.getItem("stwa1-v1") || "{}").cert) || null)).toBeNull();
 });
+
+test("verify page: QR link from the app verifies, an edited link does not", async ({ page }) => {
+  await page.addInitScript(() => { localStorage.setItem("lb-onb", "1"); });
+  await page.goto("/?admin=1#fortschritt");
+  await page.waitForSelector("#cdn");
+  await page.locator("#cdn").fill("Test Admin");
+  await page.locator("#cdl").selectOption("Excellence");
+  const url = await page.evaluate(() => certURL(certDemo()));
+  const path = url.slice(url.indexOf("verify.html"));
+  await page.goto("/" + path);
+  await expect(page.locator(".st")).toHaveText(/Verified/);
+  await expect(page.locator(".nm")).toHaveText("Test Admin");
+  await expect(page.locator(".bk")).toContainText("Starten wir! A1");
+  await expect(page.locator(".medal")).toContainText("Premium");
+  await page.goto("/" + path.replace("Test+Admin", "Someone+Else"));
+  await expect(page.locator(".st")).toHaveText(/Not verified/);
+  await page.goto("/verify.html");
+  await expect(page.locator(".st")).toHaveText(/No certificate/);
+});
