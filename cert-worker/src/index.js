@@ -1,3 +1,4 @@
+import BOOKINFO from "./bookinfo.js";
 // Lernbegleiter certificate registry.
 // POST /issue        -> stores a certificate, returns its server-issued ID
 // GET  /c/:id        -> public record (or 404), used by verify.html
@@ -45,23 +46,23 @@ async function issue(req, env, h) {
   try { b = await req.json(); } catch { return json({ error: "Invalid JSON" }, 400, h); }
   const name = String(b.name || "").replace(/\s+/g, " ").trim();
   const book = String(b.book || "");
-  const level = String(b.level || "");
-  const avg = Math.round(Number(b.avg));
-  const lessons = Math.round(Number(b.lessons));
+  const code = String(b.code || "").toUpperCase();
   if (name.length < 2 || name.length > 60 || /[<>]/.test(name)) return json({ error: "Name must be 2–60 characters." }, 400, h);
-  if (!BOOKS[book]) return json({ error: "Unknown book" }, 400, h);
-  if (!LEVELS.includes(level)) return json({ error: "Unknown level" }, 400, h);
-  if (!(avg >= 0 && avg <= 100) || !(lessons >= 1 && lessons <= 30)) return json({ error: "Invalid numbers" }, 400, h);
-  // The level must match the average the app reports (same rule as the app).
-  const expect = avg >= 95 ? "Excellence" : avg >= 80 ? "Achievement" : "Completed";
-  if (level !== expect) return json({ error: "Level does not match the average" }, 400, h);
-
+  const key = Object.keys(BOOKINFO).find(k => BOOKINFO[k].id === book);
+  if (!key || !BOOKS[book]) return json({ error: "Unknown book" }, 400, h);
+  if (!CODE_RE.test(code)) return json({ error: "A personal code is needed to claim a certificate." }, 400, h);
+  const row = await env.DB.prepare("SELECT data FROM sync WHERE code = ?").bind(code).first();
+  if (!row) return json({ error: "Personal code not found" }, 404, h);
+  const info = BOOKINFO[key];
+  const chk = checkProgress(info, JSON.parse(row.data)[key]);
+  if (!chk.ok) return json({ error: "Not finished yet", missing: chk.missing }, 422, h);
+  const level = chk.level, avg = chk.avg, lessons = info.lessons;
   let id;
   for (let i = 0; i < 5; i++) {
     id = `LB-${BOOKS[book]}-${t.compact}-${randomCode(6)}`;
     if (!(await env.CERTS.get(`cert:${id}`))) break;
   }
-  const rec = { id, name, book, level, avg, lessons, date: t.dotted, status: "valid", issuedAt: new Date().toISOString(), replaces: b.replaces ? String(b.replaces).slice(0, 40) : null };
+  const rec = { id, name, book, level, avg, lessons, date: t.dotted, status: "valid", issuedAt: new Date().toISOString(), checked: "server", codeHash: await sha(code), replaces: b.replaces ? String(b.replaces).slice(0, 40) : null };
   await env.CERTS.put(`cert:${id}`, JSON.stringify(rec));
   await env.CERTS.put(rk, String(used + 1), { expirationTtl: 60 * 60 * 26 });
   return json(publicRecord(rec), 201, h);
@@ -143,6 +144,28 @@ async function syncPut(req, code, env, h) {
   if (!row) return json({ error: "Code not found" }, 404, h);
   return json({ v: row.v, books: JSON.parse(row.data), updated: row.updated }, 409, h);
 }
+
+// Server-side eligibility: computed from the progress saved under the learner's personal code,
+// with the same rules as certReqs() in the app. The client's own numbers are not trusted.
+function checkProgress(info, st) {
+  const box = st && st.box || {}, ex = st && st.ex || {}, lis = st && st.lis || {}, rd = st && st.rd || {};
+  const seen = Object.keys(box).filter(k => /^\d+-\d+$/.test(k)).length;
+  const done = info.ex.filter(id => typeof ex[id] === "number");
+  const avg = done.length ? done.reduce((a, id) => a + Math.max(0, Math.min(100, ex[id])), 0) / done.length : 0;
+  const exams = (st && Array.isArray(st.exam) ? st.exam : []).filter(e => e && e.parts && e.parts.Lesen && e.parts["Hören"])
+    .map(e => Math.round((e.parts.Lesen[0] / e.parts.Lesen[1] + e.parts["Hören"][0] / e.parts["Hören"][1]) / 2 * 100)).filter(Number.isFinite);
+  const best = exams.length ? Math.max(...exams) : null;
+  const R = [
+    ["Vocabulary", seen >= info.vocab * 0.9, `${seen} / ${info.vocab} words practised`],
+    ["Exercises", done.length >= info.ex.length && avg >= 60, `${done.length} / ${info.ex.length} exercises, ${Math.round(avg)}% average`],
+    ["Listening", info.lis.every(id => (lis[id] || 0) >= 60), `${info.lis.filter(id => (lis[id] || 0) >= 60).length} / ${info.lis.length} listening tasks`],
+    ["Reading", info.rd.every(id => (rd[id] || 0) >= 60), `${info.rd.filter(id => (rd[id] || 0) >= 60).length} / ${info.rd.length} reading texts`],
+    ["Final exam", best != null && best >= 60, best == null ? "no mock exam" : `best mock exam ${best}%`],
+  ];
+  const ok = R.every(r => r[1]);
+  return { ok, avg: Math.round(avg), level: avg >= 95 ? "Excellence" : avg >= 80 ? "Achievement" : "Completed", missing: R.filter(r => !r[1]).map(r => `${r[0]}: ${r[2]}`) };
+}
+async function sha(s) { const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)); return [...new Uint8Array(d)].map(b => b.toString(16).padStart(2, "0")).join("").slice(0, 24); }
 
 export default {
   async fetch(req, env) {

@@ -40,3 +40,11 @@ open(f"{ROOT}/index.html", "w", encoding="utf-8").write(html)
 import re
 sw = open(f"{ROOT}/sw.js", encoding="utf-8").read()
 open(f"{ROOT}/sw.js", "w", encoding="utf-8").write(re.sub(r'const V = "[^"]*";', f'const V = "{v}";', sw))
+# Keep the certificate server's requirement data in step with the books (deploy cert-worker if it changes).
+import shutil, subprocess
+if shutil.which("node"):
+    _bi = f"{ROOT}/cert-worker/src/bookinfo.js"
+    _old = open(_bi, encoding="utf-8").read() if os.path.exists(_bi) else ""
+    subprocess.run(["node", f"{ROOT}/cert-worker/tools/gen-bookinfo.mjs"], check=False, capture_output=True)
+    if os.path.exists(_bi) and open(_bi, encoding="utf-8").read() != _old:
+        print("cert-worker/src/bookinfo.js changed: run `npx wrangler deploy` in cert-worker/")

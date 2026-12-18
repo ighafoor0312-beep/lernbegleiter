@@ -552,22 +552,37 @@ test("grader: hyphens matter, apostrophes are only 'almost'", async ({ page }) =
   expect(errors).toEqual([]);
 });
 
-// Never create real certificates from tests: the registry is simulated.
-async function mockRegistry(page, mode = "ok") {
+// Never create real certificates from tests: the registry and sync server are simulated.
+async function mockRegistry(page, mode = "ok", db = {}) {
   const store = {};
   await page.route("https://lernbegleiter-certs.ighafoor0312.workers.dev/**", async route => {
     const req = route.request(), url = new URL(req.url());
     if (mode === "down") return route.abort();
     const h = { "Access-Control-Allow-Origin": "*", "Content-Type": "application/json" };
+    const send = (status, body) => route.fulfill({ status, headers: h, body: JSON.stringify(body) });
+    if (req.method() === "POST" && url.pathname === "/sync/new") { db.code = "LB-TEST-2345"; db.v = 0; db.books = {}; return send(201, { code: db.code, v: 0 }); }
+    const sm = url.pathname.match(/^\/sync\/(.+)$/);
+    if (sm) {
+      if (sm[1] !== db.code) return send(404, { error: "Code not found" });
+      if (req.method() === "GET") return send(200, { v: db.v, books: db.books });
+      const b = JSON.parse(req.postData()); if (b.base !== db.v) return send(409, { v: db.v, books: db.books });
+      db.v++; db.books = b.books; return send(200, { v: db.v });
+    }
     if (req.method() === "POST" && url.pathname === "/issue") {
-      const b = JSON.parse(req.postData()); const id = `LB-${b.book.slice(-2).toUpperCase()}-20261218-TEST${Object.keys(store).length}A`.slice(0, 22);
-      store[id] = { id, name: b.name, book: b.book, level: b.level, avg: b.avg, lessons: b.lessons, date: "18.12.2026", status: "valid", revokedAt: null };
-      return route.fulfill({ status: 201, headers: h, body: JSON.stringify(store[id]) });
+      const b = JSON.parse(req.postData());
+      const st = db.code === b.code && db.books && db.books[b.book.replace("-", "").replace("stw", "stw")];
+      const key = { "stw-a1": "stwa1", "stw-a2": "stwa2", "nw-b1": "nwb1" }[b.book];
+      const prog = db.books && db.books[key];
+      if (!prog || !prog.exam || !prog.exam.length) return send(422, { error: "Not finished yet", missing: ["Final exam: no mock exam"] });
+      const vals = Object.values(prog.ex || {}); const avg = Math.round(vals.reduce((a, x) => a + x, 0) / (vals.length || 1));
+      const id = `LB-${b.book.slice(-2).toUpperCase()}-20261218-TEST${Object.keys(store).length}A`.slice(0, 21);
+      store[id] = { id, name: b.name, book: b.book, level: avg >= 95 ? "Excellence" : avg >= 80 ? "Achievement" : "Completed", avg, lessons: 12, date: "18.12.2026", status: "valid", revokedAt: null };
+      return send(201, store[id]);
     }
     const m = url.pathname.match(/^\/c\/(.+)$/);
     if (m) { const r = store[m[1]] || (m[1] === "LB-A2-20261218-REVOKD" ? { id: m[1], name: "Old Name", book: "stw-a2", level: "Completed", avg: 70, lessons: 12, date: "01.12.2026", status: "revoked" } : null);
-      return route.fulfill({ status: r ? 200 : 404, headers: h, body: JSON.stringify(r || { error: "Not found" }) }); }
-    return route.fulfill({ status: 404, headers: h, body: "{}" });
+      return send(r ? 200 : 404, r || { error: "Not found" }); }
+    return send(404, {});
   });
   return store;
 }
@@ -625,6 +640,7 @@ test("certificate: without the registry it is saved locally and can be registere
   await page.evaluate(() => {
     const S = JSON.parse(localStorage.getItem("stwa2-v1"));
     S.cert = { id: "LB-STW-A2-20261218-ABCD", name: "Offline Learner", level: "Achievement", date: "18.12.2026", book: "stw-a2", avg: 88, lessons: 12, srv: false };
+    S.ex = { "1-a": 88 }; S.box = { "1-0": 3 }; S.exam = [{ d: "2026-12-01", chs: "1", p: 85, parts: { Lesen: [9, 10], "Hören": [8, 10] }, min: 30 }];
     localStorage.setItem("stwa2-v1", JSON.stringify(S));
   });
   await page.reload();
