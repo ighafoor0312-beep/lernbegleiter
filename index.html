@@ -348,6 +348,7 @@ details.tools{margin:26px 0 8px}details.tools>summary{cursor:pointer;font-size:1
 .cs-ic{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff}.csteps li.done .cs-ic{background:var(--ok);border-color:var(--ok)}
 .cmedals{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center}.cmedal{display:flex;flex-direction:column;align-items:center;gap:4px}.cmedal svg{width:min(110px,100%);height:auto}
 .pbar{height:10px;border-radius:9px;background:var(--line);overflow:hidden}.pbar i{display:block;height:100%;background:var(--ok);border-radius:9px}
+.czwm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:5;pointer-events:none;font:700 17cqw/1 Montserrat,sans-serif;letter-spacing:2cqw;color:#c0392b26;transform:rotate(-24deg)}
 .czw{container-type:inline-size;width:100%;max-width:760px;margin:12px auto}
 .cz{position:relative;aspect-ratio:297/210;box-sizing:border-box;border-radius:1.2cqw;overflow:hidden;background:#fdfcf8;color:#0f2c4c;font-family:"Instrument Serif",Georgia,serif;text-align:center;box-shadow:0 4px 20px #0003;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .cz:before{content:"";position:absolute;inset:1.4cqw;border:.15cqw solid #c9a24a;border-radius:1cqw;pointer-events:none;z-index:2}
@@ -400,7 +401,7 @@ details.tools{margin:26px 0 8px}details.tools>summary{cursor:pointer;font-size:1
 <footer><div class="wrap" style="padding-block:22px"><span id="foot"></span></div></footer>
 <div class="toast" id="toast"></div>
 <script>window.NW={ch:{},add(d){this.ch[d.n]=d}};</script>
-<script src="books.js?v=dc431d5d07"></script>
+<script src="books.js?v=9f3e4d88b0"></script>
 <script>(function(){var q=new URLSearchParams(location.search).get('b'),id=q;try{id=q||localStorage.getItem('lb-book')}catch(e){}
 var b=NW.books.find(function(x){return x.id===id});if(!b){NW.pick=true;b=NW.books.find(function(x){return x.def})||NW.books[0]}
 else{try{localStorage.setItem('lb-book',b.id)}catch(e){}}
@@ -1243,7 +1244,7 @@ const syncStatus=()=>!SY?'':SY.err?`<span style="color:var(--bad)">${esc(SY.err)
 document.addEventListener('visibilitychange',()=>{if(!SY)return;if(document.visibilityState==='hidden'&&SY.dirty)syncNow();else if(document.visibilityState==='visible'&&Date.now()-(SY.at||0)>60000)syncNow()});
 window.addEventListener('online',()=>{if(SY)syncNow()});
 setTimeout(()=>{if(SY)syncNow()},1200);
-function certURL(c){if(c.srv)return new URL('verify.html?id='+encodeURIComponent(c.id),location.href.split('#')[0].split('?')[0]).href;const q=new URLSearchParams({id:c.id,n:c.name,b:B.id,l:c.level,d:c.date,a:String(c.avg),k:String(c.lessons)});q.set('c',fnv(q.toString()));return new URL('verify.html?'+q,location.href.split('#')[0].split('?')[0]).href}
+function certURL(c){if(c.sample)return new URL('verify.html?sample=1',location.href.split('#')[0].split('?')[0]).href;if(c.srv)return new URL('verify.html?id='+encodeURIComponent(c.id),location.href.split('#')[0].split('?')[0]).href;const q=new URLSearchParams({id:c.id,n:c.name,b:B.id,l:c.level,d:c.date,a:String(c.avg),k:String(c.lessons)});q.set('c',fnv(q.toString()));return new URL('verify.html?'+q,location.href.split('#')[0].split('?')[0]).href}
 function qrSVG(t){try{if(!window.qrcode)return '<div class="ph"></div>';const q=qrcode(0,'M');q.addData(t);q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true,alt:'QR code to check this certificate'})}catch(e){return '<div class="ph"></div>'}}
 const loadQR=()=>window.qrcode?Promise.resolve():new Promise(r=>{const x=document.createElement('script');x.src='vendor/qrcode.js';x.onload=x.onerror=()=>r();document.head.append(x)});
 const SEALPTS=(()=>{let a=[];for(let k=0;k<48;k++){const r=k%2?44:47.5,t=k/48*Math.PI*2;a.push((50+r*Math.sin(t)).toFixed(2)+','+(50-r*Math.cos(t)).toFixed(2))}return a.join(' ')})();
@@ -1272,7 +1273,7 @@ function vCert(el){const c=certReqs(),n=c.R.filter(r=>r[3]).length;
  ${certHTML()}</div></div>`;
  wireCert(el)}
 function certDoc(c){const ic=(d)=>`<svg viewBox="0 0 24 24" fill="none" stroke="#0f2c4c" stroke-width="1.4" stroke-linejoin="round">${d}</svg>`;
- return `<div class="czw"><div class="cz">${CZBG}<div class="czin">
+ return `<div class="czw"><div class="cz">${CZBG}${c.sample?'<div class="czwm" aria-label="Sample">SAMPLE</div>':''}<div class="czin">
  <div class="czh"><img class="czi" src="icons/logo-192.png" alt=""><span class="czk">Lernbegleiter</span></div>
  <div class="czt0">CERTIFICATE OF COMPLETION</div>
  <div class="czt">Awarded to</div>
@@ -1284,11 +1285,13 @@ function certDoc(c){const ic=(d)=>`<svg viewBox="0 0 24 24" fill="none" stroke="
  <div class="czbot"><div class="czid">ID ${esc(c.id)}<span class="cztag">LEARN<i>•</i>PRACTISE<i>•</i>ACHIEVE</span></div>
  <div class="czf">Not an official language certificate (CEFR, Goethe, telc).</div></div>
  </div><div class="czq">${qrSVG(certURL(c))}<span>Scan to check</span></div></div></div>`}
-const ADMIN=/[?&]admin=1\b/.test(location.search);
-function certDemo(){const d=new Date(),pad=x=>String(x).padStart(2,'0');const o=window._cdemo||{};return{id:`LB-${B.id.toUpperCase()}-${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}-DEMO`,name:o.name||'Sample Learner',level:o.level||'Achievement',date:`${pad(d.getDate())}.${pad(d.getMonth()+1)}.${d.getFullYear()}`,book:B.id,avg:o.level==='Excellence'?97:o.level==='Completed'?72:88,lessons:NW.list.length}}
+const ADMINQ=/[?&]admin=1\b/.test(location.search),ADMIN_H='2ec35e6a7b2141927a6a9b9d18506a468f509a925e139756ff043de0c27c7059';let ADMIN=false;
+const sha256=async t=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+if(ADMINQ){let pw='';try{pw=localStorage.getItem('lb-admin-pass')||''}catch(e){}if(pw)sha256(pw).then(h=>{if(h===ADMIN_H){ADMIN=true;if(R==='zertifikat')route()}}).catch(()=>{})}
+function certDemo(){const d=new Date(),pad=x=>String(x).padStart(2,'0');const o=window._cdemo||{};return{id:`LB-${B.id.toUpperCase()}-${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}-DEMO`,name:o.name||'Sample Learner',level:o.level||'Achievement',date:`${pad(d.getDate())}.${pad(d.getMonth()+1)}.${d.getFullYear()}`,book:B.id,avg:o.level==='Excellence'?97:o.level==='Completed'?72:88,lessons:NW.list.length,sample:true}}
 function certHTML(){const c=certReqs();const has=S.cert&&S.cert.book===B.id?S.cert:null;const up=has&&c.level&&CLV.indexOf(c.level)>CLV.indexOf(has.level);
  return `<div class="card" id="cert" style="margin-bottom:22px"><h3>🎓 Book certificate · ${esc(B.title)}</h3>
- ${ADMIN?`<div style="background:var(--warnbg);border-radius:12px;padding:12px;margin:8px 0"><b>Admin preview</b> <span class="mute small">(sample only, nothing is saved or issued)</span><div class="row" style="margin-top:8px"><input type="text" id="cdn" placeholder="Name" value="${esc(certDemo().name)}" style="flex:1 1 180px" aria-label="Preview name"><select id="cdl" aria-label="Preview level">${CLV.map(l=>`<option${l===certDemo().level?' selected':''}>${l}</option>`).join('')}</select><button class="btn pri" id="cdp">Save as PDF / print</button></div><div id="cdv">${certDoc(certDemo())}</div></div>`:''}
+ ${ADMINQ&&!ADMIN?`<div style="background:var(--warnbg);border-radius:12px;padding:12px;margin:8px 0"><b>Admin preview</b><div class="row" style="margin-top:8px"><input type="password" id="admpw" placeholder="Admin password" aria-label="Admin password" style="flex:1 1 180px"><button class="btn pri" id="admgo">Open</button></div><p class="small" id="admmsg"></p></div>`:''}${ADMIN?`<div style="background:var(--warnbg);border-radius:12px;padding:12px;margin:8px 0"><b>Admin preview</b> <span class="mute small">(sample only, nothing is saved or issued)</span><div class="row" style="margin-top:8px"><input type="text" id="cdn" placeholder="Name" value="${esc(certDemo().name)}" style="flex:1 1 180px" aria-label="Preview name"><select id="cdl" aria-label="Preview level">${CLV.map(l=>`<option${l===certDemo().level?' selected':''}>${l}</option>`).join('')}</select><button class="btn pri" id="cdp">Save as PDF / print</button></div><div id="cdv">${certDoc(certDemo())}</div></div>`:''}
  ${has?`<p>Awarded on ${esc(has.date)}: <b>Book ${esc(has.level)}</b>. ${has.srv?'<span class="mute small">✓ Registered online: anyone can check it with the QR code.</span>':'<span class="mute small">Saved on this device only, not yet registered online.</span>'}</p>${certDoc(has)}<div class="row"><button class="btn pri" id="certp">Save as PDF / print</button>${up?`<button class="btn sea" id="certu">Upgrade to ${c.level}</button>`:''}${has.srv?'':'<button class="btn" id="certr">Register online</button>'}</div>`
  :c.ok?`<p><b>Congratulations, you finished the book!</b> Your level: <b>Book ${c.level}</b> (exercise average ${Math.round(c.avg)}%).</p><label class="small mute" for="certn">Your name, as it should appear on the certificate</label><div class="row" style="margin-top:4px"><input type="text" id="certn" maxlength="60" autocomplete="name" style="flex:1 1 220px"><button class="btn pri" id="certc" disabled>Claim certificate</button></div><p class="small" id="certmsg" aria-live="polite" style="margin-top:8px"></p><p class="small mute">When you claim, your progress is saved under your personal code${SY?'':' (one is created for you)'} and the Lernbegleiter server checks it before issuing the certificate.</p>`
  :`<p class="mute small">Finish the whole book to claim your certificate. Three seals: <b>Silver</b> (completed), <b>Gold</b> (exercise average 80%+) and <b>Premium</b> (95%+).</p>`}
@@ -1308,6 +1311,7 @@ function wireCert(el){const c=certReqs();const rer=()=>vCert(el);const nm=$('#ce
    S.cert=local(name);done(navigator.onLine===false?'🎓 Certificate saved on this device. Register it online when you have internet.':'🎓 Certificate saved on this device. The online registry could not be reached; try “Register online” later.')}};
  const cr=$('#certr');if(cr)cr.onclick=async()=>{cr.disabled=true;cr.textContent='Registering…';try{S.cert=await register(S.cert.name,null);done('✓ Certificate registered online')}catch(e){cr.disabled=false;cr.textContent='Register online';toast(e.missing?'Not finished yet: '+e.missing.join('; '):'Could not reach the online registry. Try again later.')}};
  if(nm&&cb){nm.oninput=()=>{cb.disabled=nm.value.trim().length<2};cb.onclick=()=>{const v=nm.value.trim();if(v.length>=2)issue(v)}}
+ const ag=$('#admgo');if(ag){const go2=async()=>{const v=$('#admpw').value;if(await sha256(v)===ADMIN_H){try{localStorage.setItem('lb-admin-pass',v)}catch(e){}ADMIN=true;rer()}else $('#admmsg').textContent='Wrong password.'};ag.onclick=go2;$('#admpw').onkeydown=e=>{if(e.key==='Enter')go2()}}
  if(ADMIN){const up=()=>{window._cdemo={name:$('#cdn').value.trim()||'Sample Learner',level:$('#cdl').value};$('#cdv').innerHTML=certDoc(certDemo())};$('#cdn').oninput=up;$('#cdl').onchange=up;
   loadQR().then(up);$('#cdp').onclick=async()=>{await loadQR();up();let p=$('#print');if(!p){p=document.createElement('div');p.id='print';document.body.append(p)}p.className='cert';p.innerHTML=certDoc(certDemo());try{window.print()}catch(e){toast('Printing is not available here')}}}
  const cu=$('#certu');if(cu)cu.onclick=()=>issue(S.cert.name);
@@ -1380,6 +1384,27 @@ function syncCardHTML(){return SY?`<h3>🔑 Your personal code</h3><p>Your progr
  :`<h3>🔑 Save your progress online</h3><p>Right now your progress is saved only on this device. Get a <b>personal code</b> to keep it safe and continue on any phone or computer. No email or password needed.</p>
  <div class="row" style="margin-top:10px"><button class="btn pri" id="sync-new">Get my personal code</button></div>
  <p class="small mute" style="margin:16px 0 6px">Already have a code?</p><div class="row"><input type="text" id="sync-in" placeholder="LB-XXXX-XXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" style="flex:1 1 180px;font-family:'DM Mono',monospace;letter-spacing:1px" aria-label="Personal code"><button class="btn" id="sync-use">Connect</button></div><p class="small" id="sync-msg" aria-live="polite"></p>`}
+// ---- Class membership (teacher panel) ----
+let KL=null;try{KL=JSON.parse(localStorage.getItem('lb-class')||'null')}catch(e){}
+const KLQ=(location.search.match(/[?&]class=(KL-[A-Za-z2-9]{4})\b/i)||[])[1];
+if(KLQ&&!KL)try{history.replaceState(null,'',location.pathname+location.search+'#einstellungen')}catch(e){}
+const klStore=()=>{try{KL?localStorage.setItem('lb-class',JSON.stringify(KL)):localStorage.removeItem('lb-class')}catch(e){}};
+function classCardHTML(){return KL?`<h3>👩‍🏫 Your class</h3><p>You are in <b>${esc(KL.name)}</b> <span class="small mute">(${esc(KL.id)})</span> as <b>${esc(KL.display)}</b>. Your teacher sees a summary of your progress (words, exercises, scores, study time). Your personal code stays private.</p>
+ <div class="row"><button class="btn" id="cls-leave">Leave class</button></div>`
+ :`<h3>👩‍🏫 Join a class</h3><p>If your teacher gave you a class code, join here. Your teacher then sees a summary of your progress: words, exercises, scores and study time.${SY?'':' A personal code is created for you, so your progress is saved online.'}</p>
+ <div class="row"><input id="cls-code" placeholder="KL-XXXX" aria-label="Class code" maxlength="7" style="flex:1 1 110px;text-transform:uppercase" value="${esc(KLQ||'')}"><input id="cls-name" placeholder="Your name for the teacher" aria-label="Your name for the teacher" maxlength="40" style="flex:2 1 180px"><button class="btn pri" id="cls-join">Join</button></div><p class="small" id="cls-msg" aria-live="polite"></p>`}
+function wireClass(){const re=()=>{const c=$('#classcard');if(c){c.innerHTML=classCardHTML();wireClass()}};
+ const jb=$('#cls-join');if(jb)jb.onclick=async()=>{const m=$('#cls-msg');const v=($('#cls-code').value||'').toUpperCase().replace(/[^A-Z0-9]/g,'');const id=v.length===6&&v.startsWith('KL')?'KL-'+v.slice(2):'';const name=($('#cls-name').value||'').replace(/\s+/g,' ').trim();
+  if(!id){m.textContent='A class code looks like KL-AB23.';return}if(name.length<2){m.textContent='Type your name, so your teacher knows who you are.';return}
+  jb.disabled=true;m.textContent='Joining…';
+  try{if(!SY){const r0=await fetch(CERT_API+'/sync/new',{method:'POST'});const j0=await r0.json();if(!r0.ok)throw new Error(j0.error||'net');SY={code:j0.code,v:j0.v,dirty:1};syncStore()}
+   SY.dirty=1;await syncNow({first:SY.v===0});
+   const r=await fetch(CERT_API+'/class/join',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({class:id,code:SY.code,name})});const j=await r.json().catch(()=>({}));
+   if(!r.ok){jb.disabled=false;m.textContent=r.status===404?(j.error==='Class not found'?'This class code does not exist. Check it with your teacher.':j.error):(j.error||'Could not join.');return}
+   KL={id:j.id,name:j.name,display:j.display};klStore();toast('✓ You joined '+j.name);re();const sc=$('#synccard');if(sc){sc.innerHTML=syncCardHTML();wireSync()}}
+  catch(e){jb.disabled=false;m.textContent='Could not reach the server. Check your internet.'}};
+ const lb=$('#cls-leave');if(lb)lb.onclick=async()=>{if(!lb.dataset.sure){lb.dataset.sure=1;lb.textContent='Tap again to leave';return}lb.disabled=true;
+  try{if(SY)await fetch(CERT_API+'/class/leave',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({class:KL.id,code:SY.code})});KL=null;klStore();toast('You left the class.');re()}catch(e){lb.disabled=false;toast('Could not reach the server. Try again later.')}}}
 function wireSync(el){const re=()=>{const c=$('#synccard');if(c){c.innerHTML=syncCardHTML();wireSync(el)}};
  const nb=$('#sync-new');if(nb)nb.onclick=async()=>{nb.disabled=true;nb.textContent='Creating…';try{const r=await fetch(CERT_API+'/sync/new',{method:'POST'});const j=await r.json();if(!r.ok)throw new Error(j.error||'');SY={code:j.code,v:j.v,dirty:1};syncStore();await syncNow({first:true});toast('🔑 Your personal code is ready: write it down!');re()}catch(e){nb.disabled=false;nb.textContent='Get my personal code';toast(e.message||'Could not reach the server. Check your internet.')}};
  const ub=$('#sync-use');if(ub)ub.onclick=async()=>{const v=($('#sync-in').value||'').toUpperCase().replace(/[^A-Z0-9]/g,'');const code=v.length===10&&v.startsWith('LB')?`LB-${v.slice(2,6)}-${v.slice(6)}`:'';const m=$('#sync-msg');
@@ -1393,6 +1418,7 @@ function vSet(el){let th='system';try{th=localStorage.getItem('lb-theme')||'syst
  const seg=(id,opts,cur)=>`<div class="seg" id="${id}" role="group">${opts.map(o=>`<button data-v="${o[0]}" class="${String(cur)===String(o[0])?'on':''}" aria-pressed="${String(cur)===String(o[0])}">${o[1]}</button>`).join('')}</div>`;
  el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Einstellungen</h2><p class="mute">Settings are saved in this browser. The theme applies to every book; the rest is saved per book.</p></div></div>
  <div class="card" id="synccard" style="margin-bottom:22px">${syncCardHTML()}</div>
+ <div class="card" id="classcard" style="margin-bottom:22px">${classCardHTML()}</div>
  <div class="grid2"><div class="card"><h3>Appearance</h3><p class="small mute" style="margin-bottom:6px">Theme</p>${seg('sth',[['system','System'],['light','Light'],['dark','Dark']],th)}
   <p class="small mute" style="margin:16px 0 6px">Explanations and translations</p>${seg('slang',[['en','English'],['fa','دری'],['both','Both']],S.lang)}
   <h3 style="margin-top:22px">Daily goal</h3><p class="small mute" style="margin-bottom:6px">Minutes per day. The start page shows how far you are today.</p>${seg('sgoal',[[10,'10 min'],[15,'15 min'],[20,'20 min'],[30,'30 min']],S.goal||15)}
@@ -1404,7 +1430,7 @@ function vSet(el){let th='system';try{th=localStorage.getItem('lb-theme')||'syst
   <h3 style="margin-top:22px">Help</h3><div class="row"><button class="btn" id="stour">Show the welcome tour again</button><a class="btn ghost" href="#fortschritt">Backup and reset ›</a></div></div></div></div></div>`;
  const wire=(id,f)=>$$(`#${id} button`).forEach(b=>b.onclick=()=>{f(b.dataset.v);vSet(el)});
  wire('sth',v=>{try{localStorage.setItem('lb-theme',v)}catch(e){}applyTheme()});wire('slang',v=>{S.lang=v;save();drawLang()});wire('sgoal',v=>{S.goal=+v;save()});
- $('#sauto').onchange=e=>{S.auto=e.target.checked;save()};wireSync(el);
+ $('#sauto').onchange=e=>{S.auto=e.target.checked;save()};wireSync(el);wireClass();
  $('#stour').onclick=()=>{S.onb=0;save();try{localStorage.removeItem('lb-onb')}catch(e){}onboard()};
  const msg=t=>{const m=$('#oflmsg');if(m)m.textContent=t};
  const stat=()=>{if(!('caches' in window)){$('#offst').textContent='This browser cannot save audio offline.';return}caches.open(AUC()).then(c=>c.keys()).then(k=>{const e=$('#offst');if(e)e.textContent=`${k.length} of ${(NW.au||[]).length} audio files of this book are saved on this device.`}).catch(()=>{})};stat();

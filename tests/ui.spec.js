@@ -667,35 +667,49 @@ test("accessibility: no serious or critical axe violations on the main pages", a
   expect(found).toEqual([]);
 });
 
-test("certificate admin preview (?admin=1) shows a sample without issuing", async ({ page }) => {
-  await page.addInitScript(() => { localStorage.setItem("lb-onb", "1"); });
+// Tests use their own admin password: the page's password hash is swapped on the fly (the real one is not in the repo).
+async function adminPage(page) {
+  const crypto = await import("node:crypto");
+  const h = crypto.createHash("sha256").update("test-pass").digest("hex");
+  await page.route(u => u.pathname === "/" || u.pathname.endsWith("/index.html"), async route => {
+    const r = await route.fetch(); let body = await r.text();
+    body = body.replace(/ADMIN_H='[0-9a-f]{64}'/, `ADMIN_H='${h}'`);
+    await route.fulfill({ response: r, body });
+  });
+  await page.addInitScript(() => { localStorage.setItem("lb-onb", "1"); localStorage.setItem("lb-book", "stw-a1"); });
+}
+
+test("admin preview needs the password; samples are marked and their QR says SAMPLE", async ({ page }) => {
+  await adminPage(page);
   await page.goto("/?admin=1#zertifikat");
-  await page.waitForSelector("#cert");
+  await page.waitForSelector("#admpw");
+  await expect(page.locator("#cdn")).toHaveCount(0);
+  await page.locator("#admpw").fill("wrong");
+  await page.locator("#admgo").click();
+  await expect(page.locator("#admmsg")).toHaveText("Wrong password.");
+  await page.locator("#admpw").fill("test-pass");
+  await page.locator("#admgo").click();
   await expect(page.locator("#cdv .czn")).toHaveText("Sample Learner");
   await page.locator("#cdn").fill("Test Admin");
   await page.locator("#cdl").selectOption("Excellence");
   await expect(page.locator("#cdv .czn")).toHaveText("Test Admin");
   await expect(page.locator("#cdv .czseal")).toContainText("Premium");
+  await expect(page.locator("#cdv .czwm")).toHaveText("SAMPLE");
   await expect(page.locator("#cdv .czq svg")).toHaveCount(1);
   expect(await page.evaluate(() => (JSON.parse(localStorage.getItem("stwa1-v1") || "{}").cert) || null)).toBeNull();
+  const url = await page.evaluate(() => certURL(certDemo()));
+  expect(url).toMatch(/verify\.html\?sample=1$/);
+  await page.reload();
+  await expect(page.locator("#cdv .czn")).toHaveText("Sample Learner");   // password remembered: preview opens without asking
+  await expect(page.locator("#admpw")).toHaveCount(0);
+  await page.goto("/verify.html?sample=1");
+  await expect(page.locator(".st")).toHaveText(/Sample/);
 });
 
-test("check page: QR link from the app shows its details, an edited link does not", async ({ page }) => {
-  await page.addInitScript(() => { localStorage.setItem("lb-onb", "1"); });
-  await page.goto("/?admin=1#zertifikat");
-  await page.waitForSelector("#cdn");
-  await page.locator("#cdn").fill("Test Admin");
-  await page.locator("#cdl").selectOption("Excellence");
-  const url = await page.evaluate(() => certURL(certDemo()));
-  const path = url.slice(url.indexOf("verify.html"));
-  await page.goto("/" + path);
-  await expect(page.locator(".st")).toHaveText(/Details confirmed/);
-  await expect(page.locator(".note")).toContainText("not an independent check");
-  await expect(page.locator(".nm")).toHaveText("Test Admin");
-  await expect(page.locator(".bk")).toContainText("Starten wir! A1");
-  await expect(page.locator(".medal")).toContainText("Premium");
-  await page.goto("/" + path.replace("Test+Admin", "Someone+Else"));
-  await expect(page.locator(".st")).toHaveText(/Details don’t match/);
+test("check page: only registered certificates verify; old-style and bare links do not", async ({ page }) => {
+  await page.goto("/verify.html?id=LB-STW-A2-20261218-ABCD&n=Someone&b=stw-a2&l=Excellence&d=18.12.2026&a=97&k=12&c=XYZ");
+  await expect(page.locator(".st")).toHaveText(/Not registered/);
+  await expect(page.locator(".nm")).toHaveCount(0);
   await page.goto("/verify.html");
   await expect(page.locator(".st")).toHaveText(/No certificate/);
 });
@@ -747,4 +761,68 @@ test("personal code: save progress on one device and load it on another", async 
   await expect(b.locator("#sync-code")).toHaveText("LB-TEST-2345");
   expect(await b.evaluate(() => JSON.parse(localStorage.getItem("stwa2-v1")).box["1-0"])).toBe(4);
   await a.close(); await b.close();
+});
+
+// Classes: a simulated server for the join flow and the teacher panel.
+async function mockClasses(page, db) {
+  await page.route("https://lernbegleiter-certs.ighafoor0312.workers.dev/**", async route => {
+    const req = route.request(), p = new URL(req.url()).pathname;
+    const h = { "Access-Control-Allow-Origin": "*", "Content-Type": "application/json" };
+    const send = (status, body) => route.fulfill({ status, headers: h, body: JSON.stringify(body) });
+    const body = () => JSON.parse(req.postData() || "{}");
+    if (p === "/sync/new") { db.code = "LB-TEST-2345"; db.v = 0; return send(201, { code: db.code, v: 0 }); }
+    if (p.startsWith("/sync/")) { if (req.method() === "GET") return send(200, { v: db.v, books: db.books || {} }); const b = body(); db.v++; db.books = b.books; return send(200, { v: db.v }); }
+    if (p === "/class/join") { const b = body(); if (b.class !== "KL-AB23") return send(404, { error: "Class not found" }); db.member = b; return send(200, { id: "KL-AB23", name: "A2 Abendkurs", display: b.name }); }
+    if (p === "/class/leave") { db.member = null; return send(200, { ok: true }); }
+    if (p.startsWith("/t/")) {
+      if (req.headers()["authorization"] !== "Bearer good-key") return send(401, { error: "Teacher key needed" });
+      if (p === "/t/classes" && req.method() === "POST") return send(201, { id: "KL-NEW2", name: body().name, students: 0 });
+      if (p === "/t/classes") return send(200, { classes: [{ id: "KL-AB23", name: "A2 Abendkurs", created: 1, students: 1 }] });
+      if (p === "/t/classes/KL-AB23") return send(200, { id: "KL-AB23", name: "A2 Abendkurs", students: [
+        { mid: "m1", name: "Sara K.", joined: 1, synced: Date.now(), books: { "stw-a2": { lessonsTouched: 3, lessonsTotal: 12, words: 120, mastered: 40, vocab: 1006, exDone: 80, exTotal: 950, avg: 84, lis: 5, lisTotal: 36, rd: 2, rdTotal: 24, days7: 4, min7: 95, weak: [{ tag: "dativ", pct: 41, n: 22 }], exam: 72, exams: [{ d: "2026-12-10", p: 72 }], cert: null, mistakes: 6 } } },
+        { mid: "m2", name: "Omid R.", joined: 1, synced: Date.now() - 10 * 864e5, books: {} }] });
+    }
+    return send(404, {});
+  });
+}
+
+test("class: a student joins with a class code from a link and can leave", async ({ page }) => {
+  const db = {};
+  await mockClasses(page, db);
+  await page.addInitScript(() => { localStorage.setItem("lb-onb", "1"); localStorage.setItem("lb-book", "stw-a2"); });
+  await page.goto("/?class=KL-AB23");
+  await expect(page.locator("#cls-code")).toHaveValue("KL-AB23");
+  await page.locator("#cls-join").click();
+  await expect(page.locator("#cls-msg")).toContainText("Type your name");
+  await page.locator("#cls-name").fill("Sara K.");
+  await page.locator("#cls-join").click();
+  await expect(page.locator("#classcard")).toContainText("A2 Abendkurs");
+  expect(db.member.code).toBe("LB-TEST-2345");      // a personal code was created and used
+  await expect(page.locator("#synccard")).toContainText("LB-TEST-2345");
+  await page.locator("#cls-leave").click();
+  await page.locator("#cls-leave").click();
+  await expect(page.locator("#cls-join")).toBeVisible();
+  expect(db.member).toBeNull();
+});
+
+test("teacher panel: key needed, class overview, details, sorting", async ({ page }) => {
+  await mockClasses(page, {});
+  await page.goto("/teacher.html");
+  await page.locator("#k").fill("bad");
+  await page.locator("#go").click();
+  await expect(page.locator("#m")).toHaveText("Wrong teacher key.");
+  await page.locator("#k").fill("good-key");
+  await page.locator("#go").click();
+  await page.locator('[data-c="KL-AB23"]').click();
+  await expect(page.locator("tr.st")).toHaveCount(2);
+  await expect(page.locator(".kpi").nth(2)).toContainText("1");           // one inactive student
+  await expect(page.locator("tr.st").first()).toContainText("Omid R.");   // sorted by name
+  await page.locator("tr.st", { hasText: "Sara K." }).click();
+  await expect(page.locator("tr.det")).toContainText("Dativ");
+  await expect(page.locator("tr.det")).toContainText("72%");
+  await page.locator('th[data-k="avg"]').click();
+  await expect(page.locator("tr.st").first()).toContainText("Sara K.");
+  await expect(page.locator("#cls")).toContainText("?class=KL-AB23");
+  await page.reload();                                                     // key remembered
+  await expect(page.locator('[data-c="KL-AB23"]')).toBeVisible();
 });

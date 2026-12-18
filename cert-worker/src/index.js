@@ -167,6 +167,110 @@ function checkProgress(info, st) {
 }
 async function sha(s) { const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)); return [...new Uint8Array(d)].map(b => b.toString(16).padStart(2, "0")).join("").slice(0, 24); }
 
+
+// ---- Classes and the teacher panel ----
+// Students:  GET /class/<id> (class name) · POST /class/join {class, code, name} · POST /class/leave {class, code}
+// Teacher (Authorization: Bearer TEACHER_TOKEN):
+//   GET /t/classes · POST /t/classes {name} · GET /t/classes/<id> (students with progress summaries)
+//   POST /t/classes/<id>/remove {mid}
+// The teacher never sees a student's personal code, only a summary computed here.
+const CLASS_RE = /^KL-[A-Z2-9]{4}$/;
+const teacherOk = (req, env) => !!env.TEACHER_TOKEN && (req.headers.get("Authorization") || "") === `Bearer ${env.TEACHER_TOKEN}`;
+const dkey = d => `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}-${String(d.getUTCDate()).padStart(2, "0")}`;
+
+function summarize(info, st) {
+  if (!st) return null;
+  const box = st.box || {}, ex = st.ex || {}, lis = st.lis || {}, rd = st.rd || {}, s3 = st.st || {}, rc = st.rc || {};
+  let mastered = 0;
+  for (const id of Object.keys(s3)) {
+    if ((s3[id] || 0) < 3) continue;
+    const d = rc[id] || [];
+    if ((d.length >= 2 && (new Date(d[d.length - 1]) - new Date(d[0])) / 864e5 >= 3) || (box[id] || 0) >= 5) mastered++;
+  }
+  const done = info.ex.filter(id => typeof ex[id] === "number");
+  const avg = done.length ? Math.round(done.reduce((a, id) => a + ex[id], 0) / done.length) : null;
+  const log = st.log || {}, min = st.min || {};
+  const today = new Date(); let days7 = 0, min7 = 0;
+  for (let i = 0; i < 7; i++) { const d = new Date(today); d.setUTCDate(d.getUTCDate() - i); const k = dkey(d); if (log[k]) days7++; min7 += +min[k] || 0; }
+  const lastDay = Object.keys(log).sort().pop() || null;
+  const tags = Object.entries(st.tags || {}).filter(([, t]) => t && t.n >= 4).map(([k, t]) => ({ tag: k, pct: Math.round(t.ok / t.n * 100), n: t.n })).sort((a, b) => a.pct - b.pct).slice(0, 3);
+  const exams = (Array.isArray(st.exam) ? st.exam : []).filter(e => e && e.parts && e.parts.Lesen && e.parts["Hören"])
+    .map(e => ({ d: e.d, p: Math.round((e.parts.Lesen[0] / e.parts.Lesen[1] + e.parts["Hören"][0] / e.parts["Hören"][1]) / 2 * 100) }));
+  const lessons = new Set([...Object.keys(ex), ...Object.keys(box)].map(k => k.split("-")[0])).size;
+  return {
+    lessonsTouched: lessons, lessonsTotal: info.lessons,
+    words: Object.keys(box).length, mastered, vocab: info.vocab,
+    exDone: done.length, exTotal: info.ex.length, avg,
+    lis: info.lis.filter(id => (lis[id] || 0) >= 60).length, lisTotal: info.lis.length,
+    rd: info.rd.filter(id => (rd[id] || 0) >= 60).length, rdTotal: info.rd.length,
+    days7, min7: Math.round(min7), lastDay, weak: tags,
+    exam: exams.length ? Math.max(...exams.map(e => e.p)) : null, exams: exams.slice(-5),
+    cert: st.cert && st.cert.srv ? { level: st.cert.level, id: st.cert.id, date: st.cert.date } : null,
+    mistakes: Array.isArray(st.mist) ? st.mist.length : 0,
+  };
+}
+
+async function classGet(id, env, h) {
+  if (!CLASS_RE.test(id)) return json({ error: "Class not found" }, 404, h);
+  const c = await env.DB.prepare("SELECT id, name FROM classes WHERE id = ?").bind(id).first();
+  return c ? json(c, 200, h) : json({ error: "Class not found" }, 404, h);
+}
+async function classJoin(req, env, h) {
+  const ip = req.headers.get("CF-Connecting-IP") || "unknown";
+  if (!(await hit(env, `join:${ip}`, 20))) return json({ error: "Too many tries today." }, 429, h);
+  let b; try { b = await req.json(); } catch { return json({ error: "Invalid JSON" }, 400, h); }
+  const cid = String(b.class || "").toUpperCase(), code = String(b.code || "").toUpperCase();
+  const name = String(b.name || "").replace(/\s+/g, " ").trim();
+  if (!CLASS_RE.test(cid)) return json({ error: "Class not found" }, 404, h);
+  if (!CODE_RE.test(code)) return json({ error: "A personal code is needed." }, 400, h);
+  if (name.length < 2 || name.length > 40 || /[<>]/.test(name)) return json({ error: "Name must be 2–40 characters." }, 400, h);
+  const c = await env.DB.prepare("SELECT id, name FROM classes WHERE id = ?").bind(cid).first();
+  if (!c) return json({ error: "Class not found" }, 404, h);
+  const s = await env.DB.prepare("SELECT code FROM sync WHERE code = ?").bind(code).first();
+  if (!s) return json({ error: "Personal code not found" }, 404, h);
+  await env.DB.prepare("INSERT INTO members (class_id, code, mid, display, joined) VALUES (?, ?, ?, ?, ?) ON CONFLICT(class_id, code) DO UPDATE SET display = excluded.display")
+    .bind(cid, code, await sha(cid + ":" + code), name, Date.now()).run();
+  return json({ id: c.id, name: c.name, display: name }, 200, h);
+}
+async function classLeave(req, env, h) {
+  let b; try { b = await req.json(); } catch { return json({ error: "Invalid JSON" }, 400, h); }
+  const cid = String(b.class || "").toUpperCase(), code = String(b.code || "").toUpperCase();
+  await env.DB.prepare("DELETE FROM members WHERE class_id = ? AND code = ?").bind(cid, code).run();
+  return json({ ok: true }, 200, h);
+}
+async function tClasses(req, env, h) {
+  if (req.method === "POST") {
+    let b; try { b = await req.json(); } catch { return json({ error: "Invalid JSON" }, 400, h); }
+    const name = String(b.name || "").trim().slice(0, 60);
+    if (name.length < 2) return json({ error: "Name the class" }, 400, h);
+    for (let i = 0; i < 5; i++) {
+      const id = `KL-${randomCode(4)}`;
+      const r = await env.DB.prepare("INSERT OR IGNORE INTO classes (id, name, created) VALUES (?, ?, ?)").bind(id, name, Date.now()).run();
+      if (r.meta.changes) return json({ id, name, students: 0 }, 201, h);
+    }
+    return json({ error: "Try again" }, 500, h);
+  }
+  const r = await env.DB.prepare("SELECT c.id, c.name, c.created, COUNT(m.code) AS students FROM classes c LEFT JOIN members m ON m.class_id = c.id GROUP BY c.id ORDER BY c.created DESC").all();
+  return json({ classes: r.results }, 200, h);
+}
+async function tClass(id, env, h) {
+  const c = await env.DB.prepare("SELECT id, name, created FROM classes WHERE id = ?").bind(id).first();
+  if (!c) return json({ error: "Class not found" }, 404, h);
+  const r = await env.DB.prepare("SELECT m.mid, m.display, m.joined, s.data, s.updated FROM members m LEFT JOIN sync s ON s.code = m.code WHERE m.class_id = ? ORDER BY m.display").bind(id).all();
+  const students = r.results.map(m => {
+    const books = m.data ? JSON.parse(m.data) : {};
+    const per = {};
+    for (const k of Object.keys(BOOKINFO)) { const sm = summarize(BOOKINFO[k], books[k]); if (sm && (sm.words || sm.exDone)) per[BOOKINFO[k].id] = sm; }
+    return { mid: m.mid, name: m.display, joined: m.joined, synced: m.updated || null, books: per };
+  });
+  return json({ ...c, students }, 200, h);
+}
+async function tRemove(req, id, env, h) {
+  let b; try { b = await req.json(); } catch { return json({ error: "Invalid JSON" }, 400, h); }
+  await env.DB.prepare("DELETE FROM members WHERE class_id = ? AND mid = ?").bind(id, String(b.mid || "")).run();
+  return json({ ok: true }, 200, h);
+}
+
 export default {
   async fetch(req, env) {
     const h = cors(req, env);
@@ -186,6 +290,18 @@ export default {
         if (!CODE_RE.test(code)) return json({ error: "Code not found" }, 404, h);
         if (req.method === "GET") return await syncGet(req, code, env, h);
         if (req.method === "PUT") return await syncPut(req, code, env, h);
+      }
+      if (req.method === "POST" && p === "/class/join") return await classJoin(req, env, h);
+      if (req.method === "POST" && p === "/class/leave") return await classLeave(req, env, h);
+      m = p.match(/^\/class\/([A-Za-z0-9-]+)$/);
+      if (req.method === "GET" && m) return await classGet(m[1].toUpperCase(), env, h);
+      if (p.startsWith("/t/")) {
+        if (!teacherOk(req, env)) return json({ error: "Teacher key needed" }, 401, h);
+        if (p === "/t/classes" && (req.method === "GET" || req.method === "POST")) return await tClasses(req, env, h);
+        m = p.match(/^\/t\/classes\/([A-Za-z0-9-]+)$/);
+        if (req.method === "GET" && m) return await tClass(m[1].toUpperCase(), env, h);
+        m = p.match(/^\/t\/classes\/([A-Za-z0-9-]+)\/remove$/);
+        if (req.method === "POST" && m) return await tRemove(req, m[1].toUpperCase(), env, h);
       }
       if (req.method === "GET" && (p === "" || p === "/")) return json({ ok: true, service: "Lernbegleiter certificates" }, 200, h);
       return json({ error: "Not found" }, 404, h);

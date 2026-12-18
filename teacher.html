@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teacher panel · Lernbegleiter</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600;700&family=DM+Mono&display=swap">
+<style>
+:root{--ink:#10232b;--mute:#5b6b75;--line:#dfe6ea;--bg:#f4f7f8;--card:#fff;--sea:#0e5f78;--sea2:#e3f1f5;--ok:#14915f;--okbg:#e5f5ee;--warn:#b7791f;--warnbg:#fff4dc;--bad:#c0392b;--badbg:#fbe9e7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+header{background:var(--sea);color:#fff;padding:14px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header img{width:34px;height:34px;border-radius:9px}header b{font:700 20px Outfit,sans-serif}header .sp{flex:1}
+header button{background:#ffffff22;color:#fff;border:0;border-radius:99px;padding:8px 14px;font:600 14px Inter;cursor:pointer}
+main{max-width:1180px;margin:0 auto;padding:20px 16px 60px}
+h1{font:800 26px Outfit,sans-serif;margin:0 0 4px}h2{font:700 20px Outfit,sans-serif;margin:0 0 10px}
+.mute{color:var(--mute)}.small{font-size:13px}
+.card{background:var(--card);border-radius:16px;padding:18px;box-shadow:0 1px 3px #10232b14;margin-bottom:18px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;min-height:44px;background:#fff;color:var(--ink)}
+.btn{font:600 14px Inter;border:0;border-radius:99px;padding:10px 16px;min-height:44px;cursor:pointer;background:var(--sea2);color:var(--sea)}
+.btn.pri{background:var(--sea);color:#fff}.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn:disabled{opacity:.5;cursor:default}
+.classes{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.cl{border:1px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;background:#fff;text-align:left;font:inherit;color:inherit}
+.cl:hover,.cl.on{border-color:var(--sea);box-shadow:0 0 0 2px var(--sea2)}
+.cl b{display:block;font:700 17px Outfit,sans-serif}.code{font:500 15px "DM Mono",monospace;letter-spacing:1px;background:var(--warnbg);padding:2px 8px;border-radius:6px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0 4px}
+.kpi{background:var(--bg);border-radius:12px;padding:10px 12px}.kpi b{display:block;font:800 22px Outfit,sans-serif}.kpi span{font-size:12.5px;color:var(--mute)}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:860px;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle;white-space:nowrap}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--mute);cursor:pointer;user-select:none;position:sticky;top:0;background:#fff}
+th[aria-sort="ascending"]:after{content:" ▲"}th[aria-sort="descending"]:after{content:" ▼"}
+tr.st{cursor:pointer}tr.st:hover td{background:#f7fafb}
+.bar{display:inline-block;width:70px;height:7px;border-radius:9px;background:var(--line);vertical-align:middle;margin-right:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok)}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px}
+.p-ok{background:var(--okbg);color:var(--ok)}.p-warn{background:var(--warnbg);color:var(--warn)}.p-bad{background:var(--badbg);color:var(--bad)}.p-mute{background:var(--bg);color:var(--mute)}
+.p-Completed{background:#eef1f4;color:#4f5b66}.p-Achievement{background:#fdf0c4;color:#6e5212}.p-Excellence{background:#0f2c4c;color:#f6d77c}
+tr.det td{background:#fafcfd;white-space:normal}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;padding:6px 0}
+.dgrid h4{margin:0 0 6px;font:700 14px Inter}
+.empty{padding:26px;text-align:center;color:var(--mute)}
+.err{color:var(--bad)}
+@media(max-width:600px){h1{font-size:22px}main{padding:14px 10px 50px}.card{padding:14px}}
+</style>
+</head>
+<body>
+<header><img src="icons/logo-192.png" alt=""><b>Lernbegleiter · Teacher panel</b><span class="sp"></span><button id="out" hidden>Sign out</button></header>
+<main id="app"><p class="mute">Loading…</p></main>
+<script>window.NW={};</script>
+<script src="books.js" onerror="window.NW.books=[]"></script>
+<script>
+(function(){
+const API='https://lernbegleiter-certs.ighafoor0312.workers.dev';
+const $=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const TAGN={wortschatz:'Vocabulary',artikel:'Articles',lesen:'Reading',hoeren:'Listening',schreiben:'Writing',sprechen:'Speaking',verbpos:'Verb position',konnektor:'Connectors',modal:'Modal verbs',praeteritum:'Präteritum',perfekt:'Perfekt',plusquamperfekt:'Plusquamperfekt',dativ:'Dativ',akkusativ:'Akkusativ',genitiv:'Genitiv',adjektiv:'Adjective endings',praep:'Prepositions',passiv:'Passive',relativ:'Relative clauses',konjunktiv:'Konjunktiv II',komparativ:'Comparison',reflexiv:'Reflexive verbs',trennbar:'Separable verbs',imperativ:'Imperative',plural:'Plural'};
+const MEDAL={Completed:'Silver',Achievement:'Gold',Excellence:'Premium'};
+const BT=id=>{const b=(NW.books||[]).find(x=>x.id===id);return b?b.title:id};
+let KEY='';try{KEY=localStorage.getItem('lb-teacher')||''}catch(e){}
+let CLS=[],CUR=null,SORT={k:'name',d:1},OPEN={};
+const app=$('#app');
+const api=async(path,opt={})=>{const r=await fetch(API+path,{...opt,headers:{'Content-Type':'application/json','Authorization':'Bearer '+KEY,...(opt.headers||{})}});const j=await r.json().catch(()=>({}));if(r.status===401){const e=new Error('auth');e.auth=1;throw e}if(!r.ok)throw new Error(j.error||('HTTP '+r.status));return j};
+const ago=t=>{if(!t)return'never';const d=Math.floor((Date.now()-t)/864e5);return d<=0?'today':d===1?'yesterday':d+' days ago'};
+const bar=(a,b)=>`<span class="bar"><i style="width:${b?Math.min(100,Math.round(a/b*100)):0}%"></i></span>`;
+
+function login(msg){$('#out').hidden=true;
+ app.innerHTML=`<div class="card" style="max-width:460px;margin:30px auto"><h1>Teacher sign-in</h1><p class="mute">Enter your teacher key. It is remembered on this device.</p>
+ <div class="row"><input type="password" id="k" placeholder="Teacher key" aria-label="Teacher key" style="flex:1"><button class="btn pri" id="go">Sign in</button></div><p class="small err" id="m">${esc(msg||'')}</p></div>`;
+ const go=async()=>{KEY=$('#k').value.trim();try{await load();try{localStorage.setItem('lb-teacher',KEY)}catch(e){}}catch(e){KEY='';$('#m').textContent=e.auth?'Wrong teacher key.':'Could not reach the server.'}};
+ $('#go').onclick=go;$('#k').onkeydown=e=>{if(e.key==='Enter')go()}}
+
+async function load(){const j=await api('/t/classes');CLS=j.classes;$('#out').hidden=false;home()}
+
+function home(){
+ app.innerHTML=`<h1>Your classes</h1><p class="mute">Give students the class code. In the app they open <b>Einstellungen → Join a class</b>, type the code and their name.</p>
+ <div class="card"><div class="classes">${CLS.map(c=>`<button class="cl${CUR&&CUR.id===c.id?' on':''}" data-c="${esc(c.id)}"><b>${esc(c.name)}</b><span class="code">${esc(c.id)}</span><div class="small mute" style="margin-top:6px">${c.students} student${c.students===1?'':'s'}</div></button>`).join('')||'<p class="mute">No classes yet.</p>'}</div>
+ <div class="row" style="margin-top:14px"><input id="cn" placeholder="New class name, e.g. A2 Abendkurs" aria-label="New class name" style="flex:1 1 240px" maxlength="60"><button class="btn pri" id="cc">Create class</button></div><p class="small err" id="cm"></p></div>
+ <div id="cls"></div>`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>openClass(b.dataset.c));
+ $('#cc').onclick=async()=>{const n=$('#cn').value.trim();if(n.length<2){$('#cm').textContent='Give the class a name.';return}try{const c=await api('/t/classes',{method:'POST',body:JSON.stringify({name:n})});CLS.unshift(c);home();openClass(c.id)}catch(e){$('#cm').textContent=e.message}};
+ if(CUR)renderClass()}
+
+async function openClass(id){$('#cls')&&( $('#cls').innerHTML='<p class="mute">Loading class…</p>');try{CUR=await api('/t/classes/'+id);OPEN={};document.querySelectorAll('.cl').forEach(b=>b.classList.toggle('on',b.dataset.c===id));renderClass()}catch(e){if(e.auth)return login('Please sign in again.');$('#cls').innerHTML='<p class="err">'+esc(e.message)+'</p>'}}
+
+function rows(){ // one row per student per book they use
+ const out=[];for(const s of CUR.students){const bs=Object.entries(s.books);if(!bs.length)out.push({s,book:null,m:null});for(const [b,m] of bs)out.push({s,book:b,m})}
+ const v=r=>{const m=r.m||{};switch(SORT.k){case'name':return r.s.name.toLowerCase();case'book':return r.book||'';case'mastered':return m.mastered||0;case'ex':return m.exDone||0;case'avg':return m.avg==null?-1:m.avg;case'lis':return(m.lis||0)+(m.rd||0);case'week':return m.min7||0;case'last':return r.s.synced||0;case'exam':return m.exam==null?-1:m.exam;default:return 0}};
+ return out.sort((a,b)=>{const x=v(a),y=v(b);return(x>y?1:x<y?-1:0)*SORT.d})}
+
+function renderClass(){const el=$('#cls');if(!el||!CUR)return;const R=rows(),S=CUR.students;
+ const act=S.filter(s=>s.synced&&Date.now()-s.synced<7*864e5).length,ina=S.filter(s=>!s.synced||Date.now()-s.synced>=7*864e5).length;
+ const avgs=R.filter(r=>r.m&&r.m.avg!=null).map(r=>r.m.avg),certs=R.filter(r=>r.m&&r.m.cert).length;
+ const H=[['name','Student'],['book','Book'],['mastered','Words mastered'],['ex','Exercises'],['avg','Average'],['lis','Listening · Reading'],['week','This week'],['exam','Mock exam'],['last','Last synced'],['','Certificate']];
+ el.innerHTML=`<div class="card"><div class="row" style="justify-content:space-between"><div><h2 style="margin:0">${esc(CUR.name)}</h2><div class="small mute">Class code <span class="code">${esc(CUR.id)}</span> · ${S.length} student${S.length===1?'':'s'}</div><div class="small" style="margin-top:4px">Join link: <a href="${esc(joinURL())}" target="_blank" rel="noopener">${esc(joinURL())}</a> <button class="btn ghost small" id="cpl" style="min-height:32px;padding:4px 10px">Copy</button></div></div>
+ <div class="row"><button class="btn ghost" id="rf">↻ Refresh</button><button class="btn" id="csv">Export CSV</button></div></div>
+ <div class="kpis"><div class="kpi"><b>${S.length}</b><span>students</span></div><div class="kpi"><b>${act}</b><span>active in the last 7 days</span></div><div class="kpi"><b style="color:${ina?'var(--bad)':'inherit'}">${ina}</b><span>inactive 7+ days</span></div><div class="kpi"><b>${avgs.length?Math.round(avgs.reduce((a,b)=>a+b,0)/avgs.length)+'%':'–'}</b><span>average exercise score</span></div><div class="kpi"><b>${certs}</b><span>certificates</span></div></div></div>
+ <div class="card">${S.length?`<div class="tw"><table><thead><tr>${H.map(([k,t])=>`<th ${k?`data-k="${k}" aria-sort="${SORT.k===k?(SORT.d>0?'ascending':'descending'):'none'}"`:''} scope="col">${t}</th>`).join('')}</tr></thead><tbody>
+ ${R.map((r,i)=>{const m=r.m,key=r.s.mid+'|'+r.book,old=!r.s.synced||Date.now()-r.s.synced>=7*864e5;
+  return `<tr class="st" data-r="${esc(key)}" tabindex="0" aria-expanded="${!!OPEN[key]}"><td><b>${esc(r.s.name)}</b></td><td>${r.book?esc(BT(r.book)):'<span class="mute">no progress yet</span>'}</td>
+  <td>${m?bar(m.mastered,m.vocab)+m.mastered+' / '+m.vocab:''}</td><td>${m?bar(m.exDone,m.exTotal)+m.exDone+' / '+m.exTotal:''}</td>
+  <td>${m&&m.avg!=null?`<span class="pill ${m.avg>=80?'p-ok':m.avg>=60?'p-warn':'p-bad'}">${m.avg}%</span>`:''}</td>
+  <td>${m?`${m.lis}/${m.lisTotal} · ${m.rd}/${m.rdTotal}`:''}</td><td>${m?`${m.days7} day${m.days7===1?'':'s'} · ${m.min7} min`:''}</td>
+  <td>${m&&m.exam!=null?m.exam+'%':'<span class="mute">–</span>'}</td><td><span class="pill ${old?'p-bad':'p-mute'}">${ago(r.s.synced)}</span></td>
+  <td>${m&&m.cert?`<span class="pill p-${esc(m.cert.level)}">${esc(MEDAL[m.cert.level]||m.cert.level)}</span>`:'<span class="mute">–</span>'}</td></tr>
+  ${OPEN[key]?`<tr class="det"><td colspan="10">${detail(r)}</td></tr>`:''}`}).join('')}</tbody></table></div>`
+ :`<div class="empty">No students yet. Share the class code <span class="code">${esc(CUR.id)}</span>: students join in the app under <b>Einstellungen → Join a class</b>.</div>`}</div>`;
+ el.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;SORT=SORT.k===k?{k,d:-SORT.d}:{k,d:k==='name'||k==='book'?1:-1};renderClass()});
+ el.querySelectorAll('tr.st').forEach(tr=>{const t=()=>{OPEN[tr.dataset.r]=!OPEN[tr.dataset.r];renderClass()};tr.onclick=t;tr.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}}});
+ el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=async e=>{e.stopPropagation();if(!confirmRm(b))return;await api('/t/classes/'+CUR.id+'/remove',{method:'POST',body:JSON.stringify({mid:b.dataset.rm})});openClass(CUR.id);const c=CLS.find(x=>x.id===CUR.id);if(c)c.students--});
+ $('#rf').onclick=()=>openClass(CUR.id);$('#cpl').onclick=async()=>{try{await navigator.clipboard.writeText(joinURL());$('#cpl').textContent='Copied ✓'}catch(e){}};$('#csv').onclick=csv}
+
+function joinURL(){return new URL('./?class='+CUR.id,location.href).href}
+function confirmRm(b){if(b.dataset.sure)return true;b.dataset.sure=1;b.textContent='Tap again to remove';setTimeout(()=>{delete b.dataset.sure;b.textContent='Remove from class'},4000);return false}
+
+function detail(r){const m=r.m;if(!m)return `<p class="mute">This student joined but has no synced progress yet.</p><button class="btn ghost small" data-rm="${esc(r.s.mid)}">Remove from class</button>`;
+ return `<div class="dgrid"><div><h4>Progress in ${esc(BT(r.book))}</h4><div class="small">Lessons started: <b>${m.lessonsTouched} / ${m.lessonsTotal}</b><br>Words practised: <b>${m.words}</b> · mastered: <b>${m.mastered}</b><br>Open mistakes in Fehlerbuch: <b>${m.mistakes}</b></div></div>
+ <div><h4>Weakest areas</h4>${m.weak.length?m.weak.map(w=>`<div class="small">${esc(TAGN[w.tag]||w.tag)}: <b>${w.pct}%</b> <span class="mute">(${w.n} answers)</span></div>`).join(''):'<div class="small mute">Not enough answers yet.</div>'}</div>
+ <div><h4>Mock exams (Lesen + Hören)</h4>${m.exams.length?m.exams.map(e=>`<div class="small">${esc(e.d||'')}: <b>${e.p}%</b></div>`).join(''):'<div class="small mute">None yet.</div>'}</div>
+ <div><h4>Certificate</h4>${m.cert?`<div class="small"><span class="pill p-${esc(m.cert.level)}">${esc(MEDAL[m.cert.level])}</span> ${esc(m.cert.date)}<br><a href="verify.html?id=${encodeURIComponent(m.cert.id)}" target="_blank" rel="noopener">${esc(m.cert.id)}</a></div>`:'<div class="small mute">Not claimed yet.</div>'}
+ <div style="margin-top:10px"><button class="btn ghost small" data-rm="${esc(r.s.mid)}">Remove from class</button></div></div></div>`}
+
+function csv(){const q=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"';
+ const L=[['Student','Book','Words mastered','Vocabulary','Exercises done','Exercises total','Average %','Listening','Reading','Days this week','Minutes this week','Best mock exam %','Last synced','Certificate']];
+ for(const r of rows()){const m=r.m||{};L.push([r.s.name,r.book?BT(r.book):'',m.mastered,m.vocab,m.exDone,m.exTotal,m.avg,m.lis,m.rd,m.days7,m.min7,m.exam,r.s.synced?new Date(r.s.synced).toISOString().slice(0,10):'',m.cert?MEDAL[m.cert.level]:''])}
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+L.map(r=>r.map(q).join(',')).join('\n')],{type:'text/csv'}));a.download=`${CUR.name.replace(/[^\w-]+/g,'_')}-${new Date().toISOString().slice(0,10)}.csv`;a.click()}
+
+$('#out').onclick=()=>{try{localStorage.removeItem('lb-teacher')}catch(e){}KEY='';CUR=null;login()};
+if(KEY)load().catch(e=>login(e.auth?'Please sign in again.':'Could not reach the server.'));else login();
+})();
+</script>
+</body>
+</html>
