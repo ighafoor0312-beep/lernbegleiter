@@ -14,7 +14,7 @@ function cors(req, env) {
   const ok = (env.ALLOWED_ORIGINS || "").split(",").map(s => s.trim()).includes(o);
   return {
     "Access-Control-Allow-Origin": ok ? o : "null",
-    "Access-Control-Allow-Methods": "GET,POST,OPTIONS",
+    "Access-Control-Allow-Methods": "GET,POST,PUT,OPTIONS",
     "Access-Control-Allow-Headers": "Content-Type,Authorization",
     "Vary": "Origin",
   };
@@ -85,6 +85,65 @@ async function revoke(req, id, env, h) {
   return json(publicRecord(rec), 200, h);
 }
 
+
+// ---- Progress sync with a personal code (D1) ----
+// POST /sync/new          -> { code, v:0 }   (max 5 new codes per IP per day)
+// GET  /sync/<code>       -> { v, books, updated } or 404 (max 30 wrong codes per IP per day)
+// PUT  /sync/<code>       body { base, books } -> { v } or 409 { v, books } if another device saved first
+// The code itself is the key: whoever knows it can read and write that progress.
+const CODE_RE = /^LB-[A-Z2-9]{4}-[A-Z2-9]{4}$/;
+const MAX_BYTES = 1_500_000;
+
+async function hit(env, key, limit) {
+  const now = Date.now(), exp = now + 24 * 3600 * 1000;
+  const row = await env.DB.prepare("SELECT n, exp FROM hits WHERE k = ?").bind(key).first();
+  if (row && row.exp > now) {
+    if (row.n >= limit) return false;
+    await env.DB.prepare("UPDATE hits SET n = n + 1 WHERE k = ?").bind(key).run();
+  } else {
+    await env.DB.prepare("INSERT INTO hits (k, n, exp) VALUES (?, 1, ?) ON CONFLICT(k) DO UPDATE SET n = 1, exp = excluded.exp").bind(key, exp).run();
+  }
+  return true;
+}
+
+async function syncNew(req, env, h) {
+  const ip = req.headers.get("CF-Connecting-IP") || "unknown";
+  if (!(await hit(env, `new:${ip}`, 5))) return json({ error: "Too many new codes today. Try again tomorrow." }, 429, h);
+  for (let i = 0; i < 5; i++) {
+    const code = `LB-${randomCode(4)}-${randomCode(4)}`;
+    const now = Date.now();
+    const r = await env.DB.prepare("INSERT OR IGNORE INTO sync (code, v, data, created, updated) VALUES (?, 0, '{}', ?, ?)").bind(code, now, now).run();
+    if (r.meta.changes) return json({ code, v: 0 }, 201, h);
+  }
+  return json({ error: "Please try again" }, 500, h);
+}
+
+async function syncGet(req, code, env, h) {
+  const row = await env.DB.prepare("SELECT v, data, updated FROM sync WHERE code = ?").bind(code).first();
+  if (!row) {
+    const ip = req.headers.get("CF-Connecting-IP") || "unknown";
+    if (!(await hit(env, `miss:${ip}`, 30))) return json({ error: "Too many wrong codes. Try again tomorrow." }, 429, h);
+    return json({ error: "Code not found" }, 404, h);
+  }
+  return json({ v: row.v, books: JSON.parse(row.data), updated: row.updated }, 200, h);
+}
+
+async function syncPut(req, code, env, h) {
+  const len = +(req.headers.get("Content-Length") || 0);
+  if (len > MAX_BYTES) return json({ error: "Progress too large" }, 413, h);
+  const text = await req.text();
+  if (text.length > MAX_BYTES) return json({ error: "Progress too large" }, 413, h);
+  let b; try { b = JSON.parse(text); } catch { return json({ error: "Invalid JSON" }, 400, h); }
+  if (!b || typeof b.books !== "object" || Array.isArray(b.books) || !Number.isInteger(b.base)) return json({ error: "Invalid body" }, 400, h);
+  for (const k of Object.keys(b.books)) if (!/^[a-z0-9]{2,12}$/.test(k) || typeof b.books[k] !== "object") return json({ error: "Invalid book" }, 400, h);
+  const now = Date.now();
+  const r = await env.DB.prepare("UPDATE sync SET v = v + 1, data = ?, updated = ? WHERE code = ? AND v = ?").bind(JSON.stringify(b.books), now, code, b.base).run();
+  if (r.meta.changes) return json({ v: b.base + 1, updated: now }, 200, h);
+  const row = await env.DB.prepare("SELECT v, data, updated FROM sync WHERE code = ?").bind(code).first();
+  if (!row) return json({ error: "Code not found" }, 404, h);
+  return json({ v: row.v, books: JSON.parse(row.data), updated: row.updated }, 409, h);
+}
+
 export default {
   async fetch(req, env) {
     const h = cors(req, env);
@@ -97,6 +156,14 @@ export default {
       if (req.method === "GET" && m) return await lookup(m[1].toUpperCase(), env, h);
       m = p.match(/^\/revoke\/([A-Za-z0-9-]+)$/);
       if (req.method === "POST" && m) return await revoke(req, m[1].toUpperCase(), env, h);
+      if (req.method === "POST" && p === "/sync/new") return await syncNew(req, env, h);
+      m = p.match(/^\/sync\/([A-Za-z0-9-]+)$/);
+      if (m) {
+        const code = m[1].toUpperCase();
+        if (!CODE_RE.test(code)) return json({ error: "Code not found" }, 404, h);
+        if (req.method === "GET") return await syncGet(req, code, env, h);
+        if (req.method === "PUT") return await syncPut(req, code, env, h);
+      }
       if (req.method === "GET" && (p === "" || p === "/")) return json({ ok: true, service: "Lernbegleiter certificates" }, 200, h);
       return json({ error: "Not found" }, 404, h);
     } catch (e) {

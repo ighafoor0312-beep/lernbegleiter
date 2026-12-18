@@ -8,5 +8,11 @@ compatibility_date = "2026-12-01"
 binding = "CERTS"
 id = "472f7c9144b342f7adf123753fccb7bf"
 
+# D1 database for progress sync with a personal code (schema.sql)
+[[d1_databases]]
+binding = "DB"
+database_name = "lernbegleiter-sync"
+database_id = "bcce6c59-74a7-48b9-b84e-41e5d7829283"
+
 [vars]
 ALLOWED_ORIGINS = "https://ighafoor0312-beep.github.io,http://localhost:4173,http://127.0.0.1:4199"

@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
-const ROUTES = ["start","woerter","karten","grammatik","uebungen","hoeren","lesen","schreiben","sprechen","dialog","tutor","satzlabor","aussprache","pruefung","fehlerbuch","fortschritt","persisch"];
+const ROUTES = ["start","woerter","karten","grammatik","uebungen","hoeren","lesen","schreiben","sprechen","dialog","tutor","satzlabor","aussprache","pruefung","fehlerbuch","fortschritt","zertifikat","persisch"];
 
 // Open the app with optional saved progress; onboarding skipped unless asked for.
 async function open(page, { state = {}, onboarding = false, hash = "start", extra = {}, book = "stw-a1", key = "stwa1" } = {}) {
@@ -574,8 +574,9 @@ async function mockRegistry(page, mode = "ok") {
 
 test("certificate: locked until the book is finished, then claim and show it", async ({ page }) => {
   const store = await mockRegistry(page);
-  const errors = await open(page, { hash: "fortschritt", book: "stw-a2", key: "stwa2" });
+  const errors = await open(page, { hash: "zertifikat", book: "stw-a2", key: "stwa2" });
   await expect(page.locator("#cert")).toContainText("Finish the whole book");
+  await expect(page.locator(".csteps li")).toHaveCount(7);
   await expect(page.locator("#certc")).toHaveCount(0);
   await page.evaluate(() => {
     const S = JSON.parse(localStorage.getItem("stwa2-v1"));
@@ -620,7 +621,7 @@ test("certificate: locked until the book is finished, then claim and show it", a
 
 test("certificate: without the registry it is saved locally and can be registered later", async ({ page }) => {
   await mockRegistry(page, "down");
-  await open(page, { hash: "fortschritt", book: "stw-a2", key: "stwa2" });
+  await open(page, { hash: "zertifikat", book: "stw-a2", key: "stwa2" });
   await page.evaluate(() => {
     const S = JSON.parse(localStorage.getItem("stwa2-v1"));
     S.cert = { id: "LB-STW-A2-20261218-ABCD", name: "Offline Learner", level: "Achievement", date: "18.12.2026", book: "stw-a2", avg: 88, lessons: 12, srv: false };
@@ -641,7 +642,7 @@ test("accessibility: no serious or critical axe violations on the main pages", a
   test.setTimeout(120000);
   await open(page, { hash: "start" });
   const found = [];
-  for (const r of ["start", "woerter", "uebungen", "hoeren", "fortschritt", "einstellungen"]) {
+  for (const r of ["start", "woerter", "uebungen", "hoeren", "fortschritt", "zertifikat", "einstellungen"]) {
     await go(page, r);
     const res = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa"]).analyze();
     for (const v of res.violations.filter(v => ["serious", "critical"].includes(v.impact)))
@@ -652,7 +653,7 @@ test("accessibility: no serious or critical axe violations on the main pages", a
 
 test("certificate admin preview (?admin=1) shows a sample without issuing", async ({ page }) => {
   await page.addInitScript(() => { localStorage.setItem("lb-onb", "1"); });
-  await page.goto("/?admin=1#fortschritt");
+  await page.goto("/?admin=1#zertifikat");
   await page.waitForSelector("#cert");
   await expect(page.locator("#cdv .czn")).toHaveText("Sample Learner");
   await page.locator("#cdn").fill("Test Admin");
@@ -665,7 +666,7 @@ test("certificate admin preview (?admin=1) shows a sample without issuing", asyn
 
 test("check page: QR link from the app shows its details, an edited link does not", async ({ page }) => {
   await page.addInitScript(() => { localStorage.setItem("lb-onb", "1"); });
-  await page.goto("/?admin=1#fortschritt");
+  await page.goto("/?admin=1#zertifikat");
   await page.waitForSelector("#cdn");
   await page.locator("#cdn").fill("Test Admin");
   await page.locator("#cdl").selectOption("Excellence");
@@ -681,4 +682,53 @@ test("check page: QR link from the app shows its details, an edited link does no
   await expect(page.locator(".st")).toHaveText(/Details don’t match/);
   await page.goto("/verify.html");
   await expect(page.locator(".st")).toHaveText(/No certificate/);
+});
+
+test("certificate is easy to find: menu entry, Start card and Fortschritt link", async ({ page, isMobile }) => {
+  const errors = await open(page, { hash: "start" });
+  await expect(page.locator('#app a[href="#zertifikat"]').first()).toBeVisible();
+  expect(await page.locator('a[href="#zertifikat"]').count()).toBeGreaterThan(1);
+  await expect(page.locator("#app")).toContainText("steps done");
+  await page.locator('#app a[href="#zertifikat"]').first().click();
+  await expect(page.locator("#app h2").first()).toContainText("Zertifikat");
+  await expect(page.locator(".cmedal")).toHaveCount(3);
+  await page.locator('.csteps a[href="#karten"]').click();
+  await expect(page).toHaveURL(/#karten/);
+  expect(errors).toEqual([]);
+});
+
+// Simulated sync server: two "devices" share one personal code.
+async function mockSync(page, db) {
+  await page.route("https://lernbegleiter-certs.ighafoor0312.workers.dev/sync/**", async route => {
+    const req = route.request(), url = new URL(req.url()), h = { "Access-Control-Allow-Origin": "*", "Content-Type": "application/json" };
+    if (req.method() === "POST" && url.pathname === "/sync/new") { db.code = "LB-TEST-2345"; db.v = 0; db.books = {}; return route.fulfill({ status: 201, headers: h, body: JSON.stringify({ code: db.code, v: 0 }) }); }
+    const code = url.pathname.split("/").pop();
+    if (code !== db.code) return route.fulfill({ status: 404, headers: h, body: JSON.stringify({ error: "Code not found" }) });
+    if (req.method() === "GET") return route.fulfill({ status: 200, headers: h, body: JSON.stringify({ v: db.v, books: db.books }) });
+    const b = JSON.parse(req.postData());
+    if (b.base !== db.v) return route.fulfill({ status: 409, headers: h, body: JSON.stringify({ v: db.v, books: db.books }) });
+    db.v++; db.books = b.books; db.puts = (db.puts || 0) + 1;
+    return route.fulfill({ status: 200, headers: h, body: JSON.stringify({ v: db.v }) });
+  });
+}
+
+test("personal code: save progress on one device and load it on another", async ({ browser }) => {
+  const db = {};
+  const a = await browser.newPage(); await mockSync(a, db);
+  await open(a, { hash: "einstellungen", book: "stw-a2", key: "stwa2" });
+  await a.evaluate(() => { const S = JSON.parse(localStorage.getItem("stwa2-v1")); S.box = { "1-0": 4, "1-1": 2 }; S.ex = { "1-a": 90 }; localStorage.setItem("stwa2-v1", JSON.stringify(S)); });
+  await a.reload(); await a.waitForSelector("#sync-new");
+  await a.locator("#sync-new").click();
+  await expect(a.locator("#sync-code")).toHaveText("LB-TEST-2345");
+  expect(db.books.stwa2.box["1-0"]).toBe(4);
+  const b = await browser.newPage(); await mockSync(b, db);
+  await open(b, { hash: "einstellungen", book: "stw-a2", key: "stwa2" });
+  await b.locator("#sync-in").fill("LB-WXYZ-2345");
+  await b.locator("#sync-use").click();
+  await expect(b.locator("#sync-msg")).toContainText("not found");
+  await b.locator("#sync-in").fill("lb test 2345");
+  await b.locator("#sync-use").click();
+  await expect(b.locator("#sync-code")).toHaveText("LB-TEST-2345");
+  expect(await b.evaluate(() => JSON.parse(localStorage.getItem("stwa2-v1")).box["1-0"])).toBe(4);
+  await a.close(); await b.close();
 });
