@@ -307,7 +307,7 @@ main:focus{outline:none}
 .tm.u{background:var(--sea2);align-self:flex-end;white-space:pre-wrap}.tm.m{background:var(--sand);align-self:flex-start}.tm.e{background:var(--badbg);color:var(--bad);align-self:flex-start}
 .tm .tools{display:flex;gap:6px;margin-top:6px}
 .mic.on{background:var(--red)!important;color:#fff}
-#tmic.on{background:var(--sun)!important;color:#10232b;box-shadow:0 0 0 3px #ffc53155}
+#tmic.on{background:var(--sea)!important;color:#fff;box-shadow:0 0 0 3px #1b86a366}
 input[type=checkbox]{width:22px;height:22px;accent-color:var(--sea);flex:none;margin:0}
 label.row,label.chip{min-height:40px;cursor:pointer}
 .bookbtn{border:0;border-radius:99px;background:#0b4c60;color:#fff;font-weight:700;padding:6px 14px;min-height:36px;flex:none}.bookbtn.on{background:var(--sun);color:#10232b}
@@ -946,7 +946,7 @@ function vTutor(el){const url=tUrl();const c=CH(S.ch);const SR=window.SpeechReco
  <div class="card"><div class="tchat" id="tlog" aria-live="polite"></div>
   ${TSUG[tMode].length&&!TUT[tMode].length?`<div class="chips" style="margin-top:10px">${TSUG[tMode].map((x,i)=>`<button class="chip" data-sg="${i}">${esc(x)}</button>`).join('')}</div>`:''}
   <div class="row" style="margin-top:10px;align-items:flex-end"><textarea id="tin" style="flex:1 1 260px;min-height:${tMode==='write'?180:70}px" aria-label="Your message" placeholder="${tMode==='write'?'Paste or write your German text here…':tMode==='chat'?'Schreib auf Deutsch…':'Ask anything about German…'}"></textarea>
-  <div style="display:flex;flex-direction:column;gap:6px">${SR?`<button class="btn pri" id="tmic" aria-label="Speak">Speak</button>`:''}<button class="btn pri" id="tsend">Send</button></div></div>
+  <div style="display:flex;flex-direction:column;gap:6px">${SR?`<button class="btn sea" id="tmic" aria-label="Speak">Speak</button>`:''}<button class="btn sea" id="tsend">Send</button></div></div>
   <p class="mute small" style="margin-bottom:0">Answers come from Google Gemini and can contain mistakes. Check important things with your book or teacher. Don't type personal information (name, address, phone). ${SR?'Voice input uses your browser’s speech recognition, which may send audio to Google.':'Voice input is not supported in this browser (it works in Chrome).'}<span id="trem"></span></p></div></div></div>`;
  const log=$('#tlog');const draw=()=>{const h=TUT[tMode];log.innerHTML=(h.length?h.map((m,i)=>m.role==='user'?`<div class="tm u">${esc(m.text)}</div>`:m.err?`<div class="tm e">${esc(m.text)}${i===h.length-1?` <button class="btn ghost" data-rt="1" style="min-height:36px;margin-inline-start:6px">Try again</button>`:''}</div>`:`<div class="tm m">${md(m.text)}<div class="tools">${spk('t|0|0',m.text.split('✏️')[0])}<button class="btn ghost" data-cp="${i}" style="min-height:36px;padding:4px 10px">Copy</button></div></div>`).join(''):`<div class="mute" style="margin:auto;text-align:center">${tMode==='chat'?'Start a conversation in German. The tutor answers and corrects your mistakes.':tMode==='write'?'Paste a text you wrote (e.g. from Schreiben) to get corrections and scores.':`Ask anything: grammar, words, the ${B.level} exam, life in Germany.`}</div>`)+(tBusy?'<div class="tm m mute">…</div>':'');log.scrollTop=log.scrollHeight;
   const rt=$('[data-rt]',log);if(rt)rt.onclick=()=>{TUT[tMode].pop();post()};
