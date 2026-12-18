@@ -1,0 +1,12 @@
+name = "lernbegleiter-certs"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# KV namespace that stores issued certificates (id -> record).
+# Created with: npx wrangler kv namespace create CERTS
+[[kv_namespaces]]
+binding = "CERTS"
+id = "472f7c9144b342f7adf123753fccb7bf"
+
+[vars]
+ALLOWED_ORIGINS = "https://ighafoor0312-beep.github.io,http://localhost:4173,http://127.0.0.1:4199"

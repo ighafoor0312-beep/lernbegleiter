@@ -51,10 +51,32 @@ dd{margin:0;font-weight:600}dd.mono{font:400 14px "DM Mono",monospace;letter-spa
   const MEDAL={Completed:'Silver',Achievement:'Gold',Excellence:'Premium'};
   const OK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>';
   const NO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M15 9l-6 6M9 9l6 6"/></svg>';
+  const API='https://lernbegleiter-certs.ighafoor0312.workers.dev';
   const q=new URLSearchParams(location.search),K=['id','n','b','l','d','a','k'],v={};
   K.forEach(k=>v[k]=q.get(k));
   const out=document.getElementById('out');
-  const fail=(title,why)=>{out.innerHTML=`<div class="st bad">${NO}${esc(title)}</div><p class="why">${why}</p><p class="note">Ask the certificate holder for the original PDF and scan its QR code again.</p>`;document.title='Details don’t match · Lernbegleiter'};
+  const fail=(title,why,tail)=>{out.innerHTML=`<div class="st bad">${NO}${esc(title)}</div><p class="why">${why}</p><p class="note">${tail||'Ask the certificate holder for the original PDF and scan its QR code again.'}</p>`;document.title=title+' · Lernbegleiter'};
+  const show=(r,badge,note)=>{const book=(window.NW.books||[]).find(x=>x.id===r.b);const title=book?book.title:r.b,lessons=book?book.n:null;
+   out.innerHTML=`${badge}<h1>Certificate of Completion</h1>
+   <div class="aw">Awarded to</div><div class="nm">${esc(r.n)}</div>
+   <div class="bk"><span>for completing</span>${esc(title)}</div>
+   <div class="medal m-${esc(r.l)}">${esc(book?book.level+' · ':'')}${esc(MEDAL[r.l]||r.l)} · ${esc(r.l)}</div>
+   <dl><dt>Lessons</dt><dd>${esc(r.k)}${lessons?' / '+lessons:''}</dd><dt>Average</dt><dd>${esc(r.a)}%</dd><dt>Date</dt><dd>${esc(nice(r.d))}</dd><dt>ID</dt><dd class="mono">${esc(r.id)}</dd></dl>
+   <p class="note">${note}</p>`};
+  // Registered certificates: the QR code holds only the ID; the registry is the source of truth.
+  if(q.get('id')&&!q.get('c')){
+   const id=q.get('id').trim().toUpperCase();
+   out.innerHTML='<p class="note">Checking the Lernbegleiter certificate registry…</p>';
+   fetch(API+'/c/'+encodeURIComponent(id)).then(async res=>{
+    if(res.status===404)return fail('Not found','There is no Lernbegleiter certificate with the ID <b class="mono">'+esc(id)+'</b>. It may have been typed or copied incorrectly, or it is not genuine.');
+    if(!res.ok)throw new Error('HTTP '+res.status);
+    const j=await res.json();const r={id:j.id,n:j.name,b:j.book,l:j.level,a:j.avg,k:j.lessons,d:j.date};
+    if(j.status==='revoked'){show(r,`<div class="st bad">${NO}Revoked</div>`,'<b>This certificate has been revoked</b> by Lernbegleiter and is no longer valid.');document.title='Revoked · Lernbegleiter';return}
+    show(r,`<div class="st ok">${OK}Verified</div>`,'<b>Verified:</b> this certificate is recorded in the Lernbegleiter certificate registry and its details are unchanged. The learning progress behind it was recorded by the learner’s own app. It confirms completion of the learning material, not an official language level (CEFR, Goethe, telc).');
+    document.title=`Verified: ${r.n} · Lernbegleiter`;
+   }).catch(()=>fail('Could not check','The certificate registry could not be reached. Check your internet connection and try again.','Reload this page to try again.'));
+   return;
+  }
   if(K.some(k=>!v[k])||!q.get('c'))return fail('No certificate','This link does not contain certificate details. Scan the QR code printed on a Lernbegleiter certificate.');
   const chk=new URLSearchParams();K.forEach(k=>chk.set(k,v[k]));
   if(fnv(chk.toString())!==q.get('c'))return fail('Details don’t match','The details in this link do not match the certificate’s check code. The link may have been changed or copied incorrectly.');

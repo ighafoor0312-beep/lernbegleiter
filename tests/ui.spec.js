@@ -552,7 +552,28 @@ test("grader: hyphens matter, apostrophes are only 'almost'", async ({ page }) =
   expect(errors).toEqual([]);
 });
 
+// Never create real certificates from tests: the registry is simulated.
+async function mockRegistry(page, mode = "ok") {
+  const store = {};
+  await page.route("https://lernbegleiter-certs.ighafoor0312.workers.dev/**", async route => {
+    const req = route.request(), url = new URL(req.url());
+    if (mode === "down") return route.abort();
+    const h = { "Access-Control-Allow-Origin": "*", "Content-Type": "application/json" };
+    if (req.method() === "POST" && url.pathname === "/issue") {
+      const b = JSON.parse(req.postData()); const id = `LB-${b.book.slice(-2).toUpperCase()}-20261218-TEST${Object.keys(store).length}A`.slice(0, 22);
+      store[id] = { id, name: b.name, book: b.book, level: b.level, avg: b.avg, lessons: b.lessons, date: "18.12.2026", status: "valid", revokedAt: null };
+      return route.fulfill({ status: 201, headers: h, body: JSON.stringify(store[id]) });
+    }
+    const m = url.pathname.match(/^\/c\/(.+)$/);
+    if (m) { const r = store[m[1]] || (m[1] === "LB-A2-20261218-REVOKD" ? { id: m[1], name: "Old Name", book: "stw-a2", level: "Completed", avg: 70, lessons: 12, date: "01.12.2026", status: "revoked" } : null);
+      return route.fulfill({ status: r ? 200 : 404, headers: h, body: JSON.stringify(r || { error: "Not found" }) }); }
+    return route.fulfill({ status: 404, headers: h, body: "{}" });
+  });
+  return store;
+}
+
 test("certificate: locked until the book is finished, then claim and show it", async ({ page }) => {
+  const store = await mockRegistry(page);
   const errors = await open(page, { hash: "fortschritt", book: "stw-a2", key: "stwa2" });
   await expect(page.locator("#cert")).toContainText("Finish the whole book");
   await expect(page.locator("#certc")).toHaveCount(0);
@@ -582,7 +603,38 @@ test("certificate: locked until the book is finished, then claim and show it", a
   await expect(page.locator("#cert .czq svg")).toHaveCount(1);
   expect(await page.locator("#cert .cz").innerText()).not.toMatch(/[\u0600-\u06FF]/);
   await expect(page.locator("#certp")).toBeVisible();
+  await expect(page.locator("#cert")).toContainText("Registered online");
+  await expect(page.locator("#certr")).toHaveCount(0);
+  expect(Object.keys(store).length).toBe(1);
+  const url = await page.evaluate(() => certURL(JSON.parse(localStorage.getItem("stwa2-v1")).cert));
+  expect(url).toMatch(/verify\.html\?id=LB-/);
+  await page.goto("/" + url.slice(url.indexOf("verify.html")));
+  await expect(page.locator(".st")).toHaveText(/Verified/);
+  await expect(page.locator(".nm")).toHaveText("Abbas Testname");
+  await page.goto("/verify.html?id=LB-A2-20261218-ZZZZZZ");
+  await expect(page.locator(".st")).toHaveText(/Not found/);
+  await page.goto("/verify.html?id=LB-A2-20261218-REVOKD");
+  await expect(page.locator(".st")).toHaveText(/Revoked/);
   expect(errors).toEqual([]);
+});
+
+test("certificate: without the registry it is saved locally and can be registered later", async ({ page }) => {
+  await mockRegistry(page, "down");
+  await open(page, { hash: "fortschritt", book: "stw-a2", key: "stwa2" });
+  await page.evaluate(() => {
+    const S = JSON.parse(localStorage.getItem("stwa2-v1"));
+    S.cert = { id: "LB-STW-A2-20261218-ABCD", name: "Offline Learner", level: "Achievement", date: "18.12.2026", book: "stw-a2", avg: 88, lessons: 12, srv: false };
+    localStorage.setItem("stwa2-v1", JSON.stringify(S));
+  });
+  await page.reload();
+  await page.waitForSelector("#cert");
+  await expect(page.locator("#cert")).toContainText("not yet registered online");
+  await page.locator("#certr").click();
+  await expect(page.locator("#certr")).toHaveText("Register online");
+  await page.unrouteAll({ behavior: "ignoreErrors" });
+  await mockRegistry(page);
+  await page.locator("#certr").click();
+  await expect(page.locator("#cert")).toContainText("Registered online");
 });
 
 test("accessibility: no serious or critical axe violations on the main pages", async ({ page }) => {
