@@ -1,0 +1,15 @@
+{
+  "name": "Deutsch Lernbegleiter",
+  "short_name": "Lernbegleiter",
+  "description": "Study companion for Starten wir! A1, A2 and Netzwerk neu B1",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0e5f78",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

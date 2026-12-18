@@ -161,7 +161,7 @@ test("Sprechen has a third level and each item appears once", async ({ page, isM
   await expect(page.locator("#subsub a.on")).toHaveText("Dialogtraining");
   const groups = isMobile ? "#bnav a" : "#groups a";
   await page.locator(groups).filter({ hasText: "Werkzeuge" }).click();
-  await expect(page.locator("#subnav a")).toHaveText(["KI-Tutor", "Satzlabor", "Dari-Hilfe"]);
+  await expect(page.locator("#subnav a")).toHaveText(["KI-Tutor", "Satzlabor", "Dari-Hilfe", "Einstellungen"]);
   // the chapter path is a tracker: no repeated menu links, only one "Weiter" link
   await page.locator(groups).filter({ hasText: "Lernen" }).click();
   expect(await page.locator("#cpath a").count()).toBeLessThanOrEqual(1);
@@ -333,5 +333,81 @@ test("after a wrong check, 'try the wrong ones again' clears only the wrong answ
   expect(await box.locator(".gap").nth(1).inputValue()).not.toBe("");
   await expect(box.locator(".fixsol")).toHaveCount(0);
   await expect(box.locator(".rulebox")).toBeHidden();
+  expect(errors).toEqual([]);
+});
+
+test("wide screens get a side menu that can be hidden and shown again", async ({ page }) => {
+  await page.setViewportSize({ width: 1500, height: 900 });
+  const errors = await open(page, { hash: "hoeren" });
+  await expect(page.locator("#side")).toBeVisible();
+  await expect(page.locator("#groups")).toBeHidden();
+  await expect(page.locator("#side .ss.on")).toHaveText("Hören");
+  await expect(page.locator("#crumb")).toContainText("Lektion 1");
+  await page.locator("#side a", { hasText: "Grammatik" }).click();
+  await expect(page).toHaveURL(/#grammatik/);
+  await page.locator("#sidex").click();
+  await expect(page.locator("#side")).toBeHidden();
+  await expect(page.locator("#groups")).toBeVisible();
+  await page.locator("#sideo").click();
+  await expect(page.locator("#side")).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test("search finds a word and opens it in the word list", async ({ page }) => {
+  const errors = await open(page, { hash: "start" });
+  await page.keyboard.press("Control+k");
+  await page.locator("#gsq").fill("Familie");
+  await page.locator(".gsi", { hasText: "die Familie" }).first().click();
+  await expect(page).toHaveURL(/#woerter/);
+  await expect(page.locator("#vq")).toHaveValue(/Familie/);
+  await expect(page.locator("#vgrid .vc").first()).toContainText("Familie");
+  expect(errors).toEqual([]);
+});
+
+test("settings: theme, daily goal and language are saved", async ({ page }) => {
+  const errors = await open(page, { hash: "einstellungen" });
+  await page.locator('#sth [data-v="dark"]').click();
+  expect(await page.evaluate(() => document.documentElement.style.colorScheme)).toBe("dark");
+  expect(await page.evaluate(() => localStorage.getItem("lb-theme"))).toBe("dark");
+  await page.locator('#sgoal [data-v="20"]').click();
+  await page.locator('#slang [data-v="en"]').click();
+  await go(page, "start");
+  await expect(page.locator(".band").first()).toContainText("of 20 minutes");
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("stwa1-v1")).lang)).toBe("en");
+  expect(errors).toEqual([]);
+});
+
+test("word list: sort and practise the filtered words as flashcards", async ({ page }) => {
+  const errors = await open(page, { hash: "woerter" });
+  await page.locator('#vgen [data-g="die"]').click();
+  await page.locator("#vsort").selectOption("az");
+  const n = await page.locator("#vgrid .vc").count();
+  await expect(page.locator("#vprac")).toContainText(`${n} words`);
+  await page.locator("#vprac").click();
+  await expect(page).toHaveURL(/#karten/);
+  await expect(page.locator("#fdeck")).toHaveValue("list");
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("stwa1-v1")).deckIds.length)).toBe(n);
+  expect(errors).toEqual([]);
+});
+
+test("feedback explains a wrong ending and links to the grammar", async ({ page }) => {
+  const errors = await open(page, { hash: "start" });
+  expect(await page.evaluate(() => whyWrong("schönen", "schönem"))).toContain("ending");
+  expect(await page.evaluate(() => whyWrong("Entschuldigunx", "Entschuldigung"))).toContain("spelling");
+  expect(await page.evaluate(() => whyWrong("den", "dem"))).toContain("article");
+  expect(await page.evaluate(() => whyWrong("haus", "Haus"))).toContain("capital");
+  expect(errors).toEqual([]);
+});
+
+test("start page: three key numbers, more on demand; progress page shows this week", async ({ page }) => {
+  const errors = await open(page, { hash: "start" });
+  await expect(page.locator(".hero .stats.s3").first().locator(".stat")).toHaveCount(3);
+  await expect(page.locator(".hero details.more .stat").first()).toBeHidden();
+  await page.locator(".hero details.more summary").click();
+  await expect(page.locator(".hero details.more .stat").first()).toBeVisible();
+  await expect(page.locator(".areas .sk")).toHaveCount(6);
+  await go(page, "fortschritt");
+  await expect(page.locator("#app")).toContainText("This week");
+  await expect(page.locator("#app")).toContainText("How are these numbers calculated?");
   expect(errors).toEqual([]);
 });
