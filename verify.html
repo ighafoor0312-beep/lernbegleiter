@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Verify certificate · Lernbegleiter</title>
+<title>Check a certificate · Lernbegleiter</title>
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="icons/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,13 +54,13 @@ dd{margin:0;font-weight:600}dd.mono{font:400 14px "DM Mono",monospace;letter-spa
   const q=new URLSearchParams(location.search),K=['id','n','b','l','d','a','k'],v={};
   K.forEach(k=>v[k]=q.get(k));
   const out=document.getElementById('out');
-  const fail=(title,why)=>{out.innerHTML=`<div class="st bad">${NO}${esc(title)}</div><p class="why">${why}</p><p class="note">Ask the certificate holder for the original PDF and scan its QR code again.</p>`;document.title='Not verified · Lernbegleiter'};
+  const fail=(title,why)=>{out.innerHTML=`<div class="st bad">${NO}${esc(title)}</div><p class="why">${why}</p><p class="note">Ask the certificate holder for the original PDF and scan its QR code again.</p>`;document.title='Details don’t match · Lernbegleiter'};
   if(K.some(k=>!v[k])||!q.get('c'))return fail('No certificate','This link does not contain certificate details. Scan the QR code printed on a Lernbegleiter certificate.');
   const chk=new URLSearchParams();K.forEach(k=>chk.set(k,v[k]));
-  if(fnv(chk.toString())!==q.get('c'))return fail('Not verified','The details in this link do not match the certificate’s check code. The link may have been changed or copied incorrectly.');
+  if(fnv(chk.toString())!==q.get('c'))return fail('Details don’t match','The details in this link do not match the certificate’s check code. The link may have been changed or copied incorrectly.');
   const book=(window.NW.books||[]).find(x=>x.id===v.b);
   const title=book?book.title:v.b, lessons=book?book.n:null;
-  out.innerHTML=`<div class="st ok">${OK}Verified</div>
+  out.innerHTML=`<div class="st ok">${OK}Details confirmed</div>
    <h1>Certificate of Completion</h1>
    <div class="aw">Awarded to</div><div class="nm">${esc(v.n)}</div>
    <div class="bk"><span>for completing</span>${esc(title)}</div>
@@ -69,8 +69,8 @@ dd{margin:0;font-weight:600}dd.mono{font:400 14px "DM Mono",monospace;letter-spa
     <dt>Average</dt><dd>${esc(v.a)}%</dd>
     <dt>Date</dt><dd>${esc(nice(v.d))}</dd>
     <dt>ID</dt><dd class="mono">${esc(v.id)}</dd></dl>
-   <p class="note">These details match the certificate’s check code, so they have not been changed since it was issued. The certificate was issued by the Lernbegleiter app from the learning progress saved on the learner’s device; there is no central record. It confirms completion of the learning material, not an official language level (CEFR, Goethe, telc).</p>`;
-  document.title=`Verified: ${v.n} · Lernbegleiter`;
+   <p class="note"><b>What this means:</b> these are the details printed on the certificate, and the link has not been edited. This is <b>not an independent check</b>: the certificate was created by the Lernbegleiter app from progress saved on the learner’s own device, and there is no central record. It confirms completion of the learning material, not an official language level (CEFR, Goethe, telc).</p>`;
+  document.title=`Certificate details: ${v.n} · Lernbegleiter`;
 })();
 </script>
 </body>
