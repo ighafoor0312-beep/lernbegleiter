@@ -3,6 +3,7 @@ import BOOKINFO from "./bookinfo.js";
 // POST /issue        -> stores a certificate, returns its server-issued ID
 // GET  /c/:id        -> public record (or 404), used by verify.html
 // POST /revoke/:id   -> marks a certificate revoked (needs Authorization: Bearer <ADMIN_TOKEN>)
+// POST /admin/issue  -> admin issues a certificate directly, without a progress check (needs ADMIN_TOKEN)
 // The server proves a certificate was issued by Lernbegleiter and has not been changed.
 // It cannot prove the learning itself: progress is still recorded on the learner's device.
 
@@ -31,7 +32,7 @@ function today() {
   return { dotted: `${p(d.getUTCDate())}.${p(d.getUTCMonth() + 1)}.${d.getUTCFullYear()}`, compact: `${d.getUTCFullYear()}${p(d.getUTCMonth() + 1)}${p(d.getUTCDate())}` };
 }
 function publicRecord(r) {
-  return { id: r.id, name: r.name, book: r.book, level: r.level, avg: r.avg, lessons: r.lessons, date: r.date, status: r.status, revokedAt: r.revokedAt || null };
+  return { id: r.id, name: r.name, book: r.book, level: r.level, avg: r.avg, lessons: r.lessons, date: r.date, status: r.status, revokedAt: r.revokedAt || null, issuedBy: r.checked === "admin" ? "admin" : "progress" };
 }
 
 async function issue(req, env, h) {
@@ -73,6 +74,31 @@ async function lookup(id, env, h) {
   const raw = await env.CERTS.get(`cert:${id}`);
   if (!raw) return json({ error: "Not found" }, 404, h);
   return json(publicRecord(JSON.parse(raw)), 200, h);
+}
+
+// Admin-issued certificate: no personal code or progress check; the record says so ("checked: admin").
+async function adminIssue(req, env, h) {
+  const auth = req.headers.get("Authorization") || "";
+  if (!env.ADMIN_TOKEN || auth !== `Bearer ${env.ADMIN_TOKEN}`) return json({ error: "Unauthorized" }, 401, h);
+  let b;
+  try { b = await req.json(); } catch { return json({ error: "Invalid JSON" }, 400, h); }
+  const name = String(b.name || "").replace(/\s+/g, " ").trim();
+  const book = String(b.book || "");
+  const level = String(b.level || "");
+  if (name.length < 2 || name.length > 60 || /[<>]/.test(name)) return json({ error: "Name must be 2–60 characters." }, 400, h);
+  const key = Object.keys(BOOKINFO).find(k => BOOKINFO[k].id === book);
+  if (!key || !BOOKS[book]) return json({ error: "Unknown book" }, 400, h);
+  if (!LEVELS.includes(level)) return json({ error: "Unknown level" }, 400, h);
+  const avg = { Completed: 72, Achievement: 88, Excellence: 97 }[level];
+  const t = today();
+  let id;
+  for (let i = 0; i < 5; i++) {
+    id = `LB-${BOOKS[book]}-${t.compact}-${randomCode(6)}`;
+    if (!(await env.CERTS.get(`cert:${id}`))) break;
+  }
+  const rec = { id, name, book, level, avg, lessons: BOOKINFO[key].lessons, date: t.dotted, status: "valid", issuedAt: new Date().toISOString(), checked: "admin", replaces: null };
+  await env.CERTS.put(`cert:${id}`, JSON.stringify(rec));
+  return json(publicRecord(rec), 201, h);
 }
 
 async function revoke(req, id, env, h) {
@@ -389,6 +415,7 @@ export default {
     const p = url.pathname.replace(/\/+$/, "");
     try {
       if (req.method === "POST" && p === "/issue") return await issue(req, env, h);
+      if (req.method === "POST" && p === "/admin/issue") return await adminIssue(req, env, h);
       let m = p.match(/^\/c\/([A-Za-z0-9-]+)$/);
       if (req.method === "GET" && m) return await lookup(m[1].toUpperCase(), env, h);
       m = p.match(/^\/revoke\/([A-Za-z0-9-]+)$/);

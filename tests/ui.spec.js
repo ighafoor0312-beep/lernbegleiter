@@ -693,6 +693,40 @@ async function adminPage(page) {
   await page.addInitScript(() => { localStorage.setItem("lb-onb", "1"); localStorage.setItem("lb-book", "stw-a1"); });
 }
 
+test("admin can issue a real certificate with the admin token; check page says issued by the administrator", async ({ page }) => {
+  await adminPage(page);
+  const rec = { id: "LB-A1-20261219-ADM123", name: "Ali Test", book: "stw-a1", level: "Achievement", avg: 88, lessons: 12, date: "19.12.2026", status: "valid", revokedAt: null, issuedBy: "admin" };
+  let auth = null, sent = null;
+  await page.route("https://lernbegleiter-certs.ighafoor0312.workers.dev/**", async route => {
+    const u = new URL(route.request().url());
+    if (u.pathname === "/admin/issue") {
+      auth = route.request().headers()["authorization"]; sent = route.request().postDataJSON();
+      if (auth !== "Bearer good-token") return route.fulfill({ status: 401, contentType: "application/json", body: '{"error":"Unauthorized"}' });
+      return route.fulfill({ status: 201, contentType: "application/json", body: JSON.stringify(rec) });
+    }
+    if (u.pathname === "/c/" + rec.id) return route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(rec) });
+    return route.fulfill({ status: 404, body: "{}" });
+  });
+  await page.goto("/?admin=1#zertifikat");
+  await page.locator("#admpw").fill("test-pass");
+  await page.locator("#admgo").click();
+  await page.locator("#cdn").fill("Ali Test");
+  await page.locator("#cdt").fill("bad-token");
+  await page.locator("#cdi").click();
+  await expect(page.locator("#cdimsg")).toHaveText("Wrong admin token.");
+  await page.locator("#cdt").fill("good-token");
+  await page.locator("#cdi").click();
+  await expect(page.locator("#cdimsg")).toContainText(rec.id);
+  expect(sent).toEqual({ name: "Ali Test", book: "stw-a1", level: "Achievement" });
+  await expect(page.locator("#cdv .czn")).toHaveText("Ali Test");
+  await expect(page.locator("#cdv .czwm")).toHaveCount(0);
+  const url = await page.evaluate(() => certURL(window._cissued));
+  expect(url).toMatch(/verify\.html\?id=LB-A1-20261219-ADM123$/);
+  await page.goto("/verify.html?id=" + rec.id);
+  await expect(page.locator(".st")).toHaveText(/Verified/);
+  await expect(page.locator("#out")).toContainText("issued directly by the Lernbegleiter administrator");
+});
+
 test("admin preview needs the password; samples are marked and their QR says SAMPLE", async ({ page }) => {
   await adminPage(page);
   await page.goto("/?admin=1#zertifikat");

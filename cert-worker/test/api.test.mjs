@@ -137,3 +137,20 @@ test("classes and homework: teacher key, membership and validation", async () =>
   assert.equal((await call("POST", `/t/classes/${c.id}/homework/delete`, { id: hw.j.id }, T)).s, 200);
   assert.equal((await call("GET", "/t/classes/" + c.id, undefined, T)).j.homework.length, 0);
 });
+
+test("admin-issued certificates: admin token required, marked as issued by the administrator", async () => {
+  const body = { name: "Ali Test", book: "stw-a1", level: "Achievement" };
+  assert.equal((await call("POST", "/admin/issue", body)).s, 401);
+  assert.equal((await call("POST", "/admin/issue", body, { Authorization: "Bearer test-teacher-key" })).s, 401);
+  const A = { Authorization: "Bearer test-admin-key" };
+  assert.equal((await call("POST", "/admin/issue", { ...body, level: "Gold" }, A)).s, 400);
+  assert.equal((await call("POST", "/admin/issue", { ...body, book: "x" }, A)).s, 400);
+  const r = await call("POST", "/admin/issue", body, A);
+  assert.equal(r.s, 201);
+  assert.match(r.j.id, /^LB-A1-\d{8}-[A-Z0-9]{6}$/);
+  assert.equal(r.j.issuedBy, "admin");
+  const pub = await call("GET", "/c/" + r.j.id);
+  assert.equal(pub.s, 200);
+  assert.equal(pub.j.status, "valid");
+  assert.equal(pub.j.issuedBy, "admin");
+});
