@@ -65,7 +65,12 @@ test("Goethe A1 mock exam: all four parts, scoring and result", async ({ page })
   expect(errors).toEqual([]);
 });
 
-test("app exam page links to the Goethe A1 mock exam", async ({ page }) => {
+test("only the A1 book links to the Goethe A1 mock exam", async ({ page }) => {
   await page.goto("/index.html?b=stw-a1#pruefung");
   await expect(page.locator("#goethe-a1")).toHaveAttribute("href", "goethe-a1.html");
+  for (const b of ["stw-a2", "nw-b1"]) {
+    await page.goto(`/index.html?b=${b}#pruefung`);
+    await expect(page.locator(".sechead h2")).toBeVisible();
+    await expect(page.locator("#goethe-a1")).toHaveCount(0);
+  }
 });
