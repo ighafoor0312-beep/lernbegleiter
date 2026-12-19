@@ -1,0 +1,149 @@
+{
+"id": "goethe-a1-1",
+"title": "Modelltest 1",
+"voices": {"F1": "de-DE-KatjaNeural", "M1": "de-DE-ConradNeural", "F2": "de-DE-AmalaNeural", "M2": "de-DE-KillianNeural", "A": "de-DE-SeraphinaMultilingualNeural", "X": "de-DE-FlorianMultilingualNeural"},
+"hoeren": {
+ "intro": {"id": "h-intro", "s": [["X", "Start Deutsch 1. Modelltest 1. Hören. Dieser Test hat drei Teile. Sie hören kurze Gespräche und Ansagen. Zu jedem Text gibt es eine Aufgabe. Lesen Sie zuerst die Aufgabe, hören Sie dann den Text dazu. Kreuzen Sie die richtige Lösung an."]]},
+ "teile": [
+  {"t": 1, "rubric": "Was ist richtig? Kreuzen Sie an: a, b oder c. Sie hören jeden Text zweimal.", "plays": 2, "type": "abc",
+   "say": {"id": "h1-say", "s": [["X", "Teil eins. Was ist richtig? Kreuzen Sie an: a, b oder c. Sie hören jeden Text zweimal. Hören Sie zuerst ein Beispiel."]]},
+   "items": [
+    {"n": 0, "q": "Wann beginnt der Deutschkurs heute?", "o": ["Um halb neun.", "Um neun Uhr.", "Um halb zehn."], "a": 1,
+     "id": "h1-0", "s": [["F1", "Entschuldigung, wann fängt der Deutschkurs an? Um halb neun?"], ["M1", "Normalerweise ja. Aber heute erst um neun. Frau Weber kommt heute später."], ["F1", "Ah, um neun. Danke!"]]},
+    {"n": 1, "q": "Was kauft die Frau?", "o": ["Brot und Käse.", "Brot und Milch.", "Milch und Käse."], "a": 1,
+     "id": "h1-1", "s": [["M1", "Guten Tag, was möchten Sie?"], ["F2", "Ich hätte gern ein Brot und einen Liter Milch."], ["M1", "Möchten Sie auch Käse? Der Käse ist heute im Angebot."], ["F2", "Nein danke. Käse habe ich noch zu Hause."]]},
+    {"n": 2, "q": "Wie viel kostet die Fahrkarte?", "o": ["8,20 €", "16,40 €", "18,40 €"], "a": 0,
+     "id": "h1-2", "s": [["M2", "Eine Fahrkarte nach Kassel, bitte. Was kostet das?"], ["F1", "Eine einfache Fahrt kostet acht Euro zwanzig."], ["M2", "Und hin und zurück?"], ["F1", "Sechzehn Euro vierzig."], ["M2", "Hm. Dann nur einfach, bitte."]]},
+    {"n": 3, "q": "Wo sind die Toiletten?", "o": ["Im ersten Stock.", "Im Erdgeschoss.", "Im zweiten Stock."], "a": 0,
+     "id": "h1-3", "s": [["F2", "Entschuldigung, wo sind hier die Toiletten?"], ["M1", "Im Erdgeschoss sind die Toiletten leider kaputt. Gehen Sie bitte in den ersten Stock. Gleich neben dem Café."], ["F2", "Im ersten Stock. Vielen Dank!"]]},
+    {"n": 4, "q": "Was macht Jonas am Samstag?", "o": ["Er spielt Fußball.", "Er geht schwimmen.", "Er arbeitet."], "a": 2,
+     "id": "h1-4", "s": [["F1", "Jonas, kommst du am Samstag mit ins Schwimmbad?"], ["M2", "Am Samstag muss ich leider arbeiten. Aber am Sonntag spiele ich Fußball. Komm doch mit!"], ["F1", "Fußball? Nein, danke."]]},
+    {"n": 5, "q": "Wann hat Frau Berger einen Termin?", "o": ["Am Dienstag um 10 Uhr.", "Am Donnerstag um 10 Uhr.", "Am Donnerstag um 14 Uhr."], "a": 1,
+     "id": "h1-5", "s": [["F1", "Praxis Doktor Albers, guten Tag."], ["F2", "Guten Tag, hier ist Berger. Ich brauche bitte einen Termin."], ["F1", "Geht es am Dienstag um zehn Uhr?"], ["F2", "Am Dienstag kann ich leider nicht. Geht es auch am Donnerstag?"], ["F1", "Am Donnerstag um zehn Uhr. Oder um vierzehn Uhr."], ["F2", "Um zehn Uhr, bitte. Das passt gut."]]},
+    {"n": 6, "q": "Wie fährt Lisa zur Arbeit?", "o": ["Mit dem Fahrrad.", "Mit dem Bus.", "Mit dem Auto."], "a": 0,
+     "id": "h1-6", "s": [["M1", "Lisa, fährst du immer mit dem Bus zur Arbeit?"], ["F2", "Früher ja. Aber jetzt fahre ich mit dem Fahrrad. Das ist gesund und geht schnell."], ["M1", "Und dein Auto?"], ["F2", "Das fahre ich nur am Wochenende."]]}
+   ]},
+  {"t": 2, "rubric": "Kreuzen Sie an: Richtig oder Falsch. Sie hören jeden Text einmal.", "plays": 1, "type": "rf",
+   "say": {"id": "h2-say", "s": [["X", "Teil zwei. Kreuzen Sie an: Richtig oder Falsch. Sie hören jeden Text einmal. Hören Sie zuerst ein Beispiel."]]},
+   "items": [
+    {"n": 0, "q": "Herr Novak soll zur Information kommen.", "a": 0,
+     "id": "h2-0", "s": [["A", "Herr Martin Novak, bitte kommen Sie zur Information im Erdgeschoss. Ihre Frau wartet dort auf Sie. Herr Martin Novak, bitte zur Information."]]},
+    {"n": 7, "q": "Der Zug nach Hannover fährt pünktlich ab.", "a": 1,
+     "id": "h2-7", "s": [["A", "Achtung an Gleis vier. Der Regionalexpress nach Hannover, planmäßige Abfahrt vierzehn Uhr zwölf, hat heute circa zwanzig Minuten Verspätung. Wir bitten um Entschuldigung."]]},
+    {"n": 8, "q": "Die Tomaten sind heute billig.", "a": 0,
+     "id": "h2-8", "s": [["A", "Liebe Kundinnen und Kunden! Heute im Angebot: ein Kilo Tomaten für nur ein Euro neunundneunzig. Sie finden die Tomaten am Eingang bei Obst und Gemüse."]]},
+    {"n": 9, "q": "Die Fluggäste nach Wien sollen zu Ausgang B 21 gehen.", "a": 1,
+     "id": "h2-9", "s": [["A", "Letzter Aufruf für Passagiere des Fluges L H zwei null drei vier nach Wien. Bitte kommen Sie sofort zum Ausgang B zwölf. Ausgang B zwölf."]]},
+    {"n": 10, "q": "Das Schwimmbad ist heute bis 18 Uhr geöffnet.", "a": 0,
+     "id": "h2-10", "s": [["A", "Liebe Badegäste! Das Schwimmbad schließt heute schon um achtzehn Uhr. Bitte verlassen Sie das Wasser um Viertel vor sechs. Vielen Dank."]]}
+   ]},
+  {"t": 3, "rubric": "Was ist richtig? Kreuzen Sie an: a, b oder c. Sie hören jeden Text zweimal.", "plays": 2, "type": "abc",
+   "say": {"id": "h3-say", "s": [["X", "Teil drei. Was ist richtig? Kreuzen Sie an: a, b oder c. Sie hören jeden Text zweimal. Hören Sie zuerst ein Beispiel."]]},
+   "items": [
+    {"n": 0, "q": "Was soll Herr Schmidt mitbringen?", "o": ["Seinen Pass.", "Ein Foto.", "Seine Adresse."], "a": 1,
+     "id": "h3-0", "s": [["F1", "Guten Tag, Herr Schmidt. Hier ist das Bürgerbüro, Frau Kaya. Für Ihren neuen Ausweis brauchen wir noch ein Foto. Ihren alten Pass haben wir schon. Bitte bringen Sie das Foto morgen mit. Danke und auf Wiederhören."]]},
+    {"n": 11, "q": "Wann treffen sich Anna und Mia?", "o": ["Um 17 Uhr.", "Um 17.30 Uhr.", "Um 18 Uhr."], "a": 2,
+     "id": "h3-11", "s": [["F2", "Hallo Mia, hier ist Anna. Ich schaffe es heute leider nicht um fünf. Ich muss noch arbeiten. Können wir uns um sechs treffen? Wieder vor dem Kino. Ruf mich bitte zurück. Tschüs!"]]},
+    {"n": 12, "q": "Was ist kaputt?", "o": ["Die Heizung.", "Die Waschmaschine.", "Der Kühlschrank."], "a": 0,
+     "id": "h3-12", "s": [["M1", "Guten Tag, Frau Lindner, hier spricht Peters von der Hausverwaltung. Sie haben gestern angerufen: Die Heizung in Ihrer Küche geht nicht. Der Techniker kommt am Freitag um acht Uhr. Und die Waschmaschine im Keller geht wieder. Auf Wiederhören."]]},
+    {"n": 13, "q": "Wo ist Toms Handy jetzt?", "o": ["Im Auto.", "Im Restaurant.", "Bei Paul."], "a": 2,
+     "id": "h3-13", "s": [["M2", "Hallo Tom, hier ist Paul. Dein Handy war gestern im Restaurant auf dem Tisch. Ich habe es mitgenommen. Es ist jetzt bei mir zu Hause. Du kannst es heute Abend abholen. Bis dann!"]]},
+    {"n": 14, "q": "Was soll Herr Yilmaz tun?", "o": ["Zurückrufen.", "Eine E-Mail schreiben.", "Am Montag in die Schule kommen."], "a": 0,
+     "id": "h3-14", "s": [["F1", "Guten Tag, Herr Yilmaz. Hier ist die Sprachschule Lingua, Sabine Roth. Ihr Kurs am Montag fällt leider aus. Der neue Kurs beginnt am Mittwoch. Bitte rufen Sie uns zurück. Die Nummer ist null sechs eins eins, vierunddreißig, achtundfünfzig, zwanzig. Vielen Dank."]]},
+    {"n": 15, "q": "Was bringt Lena am Sonntag mit?", "o": ["Einen Kuchen.", "Einen Salat.", "Getränke."], "a": 1,
+     "id": "h3-15", "s": [["F2", "Hallo Mama, hier ist Lena. Wir kommen am Sonntag gern zum Essen. Einen Kuchen backe ich nicht, ich habe keine Zeit. Aber ich mache einen Salat. Brauchst du noch Getränke? Ruf mich bitte an. Bis Sonntag!"]]}
+   ]}
+ ],
+ "outro": {"id": "h-outro", "s": [["X", "Ende des Tests Hören. Schreiben Sie jetzt Ihre Lösungen eins bis fünfzehn auf den Antwortbogen."]]}
+},
+"lesen": {
+ "teil1": {"rubric": "Lesen Sie die beiden Texte und die Aufgaben 1 bis 5. Kreuzen Sie an: Richtig oder Falsch.",
+  "texts": [
+   {"kind": "mail", "from": "petra.lang@mail.de", "to": "julia.bauer@web.de", "subj": "Nächste Woche", "body": "Liebe Julia,\n\nwie geht es dir? Ich bin ab Montag für drei Tage in Hamburg. Ich mache dort einen Computerkurs für meine Firma. Der Kurs geht jeden Tag von 9 bis 16 Uhr. Am Dienstagabend habe ich Zeit. Gehen wir zusammen essen? Ich kenne ein gutes Restaurant am Hafen. Mein Hotel ist auch dort.\n\nSchreib mir bitte bis Sonntag.\n\nViele Grüße\nPetra",
+    "items": [{"n": 0, "q": "Petra ist nächste Woche in Hamburg.", "a": 0}, {"n": 1, "q": "Petra macht in Hamburg Urlaub.", "a": 1}, {"n": 2, "q": "Petra möchte am Dienstag mit Julia essen gehen.", "a": 0}]},
+   {"kind": "note", "body": "Liebe Nachbarinnen und Nachbarn,\n\nam Samstag, 14. Juni, feiern wir unser Hoffest! Wir beginnen um 15 Uhr im Hof hinter dem Haus. Es gibt Kaffee und Kuchen, später grillen wir. Getränke kaufen wir für alle. Bitte bringen Sie einen Salat oder einen Kuchen mit. Bei Regen feiern wir im Keller.\n\nFamilie Demir, 2. Stock",
+    "items": [{"n": 3, "q": "Das Fest ist am Samstagnachmittag.", "a": 0}, {"n": 4, "q": "Jeder bringt seine Getränke selbst mit.", "a": 1}, {"n": 5, "q": "Bei Regen gibt es kein Fest.", "a": 1}]}
+  ]},
+ "teil2": {"rubric": "Lesen Sie die Texte und die Aufgaben 6 bis 10. Wo finden Sie Informationen? Kreuzen Sie an: a oder b.",
+  "items": [
+   {"n": 0, "q": "Sie möchten am Wochenende mit dem Zug nach München fahren.", "a": 0,
+    "o": [{"url": "www.bahn-reise.de", "title": "Fahrpläne und Tickets", "body": "Alle Züge in Deutschland – schnell finden und online kaufen. Sparpreise am Wochenende!"}, {"url": "www.muenchen-hotels.de", "title": "Hotels in München", "body": "Zimmer im Zentrum ab 59 € pro Nacht. Frühstück inklusive."}]},
+   {"n": 6, "q": "Sie arbeiten tagsüber und suchen einen Deutschkurs am Abend.", "a": 1,
+    "o": [{"url": "www.vhs-neustadt.de", "title": "Volkshochschule Neustadt", "body": "Deutsch A1: Montag und Mittwoch, 9.00 – 12.00 Uhr. Kursbeginn: 3. März."}, {"url": "www.sprachschule-wort.de", "title": "Sprachschule Wort", "body": "Deutsch für Berufstätige: Dienstag und Donnerstag, 18.30 – 20.30 Uhr. Kleine Gruppen."}]},
+   {"n": 7, "q": "Sie möchten am Sonntag frische Brötchen kaufen.", "a": 0,
+    "o": [{"url": "www.baeckerei-krume.de", "title": "Bäckerei Krume", "body": "Öffnungszeiten: Mo – Fr 6 – 18 Uhr, Sa 6 – 13 Uhr, So 7 – 11 Uhr."}, {"url": "www.sonnenschein-backt.de", "title": "Bäckerei Sonnenschein", "body": "Mo – Sa 6.30 – 18 Uhr. Sonntag Ruhetag."}]},
+   {"n": 8, "q": "Ihr Kind ist krank. Sie brauchen am Samstag einen Arzt.", "a": 1,
+    "o": [{"url": "www.kinderaerztin-klein.de", "title": "Dr. med. Eva Klein, Kinderärztin", "body": "Sprechstunde: Mo – Fr 8 – 12 Uhr. Samstag und Sonntag geschlossen."}, {"url": "www.notdienst-stadt.de", "title": "Ärztlicher Notdienst", "body": "Am Wochenende und an Feiertagen für Sie da. Auch für Kinder. Telefon: 116 117."}]},
+   {"n": 9, "q": "Sie möchten ein altes Fahrrad kaufen. Es soll nicht teuer sein.", "a": 1,
+    "o": [{"url": "www.fahrradhaus-meier.de", "title": "Fahrradhaus Meier", "body": "Neue E-Bikes und Sporträder. Reparatur schnell und günstig."}, {"url": "www.kleinanzeigen-stadt.de", "title": "Kleinanzeige", "body": "Verkaufe Damenfahrrad, 5 Jahre alt, sehr gut, nur 60 €. Tel. 0171 2235847."}]},
+   {"n": 10, "q": "Sie brauchen eine Waschmaschine. Sie haben kein Auto.", "a": 0,
+    "o": [{"url": "www.elektro-plus.de", "title": "Elektro-Markt Plus", "body": "Waschmaschinen ab 299 €. Wir bringen Ihre Waschmaschine nach Hause – kostenlos!"}, {"url": "www.elektro-schulz.de", "title": "Elektro Schulz", "body": "Waschmaschinen im Angebot. Bitte abholen: Wir liefern nicht."}]}
+  ]},
+ "teil3": {"rubric": "Lesen Sie die Texte und die Aufgaben 11 bis 15. Kreuzen Sie an: Richtig oder Falsch.",
+  "items": [
+   {"n": 0, "where": "An der Tür der Arztpraxis", "sign": "Liebe Patientinnen und Patienten,\nvom 2. bis 13. August ist die Praxis geschlossen.\nVertretung: Dr. Hahn, Bahnhofstraße 12", "q": "Sie können im August zu Dr. Hahn gehen.", "a": 0},
+   {"n": 11, "where": "Im Supermarkt", "sign": "Pfandautomat kaputt!\nBitte geben Sie Ihre Flaschen an der Kasse ab.\nVielen Dank!", "q": "Sie können heute keine Flaschen zurückgeben.", "a": 1},
+   {"n": 12, "where": "An der Tür der Stadtbibliothek", "sign": "Neue Öffnungszeiten ab 1. Mai\nDienstag – Freitag 10 – 19 Uhr\nSamstag 10 – 14 Uhr\nMontag geschlossen", "q": "Am Montag ist die Bibliothek geöffnet.", "a": 1},
+   {"n": 13, "where": "In der Sprachschule", "sign": "Kurs A1.2 (Frau Lorenz)\nHeute nicht in Raum 104,\nsondern in Raum 210, 2. Stock.", "q": "Der Kurs ist heute in einem anderen Raum.", "a": 0},
+   {"n": 14, "where": "Am Kino", "sign": "Montag ist Kinotag!\nAlle Filme nur 6 Euro.\nKinder unter 12 Jahren: 4 Euro.", "q": "Am Montag sind die Kinokarten billiger.", "a": 0},
+   {"n": 15, "where": "Am Bahnhof", "sign": "Der Fahrkartenschalter ist heute nur bis 14 Uhr geöffnet.\nFahrkarten bekommen Sie auch am Automaten (24 Stunden).", "q": "Am Abend können Sie keine Fahrkarte kaufen.", "a": 1}
+  ]}
+},
+"schreiben": {
+ "teil1": {"rubric": "Helfen Sie Ihrem Freund und schreiben Sie die fünf fehlenden Informationen in das Formular. Am Ende schreiben Sie Ihre Lösungen bitte auf den Antwortbogen.",
+  "situation": "Ihr Freund Marco Rossi aus Italien, geboren am 3.11.1998 in Neapel, möchte im Fitnessstudio „FitAktiv“ trainieren. Er wohnt in der Gartenstraße 7 in 50667 Köln. Seine Handynummer ist 0176 5523190. Er hat in der Woche keine Zeit, er möchte nur am Wochenende trainieren. Er möchte jeden Monat bezahlen.",
+  "title": "Fitnessstudio FitAktiv", "sub": "Anmeldung",
+  "fields": [
+   {"l": "Familienname", "v": "Rossi", "n": 0},
+   {"l": "Vorname", "v": "Marco"},
+   {"l": "Geburtsdatum", "v": "3.11.1998"},
+   {"l": "Geburtsort", "n": 1, "acc": ["neapel", "neapel, italien", "neapel italien", "napoli"]},
+   {"l": "Straße, Hausnummer", "n": 2, "acc": ["gartenstraße 7", "gartenstrasse 7", "gartenstr. 7", "gartenstr 7"]},
+   {"l": "PLZ, Wohnort", "v": "50667 Köln"},
+   {"l": "Telefon (mobil)", "n": 3, "acc": ["01765523190"], "digits": true},
+   {"l": "Trainingszeit", "n": 4, "choice": ["Montag – Freitag", "nur Wochenende", "jeden Tag"], "a": 1},
+   {"l": "Bezahlung", "n": 5, "choice": ["jeden Monat", "jedes Jahr"], "a": 0}
+  ]},
+ "teil2": {"rubric": "Schreiben Sie zu jedem Punkt ein bis zwei Sätze auf den Antwortbogen (circa 30 Wörter). Vergessen Sie nicht die Anrede und den Gruß.",
+  "situation": "Sie können morgen nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin, Frau Schneider, eine E-Mail:",
+  "points": ["Entschuldigen Sie sich.", "Warum können Sie nicht kommen?", "Fragen Sie nach den Hausaufgaben."],
+  "model": "Liebe Frau Schneider,\nes tut mir leid, ich kann morgen leider nicht zum Deutschkurs kommen. Mein Sohn ist krank und ich muss mit ihm zum Arzt gehen. Was sind die Hausaufgaben? Können Sie mir bitte schreiben?\nViele Grüße\nAhmad Noori"}
+},
+"sprechen": {
+ "teil1": {"keys": ["Name?", "Alter?", "Land?", "Wohnort?", "Sprachen?", "Beruf?", "Hobby?"],
+  "say": {"id": "s1-say", "s": [["X", "Guten Tag. Herzlich willkommen zur Prüfung Start Deutsch eins. Diese Prüfung hat drei Teile. Wir beginnen mit Teil eins. Wir möchten uns kennenlernen. Erzählen Sie uns: Wer sind Sie? Hier sind ein paar Wörter als Hilfe. Bitte, beginnen Sie."]]},
+  "spell": {"id": "s1-spell", "s": [["X", "Danke. Wie ist Ihr Familienname? Können Sie das bitte buchstabieren?"]]},
+  "num": {"id": "s1-num", "s": [["X", "Danke. Und haben Sie ein Handy? Wie ist bitte Ihre Nummer?"]]},
+  "model": "Mein Name ist Sara Ahmadi. Ich bin 28 Jahre alt. Ich komme aus Afghanistan und ich wohne jetzt in Köln. Ich spreche Dari, Englisch und ein bisschen Deutsch. Ich bin Krankenschwester. Mein Hobby ist Kochen."},
+ "teil2": {"say": {"id": "s2-say", "s": [["X", "Danke. Das war Teil eins. Nun kommt Teil zwei. In Teil zwei sollen Sie zu einem Thema Fragen stellen und antworten. Nehmen Sie bitte eine Karte und fragen Sie Ihren Partner oder Ihre Partnerin."]]},
+  "themes": [
+   {"t": "Einkaufen", "say": {"id": "s2-t1", "s": [["X", "Unser erstes Thema ist Einkaufen."]]},
+    "cards": [
+     {"w": "Supermarkt", "m": "Wo kaufen Sie Lebensmittel? Im Supermarkt?"},
+     {"w": "Obst", "m": "Welches Obst essen Sie gern?"},
+     {"w": "Schuhe", "m": "Wo kaufen Sie Ihre Schuhe?"},
+     {"w": "Geschenk", "m": "Kaufen Sie gern Geschenke?"}],
+    "partner": {"w": "Markt", "id": "s2-p1", "s": [["F2", "Gehen Sie am Samstag auf den Markt?"]], "m": "Ja, ich gehe jeden Samstag auf den Markt. Dort kaufe ich Obst und Gemüse."}},
+   {"t": "Freizeit", "say": {"id": "s2-t2", "s": [["X", "Danke. Unser zweites Thema ist Freizeit. Bitte fragen Sie noch einmal nach Informationen."]]},
+    "cards": [
+     {"w": "Kino", "m": "Gehen Sie oft ins Kino?"},
+     {"w": "Musik", "m": "Welche Musik hören Sie gern?"},
+     {"w": "Sport", "m": "Machen Sie gern Sport?"},
+     {"w": "Abend", "m": "Was machen Sie am Abend?"}],
+    "partner": {"w": "Wochenende", "id": "s2-p2", "s": [["M2", "Was machen Sie am Wochenende?"]], "m": "Am Wochenende besuche ich meine Freunde. Wir kochen zusammen oder gehen spazieren."}}
+  ]},
+ "teil3": {"say": {"id": "s3-say", "s": [["X", "Danke. Das war Teil zwei. Wir kommen jetzt zum dritten Teil. In Teil drei sprechen Sie wieder mit Ihrem Partner oder Ihrer Partnerin. Sie haben eine Bitte. Hier ein Beispiel: Ich habe Durst. Bitte geben Sie mir ein Glas Wasser. Nun Sie. Nehmen Sie eine Karte. Beginnen Sie!"]]},
+  "cards": [
+   {"e": "🔑", "l": "Schlüssel", "m": "Ich finde meinen Schlüssel nicht. Können Sie mir bitte helfen?"},
+   {"e": "✏️", "l": "Bleistift", "m": "Geben Sie mir bitte Ihren Bleistift."},
+   {"e": "🪟", "l": "Fenster", "m": "Es ist sehr warm hier. Öffnen Sie bitte das Fenster."},
+   {"e": "☕", "l": "Kaffee", "m": "Ich bin müde. Bringen Sie mir bitte einen Kaffee."},
+   {"e": "🕒", "l": "Uhr", "m": "Wie spät ist es, bitte? Sagen Sie mir bitte die Uhrzeit."},
+   {"e": "📖", "l": "Wörterbuch", "m": "Leihen Sie mir bitte Ihr Wörterbuch."}],
+  "partner": [
+   {"id": "s3-p1", "s": [["F2", "Können Sie mir bitte Ihr Handy geben? Ich muss kurz telefonieren."]], "m": "Ja, gern. Bitte schön."},
+   {"id": "s3-p2", "s": [["M2", "Machen Sie bitte das Licht an. Es ist so dunkel hier."]], "m": "Ja, natürlich. Moment, bitte."}],
+  "rounds": {"id": "s3-r2", "s": [["X", "Bitte noch einmal."]]},
+  "end": {"id": "s3-end", "s": [["X", "Danke. Das war der dritte Teil. Wir sind nun fertig. Herzlichen Dank. Auf Wiedersehen."]]}}
+}
+}

@@ -1098,6 +1098,7 @@ let EXM=null;
 function vExam(el){const hist=S.exam.slice(-6).reverse();
  if(EXM&&!EXM.done)return examRun(el);
  el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>${B.level} Prüfungstraining</h2><p class="mute">A mock test in the style of ${B.exam}, put together from the ${B.ens} you choose: Lesen, Hören, Schreiben, Sprechen. Practice material written for this app, not official exam questions.</p></div></div>
+<a class="panel" id="goethe-a1" href="goethe-a1.html" style="display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit;margin-bottom:18px;border-left:5px solid var(--hi)"><div style="flex:1"><b style="font-size:18px">Modelltest A1 · Format Goethe-Zertifikat A1: Start Deutsch 1</b><div class="small mute">Full exam in the official format, German only: Hören, Lesen, Schreiben, Sprechen, with the real times and scoring (100 points, pass at 60).</div></div><span class="btn pri">Open</span></a>
  <div class="grid2"><div class="card"><h3>Which lessons?</h3><div class="chips" id="xch">${NW.list.map(m=>`<button class="chip ${m.n<=S.ch?'on':''}" data-xc="${m.n}">${m.n}</button>`).join('')}</div>
   <div class="chips"><button class="chip" id="xall">All</button><button class="chip" id="xnone">None</button></div>
   <h3>Mode</h3><div class="chips"><button class="chip on" data-xm="full">Full mock · about 45 min</button><button class="chip" data-xm="quick">Quick check · about 15 min (Lesen + Hören)</button></div>
