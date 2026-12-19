@@ -8,6 +8,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import BOOKINFO from "../src/bookinfo.js";
+import EXAMKEY from "../src/examkey.js";
 
 const DIR = new URL("..", import.meta.url).pathname;
 const PORT = 8800 + Math.floor(Math.random() * 100);
@@ -21,7 +22,7 @@ before(async () => {
   const env = { ...process.env, WRANGLER_HIDE_BANNER: "true", WRANGLER_SEND_METRICS: "false" };
   execFileSync("npx", [...wrangler, "d1", "execute", "lernbegleiter-sync", "--local", "--persist-to", persist, "--file", "schema.sql"], { cwd: DIR, env, stdio: "ignore" });
   dev = spawn("npx", [...wrangler, "dev", "--local", "--port", String(PORT), "--persist-to", persist,
-    "--var", `TEACHER_TOKEN:${TEACHER}`, "--var", `ADMIN_TOKEN:${ADMIN}`], { cwd: DIR, env, stdio: "ignore", detached: true });
+    "--var", `TEACHER_TOKEN:${TEACHER}`, "--var", `ADMIN_TOKEN:${ADMIN}`, "--var", "EXAM_FAKE_AI:1"], { cwd: DIR, env, stdio: "ignore", detached: true });
   for (let i = 0; i < 90; i++) { try { await fetch(U + "/"); return; } catch { await new Promise(r => setTimeout(r, 1000)); } }
   throw new Error("wrangler dev did not start");
 });
@@ -162,4 +163,37 @@ test("admin-issued certificates: admin token required, marked as issued by the a
   assert.equal(pub.s, 200);
   assert.equal(pub.j.status, "valid");
   assert.equal(pub.j.issuedBy, "admin");
+});
+
+test("Modelltest A1: server scoring, certificate, admin list", { skip: !EXAMKEY["goethe-a1-1"] && "answer key not available (private)" }, async () => {
+  const k = EXAMKEY["goethe-a1-1"], A = { Authorization: `Bearer ${ADMIN}` };
+  const sp = Object.fromEntries(["a", "b", "c", "q1", "a1", "q2", "a2", "b1", "r1", "b2", "r2"].map(x => [x, "U".repeat(3000)]));
+  const w = Object.fromEntries(k.w1.map(f => ["f" + f.n, f.choice ? f.a : f.acc[0]]));
+  w.t2 = "Liebe Frau Schneider, es tut mir leid. Ich bin krank. Was sind die Hausaufgaben? Viele Grüße";
+  assert.equal((await call("POST", "/exam/submit", { set: "goethe-a1-1", name: "X", h: {}, l: {}, w: {}, sp: {} })).s, 400);       // name too short
+  assert.equal((await call("POST", "/exam/submit", { set: "nope", name: "Sara Ahmadi", h: {}, l: {}, w: {}, sp: {} })).s, 400);
+  const ok = await call("POST", "/exam/submit", { set: "goethe-a1-1", name: "Sara  Ahmadi", h: k.h, l: k.l, w, sp, cards: { q1: "Obst", q2: "Kino", b1: "Fenster", b2: "Uhr" } });
+  assert.equal(ok.s, 200);
+  assert.equal(ok.j.name, "Sara Ahmadi");
+  assert.deepEqual([ok.j.scores.h, ok.j.scores.l, ok.j.scores.w, ok.j.scores.s, ok.j.scores.total], [15, 15, 15, 15, 100]);
+  assert.equal(ok.j.scores.praed, "sehr gut");
+  assert.ok(ok.j.cert && ok.j.cert.id.startsWith("LB-GA1-"));
+  const pub = await call("GET", "/c/" + ok.j.cert.id);
+  assert.equal(pub.j.kind, "exam");
+  assert.equal(pub.j.points, 100);
+  assert.equal(pub.j.name, "Sara Ahmadi");
+  // Half the listening answers wrong, no text, no recordings: fails, no certificate.
+  const h = Object.fromEntries(Object.entries(k.h).map(([n, a], i) => [n, i % 2 ? (a + 1) % 3 : a]));
+  const bad = await call("POST", "/exam/submit", { set: "goethe-a1-1", name: "Omid Rahimi", h, l: k.l, w: {}, sp: {} });
+  assert.equal(bad.s, 200);
+  assert.equal(bad.j.scores.passed, false);
+  assert.equal(bad.j.cert, null);
+  assert.equal(bad.j.scores.s, 0);
+  // Admin sees both, newest first; nobody else does.
+  assert.equal((await call("GET", "/admin/exams")).s, 401);
+  const list = await call("GET", "/admin/exams", undefined, A);
+  assert.deepEqual(list.j.results.slice(0, 2).map(r => [r.name, r.passed]), [["Omid Rahimi", false], ["Sara Ahmadi", true]]);
+  assert.equal(list.j.results[1].certStatus, "valid");
+  assert.equal((await call("POST", "/revoke/" + ok.j.cert.id, {}, A)).s, 200);
+  assert.equal((await call("GET", "/admin/exams", undefined, A)).j.results[1].certStatus, "revoked");
 });

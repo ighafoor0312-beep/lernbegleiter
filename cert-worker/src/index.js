@@ -1,4 +1,5 @@
 import BOOKINFO from "./bookinfo.js";
+import { examSubmit, adminExams } from "./exam.js";
 // Lernbegleiter certificate registry.
 // POST /issue        -> stores a certificate, returns its server-issued ID
 // GET  /c/:id        -> public record (or 404), used by verify.html
@@ -32,6 +33,7 @@ function today() {
   return { dotted: `${p(d.getUTCDate())}.${p(d.getUTCMonth() + 1)}.${d.getUTCFullYear()}`, compact: `${d.getUTCFullYear()}${p(d.getUTCMonth() + 1)}${p(d.getUTCDate())}` };
 }
 function publicRecord(r) {
+  if (r.kind === "exam") return { id: r.id, kind: "exam", exam: r.exam, name: r.name, points: r.points, praed: r.praed, parts: r.parts, date: r.date, status: r.status, revokedAt: r.revokedAt || null, issuedBy: "exam" };
   return { id: r.id, name: r.name, book: r.book, level: r.level, avg: r.avg, lessons: r.lessons, date: r.date, status: r.status, revokedAt: r.revokedAt || null, issuedBy: r.checked === "admin" ? "admin" : "progress" };
 }
 
@@ -70,7 +72,7 @@ async function issue(req, env, h) {
 }
 
 async function lookup(id, env, h) {
-  if (!/^LB-[A-Z0-9]{2}-\d{8}-[A-Z0-9]{6}$/.test(id)) return json({ error: "Not found" }, 404, h);
+  if (!/^LB-[A-Z0-9]{2,3}-\d{8}-[A-Z0-9]{6}$/.test(id)) return json({ error: "Not found" }, 404, h);
   const raw = await env.CERTS.get(`cert:${id}`);
   if (!raw) return json({ error: "Not found" }, 404, h);
   return json(publicRecord(JSON.parse(raw)), 200, h);
@@ -426,6 +428,8 @@ export default {
       if (req.method === "GET" && m) return await lookup(m[1].toUpperCase(), env, h);
       m = p.match(/^\/revoke\/([A-Za-z0-9-]+)$/);
       if (req.method === "POST" && m) return await revoke(req, m[1].toUpperCase(), env, h);
+      if (req.method === "POST" && p === "/exam/submit") return await examSubmit(req, env, h, { json, hit, today, randomCode });
+      if (req.method === "GET" && p === "/admin/exams") return await adminExams(req, env, h, { json });
       if (req.method === "POST" && p === "/sync/new") return await syncNew(req, env, h);
       m = p.match(/^\/sync\/([A-Za-z0-9-]+)$/);
       if (m) {

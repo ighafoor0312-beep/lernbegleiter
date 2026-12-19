@@ -8,3 +8,7 @@ __pycache__/
 node_modules
 test-results/
 playwright-report/
+
+# Mock exam answer keys: never public (the worker is deployed from this machine)
+cert-worker/src/examkey.js
+src/exams/

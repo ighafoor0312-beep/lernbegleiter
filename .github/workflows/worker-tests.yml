@@ -14,4 +14,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: test -f cert-worker/src/examkey.js || echo 'export default {};' > cert-worker/src/examkey.js   # answer key is private
       - run: npm run test:worker

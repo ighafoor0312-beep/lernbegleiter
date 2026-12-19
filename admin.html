@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin · Modelltest A1 results · Lernbegleiter</title>
+<link rel="icon" href="icons/favicon.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f6,#0b1a22);--card:light-dark(#fff,#11252f);--ink:light-dark(#11232c,#e6f0f3);--mute:light-dark(#53666f,#9db2bb);--line:light-dark(#dfe6e8,#24404c);--hi:light-dark(#0e5f78,#8fd0e2);--ok:#1f7a3a;--bad:#b3261e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,Arial,sans-serif}
+.wrap{max-width:1150px;margin:0 auto;padding:20px 14px 60px}h1{margin:0 0 4px;font-size:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input,select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:inherit}
+.btn{font:inherit;font-weight:600;border:0;border-radius:6px;padding:8px 14px;min-height:40px;background:var(--hi);color:light-dark(#fff,#0b1a22);cursor:pointer}
+.btn.ghost{background:none;color:inherit;border:1px solid var(--line)}.btn.small{min-height:32px;padding:4px 10px;font-size:13px}
+.mute{color:var(--mute)}.small{font-size:13px}.err{color:var(--bad)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.kpi{border:1px solid var(--line);border-radius:8px;padding:10px}.kpi b{font-size:24px;display:block}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:820px}th,td{padding:8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{font-size:13px;color:var(--mute)}
+.pill{display:inline-block;border-radius:99px;padding:2px 10px;font-size:13px;font-weight:600}.p-ok{background:#dff3e5;color:var(--ok)}.p-bad{background:#fbe3e1;color:var(--bad)}.p-mute{background:light-dark(#eef1f2,#1b3440);color:var(--mute)}
+code{font:13px "DM Mono",ui-monospace,monospace}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Modelltest A1 · results</h1>
+<p class="mute small">Every submitted Goethe-format mock exam, scored on the server. Only for the administrator. <a href="teacher.html">Teacher panel</a> · <a href="./">App</a></p>
+<div id="app"></div>
+</div>
+<script>
+(function(){"use strict";
+const API='https://lernbegleiter-certs.ighafoor0312.workers.dev',TK='lb-admin-token';
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let tok=localStorage.getItem(TK)||'',ROWS=[],F={q:'',p:'all'};
+const api=async(p,o={})=>{const r=await fetch(API+p,{...o,headers:{'Content-Type':'application/json',Authorization:'Bearer '+tok}});const j=await r.json().catch(()=>({}));if(r.status===401){const e=new Error('Wrong admin token.');e.auth=1;throw e}if(!r.ok)throw new Error(j.error||('HTTP '+r.status));return j};
+function login(msg){$('#app').innerHTML=`<div class="card"><p>Enter the admin token (the same one used for revoking and issuing certificates).</p><div class="row"><input id="k" type="password" autocomplete="off" style="flex:1 1 260px" aria-label="Admin token"><button class="btn" id="go">Sign in</button></div><p class="err" id="m">${esc(msg||'')}</p></div>`;
+ const go=()=>{tok=$('#k').value.trim();load()};$('#go').onclick=go;$('#k').onkeydown=e=>{if(e.key==='Enter')go()}}
+async function load(){$('#app').innerHTML='<p class="mute">Loading results…</p>';try{ROWS=(await api('/admin/exams')).results;localStorage.setItem(TK,tok);render()}catch(e){if(e.auth){localStorage.removeItem(TK);return login(e.message)}$('#app').innerHTML=`<p class="err">${esc(e.message)}</p>`}}
+const when=t=>new Date(t).toLocaleString();
+function shown(){const q=F.q.toLowerCase();return ROWS.filter(r=>(!q||r.name.toLowerCase().includes(q))&&(F.p==='all'||(F.p==='pass')===r.passed))}
+function render(){const R=shown(),n=ROWS.length,pass=ROWS.filter(r=>r.passed).length,people=new Set(ROWS.map(r=>r.name.toLowerCase())).size;
+ const avg=n?Math.round(ROWS.reduce((a,r)=>a+r.total,0)/n):null;
+ $('#app').innerHTML=`<div class="card"><div class="kpis"><div class="kpi"><b>${n}</b><span class="small mute">tests submitted</span></div><div class="kpi"><b>${people}</b><span class="small mute">different names</span></div><div class="kpi"><b>${pass}</b><span class="small mute">passed (60+)</span></div><div class="kpi"><b>${avg??'–'}</b><span class="small mute">average score</span></div></div></div>
+ <div class="card"><div class="row" style="margin-bottom:10px"><input id="q" placeholder="Search name" value="${esc(F.q)}" aria-label="Search name"><select id="p" aria-label="Filter"><option value="all">All results</option><option value="pass" ${F.p==='pass'?'selected':''}>Passed</option><option value="fail" ${F.p==='fail'?'selected':''}>Not passed</option></select><span style="flex:1"></span><button class="btn ghost" id="rf">↻ Refresh</button><button class="btn ghost" id="csv">Export CSV</button><button class="btn ghost" id="out">Sign out</button></div>
+ ${R.length?`<div class="tw"><table><thead><tr><th>Full name</th><th>Date</th><th>Score</th><th>Grade</th><th>Result</th><th>Hören</th><th>Lesen</th><th>Schreiben</th><th>Sprechen</th><th>Certificate</th></tr></thead><tbody>
+ ${R.map(r=>`<tr><td><b>${esc(r.name)}</b></td><td class="small">${esc(when(r.created))}</td><td><b>${r.total}</b> / 100</td><td>${esc(r.praed)}</td><td><span class="pill ${r.passed?'p-ok':'p-bad'}">${r.passed?'passed':'not passed'}</span></td>
+  <td>${r.h}/15</td><td>${r.l}/15</td><td>${r.w}/15</td><td>${r.s}/15</td>
+  <td>${r.cert?`<a href="verify.html?id=${encodeURIComponent(r.cert)}" target="_blank" rel="noopener"><code>${esc(r.cert)}</code></a> ${r.certStatus==='revoked'?'<span class="pill p-bad">revoked</span>':`<button class="btn ghost small" data-rv="${esc(r.cert)}">Revoke</button>`}`:'<span class="mute">–</span>'}</td></tr>`).join('')}</tbody></table></div>`:'<p class="mute">No results yet.</p>'}
+ <p class="small mute">Raw points per part are out of 15 (× 1.66 = out of 25). Pass mark 60 of 100. Certificates are issued automatically at 60+; revoking one makes its check page show “Revoked”.</p></div>`;
+ $('#q').oninput=e=>{F.q=e.target.value;render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};$('#p').onchange=e=>{F.p=e.target.value;render()};
+ $('#rf').onclick=load;$('#out').onclick=()=>{localStorage.removeItem(TK);tok='';login()};$('#csv').onclick=csv;
+ document.querySelectorAll('[data-rv]').forEach(b=>b.onclick=async()=>{if(!b.dataset.c){b.dataset.c=1;b.textContent='Click again to revoke';return}b.disabled=true;try{await api('/revoke/'+encodeURIComponent(b.dataset.rv),{method:'POST',body:'{}'});const r=ROWS.find(x=>x.cert===b.dataset.rv);if(r)r.certStatus='revoked';render()}catch(e){b.textContent=e.message}})}
+function csv(){const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const L=[['Full name','Date','Score','Grade','Passed','Hören (of 15)','Lesen (of 15)','Schreiben (of 15)','Sprechen (of 15)','Certificate','Certificate status']];
+ for(const r of shown())L.push([r.name,new Date(r.created).toISOString().slice(0,16).replace('T',' '),r.total,r.praed,r.passed?'yes':'no',r.h,r.l,r.w,r.s,r.cert||'',r.certStatus||'']);
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+L.map(r=>r.map(q).join(',')).join('\n')],{type:'text/csv'}));a.download=`modelltest-a1-results-${new Date().toISOString().slice(0,10)}.csv`;a.click()}
+tok?load():login();
+})();
+</script>
+</body>
+</html>

@@ -1,12 +1,12 @@
 """Make the audio for a mock exam set: one MP3 per clip (every object with "id" and "s" in the set JSON),
 plus "Beispiel" / "Nummer eins" ... announcements. Clips are cached by text+voice in src/cache.
-Usage: tts-venv/bin/python src/exam_audio.py exams/goethe-a1/set1.json"""
+Usage: tts-venv/bin/python src/exam_audio.py src/exams/goethe-a1-1.json exams/goethe-a1/audio"""
 import asyncio, hashlib, json, os, subprocess, sys
 import edge_tts
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SET = os.path.join(ROOT, sys.argv[1]) if len(sys.argv) > 1 else sys.exit(__doc__)
-OUT = os.path.join(os.path.dirname(SET), "audio")
+OUT = os.path.join(ROOT, sys.argv[2] if len(sys.argv) > 2 else "exams/goethe-a1/audio")
 CACHE = os.path.join(ROOT, "src", "cache")
 os.makedirs(OUT, exist_ok=True); os.makedirs(CACHE, exist_ok=True)
 D = json.load(open(SET, encoding="utf-8"))

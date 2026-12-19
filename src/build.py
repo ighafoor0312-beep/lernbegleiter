@@ -48,3 +48,5 @@ if shutil.which("node"):
     subprocess.run(["node", f"{ROOT}/cert-worker/tools/gen-bookinfo.mjs"], check=False, capture_output=True)
     if os.path.exists(_bi) and open(_bi, encoding="utf-8").read() != _old:
         print("cert-worker/src/bookinfo.js changed: run `npx wrangler deploy` in cert-worker/")
+# Mock exams: public sets without answers + the server's answer key.
+subprocess.run(["python3", f"{SRC}/build_exams.py"], check=True)

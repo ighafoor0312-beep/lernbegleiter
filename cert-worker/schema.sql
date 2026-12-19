@@ -6,3 +6,7 @@ CREATE TABLE IF NOT EXISTS members (class_id TEXT NOT NULL, code TEXT NOT NULL, 
 
 CREATE TABLE IF NOT EXISTS homework (id TEXT PRIMARY KEY, class_id TEXT NOT NULL, book TEXT NOT NULL, lesson INTEGER NOT NULL, parts TEXT NOT NULL, note TEXT, due TEXT NOT NULL, created INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS homework_class ON homework (class_id);
+
+-- Mock exam results (Modelltest A1), scored on the server
+CREATE TABLE IF NOT EXISTS exams (id TEXT PRIMARY KEY, exam TEXT NOT NULL, name TEXT NOT NULL, created INTEGER NOT NULL, total INTEGER NOT NULL, passed INTEGER NOT NULL, scores TEXT NOT NULL, cert TEXT, ip TEXT);
+CREATE INDEX IF NOT EXISTS exams_created ON exams (created);
