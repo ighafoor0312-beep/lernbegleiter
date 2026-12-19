@@ -830,7 +830,7 @@ async function mockClasses(page, db) {
       if (p === "/t/classes") return send(200, { classes: [{ id: "KL-AB23", name: "A2 Abendkurs", created: 1, students: 1 }] });
       if (p === "/t/classes/KL-AB23") return send(200, { id: "KL-AB23", name: "A2 Abendkurs", students: [
         { mid: "m1", name: "Sara K.", joined: 1, synced: Date.now(), books: { "stw-a2": { lessonsTouched: 3, lessonsTotal: 12, words: 120, mastered: 40, vocab: 1006, exDone: 80, exTotal: 950, avg: 84, lis: 5, lisTotal: 36, rd: 2, rdTotal: 24, days7: 4, min7: 95, weak: [{ tag: "dativ", pct: 41, n: 22 }], exam: 72, exams: [{ d: "2026-12-10", p: 72 }], cert: null, mistakes: 6 } } },
-        { mid: "m2", name: "Omid R.", joined: 1, synced: Date.now() - 10 * 864e5, books: {} }],
+        { mid: "m2", name: "Omid R.", joined: 1, synced: Date.now() - 10 * 864e5, books: { "stw-a1": { lessonsTouched: 0, lessonsTotal: 12, words: 0, mastered: 0, vocab: 900, exDone: 0, exTotal: 900, avg: null, lis: 0, lisTotal: 30, rd: 0, rdTotal: 20, days7: 0, min7: 0, weak: [], exam: null, exams: [], cert: null, mistakes: 0, goethe: [{ d: "18.12.2026", p: 55, h: 9, l: 10, w: 8, s: 6 }, { d: "19.12.2026", p: 83, h: 13, l: 13, w: 12, s: 12 }], goetheBest: 83 } } }],
         homework: [{ id: "HW-1", book: "stw-a2", lesson: 3, parts: ["ex", "words"], note: "Bring questions", due: "2026-01-05", created: 1, title: "Familie und Freunde",
           students: { m1: { pct: 100, parts: { ex: [73, 73], words: [58, 58] } }, m2: { pct: 20, parts: { ex: [10, 73], words: [5, 58] }, exPass: 4 } } }] });
     }
@@ -882,6 +882,13 @@ test("teacher panel: key needed, class overview, details, sorting", async ({ pag
   await page.locator("tr.st", { hasText: "Sara K." }).click();
   await expect(page.locator("tr.det")).toContainText("Dativ");
   await expect(page.locator("tr.det")).toContainText("72%");
+  await expect(page.locator("tr.st", { hasText: "Omid R." })).toContainText("83/100");   // best Goethe A1 mock exam
+  await page.locator("tr.st", { hasText: "Omid R." }).click();
+  const gd = page.locator("tr.det", { hasText: "Modelltest A1" });
+  await expect(gd).toHaveCount(1);                                         // only for the A1 book row
+  await expect(gd).toContainText("19.12.2026: 83/100 passed");
+  await expect(gd).toContainText("18.12.2026: 55/100 not passed");
+  await page.locator("tr.st", { hasText: "Omid R." }).click();
   await page.locator('th[data-k="avg"]').click();
   await expect(page.locator("tr.st").first()).toContainText("Sara K.");
   await expect(page.locator("#cls")).toContainText("?class=KL-AB23");

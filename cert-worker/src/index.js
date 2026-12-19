@@ -178,6 +178,8 @@ function badProgress(st) {
     if (!(isObj(v) || typeof v === "number" || typeof v === "boolean") || (isObj(v) && Object.values(v).some(x => !num(x, 1e6)))) return "log";
   for (const v of Object.values(st.tags || {}))  // grammar tags: answers and correct answers
     if (!isObj(v) || !num(v.n, 1e7) || !num(v.ok, 1e7) || v.ok > v.n || (v.h != null && (!Array.isArray(v.h) || v.h.length > 200))) return "tags";
+  if (st.goethe != null && (!Array.isArray(st.goethe) || st.goethe.length > 50 ||  // Goethe A1 mock exam attempts
+      st.goethe.some(a => !isObj(a) || !num(a.p, 100) || ["h", "l", "w", "s"].some(k => !num(a[k], 15)) || (a.d != null && (typeof a.d !== "string" || a.d.length > 30))))) return "goethe";
   for (const e of st.exam || [])  // mock exams: [points, max] per part
     if (!isObj(e) || (e.parts != null && (!isObj(e.parts) || Object.values(e.parts).some(x => !Array.isArray(x) || x.length !== 2 || !num(x[0], 1e4) || !num(x[1], 1e4) || x[0] > x[1])))) return "exam";
   return null;
@@ -275,6 +277,9 @@ function summarize(info, st) {
   const exams = (Array.isArray(st.exam) ? st.exam : []).filter(e => e && e.parts && e.parts.Lesen && e.parts["Hören"])
     .map(e => ({ d: e.d, p: Math.round((e.parts.Lesen[0] / e.parts.Lesen[1] + e.parts["Hören"][0] / e.parts["Hören"][1]) / 2 * 100) }))
     .filter(e => Number.isFinite(e.p) && e.p >= 0 && e.p <= 100);
+  const num = (x, max) => Number.isFinite(+x) && +x >= 0 && +x <= max;
+  const goethe = (Array.isArray(st.goethe) ? st.goethe : []).filter(a => a && num(a.p, 100) && ["h", "l", "w", "s"].every(k => num(a[k], 15)))
+    .map(a => ({ d: String(a.d || "").slice(0, 12), p: +a.p, h: +a.h, l: +a.l, w: +a.w, s: +a.s })).slice(-5);
   const lessons = new Set([...Object.keys(ex), ...Object.keys(box)].map(k => k.split("-")[0])).size;
   return {
     lessonsTouched: lessons, lessonsTotal: info.lessons,
@@ -286,6 +291,7 @@ function summarize(info, st) {
     exam: exams.length ? Math.max(...exams.map(e => e.p)) : null, exams: exams.slice(-5),
     cert: st.cert && st.cert.srv ? { level: st.cert.level, id: st.cert.id, date: st.cert.date } : null,
     mistakes: Array.isArray(st.mist) ? st.mist.length : 0,
+    goethe, goetheBest: goethe.length ? Math.max(...goethe.map(a => a.p)) : null,
   };
 }
 
@@ -339,7 +345,7 @@ async function tClass(id, env, h) {
   const students = r.results.map(m => {
     const books = m.data ? JSON.parse(m.data) : {};
     const per = {};
-    for (const k of Object.keys(BOOKINFO)) { const sm = summarize(BOOKINFO[k], books[k]); if (sm && (sm.words || sm.exDone)) per[BOOKINFO[k].id] = sm; }
+    for (const k of Object.keys(BOOKINFO)) { const sm = summarize(BOOKINFO[k], books[k]); if (sm && (sm.words || sm.exDone || sm.goethe.length)) per[BOOKINFO[k].id] = sm; }
     return { mid: m.mid, name: m.display, joined: m.joined, synced: m.updated || null, books: per };
   });
   const hr = await env.DB.prepare("SELECT * FROM homework WHERE class_id = ? ORDER BY due, created").bind(id).all();

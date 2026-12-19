@@ -142,6 +142,13 @@ const W166=x=>x*1.66;
 const PRAED=p=>p>=90?'sehr gut':p>=80?'gut':p>=70?'befriedigend':p>=60?'ausreichend':'nicht bestanden';
 const TUTOR=()=>{for(const k of ['stwa1','stwa2','nwb1']){try{const u=localStorage.getItem(k+'-tutor-url');if(u)return u.replace(/\/+$/,'')}catch(e){}}return 'https://netzwerk-tutor.ighafoor0312.workers.dev'};
 
+const BKEY='stwa1-v1';   // A1 book state: attempts saved here travel with the personal sync code and reach the teacher panel
+const bk=()=>{try{return JSON.parse(localStorage.getItem(BKEY)||'null')}catch(e){return null}};
+function hist(){const m=new Map();for(const a of [...(ST.att||[]),...((bk()||{}).goethe||[])])m.set(a.at||a.d+'|'+a.p,a);return [...m.values()].sort((a,b)=>(a.at||0)-(b.at||0))}
+function saveAttempt(a){ST.att=(ST.att||[]).concat(a).slice(-20);save();
+ try{const o=bk()||{};o.goethe=(Array.isArray(o.goethe)?o.goethe:[]).concat(a).slice(-20);o.mt=Date.now();localStorage.setItem(BKEY,JSON.stringify(o));
+  const sy=JSON.parse(localStorage.getItem('lb-sync')||'null');if(sy){sy.dirty=1;localStorage.setItem('lb-sync',JSON.stringify(sy))}}catch(e){}}
+
 /* ---------- audio ---------- */
 const au=$('#au');
 function play(id){if(FAST||abort)return wait(20);return new Promise(res=>{let done=false;const fin=()=>{if(done)return;done=true;au.onended=au.onerror=null;res()};
@@ -177,7 +184,7 @@ function home(){stopAudio();stopTimer();$('#tinfo').textContent='';const r=score
   <div class="part"><div class="st"><h3>Sprechen</h3><div class="note">circa 15 Minuten · drei Teile · Sie sprechen mit Prüfer und Partner</div><div>${ST.done.s&&!ST.s.r?'<b>Bewertung fehlt</b>':st('s',15)}</div></div><button class="btn" data-go="${ST.done.s&&!ST.s.r?'srate':'sprechen'}">${ST.done.s?(ST.s.r?'Ansehen':'Bewerten'):'Beginnen'}</button></div>
  </div>
  <div style="margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">${all?'<button class="btn" data-go="result">Gesamtergebnis</button>':''}<button class="btn ghost" id="reset">Neuer Versuch</button></div>
- ${(ST.att||[]).length?`<h3 style="text-align:left;margin-top:22px">Frühere Versuche</h3><table class="res">${ST.att.slice(-5).reverse().map(a=>`<tr><td>${esc(a.d)}</td><td>${a.p} Punkte</td><td>${PRAED(a.p)}</td></tr>`).join('')}</table>`:''}
+ ${hist().length?`<h3 style="text-align:left;margin-top:22px">Frühere Versuche</h3><table class="res">${hist().slice(-5).reverse().map(a=>`<tr><td>${esc(a.d)}</td><td>${a.p} Punkte</td><td>${PRAED(a.p)}</td></tr>`).join('')}</table>`:''}
  <p class="note" style="margin-top:22px">Inoffizieller Übungstest. Aufbau, Zeiten und Bewertung wie in der Prüfung (Durchführungsbestimmungen, Stand 1. September 2025). Die Texte und Aufgaben sind neu geschrieben. Kein Angebot des Goethe-Instituts. Offizielle Übungsmaterialien: <a href="https://www.goethe.de/de/spr/prf/ueb/pa1.html" target="_blank" rel="noopener">goethe.de</a></p></div>`;
  $$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
  $('#reset').onclick=()=>{const b=$('#reset');if(b.dataset.c){ST={...fresh(),att:ST.att||[]};save();home()}else{b.dataset.c=1;b.textContent='Wirklich alles löschen? Noch einmal klicken.'}}}
@@ -351,13 +358,13 @@ function review(s){$('#tinfo').textContent='Lösungen';const r=scores();let h=''
 /* ---------- Ergebnis ---------- */
 function result(){const r=scores();if(['h','l','w','s'].some(k=>r[k]==null))return go('home');$('#tinfo').textContent='Ergebnis';
  const p=Math.round(W166(r.h)+W166(r.l)+W166(r.w)+W166(r.s));const pass=p>=60;
- const d=new Date().toLocaleDateString('de-DE');ST.att=ST.att||[];if(!ST.saved){ST.att.push({d,p,h:r.h,l:r.l,w:r.w,s:r.s});ST.saved=1;save()}
+ const d=new Date().toLocaleDateString('de-DE');if(!ST.saved){ST.saved=1;saveAttempt({d,at:Date.now(),p,h:r.h,l:r.l,w:r.w,s:r.s})}
  const row=(n,x)=>`<tr><td>${n}</td><td>${x} / 15</td><td>${(W166(x)).toFixed(2).replace('.',',')} / 25</td></tr>`;
  $('#app').innerHTML=`<div class="sheet"><span class="sec">Ergebnis</span>
  <p class="big ${pass?'pass':'fail'}">${p} / 100 · ${PRAED(p)}</p><p>${pass?'Bestanden: Sie haben mindestens 60 Punkte.':'Nicht bestanden: Sie brauchen mindestens 60 Punkte.'}</p>
  <table class="res"><tr><th>Teil</th><th>Rohpunkte</th><th>Punkte (× 1,66)</th></tr>${row('Hören',r.h)}${row('Lesen',r.l)}${row('Schreiben',r.w)}${row('Sprechen',r.s)}
  <tr><th>Schriftlich</th><th></th><th>${Math.round(W166(r.h+r.l+r.w))} / 75</th></tr><tr><th>Mündlich</th><th></th><th>${Math.round(W166(r.s))} / 25</th></tr></table>
- <p class="note">90–100 sehr gut · 80–89 gut · 70–79 befriedigend · 60–69 ausreichend · 0–59 nicht bestanden. Schreiben und Sprechen haben Sie selbst bewertet: Das Ergebnis ist eine Einschätzung.</p>
+ <p class="note">90–100 sehr gut · 80–89 gut · 70–79 befriedigend · 60–69 ausreichend · 0–59 nicht bestanden. Schreiben und Sprechen haben Sie selbst bewertet: Das Ergebnis ist eine Einschätzung.</p><p class="note">Das Ergebnis ist gespeichert. Mit Ihrem persönlichen Code wird es beim nächsten Öffnen der App online gesichert, und Ihre Lehrkraft sieht es.</p>
  <div class="sticky"><button class="btn ghost" data-go="home">Zur Übersicht</button></div></div>`;
  $$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go))}
 

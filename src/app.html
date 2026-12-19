@@ -442,6 +442,7 @@ const TAGN={wortschatz:'Vocabulary',artikel:'Articles der/die/das',lesen:'Readin
 const B=NW.book,KEY=B.key+'-v1';
 let S={dev:'',st:{},rc:{},rd:{},dg:{},rub:{},lastExport:0,v:1,lang:'both',ch:1,mode:'flip',deck:'due',auto:false,box:{},due:{},lapse:{},rev:{n:0,ok:0},star:{},ex:{},tags:{},log:{},mist:[],can:{},draft:{},exam:[],lastEx:{},lis:{}};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+window.addEventListener('storage',e=>{if(e.key===KEY&&e.newValue){try{const o=JSON.parse(e.newValue);if(Array.isArray(o.goethe))S.goethe=o.goethe}catch(_){}}});
 if(!S.dev)S.dev=Math.random().toString(36).slice(2,10);
 const save=()=>{S.mt=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(typeof syncSoon==='function')syncSoon();if(typeof hwCacheSoon==='function')hwCacheSoon()};
 const dstr=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
@@ -1181,6 +1182,10 @@ function practiseTag(t){const cand=NW.list.flatMap(m=>CH(m.n).exercises.filter(e
 function gpathHTML(){return `<div class="gpath">${[1,2,3,4].map(l=>`<div class="col"><h4>Stufe ${l}</h4>${GP.filter(g=>g[3]===l).map(g=>{const a=acc(g[0]);const cls=a==null?'':a<.6?'r':a<.8?'y':'g';const blk=g[2].filter(weakT);return `<button class="gn ${cls}" data-gp="${g[0]}">${esc(g[1])}<small>${a==null?'not practised yet':Math.round(a*100)+'% correct'}${blk.length?` · revise ${esc(GP.find(x=>x[0]===blk[0])[1])} first`:''}</small></button>`}).join('')}</div>`).join('')}</div>`}
 
 /* ---------- FORTSCHRITT ---------- */
+const GPR=p=>p>=90?'sehr gut':p>=80?'gut':p>=70?'befriedigend':p>=60?'ausreichend':'nicht bestanden';
+function goetheHTML(){if(B.level!=='A1')return '';const g=(Array.isArray(S.goethe)?S.goethe:[]).slice(-5).reverse();
+ return `<div class="card" id="goethe-prog" style="margin-bottom:22px"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Modelltest A1 · Goethe format</h3><a class="btn ghost" href="goethe-a1.html">${g.length?'Take it again':'Take the mock exam'}</a></div>
+ ${g.length?`<table class="small" style="width:100%;margin-top:10px;border-collapse:collapse"><tr class="mute"><td>Date</td><td>Total</td><td>Hören</td><td>Lesen</td><td>Schreiben</td><td>Sprechen</td></tr>${g.map(a=>`<tr><td>${esc(a.d)}</td><td><b style="color:${a.p>=60?'var(--ok,#1f7a3a)':'var(--bad)'}">${a.p} / 100</b> · ${GPR(a.p)}</td><td>${a.h}/15</td><td>${a.l}/15</td><td>${a.w}/15</td><td>${a.s}/15</td></tr>`).join('')}</table><p class="mute small">Pass mark 60 of 100. Schreiben and Sprechen are self-rated.</p>`:'<p class="mute small">No attempt yet. The full exam takes about 80 minutes: Hören, Lesen, Schreiben, Sprechen.</p>'}</div>`}
 function vProg(el){const all=allV(),m=mastered(all),seen=all.filter(v=>S.box[v.id]).length;const ret=S.rev.n?Math.round(S.rev.ok/S.rev.n*100):null;
  const exd=NW.list.flatMap(c=>CH(c.n).exercises.map(e=>S.ex[c.n+'-'+e.id]).filter(x=>x!=null));const days=Object.keys(S.log).length;
  const skills=[['Wortschatz',['wortschatz','artikel']],['Grammatik',Object.keys(TAGN).filter(t=>!['wortschatz','artikel','lesen','hoeren','schreiben','sprechen','diktat','aussprache','other'].includes(t))],['Lesen',['lesen']],['Hören',['hoeren','diktat']],['Schreiben',['schreiben']],['Dialog (written)',['sprechen']],['Aussprache (listening)',['aussprache']]];
@@ -1189,7 +1194,7 @@ function vProg(el){const all=allV(),m=mastered(all),seen=all.filter(v=>S.box[v.i
  const heat=[];const d0=new Date();d0.setDate(d0.getDate()-83-d0.getDay());for(let i=0;i<84+new Date().getDay()+1;i++){const d=new Date(d0);d.setDate(d0.getDate()+i);const l=S.log[dstr(d)];const n=l?Object.values(l).reduce((a,b)=>a+b,0):0;heat.push([dstr(d),n])}
  const weak=all.filter(v=>(S.lapse[v.id]||0)>=2).sort((a,b)=>S.lapse[b.id]-S.lapse[a.id]).slice(0,24);
  el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Fortschritt</h2><p class="mute">Everything is saved in this browser only. Use Export below to keep a backup or move to another device.</p></div></div>
- ${certLinkHTML()}${weekHTML()}${trendsHTML()}
+ ${certLinkHTML()}${goetheHTML()}${weekHTML()}${trendsHTML()}
  <h3 class="kicker" style="color:var(--hi);margin:0 0 8px">Activity and results</h3>
  <div class="kpi"><div><b>${m}</b>words mastered<br><span class="mute small">${seen} of ${all.length} started</span></div><div><b>${ret==null?'–':ret+'%'}</b>retention<br><span class="mute small">cards remembered after 2+ days</span></div><div><b>${streak()}</b>day streak<br><span class="mute small">${days} active days</span></div><div><b>${exd.length}</b>exercises done<br><span class="mute small">average ${exd.length?Math.round(exd.reduce((a,b)=>a+b,0)/exd.length):0}%</span></div><div><b>${S.mist.filter(x=>x.open).length}</b>open mistakes<br><span class="mute small">${S.mist.filter(x=>!x.open).length} fixed</span></div><div><b>${S.exam.length?S.exam[S.exam.length-1].p+'%':'–'}</b>last mock exam<br><span class="mute small">${S.exam.length} taken</span></div></div>
  <details class="card" style="margin-top:22px"><summary><b>How are these numbers calculated?</b></summary><ul class="small" style="margin:10px 0 0;padding-left:18px">
@@ -1247,7 +1252,7 @@ const CERT_API='https://lernbegleiter-certs.ighafoor0312.workers.dev';
 let SY=(()=>{try{return JSON.parse(localStorage.getItem('lb-sync')||'null')}catch(e){return null}})();
 const syncStore=()=>{try{SY?localStorage.setItem('lb-sync',JSON.stringify(SY)):localStorage.removeItem('lb-sync')}catch(e){}};
 const bkState=b=>{if(b.key===B.key)return S;try{return JSON.parse(localStorage.getItem(b.key+'-v1')||'null')}catch(e){return null}};
-const progScore=o=>o?Object.keys(o.box||{}).length+Object.keys(o.ex||{}).length+Object.keys(o.lis||{}).length:0;
+const progScore=o=>o?Object.keys(o.box||{}).length+Object.keys(o.ex||{}).length+Object.keys(o.lis||{}).length+(Array.isArray(o.goethe)?o.goethe.length:0):0;
 function syncCollect(){const out={};NW.books.forEach(b=>{const o=bkState(b);if(o&&progScore(o))out[b.key]=o});return out}
 function syncApply(books,first){let cur=false;NW.books.forEach(b=>{const sv=books&&books[b.key];if(!sv)return;const lo=bkState(b);
   const take=!lo||!progScore(lo)?true:first?progScore(sv)>progScore(lo):(sv.mt||0)>(lo.mt||0);if(!take)return;

@@ -69,6 +69,7 @@ test("sync: malformed or edited progress is rejected", async () => {
     { exam: { a: 1 } }, { exam: [{ parts: { Lesen: [11, 10] } }] }, { exam: [{ parts: { Lesen: "x" } }] },
     { tags: { verb: { n: 1, ok: 5 } } }, { tags: { verb: 3 } }, { rc: { "1-0": "2026-01-01" } },
     { log: { "2026-01-01": "yes" } }, { dg: { 1: 1000 } }, "not an object",
+    { goethe: { a: 1 } }, { goethe: [{ p: 120, h: 1, l: 1, w: 1, s: 1 }] }, { goethe: [{ p: 50, h: 16, l: 1, w: 1, s: 1 }] },
   ];
   for (const b of bad) {
     const g = await call("GET", "/sync/" + code);
@@ -131,6 +132,14 @@ test("classes and homework: teacher key, membership and validation", async () =>
   const prog = view.j.homework[0].students[view.j.students[0].mid];
   assert.equal(prog.parts.ex[0], 2);      // both tried
   assert.equal(prog.exPass, 1);           // only the 80% one passed
+
+  // Goethe A1 mock exam attempts (A1 book) reach the teacher view, even without other A1 progress.
+  const att = [{ d: "18.12.2026", at: 1, p: 55, h: 9, l: 10, w: 8, s: 6 }, { d: "19.12.2026", at: 2, p: 83, h: 13, l: 13, w: 12, s: 12 }];
+  assert.equal((await save(code, { stwa2: { ex: { [e1]: 80, [e2]: 30 } }, stwa1: { goethe: att } })).s, 200);
+  const gm = (await call("GET", "/t/classes/" + c.id, undefined, T)).j.students[0].books["stw-a1"];
+  assert.equal(gm.goetheBest, 83);
+  assert.deepEqual(gm.goethe.map(a => a.p), [55, 83]);
+  assert.equal(gm.goethe[1].w, 12);
 
   assert.equal((await call("POST", "/class/leave", { class: c.id, code })).s, 200);
   assert.equal((await call("GET", "/t/classes/" + c.id, undefined, T)).j.students.length, 0);
