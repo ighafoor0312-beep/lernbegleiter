@@ -17,18 +17,22 @@ const MAX_AUDIO = 14_000_000;   // all recordings together, base64 characters
 async function gemini(env, parts, schema) {
   if (env.EXAM_FAKE_AI === "1") return null;   // tests: deterministic stand-in, see fakeAI()
   const models = [env.GEMINI_MODEL || "gemini-flash-latest", env.GEMINI_FALLBACK || "gemini-flash-lite-latest"];
-  for (const model of models) {
-    for (let i = 0; i < 2; i++) {
+  // Short "thinking" and a time limit per call, so a learner waits seconds, not minutes.
+  const call = async (model, thinking) => {
+    const ac = new AbortController(), t = setTimeout(() => ac.abort(), 40000);
+    try {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
-        method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
-        body: JSON.stringify({ contents: [{ role: "user", parts }], generationConfig: { temperature: 0, responseMimeType: "application/json", responseSchema: schema } }),
+        method: "POST", signal: ac.signal, headers: { "Content-Type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
+        body: JSON.stringify({ contents: [{ role: "user", parts }], generationConfig: { temperature: 0, responseMimeType: "application/json", responseSchema: schema, ...(thinking ? { thinkingConfig: { thinkingBudget: 512 } } : {}) } }),
       });
-      const d = await r.json().catch(() => ({}));
-      const t = d?.candidates?.[0]?.content?.parts?.map(p => p.text || "").join("");
-      if (r.ok && t) { try { return JSON.parse(t); } catch {} }
-      if (r.status === 400) break;
-      await new Promise(s => setTimeout(s, 1200));
-    }
+      return { r, d: await r.json().catch(() => ({})) };
+    } catch { return { r: { ok: false, status: 0 }, d: {} }; } finally { clearTimeout(t); }
+  };
+  for (const model of models) {
+    let { r, d } = await call(model, true);
+    if (r.status === 400 && /thinking/i.test(JSON.stringify(d))) ({ r, d } = await call(model, false));
+    const t = d?.candidates?.[0]?.content?.parts?.filter(p => !p.thought).map(p => p.text || "").join("");
+    if (r.ok && t) { try { return JSON.parse(t); } catch {} }
   }
   throw new Error("ai");
 }
