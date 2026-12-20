@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check a certificate · Lernbegleiter</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Alex+Brush&family=Jura:wght@500&family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;600&family=DM+Mono&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#f3f1ea;color:#0f2c4c;font-family:"Instrument Sans",system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;padding:28px 16px 40px}
+.top{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;margin-bottom:22px}
+.top img{width:38px;height:38px;border-radius:10px}.top b{font:700 22px Montserrat,sans-serif}
+.card{position:relative;width:100%;max-width:560px;background:#fffefb;border-radius:14px;box-shadow:0 6px 28px #0f2c4c1f;overflow:hidden;text-align:center;padding:34px 26px 26px}
+.card:before{content:"";position:absolute;inset:10px;border:1px solid #c9a24a;border-radius:9px;pointer-events:none}
+.st{display:inline-flex;align-items:center;gap:10px;font:500 13px Jura,sans-serif;letter-spacing:4px;text-transform:uppercase;padding:9px 18px;border-radius:99px}
+.st svg{width:22px;height:22px;flex:none}
+.ok{background:#e7f4ec;color:#1d6b3f}.bad{background:#fbe9e7;color:#a3321f}
+h1{font:500 12px Jura,sans-serif;letter-spacing:5px;text-transform:uppercase;color:#a8801f;margin:22px 0 4px}
+.aw{font:italic 400 18px "Instrument Serif",Georgia,serif;color:#2c4660;margin-top:14px}
+.nm{font:400 54px/1.1 "Alex Brush",cursive;margin:2px 0 4px;word-break:break-word}
+.bk{font:400 30px/1.15 "Instrument Serif",Georgia,serif}.bk span{font-style:italic;font-size:18px;color:#2c4660;margin-right:6px}
+.medal{display:inline-block;margin-top:14px;font:500 12px Jura,sans-serif;letter-spacing:3px;text-transform:uppercase;padding:7px 16px;border-radius:99px;border:1px solid}
+.m-Completed{color:#4f5b66;border-color:#9aa4ad;background:linear-gradient(135deg,#fbfcfd,#d9dee3)}
+.m-Achievement{color:#6e5212;border-color:#c9a24a;background:linear-gradient(135deg,#fdf0c4,#ecc865)}
+.m-Excellence{color:#f6d77c;border-color:#c9972f;background:linear-gradient(135deg,#1e4f80,#0b2545)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;text-align:left;margin:26px auto 0;max-width:380px;font-size:15px}
+dt{font:500 11px Jura,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:#6b7b8a;align-self:center}
+dd{margin:0;font-weight:600}dd.mono{font:400 14px "DM Mono",monospace;letter-spacing:1px}
+.note{font-size:13px;line-height:1.55;color:#5b6b7a;margin:24px auto 0;max-width:440px}
+.why{font-size:15px;line-height:1.55;color:#5b3a33;margin:18px auto 0;max-width:420px}
+.foot{margin-top:22px;font-size:13px;color:#6b7b8a;text-align:center}.foot a{color:#0e5f78;font-weight:600}
+@media(max-width:480px){.nm{font-size:42px}.bk{font-size:25px}.card{padding:30px 18px 22px}}
+</style>
+</head>
+<body>
+<a class="top" href="./"><img src="icons/logo-192.png" alt=""><b>Lernbegleiter</b></a>
+<main class="card" id="out" aria-live="polite"></main>
+<p class="foot">Lernbegleiter is a free study companion for German textbooks · <a href="./">Open the app</a></p>
+<script>window.NW={};</script>
+<script src="books.js" onerror="window.NW.books=[]"></script>
+<script>
+(function(){
+  // Same checksum as certURL() in the app (FNV-1a over the query string without "c").
+  const fnv=s=>{let h=0x811c9dc5;for(const ch of s){h^=ch.codePointAt(0);h=Math.imul(h,0x01000193)>>>0}return h.toString(36).toUpperCase()};
+  const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+  const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const nice=d=>{const m=/^(\d+)\.(\d+)\.(\d+)$/.exec(d||'');return m&&+m[2]>=1&&+m[2]<=12?`${+m[1]} ${MON[+m[2]-1]} ${m[3]}`:d};
+  const MEDAL={Completed:'Silver',Achievement:'Gold',Excellence:'Premium'};
+  const OK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>';
+  const NO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M15 9l-6 6M9 9l6 6"/></svg>';
+  const API='https://lernbegleiter-certs.ighafoor0312.workers.dev';
+  const q=new URLSearchParams(location.search),K=['id','n','b','l','d','a','k'],v={};
+  K.forEach(k=>v[k]=q.get(k));
+  const out=document.getElementById('out');
+  const fail=(title,why,tail)=>{out.innerHTML=`<div class="st bad">${NO}${esc(title)}</div><p class="why">${why}</p><p class="note">${tail||'Ask the certificate holder for the original PDF and scan its QR code again.'}</p>`;document.title=title+' · Lernbegleiter'};
+  const show=(r,badge,note)=>{const book=(window.NW.books||[]).find(x=>x.id===r.b);const title=book?book.title:r.b,lessons=book?book.n:null;
+   out.innerHTML=`${badge}<h1>Certificate of Completion</h1>
+   <div class="aw">Awarded to</div><div class="nm">${esc(r.n)}</div>
+   <div class="bk"><span>for completing</span>${esc(title)}</div>
+   <div class="medal m-${esc(r.l)}">${esc(book?book.level+' · ':'')}${esc(MEDAL[r.l]||r.l)} · ${esc(r.l)}</div>
+   <dl><dt>Lessons</dt><dd>${esc(r.k)}${lessons?' / '+lessons:''}</dd><dt>Average</dt><dd>${esc(r.a)}%</dd><dt>Date</dt><dd>${esc(nice(r.d))}</dd><dt>ID</dt><dd class="mono">${esc(r.id)}</dd></dl>
+   <p class="note">${note}</p>`};
+  if(q.get('sample')){out.innerHTML=`<div class="st bad">${NO}Sample</div><p class="why">This is a <b>sample</b> from the Lernbegleiter certificate preview. It is <b>not a real certificate</b> and was not issued to anyone.</p>`;document.title='Sample · Lernbegleiter';return}
+  // Registered certificates: the QR code holds only the ID; the registry is the source of truth.
+  if(q.get('id')&&!q.get('c')){
+   const id=q.get('id').trim().toUpperCase();
+   out.innerHTML='<p class="note">Checking the Lernbegleiter certificate registry…</p>';
+   fetch(API+'/c/'+encodeURIComponent(id)).then(async res=>{
+    if(res.status===404)return fail('Not found','There is no Lernbegleiter certificate with the ID <b class="mono">'+esc(id)+'</b>. It may have been typed or copied incorrectly, or it is not genuine.');
+    if(!res.ok)throw new Error('HTTP '+res.status);
+    const j=await res.json();const r={id:j.id,n:j.name,b:j.book,l:j.level,a:j.avg,k:j.lessons,d:j.date};
+    if(j.kind==='exam'){const P=j.parts||{},row=(n,x)=>`<dt>${n}</dt><dd>${esc(String(x).replace('.',','))} / 25</dd>`;
+     const body=(badge,note)=>{out.innerHTML=`${badge}<h1>Modelltest A1 – Score Certificate</h1><div class="aw">Awarded to</div><div class="nm">${esc(j.name)}</div>
+      <div class="bk"><span>passed the</span>Modelltest A1 in the format of the Goethe-Zertifikat A1: Start Deutsch 1</div>
+      <div class="medal">${esc(j.points)} / 100 · ${esc(j.praed)}</div>
+      <dl>${row('Hören',P.h)}${row('Lesen',P.l)}${row('Schreiben',P.w)}${row('Sprechen',P.s)}<dt>Date</dt><dd>${esc(nice(j.date))}</dd><dt>ID</dt><dd class="mono">${esc(j.id)}</dd></dl><p class="note">${note}</p>`};
+     if(j.status==='revoked'){body(`<div class="st bad">${NO}Revoked</div>`,'<b>This certificate has been revoked</b> by Lernbegleiter and is no longer valid.');document.title='Revoked · Lernbegleiter';return}
+     body(`<div class="st ok">${OK}Verified</div>`,'<b>Verified:</b> this result is recorded in the Lernbegleiter registry and its details are unchanged. The Lernbegleiter server scored the test itself: Hören, Lesen and the form with its answer key, Schreiben and Sprechen with AI using the official rating criteria. It is a practice test, <b>not an official Goethe-Institut certificate</b>.');document.title=`Verified: ${j.name} · Lernbegleiter`;return}
+    if(j.status==='revoked'){show(r,`<div class="st bad">${NO}Revoked</div>`,'<b>This certificate has been revoked</b> by Lernbegleiter and is no longer valid.');document.title='Revoked · Lernbegleiter';return}
+    if(j.issuedBy==='admin'){show(r,`<div class="st ok">${OK}Verified</div>`,'<b>Verified:</b> this certificate is recorded in the Lernbegleiter certificate registry and its details are unchanged. It was <b>issued directly by the Lernbegleiter administrator</b> (for example for learning done in class), not from progress saved in the app. It confirms completion of the learning material, not an official language certificate.');document.title=`Verified: ${r.n} · Lernbegleiter`;return}
+    show(r,`<div class="st ok">${OK}Verified</div>`,'<b>Verified:</b> this certificate is recorded in the Lernbegleiter certificate registry and its details are unchanged. Before issuing it, the Lernbegleiter server checked the learning progress saved under the learner’s personal code (exercises, words, listening, reading and a mock exam). It confirms completion of the learning material, not an official language level (CEFR, Goethe, telc).');
+    document.title=`Verified: ${r.n} · Lernbegleiter`;
+   }).catch(()=>fail('Could not check','The certificate registry could not be reached. Check your internet connection and try again.','Reload this page to try again.'));
+   return;
+  }
+  if(K.some(k=>!v[k])||!q.get('c'))return fail('No certificate','This link does not contain certificate details. Scan the QR code printed on a Lernbegleiter certificate.');
+  // Old-style links (details in the link, no server record) cannot be verified.
+  fail('Not registered','This certificate is <b>not in the Lernbegleiter certificate registry</b>, so it cannot be verified. Real certificates are registered online when they are claimed.','If this is your certificate, open the app, go to Zertifikat and tap “Register online”, then use the new QR code.');
+})();
+</script>
+</body>
+</html>
