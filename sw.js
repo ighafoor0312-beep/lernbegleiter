@@ -1,7 +1,7 @@
 // Lernbegleiter service worker.
 // App shell is pre-cached; lesson data is cached when it loads (network first, so online users always get the newest version).
 // Audio is only cached when the learner saves it in Einstellungen › Offline (mobile data!); then it is served from the cache.
-const V = "d3f02cd866";
+const V = "6cbc03efe8";
 const SHELL = "lb-shell-" + V, EXT = "lb-ext";
 const PRE = ["./", "index.html", "books.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/logo-192.png", "icons/favicon.png", "vendor/qrcode.js"];
 self.addEventListener("install", e => e.waitUntil(caches.open(SHELL).then(c => c.addAll(PRE)).then(() => self.skipWaiting())));

@@ -1,0 +1,2 @@
+Pictures: OpenMoji, the open-source emoji and icon project (https://openmoji.org), version 17.0.0.
+License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Files are unchanged.
