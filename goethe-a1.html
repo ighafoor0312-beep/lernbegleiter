@@ -120,6 +120,9 @@ table.res th{background:#eceff1}
 .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
 .tabs a{background:#fff;border:1px solid #999;padding:4px 10px;text-decoration:none;color:inherit;font-size:14px}
 @media(max-width:600px){.rfrow{grid-template-columns:30px 1fr}.rfrow .rf{grid-column:2}}
+.aibox{text-align:left;margin:16px auto 0;max-width:640px;border:1px solid #9aa0a6;border-radius:4px;padding:12px 14px;font-size:15px}
+.aibox ul{margin:6px 0;padding-left:20px}.aibox p{margin:8px 0 0}.aibox details{margin-top:8px}.aibox summary{cursor:pointer;min-height:32px}
+.aibox .ck{display:flex;gap:10px;align-items:flex-start;font-weight:700;margin-top:10px;padding:6px 0;cursor:pointer}.aibox .ck input{width:24px;height:24px;flex:none;margin:0}
 .nmbox{text-align:left;margin:22px auto 0;max-width:480px}
 .nmbox label{font-weight:700;display:block;margin-bottom:4px}
 .nmbox input{font:inherit;font-size:18px;width:100%;padding:10px 12px;border:1.5px solid #333;border-radius:4px}
@@ -200,6 +203,20 @@ const hItems=()=>D.hoeren.teile.flatMap(t=>t.items.filter(i=>i.n).map(i=>({...i,
 const lItems=()=>[...D.lesen.teil1.texts.flatMap(x=>x.items),...D.lesen.teil2.items,...D.lesen.teil3.items].filter(i=>i.n);
 const bindGo=()=>$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
 
+/* ---------- consent: what is sent to the server and to the AI (asked again for every new attempt) ---------- */
+const aiBox=()=>`<div class="aibox"><b>Ihre Daten bei der Bewertung</b><ul>
+ <li>Am Ende gehen Ihr Name, Ihre Antworten, Texte und Aufnahmen an den Server von Lernbegleiter.</li>
+ <li>Eine KI (<b>Google Gemini</b>) bewertet Schreiben und Sprechen. Google bekommt dafür Ihre Texte und Aufnahmen, aber nicht das Namensfeld. Dort gelten die Regeln von Google.</li>
+ <li>Lernbegleiter speichert Ihren Namen, die Punkte, das Datum, Ihre IP-Adresse und das Zertifikat. Texte und Aufnahmen speichert Lernbegleiter nicht.</li>
+ <li>Sie müssen im Teil Sprechen nicht Ihren echten Familiennamen und nicht Ihre echte Handynummer sagen. Erfinden Sie etwas.</li></ul>
+ <details open><summary>English · دری</summary><p lang="en">At the end, your name, answers, texts and recordings go to the Lernbegleiter server. An AI (Google Gemini) scores writing and speaking: Google receives your texts and recordings, but not the name field, and Google's own rules apply there. Lernbegleiter stores your name, points, date, IP address and certificate, but not your texts or recordings. In the speaking part you do not have to say your real surname or phone number. Make something up. By ticking the box you agree that Google Gemini may score your texts and recordings.</p>
+ <p lang="fa" dir="rtl">در ختم امتحان، نام، جواب‌ها، متن‌ها و صداهای ثبت‌شدهٔ شما به سرور این برنامه فرستاده می‌شود. هوش مصنوعی گوگل بخش نوشتاری و گفتاری را نمره می‌دهد. گوگل متن‌ها و صداهای شما را می‌گیرد، اما خانهٔ نام را نمی‌گیرد. در آنجا قواعد گوگل اعتبار دارد. این برنامه نام، نمره‌ها، تاریخ، آدرس آی‌پی و تصدیق‌نامهٔ شما را ذخیره می‌کند، اما متن‌ها و صداها را ذخیره نمی‌کند. در بخش گفتاری لازم نیست تخلص واقعی یا نمبر واقعی تیلفون خود را بگویید. یک چیز خیالی بگویید. اگر خانه را نشانی کنید، موافق هستید که هوش مصنوعی گوگل متن‌ها و صداهای شما را نمره بدهد.</p></details>
+ <label class="ck"><input type="checkbox" id="aiok" ${ST.ai?'checked':''}><span>Ich bin einverstanden: Google Gemini darf meine Texte und Aufnahmen bewerten.</span></label></div>`;
+const bindAi=f=>{const c=$('#aiok');if(c)c.onchange=()=>{if(c.checked)ST.ai=Date.now();else delete ST.ai;save();f()}};
+/* nothing is sent without consent, also when an older attempt is continued */
+function askAi(){stopTimer();$('#tinfo').textContent='Bewertung';$('#app').innerHTML=`<div class="sheet"><span class="sec">Bewertung</span><p>Bitte lesen Sie das und stimmen Sie zu. Erst dann wird Ihre Prüfung verschickt und bewertet.</p>${aiBox()}<div style="margin-top:14px"><button class="btn" id="aigo" ${ST.ai?'':'disabled'}>Jetzt bewerten lassen</button></div></div>`;
+ bindAi(()=>{$('#aigo').disabled=!ST.ai});$('#aigo').onclick=()=>abgabe()}
+
 /* ---------- home ---------- */
 function home(){stopAudio();stopTimer();$('#tinfo').textContent='';
  if(ST.res)return go('ergebnis');
@@ -209,10 +226,11 @@ function home(){stopAudio();stopTimer();$('#tinfo').textContent='';
  <h1>Modelltest A1</h1><p>im Format <b>Goethe-Zertifikat A1: Start Deutsch 1</b></p>
  <div class="nmbox"><label for="nm">Vor- und Nachname (so steht er auf dem Zertifikat)</label>
   <input id="nm" type="text" autocomplete="name" value="${esc(ST.name||'')}" placeholder="z. B. Sara Ahmadi" ${d.h?'readonly':''}><div class="note" id="nmmsg">${nm?'':'Bitte geben Sie Ihren vollständigen Namen ein.'}</div></div>
+ ${d.s?'':aiBox()}
  <div class="parts">
-  ${part('h','1 · Hören','circa 20 Minuten · drei Teile · 15 Aufgaben',nm)}
-  ${part('l','2 · Lesen · Schreiben','45 Minuten (Lesen circa 25, Schreiben circa 20) · Wörterbücher sind nicht erlaubt',nm&&d.h)}
-  ${part('s','3 · Sprechen','circa 15 Minuten · drei Teile · Mikrofon nötig',nm&&d.h&&d.l)}
+  ${part('h','1 · Hören','circa 20 Minuten · drei Teile · 15 Aufgaben',nm&&ST.ai)}
+  ${part('l','2 · Lesen · Schreiben','45 Minuten (Lesen circa 25, Schreiben circa 20) · Wörterbücher sind nicht erlaubt',nm&&ST.ai&&d.h)}
+  ${part('s','3 · Sprechen','circa 15 Minuten · drei Teile · Mikrofon nötig',nm&&ST.ai&&d.h&&d.l)}
  </div>
  ${d.s&&!ST.res?'<div class="warn">Die Prüfung ist fertig, aber noch nicht bewertet. <button class="btn" data-go="abgabe">Jetzt bewerten lassen</button></div>':''}
  <p class="note" style="margin-top:14px">Die Teile kommen nacheinander, wie in der Prüfung. Die Bewertung macht die App automatisch: Hören, Lesen und das Formular mit dem Lösungsschlüssel, Schreiben und Sprechen mit KI nach den offiziellen Kriterien. Ab 60 von 100 Punkten bekommen Sie ein Zertifikat.</p>
@@ -220,7 +238,8 @@ function home(){stopAudio();stopTimer();$('#tinfo').textContent='';
  ${hist().length?`<h3 style="text-align:left;margin-top:22px">Frühere Versuche</h3><table class="res">${hist().slice(-5).reverse().map(a=>`<tr><td>${esc(a.d)}</td><td>${a.p} Punkte</td><td>${PRAED(a.p)}</td><td>${a.cert?`<a href="verify.html?id=${encodeURIComponent(a.cert)}" target="_blank" rel="noopener">Zertifikat</a>`:''}</td></tr>`).join('')}</table>`:''}
  <p class="note" style="margin-top:22px">Inoffizieller Übungstest. Aufbau, Zeiten und Bewertung wie in der Prüfung (Durchführungsbestimmungen, Stand 1. September 2025). Die Texte und Aufgaben sind neu geschrieben. Kein Angebot des Goethe-Instituts. Offizielle Übungsmaterialien: <a href="https://www.goethe.de/de/spr/prf/ueb/pa1.html" target="_blank" rel="noopener">goethe.de</a></p></div>`;
  bindGo();
- const ni=$('#nm');ni.oninput=()=>{ST.name=ni.value;save();const ok=fullName(ni.value);$('#nmmsg').textContent=ok?'':'Bitte geben Sie Ihren vollständigen Namen ein.';const b=$('[data-go="hoeren"]');if(b)b.disabled=!ok};
+ const ni=$('#nm');ni.oninput=()=>{ST.name=ni.value;save();const ok=fullName(ni.value);$('#nmmsg').textContent=ok?'':'Bitte geben Sie Ihren vollständigen Namen ein.';const b=$('[data-go="hoeren"]');if(b)b.disabled=!(ok&&ST.ai)};
+ bindAi(()=>{const n=fullName(ST.name)&&ST.ai;[['hoeren',1],['lesen',d.h],['sprechen',d.h&&d.l]].forEach(([k,c])=>{const b=$(`[data-go="${k}"]`);if(b)b.disabled=!(n&&c)})});
  const r=$('#reset');if(r)r.onclick=()=>{if(r.dataset.c){ST={...fresh(),name:ST.name,att:ST.att||[]};save();home()}else{r.dataset.c=1;r.textContent='Alle Antworten löschen? Noch einmal klicken.'}}}
 const PRAED=p=>p>=90?'sehr gut':p>=80?'gut':p>=70?'befriedigend':p>=60?'ausreichend':'nicht bestanden';
 function go(r){location.hash=r}
@@ -333,7 +352,7 @@ function turn(key,el){const max=MAXS[key]||20;
 async function sprechen(){$('#tinfo').textContent='Sprechen';const P=D.sprechen;recs={};ST.cards={};
  const A=$('#app');const sheet=h=>{A.innerHTML=`<div class="sheet"><span class="sec">Sprechen</span><br><span class="sec2">circa 15 Minuten · Gruppenprüfung</span>${h}</div>`;return A.querySelector('.sheet')};
  sheet(`<p>Dieser Test hat drei Teile. In der Prüfung sprechen Sie in einer Gruppe. Hier spricht der Prüfer, und ein Partner aus der Gruppe fragt Sie. Wenn Sie dran sind, startet die Aufnahme automatisch. Sprechen Sie laut und deutlich und klicken Sie dann auf „Fertig“.</p>
- <div class="warn">Es gibt keine Vorbereitungszeit. Erlauben Sie das Mikrofon, wenn der Browser fragt. Ohne Aufnahme gibt es im Teil Sprechen 0 Punkte. Wenn Sie die Seite verlassen, beginnt der Teil Sprechen von vorn.</div>
+ <div class="warn">Es gibt keine Vorbereitungszeit. Erlauben Sie das Mikrofon, wenn der Browser fragt. Ohne Aufnahme gibt es im Teil Sprechen 0 Punkte. Die Aufnahmen werden nur für die Bewertung an den Server und an einen KI-Dienst (Google Gemini) geschickt. Lernbegleiter speichert sie nicht. Wenn Sie die Seite verlassen, beginnt der Teil Sprechen von vorn.</div>
  <div id="micmsg" class="note"></div><button class="btn" id="sgo">Mikrofon erlauben und beginnen</button> <button class="btn ghost" data-go="home">Zurück</button>`);
  bindGo();await new Promise(r=>$('#sgo').onclick=r);
  if(!FAST&&navigator.mediaDevices&&window.MediaRecorder){try{mic=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true}})}catch(e){mic=null}}
@@ -363,7 +382,7 @@ async function sprechen(){$('#tinfo').textContent='Sprechen';const P=D.sprechen;
   stopRec(true);ST.done.s=1;save();abgabe()}catch(e){stopRec(true);if(e!==0)throw e}}
 
 /* ---------- Abgabe: scoring on the server ---------- */
-async function abgabe(){$('#tinfo').textContent='Bewertung';stopTimer();const A=$('#app');
+async function abgabe(){if(!ST.ai)return askAi();$('#tinfo').textContent='Bewertung';stopTimer();const A=$('#app');
  const lost=ST.done.s&&!Object.keys(recs).length&&!ST.noRec;
  A.innerHTML=`<div class="sheet"><span class="sec">Bewertung</span><p class="big" style="font-size:24px">Ihre Prüfung wird bewertet …</p><p>Das dauert bis zu einer Minute. Bitte schließen Sie die Seite nicht.</p><div class="prog"><i id="bp" style="width:8%"></i></div><div id="bmsg"></div></div>`;
  let w=8;const iv=setInterval(()=>{w=Math.min(92,w+3);const e=$('#bp');if(e)e.style.width=w+'%'},1500);
