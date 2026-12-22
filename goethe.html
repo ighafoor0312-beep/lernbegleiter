@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Modelltest · Format Goethe-Zertifikat</title>
+<link rel="icon" href="icons/favicon.png">
+<meta name="theme-color" content="#2b2f33">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Alex+Brush&family=Jura:wght@500;600&family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;600&family=DM+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--ink:#111;--mute:#555;--line:#bdbdbd;--bar:#2b2f33;--bar2:#5c636a;--pap:#fff;--bg:#e7e9eb;--hi:#0e5f78;--ok:#1f7a3a;--bad:#b3261e;--sel:#fff3c4}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Arial,"Helvetica Neue",Helvetica,sans-serif}
+a{color:var(--hi)}
+button{font:inherit;cursor:pointer}
+.top{position:sticky;top:0;z-index:5;background:var(--bar);color:#fff;display:flex;align-items:center;gap:12px;padding:8px 14px;flex-wrap:wrap}
+.top b{font-size:15px;letter-spacing:.02em}
+.top .sp{flex:1}
+.top a,.top button.lnk{color:#fff;background:none;border:0;text-decoration:underline;font-size:14px;padding:6px}
+.timer{font:700 20px/1 "DM Mono",ui-monospace,Menlo,monospace;background:#fff;color:var(--ink);border-radius:4px;padding:6px 10px;min-width:84px;text-align:center}
+.timer.low{background:#ffd9d6;color:var(--bad)}
+.wrap{max-width:860px;margin:0 auto;padding:18px 12px 80px}
+.sheet{background:var(--pap);box-shadow:0 1px 4px rgba(0,0,0,.18);padding:26px 28px;margin:0 0 18px}
+@media(max-width:600px){.sheet{padding:18px 14px}}
+.cover{text-align:center}
+.cover .k{display:inline-block;background:var(--bar);color:#fff;font-weight:700;font-size:22px;padding:8px 30px}
+.cover .k2{display:block;width:max-content;margin:4px auto 0;background:#cfd3d6;padding:3px 24px;font-size:14px}
+.cover h1{font-size:30px;margin:26px 0 4px}
+.note{font-size:13px;color:var(--mute)}
+.parts{display:grid;gap:12px;margin-top:22px;text-align:left}
+.part{border:1px solid var(--line);padding:14px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.part h3{margin:0;font-size:19px}
+.part .st{flex:1;min-width:200px}
+.btn{background:var(--bar);color:#fff;border:0;border-radius:4px;padding:10px 18px;min-height:44px;font-weight:700}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--bar)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.sec{background:var(--bar);color:#fff;font-weight:700;font-size:20px;padding:6px 14px;display:inline-block;margin-bottom:4px}
+.sec2{background:#cfd3d6;font-size:14px;padding:2px 14px;display:inline-block}
+.teil{display:flex;gap:14px;align-items:baseline;margin:26px 0 12px}
+.teil b{font-size:22px;white-space:nowrap}
+.teil span{font-size:15px}
+.item{display:grid;grid-template-columns:34px 1fr;gap:6px 10px;padding:10px 6px;border-top:1px solid #e3e3e3}
+.item.now{background:#eef7fa;outline:2px solid var(--hi)}
+.item .nr{font-weight:700;font-size:18px}
+.item .q{font-weight:700}
+.ex{color:var(--mute)}
+.opts{display:flex;flex-direction:column;gap:4px;grid-column:2}
+.opt,.rf button{display:flex;align-items:center;gap:10px;background:none;border:0;padding:6px 4px;text-align:left;color:inherit;min-height:40px}
+.box{width:22px;height:22px;border:1.5px solid #222;flex:0 0 22px;display:grid;place-items:center;font-weight:700;font-size:18px;line-height:1}
+.on .box::after{content:"✕"}
+.lt{font-weight:700;width:14px}
+.rf{grid-column:2;display:flex;gap:20px;flex-wrap:wrap}
+.rfrow{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;padding:8px 6px;border-top:1px solid #e3e3e3}
+.rfrow .rf{grid-column:auto}
+.dis{pointer-events:none}
+.mail{border:1px solid #9aa0a6;margin:8px 0 6px}
+.mail .mh{background:#f1f3f4;border-bottom:1px solid #9aa0a6;padding:6px 10px;font-size:14px}
+.mail .mb,.notep{white-space:pre-line;padding:12px 14px}
+.notep{border:1px solid #9aa0a6;background:#fffdf3;margin:8px 0 6px;font-family:"Comic Sans MS","Segoe Print",cursive,Arial}
+.web2{display:grid;grid-template-columns:1fr 1fr;gap:10px;grid-column:1/-1;margin-top:6px}
+@media(max-width:600px){.web2{grid-template-columns:1fr}}
+.web{border:1px solid #9aa0a6;display:flex;flex-direction:column;background:#fff;text-align:left;padding:0;color:inherit}
+.web .u{background:#eceff1;font-size:12px;padding:4px 8px;border-bottom:1px solid #9aa0a6;display:flex;gap:6px;align-items:center}
+.web .u .box{width:20px;height:20px;flex-basis:20px;background:#fff}
+.web .t{font-weight:700;padding:8px 10px 2px}
+.web .b{padding:0 10px 10px;font-size:15px}
+.sign{border:2px solid #333;padding:12px 16px;text-align:center;white-space:pre-line;font-weight:700;margin:6px 0;background:#fafafa}
+.where{font-style:italic;color:var(--mute);font-size:14px}
+.form{border:2px solid #333;max-width:560px;margin:14px 0}
+.form .fh{text-align:center;border-bottom:2px solid #333;padding:8px}
+.form .fh b{display:block;font-size:19px}
+.frow{display:grid;grid-template-columns:190px 1fr 44px;border-top:1px solid #ccc;align-items:center;min-height:42px}
+.frow:first-of-type{border-top:0}
+.frow>span{padding:6px 10px;font-size:15px}
+.frow input[type=text]{font:inherit;border:0;border-bottom:1px dotted #555;padding:6px;width:100%;background:#fffbe6}
+.frow .n{font-weight:700;text-align:center}
+.frow label{display:flex;align-items:center;gap:6px;padding:3px 6px}
+@media(max-width:600px){.frow{grid-template-columns:120px 1fr 36px}}
+textarea{font:inherit;width:100%;min-height:200px;border:1px solid #888;padding:10px;background:repeating-linear-gradient(#fff 0 31px,#d5dde3 31px 32px);line-height:32px}
+.pts{margin:6px 0 6px 20px}
+.cnt{font-size:14px;color:var(--mute)}
+.ab{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:600px){.ab{grid-template-columns:1fr}}
+.ab h4{margin:0 0 6px}
+.abr{display:flex;align-items:center;gap:8px;padding:2px 0}
+.abr b{width:26px;text-align:right}
+.abr button{width:32px;height:32px;border:1.5px solid #333;border-radius:50%;background:#fff;font-size:13px}
+.abr button.on{background:#222;color:#fff}
+.prog{height:6px;background:#d6dadd;margin:8px 0 0}
+.prog i{display:block;height:100%;background:var(--hi);width:0;transition:width .4s}
+.say{display:flex;gap:10px;align-items:center;background:#eef7fa;border:1px solid #b8dbe6;padding:10px 12px;margin:10px 0}
+.card2{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:10px 0}
+.kc{border:1px solid #777;background:#fff;min-height:120px;display:flex;flex-direction:column;padding:0;color:inherit}
+.kc .kh{background:#5c636a;color:#fff;font-size:10px;font-weight:700;padding:3px 6px;text-align:left;letter-spacing:.03em}
+.kc .kb{flex:1;display:grid;place-items:center;padding:8px;text-align:center}
+.kc .kb small{display:block;font-size:12px}
+.kc .kb strong{font-size:24px}
+.kc .kb .emo{font-size:54px;line-height:1}
+.kc.back .kb{background:repeating-linear-gradient(45deg,#e4e7ea 0 10px,#f4f5f6 10px 20px);font-weight:700;color:#5c636a}
+.keys{text-align:center;font:italic 700 30px/1.25 Georgia,serif;margin:10px 0}
+.keys div{border-bottom:1px solid #333;padding:6px 0;max-width:360px;margin:0 auto}
+.rec{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.rec .dot{width:12px;height:12px;border-radius:50%;background:var(--bad);animation:bl 1s infinite}
+@keyframes bl{50%{opacity:.2}}
+.model{border-left:4px solid var(--hi);background:#f3f8fa;padding:8px 12px;white-space:pre-line;margin:8px 0}
+.rub{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center;margin:8px 0}
+.rub .ch{display:flex;gap:6px}
+.rub .ch button{border:1.5px solid #333;background:#fff;border-radius:4px;padding:6px 10px;min-width:48px;min-height:40px}
+.rub .ch button.on{background:#222;color:#fff}
+table.res{width:100%;border-collapse:collapse;margin:10px 0}
+table.res td,table.res th{border:1px solid #bbb;padding:8px 10px;text-align:left}
+table.res th{background:#eceff1}
+.big{font-size:40px;font-weight:800}
+.pass{color:var(--ok)}.fail{color:var(--bad)}
+.good{color:var(--ok);font-weight:700}.wrong{color:var(--bad);font-weight:700}
+.tr{white-space:pre-line;font-size:14px;color:#333;background:#f7f7f7;padding:8px 10px;margin:4px 0 0;grid-column:2}
+.warn{background:#fff4e5;border:1px solid #f0b860;padding:10px 12px;margin:10px 0}
+.hide{display:none!important}
+.sticky{position:sticky;bottom:0;background:var(--pap);border-top:1px solid #ccc;padding:10px 0;display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin:0 -28px -26px;padding:10px 28px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.tabs a{background:#fff;border:1px solid #999;padding:4px 10px;text-decoration:none;color:inherit;font-size:14px}
+@media(max-width:600px){.rfrow{grid-template-columns:30px 1fr}.rfrow .rf{grid-column:2}}
+.nmbox{text-align:left;margin:22px auto 0;max-width:480px}
+.nmbox label{font-weight:700;display:block;margin-bottom:4px}
+.nmbox input{font:inherit;font-size:18px;width:100%;padding:10px 12px;border:1.5px solid #333;border-radius:4px}
+.bar25{display:inline-block;width:90px;height:8px;background:#e3e6e8;margin-right:8px;vertical-align:middle}.bar25 i{display:block;height:100%;background:var(--hi)}
+.wrap:has(.certwrap){max-width:1060px}
+.certwrap{overflow:hidden}
+.cert{width:1000px;height:700px;margin:0 auto;background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.18);font-family:"Instrument Sans",Arial,sans-serif;color:#0f2530;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.cert::before{content:"";position:absolute;inset:0 0 auto 0;height:8px;background:linear-gradient(90deg,#0e5f78,#1aa0a0 45%,#f2b84b)}
+.chead{display:flex;justify-content:space-between;align-items:center;padding:34px 48px 0}
+.cbrand{font:700 21px Montserrat,Arial,sans-serif;color:#0e5f78;display:flex;align-items:center;gap:10px}.cbrand img{width:40px;height:40px;object-fit:contain}
+.ckind{text-align:right;font:600 12px Jura,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#4c5761}.ckind b{display:block;font:400 24px "Instrument Serif",Georgia,serif;letter-spacing:0;text-transform:none;color:#0f2530}
+.cbody{display:grid;grid-template-columns:300px 1fr;gap:40px;padding:26px 48px 0;flex:1;align-items:center}
+.csum{display:flex;gap:28px;margin-top:18px;padding-top:14px;border-top:1px solid #dfe6e8;font:400 17px "Instrument Serif",Georgia,serif;color:#26404c}.csum b{font:400 22px "Instrument Serif",Georgia,serif;color:#0f2530}
+.cgauge{display:flex;flex-direction:column;align-items:center;gap:10px}
+.cgauge svg{width:250px;height:250px}.cgauge .num{font:400 92px/1 "Instrument Serif",Georgia,serif}.cgauge .of{font:600 12px Jura,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;fill:#4c5761}
+.cpill{display:inline-block;border-radius:99px;padding:6px 20px;font:600 13px Jura,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#fff}
+.clevel{font:italic 400 34px "Instrument Serif",Georgia,serif;margin-top:-6px}
+.cright{display:flex;flex-direction:column}
+.clab{font:600 12px Jura,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#4c5761}
+.cname{font:62px/1.15 "Alex Brush",cursive;color:#0f2530;margin:2px 0 6px}
+.ctext{font:400 19px/1.45 "Instrument Serif",Georgia,serif;color:#26404c}
+.cscale{margin-top:22px}.cscale .bar{position:relative;display:grid;grid-template-columns:36fr 16fr 16fr 16fr 16fr;height:14px;border-radius:7px;overflow:visible}
+.cscale .bar span{height:100%}.cscale .bar span:first-child{border-radius:7px 0 0 7px}.cscale .bar span:last-child{border-radius:0 7px 7px 0}
+.cscale .mk{position:absolute;top:-9px;width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-top:10px solid #0f2530;transform:translateX(-8px)}
+.cscale .lbl{display:grid;grid-template-columns:36fr 16fr 16fr 16fr 16fr;font:500 11px/1.35 Jura,Arial,sans-serif;letter-spacing:.04em;color:#4c5761;margin-top:5px}.cscale .lbl span{text-align:center}.cscale .lbl span:first-child{text-align:left}
+.ctiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+.ctile{border:1px solid #dfe6e8;border-radius:12px;padding:12px 14px}.ctile .t{font:600 12px Jura,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#4c5761}
+.ctile .v{font:400 32px/1.1 "Instrument Serif",Georgia,serif;margin:4px 0 6px}.ctile .v small{font:600 12px Jura,Arial,sans-serif;color:#4c5761}
+.ctile .b{height:6px;background:#e9eef0;border-radius:3px;overflow:hidden}.ctile .b i{display:block;height:100%;background:linear-gradient(90deg,#0e5f78,#1aa0a0)}
+.cfoot{display:flex;align-items:flex-end;gap:24px;padding:0 48px 30px;margin-top:18px}
+.cqr{display:flex;flex-direction:column;align-items:center;gap:4px;font:600 9.5px Jura,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4c5761}.cqr svg{width:80px;height:80px}
+.cmeta{display:flex;gap:34px}.cmeta div{font:400 18px "Instrument Serif",Georgia,serif}.cmeta span{display:block;font:600 10.5px Jura,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#4c5761;margin-bottom:2px}.cmeta code{font:500 14px "DM Mono",monospace}
+.cdis{flex:1;font:400 10.5px "Instrument Sans",Arial,sans-serif;line-height:1.45;color:#4c5761;text-align:right;max-width:360px;margin-left:auto}
+@media print{.cert{zoom:1!important}@page{size:A4 landscape;margin:0}body{background:#fff}.top,.noprint{display:none!important}.wrap{padding:0;max-width:none}.cert{box-shadow:none;width:297mm;height:209mm}.certwrap{overflow:visible}}
+
+
+.press{border:1px solid #9aa0a6;padding:16px 20px;margin:8px 0 12px;background:#fdfdfb;white-space:pre-line;font-family:Georgia,"Times New Roman",serif}
+.press h4{font:700 22px/1.25 Georgia,serif;margin:0 0 4px}.press .sub{font-weight:700;margin-bottom:10px}
+.letter{border:1px solid #9aa0a6;padding:16px 20px;margin:8px 0 12px;white-space:pre-line}
+.board{border:2px solid #333;margin:8px 0 12px}.board h4{margin:0;background:var(--bar);color:#fff;padding:8px 14px;font-size:18px}
+.board div{display:grid;grid-template-columns:140px 1fr;border-top:1px solid #bbb}.board b{background:#eceff1;padding:8px 12px}.board span{padding:8px 12px}
+@media(max-width:600px){.board div{grid-template-columns:1fr}}
+.ads{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}@media(max-width:600px){.ads{grid-template-columns:1fr}}
+.ad{border:1px solid #9aa0a6}.ad .u{background:#eceff1;font-size:13px;padding:5px 10px;border-bottom:1px solid #9aa0a6}.ad .u b{font-size:16px;margin-right:8px}.ad p{margin:0;padding:8px 10px 12px;font-size:15px}
+.pics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}
+.pics div,.popt{border:1px solid #777;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px;background:#fff;color:inherit;min-height:96px}
+.pics b{align-self:flex-start}.pics span,.popt .emo{font-size:46px;line-height:1.1}
+.popts{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:6px}
+.popt .box{align-self:flex-start;width:auto;height:auto;border:0;display:flex;gap:6px}.popt.on{outline:3px solid #222;background:var(--sel)}.popt.on .box::after{content:"✕"}
+.mrow{display:grid;grid-template-columns:34px 1fr;gap:6px 10px;padding:10px 6px;border-top:1px solid #e3e3e3;align-items:center}.mrow .nr{font-weight:700;font-size:18px}
+.mrow.now{background:#eef7fa;outline:2px solid var(--hi)}
+.mb{grid-column:2;display:flex;gap:6px;flex-wrap:wrap}.mb button{min-width:40px;height:40px;border:1.5px solid #333;border-radius:4px;background:#fff;color:inherit;font-weight:700}.mb button.on{background:#222;color:#fff}.mb button:disabled{opacity:.35;cursor:not-allowed}.mb button.on:disabled{opacity:1}
+.kcal{border-collapse:collapse;width:100%;max-width:420px;margin:10px 0}.kcal th{background:var(--bar);color:#fff;padding:8px;text-align:left}.kcal td{border:1px solid #999;padding:8px 10px;height:40px}.kcal td:first-child{width:130px;font-weight:700}
+.mm{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:520px;margin:16px auto;text-align:center}.mm div{border:1px solid #777;padding:12px;border-radius:20px}.mm .c{grid-column:1/-1;border:2px solid #222;border-radius:4px;font-weight:700;font-size:20px;padding:18px}
+.part.off{opacity:.75}
+.rfrow.who{grid-template-columns:34px 1fr}.rfrow.who .rf{grid-column:2}
+.slides{display:grid;gap:10px;margin:12px 0}.slide{display:grid;grid-template-columns:1fr 1fr;gap:12px;border:1px solid #9aa0a6}@media(max-width:600px){.slide{grid-template-columns:1fr}}
+.slide .sl{background:#eceff1;padding:12px 14px}.slide .sl small{display:block;color:#4a5157}.slide .sl b{font-size:17px}.slide .sr{padding:10px 14px}
+.slide textarea,.plan textarea{min-height:76px;width:100%;font-size:15px}.slide .nt,.plan .nt{white-space:pre-line;min-height:24px}
+.plan{border:1px solid #9aa0a6;padding:14px 18px;margin:12px 0}.plan h4{margin:0 0 6px;font-size:18px}
+.themes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.themes button{border:1.5px solid #333;border-radius:4px;background:#fff;color:inherit;padding:14px;font-weight:700;text-align:left}.themes button.on{background:#222;color:#fff}
+</style>
+</head>
+<body>
+<div class="top"><b id="ttl">Modelltest</b><span class="sp"></span><span id="tinfo"></span><div class="timer hide" id="tm">0:00</div><a href="index.html#pruefung" id="back">Zurück zur App</a></div>
+<div class="wrap" id="app"></div>
+<audio id="au" preload="auto"></audio>
+<script src="vendor/qrcode.js" defer></script>
+<script>
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const Q=new URLSearchParams(location.search);
+const FAST=Q.get('fast')==='1';                          // tests: no audio, no microphone, short pauses
+// ?x=a2 | b1 ; attempts are saved in the state of the matching book, so they sync and reach the teacher panel
+const EX={a2:{books:{'stw-a2':'stwa2-v1'}},b1:{books:{'stw-b1':'stwb1-v1','nw-b1':'nwb1-v1'}}}, XID=EX[Q.get('x')]?Q.get('x'):'a2', CFG=EX[XID];
+const BID=CFG.books[Q.get('b')]?Q.get('b'):Object.keys(CFG.books)[0], BKEY=CFG.books[BID];
+const DIR='exams/goethe-'+XID+'/', SETID='goethe-'+XID+'-1', KEY='lb-goethe-'+XID;
+const API='https://lernbegleiter-certs.ighafoor0312.workers.dev';
+let D=null, ST=null, timer=null, abort=false;
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}};
+const fresh=()=>({h:{},l:{},w:{},done:{},t0:{}});
+const wait=ms=>new Promise(r=>setTimeout(r,FAST?Math.min(ms,30):ms));
+const fmt=s=>`${Math.floor(s/60)}:${String(Math.max(0,s%60)).padStart(2,'0')}`;
+const de=x=>String(x).replace('.',',');
+const ab='abcdefghijklmnop';
+const fullName=s=>{const n=String(s||'').replace(/\s+/g,' ').trim();return n.length>=3&&n.length<=60&&/\S+ \S+/.test(n)&&!/[<>]/.test(n)?n:null};
+const PRAED=p=>p>=90?'sehr gut':p>=80?'gut':p>=70?'befriedigend':p>=60?'ausreichend':'nicht bestanden';
+const NAME={l:'Lesen',h:'Hören',w:'Schreiben',s:'Sprechen'}, RT={l:'lesen',h:'hoeren',w:'schreiben',s:'sprechen'}, SEC={l:'lesen',h:'hoeren',w:'schreiben',s:'sprechen'};
+
+const bk=()=>{try{return JSON.parse(localStorage.getItem(BKEY)||'null')}catch(e){return null}};
+function hist(){const m=new Map();for(const a of [...(ST.att||[]),...((bk()||{}).goethe||[])])m.set(a.at||a.d+'|'+a.p,a);return [...m.values()].sort((a,b)=>(a.at||0)-(b.at||0))}
+function saveAttempt(a){ST.att=(ST.att||[]).concat(a).slice(-20);save();
+ try{const o=bk()||{};o.goethe=(Array.isArray(o.goethe)?o.goethe:[]).concat(a).slice(-20);o.mt=Date.now();localStorage.setItem(BKEY,JSON.stringify(o));
+  const sy=JSON.parse(localStorage.getItem('lb-sync')||'null');if(sy){sy.dirty=1;localStorage.setItem('lb-sync',JSON.stringify(sy))}}catch(e){}}
+
+/* ---------- audio, timer ---------- */
+const au=$('#au');
+function play(id){if(FAST||abort)return wait(10);return new Promise(res=>{let done=false;const fin=()=>{if(done)return;done=true;au.onended=au.onerror=null;res()};
+ au.onended=fin;au.onerror=()=>setTimeout(fin,800);au.src=DIR+'audio/'+id+'.mp3';au.play().catch(()=>setTimeout(fin,800))})}
+function stopAudio(){abort=true;try{au.pause()}catch(e){}}
+function startTimer(sec,onEnd){clearInterval(timer);const end=Date.now()+sec*1000;const t=$('#tm');t.classList.remove('hide');
+ const tick=()=>{const left=Math.round((end-Date.now())/1000);t.textContent=fmt(left);t.classList.toggle('low',left<=300);if(left<=0){clearInterval(timer);onEnd()}};timer=setInterval(tick,1000);tick()}
+function stopTimer(){clearInterval(timer);$('#tm').classList.add('hide')}
+
+const hItems=()=>D.hoeren.teile.flatMap(t=>t.texts.flatMap(x=>x.items.filter(i=>i.n).map(i=>({...i,T:t,X:x}))));
+const lItems=()=>D.lesen.teile.flatMap(t=>t.items.filter(i=>i.n).map(i=>({...i,T:t})));
+const bindGo=()=>$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+const reset=()=>{ST={...fresh(),name:ST.name,att:ST.att||[]};save()};
+
+/* ---------- home ---------- */
+function home(){stopAudio();stopTimer();$('#tinfo').textContent='';
+ if(ST.res)return go('ergebnis');
+ const d=ST.done,nm=fullName(ST.name),O=D.order,next=O.find(k=>!d[k]);
+ const info=k=>{const x=D[SEC[k]],n=x.teile?x.teile.length:3;return `${k==='s'||k==='h'?'circa ':''}${x.min} Minuten · ${['','ein','zwei','drei','vier','fünf'][n]} Teile${k==='l'||k==='h'?` · ${(k==='l'?lItems():hItems()).length} Aufgaben`:''}${k==='s'?' · Mikrofon nötig':''}`};
+ $('#app').innerHTML=`<div class="sheet cover"><span class="k">${esc(D.exam)}</span><span class="k2">${esc(D.title)}</span>
+ <h1>Modelltest ${esc(D.level)}</h1><p>im Format <b>${esc(D.exam)}</b></p>
+ <div class="nmbox"><label for="nm">Vor- und Nachname (so steht er auf dem Zertifikat)</label>
+  <input id="nm" type="text" autocomplete="name" value="${esc(ST.name||'')}" placeholder="z. B. Sara Ahmadi" ${Object.keys(d).length?'readonly':''}><div class="note" id="nmmsg">${nm?'':'Bitte geben Sie Ihren vollständigen Namen ein.'}</div></div>
+ <div class="parts">${O.map((k,i)=>`<div class="part"><div class="st"><h3>${i+1} · ${NAME[k]}</h3><div class="note">${info(k)}</div><div>${d[k]?'<b>✓ erledigt</b>':'noch nicht gemacht'}</div></div>${d[k]?'':`<button class="btn" data-go="${RT[k]}" ${nm&&k===next?'':'disabled'}>${ST.t0[k]?'Weitermachen':'Beginnen'}</button>`}</div>`).join('')}</div>
+ ${d.s?'<div class="warn">Die Prüfung ist fertig, aber noch nicht bewertet. <button class="btn" data-go="abgabe">Jetzt bewerten lassen</button></div>':''}
+ <p class="note" style="margin-top:14px">Die Teile kommen nacheinander, wie in der Prüfung. Wörterbücher und Mobiltelefone sind nicht erlaubt. Die Bewertung macht die App automatisch: Lesen und Hören mit dem Lösungsschlüssel, Schreiben und Sprechen mit KI nach den offiziellen Kriterien. ${D.level==='B1'?'Jedes Modul hat 100 Punkte und ist ab 60 Punkten bestanden.':'Bestanden: mindestens 60 von 100 Punkten, davon 45 im schriftlichen und 15 im mündlichen Teil.'}</p>
+ <div style="margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">${Object.keys(d).length||Object.keys(ST.t0).length?'<button class="btn ghost" id="reset">Neu beginnen</button>':''}</div>
+ ${hist().length?`<h3 style="text-align:left;margin-top:22px">Frühere Versuche</h3><table class="res">${hist().slice(-5).reverse().map(a=>`<tr><td>${esc(a.d)}</td><td>${a.p} Punkte</td><td>${a.ok?'bestanden':'nicht bestanden'}</td><td>${a.cert?`<a href="verify.html?id=${encodeURIComponent(a.cert)}" target="_blank" rel="noopener">Zertifikat</a>`:''}</td></tr>`).join('')}</table>`:''}
+ <p class="note" style="margin-top:22px">Inoffizieller Übungstest. Aufbau, Zeiten und Bewertung wie in der Prüfung (Durchführungsbestimmungen, Stand 1. September 2025). Die Texte und Aufgaben sind neu geschrieben. Kein Angebot des Goethe-Instituts. Offizielle Übungsmaterialien: <a href="https://www.goethe.de/de/spr/prf/ueb.html" target="_blank" rel="noopener">goethe.de</a></p></div>`;
+ bindGo();
+ const ni=$('#nm');ni.oninput=()=>{ST.name=ni.value;save();const ok=fullName(ni.value);$('#nmmsg').textContent=ok?'':'Bitte geben Sie Ihren vollständigen Namen ein.';const b=$(`[data-go="${RT[next]}"]`);if(b)b.disabled=!ok};
+ const r=$('#reset');if(r)r.onclick=()=>{if(r.dataset.c){reset();home()}else{r.dataset.c=1;r.textContent='Alle Antworten löschen? Noch einmal klicken.'}}}
+function go(r){if(location.hash.slice(1)===r)route();else location.hash=r}
+function route(){const r=location.hash.slice(1)||'home';abort=false;window.scrollTo(0,0);const d=ST.done,next=D.order.find(k=>!d[k]);
+ const may=(k,f)=>()=>fullName(ST.name)&&next===k?f():(k==='s'&&d.s&&!ST.res?go('abgabe'):home());
+ const R={home,lesen:may('l',lesen),hoeren:may('h',hoerenStart),schreiben:may('w',schreiben),sprechen:may('s',sprechen),
+  abgabe:()=>ST.res?go('ergebnis'):d.s?abgabe():home(),ergebnis:()=>ST.res?result():home(),loesungen:()=>ST.res?review():home(),zertifikat:()=>ST.res&&ST.res.cert?certPage():home()};
+ (R[r]||home)()}
+addEventListener('hashchange',()=>{stopAudio();stopTimer();stopRec(true);route()});
+
+/* ---------- shared renderers ---------- */
+const box=lbl=>`<span class="box"></span>${lbl}`;
+const nr=i=>i.n||'0', exa=i=>i.n?'':'<i>Beispiel</i> · ';
+function abcItem(i,ans,s){const dis=i.n?'':'dis';
+ if(i.pics)return `<div class="item" id="i-${s}-${i.n}"><span class="nr">${nr(i)}</span><div class="q">${exa(i)}${esc(i.q)}</div><div class="popts ${dis}">${i.pics.map((o,k)=>`<button class="popt ${ans===k?'on':''}" data-s="${s}" data-n="${i.n}" data-v="${k}" aria-pressed="${ans===k}" aria-label="${ab[k]}: ${esc(o.l)}"><span class="box"><b>${ab[k]}</b></span><span class="emo" aria-hidden="true">${o.e}</span></button>`).join('')}</div></div>`;
+ return `<div class="item ${i.n?'':'ex'}" id="i-${s}-${i.n}"><span class="nr">${nr(i)}</span><div class="q">${exa(i)}${esc(i.q)}</div>
+ <div class="opts ${dis}">${i.o.map((o,k)=>`<button class="opt ${ans===k?'on':''}" data-s="${s}" data-n="${i.n}" data-v="${k}" aria-pressed="${ans===k}">${box(`<span class="lt">${ab[k]}</span> ${esc(o)}`)}</button>`).join('')}</div></div>`}
+function rfItem(i,ans,s,T){return `<div class="rfrow ${who(T)?'who':''} ${i.n?'':'ex'}" id="i-${s}-${i.n}"><span class="nr" style="font-weight:700;font-size:18px">${nr(i)}</span><div>${exa(i)}${i.head?`<b>${esc(i.head)}</b><br>`:''}${esc(i.q)}</div>
+ <div class="rf ${i.n?'':'dis'}">${labs(T).map((o,k)=>`<button class="${ans===k?'on':''}" data-s="${s}" data-n="${i.n}" data-v="${k}" aria-pressed="${ans===k}">${box(who(T)?`<span class="lt">${ab[k]}</span> ${esc(o)}`:o)}</button>`).join('')}</div></div>`}
+const labs=T=>T.labels||['Richtig','Falsch'],who=T=>labs(T).length>2;
+const mOpts=T=>{const n=(T.pics||T.ads).length;return [...Array(n).keys()].map(k=>ab[k]).concat(T.none?[T.none]:[])};
+function mItem(i,ans,s,T){const items=T.items||T.texts[0].items,e0=items.find(x=>!x.n),used=e0?e0.a:-1;
+ return `<div class="mrow ${i.n?'':'ex'}" id="i-${s}-${i.n}"><span class="nr">${nr(i)}</span><div>${exa(i)}${esc(i.q)}</div><div class="mb ${i.n?'':'dis'}" role="group" aria-label="Aufgabe ${nr(i)}">${mOpts(T).map((o,k)=>i.n||k===used?`<button class="${ans===k?'on':''}" data-s="${s}" data-n="${i.n}" data-v="${k}" data-once="${T.none&&k===mOpts(T).length-1?'':i.n&&'1'}" aria-pressed="${ans===k}" ${i.n&&k===used?'disabled':''}>${o}</button>`:'').join('')}</div></div>`}
+const item=(i,T,s)=>{const a=i.n?ST[s][i.n]:i.a;return i.o||i.pics?abcItem(i,a,s):T.type==='match'?mItem(i,a,s,T):rfItem(i,a,s,T)};
+const picsHTML=T=>T.pics?`<div class="pics">${T.pics.map((p,k)=>`<div role="img" aria-label="${ab[k]}: ${esc(p.l)}"><b>${ab[k]}</b><span aria-hidden="true">${p.e}</span></div>`).join('')}</div>`:'';
+const adsHTML=T=>T.ads?`<div class="ads">${T.ads.map((a,k)=>`<div class="ad"><div class="u"><b>${ab[k]}</b>${esc(a.url)}</div><p>${esc(a.body)}</p></div>`).join('')}</div>`:'';
+const docHTML=x=>x.kind==='board'?`<div class="board"><h4>${esc(x.title)}</h4>${x.rows.map(r=>`<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join('')}</div>`
+ :x.kind==='letter'?`<div class="letter">${esc(x.body)}</div>`:`<div class="press"><h4>${esc(x.title)}</h4>${x.sub?`<div class="sub">${esc(x.sub)}</div>`:''}${esc(x.body)}</div>`;
+function bindMarks(){$$('[data-s][data-n]').forEach(b=>b.onclick=()=>{const s=b.dataset.s,n=+b.dataset.n,v=+b.dataset.v;if(!n)return;
+ const paint=m=>$$(`[data-s="${s}"][data-n="${m}"]`).forEach(x=>{const on=ST[s][m]===+x.dataset.v;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});
+ if(b.dataset.once)$$(`[data-s="${s}"][data-v="${v}"].on[data-once="1"]`).forEach(x=>{const m=+x.dataset.n;if(m&&m!==n){delete ST[s][m];paint(m)}});   // every letter only once
+ ST[s][n]=v;save();paint(n)})}
+const cover=(k,txt,warn,id)=>{$('#app').innerHTML=`<div class="sheet"><span class="sec">${NAME[k]}</span><br><span class="sec2">${k==='h'||k==='s'?'circa ':''}${D[SEC[k]].min} Minuten</span><p>${esc(txt)}</p><div class="warn">${warn}</div><button class="btn" id="${id}">Beginnen</button> <button class="btn ghost" data-go="home">Zurück</button></div>`;bindGo()};
+const finish=k=>{stopTimer();ST.done[k]=1;save();go('home')};
+const leftOf=k=>Math.max(1,D[SEC[k]].min*60-Math.round((Date.now()-ST.t0[k])/1000));
+const submitBtn=(id,open,k)=>{$(id).onclick=()=>{const b=$(id),n=open();if(n&&!b.dataset.c){b.dataset.c=1;$('#smsg').textContent=`${n} ${n===1?'Aufgabe ist':'Aufgaben sind'} noch offen.`;b.textContent='Trotzdem abgeben';return}finish(k)}};
+
+/* ---------- LESEN ---------- */
+function lesen(){$('#tinfo').textContent='Lesen';const L=D.lesen;
+ if(!ST.t0.l){cover('l',L.intro,`Sie haben ${L.min} Minuten. Die Zeit läuft weiter, auch wenn Sie die Seite schließen.`,'lgo');$('#lgo').onclick=()=>{ST.t0.l=Date.now();save();lesen()};return}
+ $('#app').innerHTML=`<div class="sheet"><div class="tabs">${L.teile.map(t=>`<a href="#" data-j="L${t.t}">Teil ${t.t}</a>`).join('')}</div><span class="sec">Lesen</span><br><span class="sec2">${L.min} Minuten</span>
+ ${L.teile.map(t=>`<div class="teil" id="L${t.t}"><b>Teil ${t.t}</b><span>${esc(t.rubric)}</span></div>${t.time?`<p class="note">Arbeitszeit: ${t.time} Minuten</p>`:''}${t.items.some(i=>i.doc!=null)?t.docs.map((x,k)=>docHTML(x)+t.items.filter(i=>i.doc===k).map(i=>item(i,t,'l')).join('')).join(''):(t.docs||[]).map(docHTML).join('')+t.items.map(i=>item(i,t,'l')).join('')}${adsHTML(t)}`).join('')}
+ <div class="sticky"><span id="smsg" class="note" style="align-self:center"></span><button class="btn" id="lsub">Abgeben</button></div></div>`;
+ bindMarks();$$('[data-j]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.j).scrollIntoView({block:'start'})});
+ submitBtn('#lsub',()=>lItems().filter(i=>ST.l[i.n]==null).length,'l');startTimer(leftOf('l'),()=>finish('l'))}
+
+/* ---------- HÖREN ---------- */
+function hoerenStart(){$('#tinfo').textContent='Hören';
+ cover('h',D.hoeren.introText,(D.hoeren.official?`Dieser Modelltest dauert hier circa ${D.hoeren.min} Minuten, in der Prüfung circa ${D.hoeren.official}. `:'')+'Wie in der Prüfung: Die Texte laufen automatisch. Sie können sie nicht anhalten oder wiederholen. Schalten Sie den Ton ein und benutzen Sie am besten Kopfhörer. Wenn Sie die Seite verlassen, beginnt der Teil Hören von vorn.','hgo');$('#hgo').onclick=hoerenRun}
+async function hoerenRun(){const H=D.hoeren;const total=H.teile.flatMap(t=>t.texts).length;let doneN=0;ST.h={};save();
+ $('#app').innerHTML=`<div class="sheet"><span class="sec">Hören</span><div class="prog"><i id="hp"></i></div><div class="say" id="hs">▶ Bitte hören Sie zu …</div>
+ ${H.teile.map(t=>`<div class="teil"><b>Teil ${t.t}</b><span>${esc(t.rubric)}</span></div>${picsHTML(t)}${t.texts.map(x=>`<div data-x="${x.id}">${x.head?`<h4 style="margin:14px 0 2px">${esc(x.head)}</h4>`:''}${x.items.map(i=>item(i,t,'h')).join('')}</div>`).join('')}`).join('')}</div>`;
+ bindMarks();const sayEl=$('#hs'),hp=$('#hp');
+ const now=(x,txt)=>{$$('.now').forEach(e=>e.classList.remove('now'));if(x){const b=$(`[data-x="${x.id}"]`);if(x.items.length<4)b.querySelectorAll('.item,.rfrow,.mrow').forEach(e=>e.classList.add('now'));b.scrollIntoView({block:x.items.length<4?'center':'start',behavior:FAST?'auto':'smooth'})}sayEl.textContent=txt};
+ await play(H.intro.id);
+ for(const t of H.teile){if(abort)return;now(null,'Teil '+t.t);$$('.teil')[t.t-1].scrollIntoView({block:'start'});await play(t.say.id);
+  if(t.texts.length===1){sayEl.textContent=`Teil ${t.t} · Lesen Sie die Aufgaben.`;await wait(t.read*1000)}
+  for(const x of t.texts){if(abort)return;const nm=x.items.some(i=>i.n)?x.items.filter(i=>i.n).length>1?`Aufgaben ${x.items[0].n} und ${x.items[1].n}`:`Aufgabe ${x.items[0].n}`:'Beispiel';
+   if(t.texts.length>1){now(x,`${nm} · Lesen Sie die Aufgabe.`);if(x.pre)await play(x.pre.id);await wait(t.read*1000)}
+   for(let p=0;p<t.plays;p++){if(abort)return;if(t.texts.length>1)now(x,`${nm} · ${p?'Sie hören den Text noch einmal.':'Hören Sie den Text.'}`);else sayEl.textContent=`Teil ${t.t} · ${p?'Sie hören den Text noch einmal.':'Hören Sie den Text.'}`;await play(x.id);await wait(p<t.plays-1?4000:6000)}
+   doneN++;hp.style.width=Math.round(doneN/total*100)+'%'}}
+ if(abort)return;now(null,'Ende des Prüfungsteils Hören.');await play(H.outro.id);if(!abort)antwortbogenH()}
+function antwortbogenH(){const H=D.hoeren;
+ const lab=(i,t)=>i.o||i.pics?['a','b','c']:t.type==='match'?mOpts(t):who(t)?['a','b','c']:labs(t).map(x=>x[0]);
+ $('#app').innerHTML=`<div class="sheet"><span class="sec">Antwortbogen · Hören</span><p>Prüfen Sie Ihre Lösungen 1 bis ${hItems().length}. Sie haben dafür ${H.transfer/60} Minuten Zeit.</p>
+ <div class="ab" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">${H.teile.map(t=>`<div><h4>Teil ${t.t}</h4>${t.texts.flatMap(x=>x.items).filter(i=>i.n).map(i=>`<div class="abr" id="ab-h-${i.n}" style="flex-wrap:wrap"><b>${i.n}</b>${lab(i,t).map((o,k)=>`<button class="${ST.h[i.n]===k?'on':''}" data-k="${k}" aria-label="${i.n} ${o}" aria-pressed="${ST.h[i.n]===k}">${o}</button>`).join('')}</div>`).join('')}</div>`).join('')}</div>
+ <div class="sticky"><span id="smsg" class="note" style="align-self:center"></span><button class="btn" id="hsub">Abgeben</button></div></div>`;
+ $$('.abr').forEach(r=>{const n=+r.id.split('-')[2];r.querySelectorAll('button').forEach(b=>b.onclick=()=>{ST.h[n]=+b.dataset.k;save();r.querySelectorAll('button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)})})});
+ submitBtn('#hsub',()=>hItems().filter(i=>ST.h[i.n]==null).length,'h');startTimer(H.transfer,()=>finish('h'))}
+
+/* ---------- SCHREIBEN ---------- */
+function schreiben(){$('#tinfo').textContent='Schreiben';const S=D.schreiben,cnt=s=>(String(s||'').trim().match(/\S+/g)||[]).length;
+ if(!ST.t0.w){cover('w',S.intro,`Sie haben ${S.min} Minuten. Die Zeit läuft weiter, auch wenn Sie die Seite schließen.`,'wgo');$('#wgo').onclick=()=>{ST.t0.w=Date.now();save();schreiben()};return}
+ const range=t=>t.words[0]===t.words[1]?`circa ${t.words[0]}`:t.words.join('–');
+ $('#app').innerHTML=`<div class="sheet"><span class="sec">Schreiben</span><br><span class="sec2">${S.min} Minuten</span>
+ ${S.teile.map(t=>`<div class="teil"><b>Teil ${t.t}</b><span>${t.time?`Arbeitszeit: ${t.time} Minuten`:esc(t.situation)}</span></div>${t.time?`<p>${esc(t.situation)}</p>`:''}${t.opinion?`<div class="letter">${esc(t.opinion)}</div>`:''}<ul class="pts">${t.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+  <p>Schreiben Sie ${range(t)} Wörter.${t.points.length===3?' Schreiben Sie zu allen drei Punkten.':''}</p><textarea id="t${t.t}" aria-label="Ihr Text, Teil ${t.t}" spellcheck="false" autocapitalize="off" autocorrect="off">${esc(ST.w['t'+t.t]||'')}</textarea><div class="cnt" id="c${t.t}"></div>`).join('')}
+ <div class="sticky"><span id="smsg" class="note" style="align-self:center"></span><button class="btn" id="wsub">Abgeben</button></div></div>`;
+ for(const t of S.teile){const ta=$('#t'+t.t),c=()=>{$('#c'+t.t).textContent=`${cnt(ta.value)} Wörter (${range(t)})`};ta.oninput=()=>{ST.w['t'+t.t]=ta.value;save();c()};c()}
+ submitBtn('#wsub',()=>S.teile.filter(t=>!cnt(ST.w['t'+t.t])).length,'w');startTimer(leftOf('w'),()=>finish('w'))}
+
+/* ---------- SPRECHEN ---------- */
+// Recordings are kept in memory only (never stored), converted to mono WAV and sent once for scoring.
+let mic=null,mrec=null,recs={};
+async function toWav(blob){const ab=await blob.arrayBuffer();const ac=new (window.AudioContext||window.webkitAudioContext)();const buf=await ac.decodeAudioData(ab);ac.close&&ac.close();
+ const sr=12000,len=Math.ceil(buf.duration*sr),off=new OfflineAudioContext(1,len,sr),src=off.createBufferSource();src.buffer=buf;src.connect(off.destination);src.start();
+ const r=await off.startRendering(),d=r.getChannelData(0),out=new DataView(new ArrayBuffer(44+d.length*2));
+ const w=(o,s)=>{for(let i=0;i<s.length;i++)out.setUint8(o+i,s.charCodeAt(i))};
+ w(0,'RIFF');out.setUint32(4,36+d.length*2,true);w(8,'WAVE');w(12,'fmt ');out.setUint32(16,16,true);out.setUint16(20,1,true);out.setUint16(22,1,true);out.setUint32(24,sr,true);out.setUint32(28,sr*2,true);out.setUint16(32,2,true);out.setUint16(34,16,true);w(36,'data');out.setUint32(40,d.length*2,true);
+ for(let i=0;i<d.length;i++){const s=Math.max(-1,Math.min(1,d[i]));out.setInt16(44+i*2,s<0?s*0x8000:s*0x7fff,true)}
+ const u=new Uint8Array(out.buffer);let bin='';for(let i=0;i<u.length;i+=0x8000)bin+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(bin)}
+function stopRec(all){if(mrec&&mrec.state==='recording')mrec.stop();if(all&&mic){mic.getTracks().forEach(t=>t.stop());mic=null}}
+// The learner's turn: recording starts by itself and stops with "Fertig" or after the time limit.
+function turn(key,el,max){
+ return new Promise(res=>{
+  if(!mic){el.innerHTML=`<div class="rec"><span class="note">Kein Mikrofon: Diese Aufgabe bekommt 0 Punkte.</span><button class="btn" data-done>Weiter</button></div>`;el.querySelector('[data-done]').onclick=()=>res();return}
+  let chunks=[],t0=Date.now(),iv;mrec=new MediaRecorder(mic);mrec.ondataavailable=e=>e.data.size&&chunks.push(e.data);
+  mrec.onstop=async()=>{clearInterval(iv);el.innerHTML='<span class="note">Aufnahme wird gespeichert …</span>';try{if(chunks.length)recs[key]=await toWav(new Blob(chunks,{type:mrec.mimeType||'audio/webm'}))}catch(e){}res()};
+  mrec.start();el.innerHTML=`<div class="rec"><span class="dot"></span><b>Aufnahme läuft</b> <span id="rt" class="note">0:00 / ${fmt(max)}</span><button class="btn" data-done>Fertig</button></div>`;
+  iv=setInterval(()=>{const s=Math.round((Date.now()-t0)/1000);const e=el.querySelector('#rt');if(e)e.textContent=`${fmt(s)} / ${fmt(max)}`;if(s>=max)stopRec()},500);
+  el.querySelector('[data-done]').onclick=()=>stopRec()})}
+// Preparation (B1): 15 minutes, choice of topic, notes. The notes stay on the screen during the exam.
+const notes=()=>ST.notes||(ST.notes={});
+const note=(k,edit,l)=>edit?`<textarea data-nt="${k}" aria-label="Notizen: ${esc(l)}" placeholder="Notizen">${esc(notes()[k]||'')}</textarea>`:`<div class="nt">${esc(notes()[k]||'')}</div>`;
+const planHTML=(P,edit)=>`<div class="plan"><p style="margin-top:0">${esc(P.plan.text)}</p><h4>${esc(P.plan.title)}</h4><ul class="pts">${P.plan.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${note('plan',edit,'Teil 1')}</div>`;
+const slidesHTML=(P,th,edit)=>`<div class="slides">${P.themes[th].slides.map((s,k)=>`<div class="slide"><div class="sl"><small>Folie ${k+1}</small><b>${esc(s.h)}</b></div><div class="sr"><div class="note">${esc(s.do)}</div>${note('s'+th+k,edit,'Folie '+(k+1))}</div></div>`).join('')}</div>`;
+function prep(P){if(ST.prepped)return Promise.resolve();if(!ST.t0.s){ST.t0.s=Date.now();save()}
+ return new Promise(res=>{const A=$('#app');let sure=0;
+  const end=()=>{if(ST.th==null)ST.th=0;ST.prepped=1;save();stopTimer();res()};
+  const draw=()=>{A.innerHTML=`<div class="sheet"><span class="sec">Sprechen · Vorbereitung</span><br><span class="sec2">${P.prep} Minuten</span><p>Bereiten Sie sich allein vor und machen Sie Notizen. Sie sehen Ihre Notizen auch in der Prüfung, aber lesen Sie nicht alles ab.</p>
+   <div class="teil"><b>Teil 1</b><span>Gemeinsam etwas planen · circa drei Minuten</span></div>${planHTML(P,true)}
+   <div class="teil"><b>Teil 2</b><span>Ein Thema präsentieren · circa drei Minuten. Wählen Sie ein Thema.</span></div>
+   <div class="themes">${P.themes.map((t,k)=>`<button class="${ST.th===k?'on':''}" data-th="${k}" aria-pressed="${ST.th===k}">Thema ${k+1}: ${esc(t.q)}</button>`).join('')}</div>${ST.th!=null?slidesHTML(P,ST.th,true):''}
+   <div class="teil"><b>Teil 3</b><span>Über ein Thema sprechen</span></div><p>Nach Ihrer Präsentation reagieren Sie auf die Rückmeldung und auf Fragen. Nach der Präsentation Ihrer Partnerin sagen Sie, wie sie Ihnen gefallen hat, und stellen eine Frage.</p>
+   <div class="sticky"><span id="smsg" class="note" style="align-self:center"></span><button class="btn" id="pgo">Prüfung beginnen</button></div></div>`;
+   $$('[data-nt]').forEach(t=>t.oninput=()=>{notes()[t.dataset.nt]=t.value;save()});
+   $$('[data-th]').forEach(b=>b.onclick=()=>{const y=scrollY;ST.th=+b.dataset.th;save();draw();scrollTo(0,y)});
+   $('#pgo').onclick=()=>{if(ST.th==null){$('#smsg').textContent='Bitte wählen Sie ein Thema.';return}if(!sure++){$('#smsg').textContent='Die Vorbereitung ist dann zu Ende.';$('#pgo').textContent='Jetzt beginnen';return}end()}};
+  draw();startTimer(Math.max(1,P.prep*60-Math.round((Date.now()-ST.t0.s)/1000)),end)})}
+async function sprechen(){$('#tinfo').textContent='Sprechen';const P=D.sprechen;recs={};const A=$('#app');
+ A.innerHTML=`<div class="sheet"><span class="sec">Sprechen</span><br><span class="sec2">circa ${P.min} Minuten · ${esc(P.pair)}</span><p>${esc(P.intro)}</p><p>In der Prüfung sprechen Sie mit einem Partner oder einer Partnerin. Hier spricht die App diese Rolle. Wenn Sie dran sind, startet die Aufnahme automatisch. Sprechen Sie laut und deutlich und klicken Sie dann auf „Fertig“.</p>
+ <div class="warn">Erlauben Sie das Mikrofon, wenn der Browser fragt. Ohne Aufnahme gibt es im Teil Sprechen 0 Punkte. Die Aufnahmen werden nur für die Bewertung an den Server und an einen KI-Dienst (Google Gemini) geschickt. Lernbegleiter speichert sie nicht. Wenn Sie die Seite verlassen, beginnt der Teil Sprechen von vorn.</div>
+ <div id="micmsg" class="note"></div><button class="btn" id="sgo">Mikrofon erlauben und beginnen</button> <button class="btn ghost" data-go="home">Zurück</button></div>`;
+ bindGo();await new Promise(r=>$('#sgo').onclick=r);
+ if(!FAST&&navigator.mediaDevices&&window.MediaRecorder){try{mic=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true}})}catch(e){mic=null}}
+ if(abort)return stopRec(true);
+ if(!mic&&!FAST){$('#micmsg').innerHTML='<b>Kein Mikrofon verfügbar.</b> Prüfen Sie die Berechtigung im Browser und laden Sie die Seite neu. Sie können auch ohne Mikrofon weitermachen (0 Punkte im Teil Sprechen).';$('#sgo').textContent='Ohne Mikrofon weiter';await new Promise(r=>$('#sgo').onclick=r)}
+ if(P.prep){await prep(P);if(abort)return stopRec(true)}
+ const th=ST.th||0,by=v=>Array.isArray(v)?v[th]:v,cal=P.cal?`<table class="kcal"><tr><th colspan="2">${esc(P.cal.title)} · Ihr Kalender</th></tr>${P.cal.rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</table>`:'';
+ try{for(const x of P.steps){
+   A.innerHTML=`<div class="sheet"><span class="sec">Sprechen</span><div class="teil"><b>Teil ${x.teil}</b><span>${esc(x.head)}</span></div>
+   ${x.card?`<div class="card2"><div class="kc"><span class="kh">MODELLTEST ${esc(D.level)} · SPRECHEN TEIL ${x.teil}</span><span class="kb"><span><small>${esc(x.head)}</small><strong>${esc(x.card)}</strong></span></span></div></div>`:''}
+   ${x.map?`<div class="mm"><div>${esc(x.map.around[0])}</div><div>${esc(x.map.around[1])}</div><div class="c">${esc(x.map.center)}</div><div>${esc(x.map.around[2])}</div><div>${esc(x.map.around[3])}</div></div>`:''}${x.cal?cal:''}${x.plan?planHTML(P,false):''}${x.slides?slidesHTML(P,th,false):''}
+   <div class="say" id="say">${x.say?'▶ Bitte hören Sie zu …':''}</div><div id="rc"></div></div>`;
+   if(x.say)await play(by(x.say).id);if(abort)throw 0;
+   $('#say').textContent=x.tip||(x.pause?'Lesen Sie.':'');if(x.pause)await wait(x.pause*1000);if(abort)throw 0;
+   if(x.rec){await turn(x.rec,$('#rc'),x.sec);if(abort)throw 0}
+   if(x.after){$('#say').textContent='▶ Ihre Partnerin spricht …';$('#rc').innerHTML='';await play(x.after.id);if(abort)throw 0}}
+  stopRec(true);ST.done.s=1;save();go('abgabe')}catch(e){stopRec(true);if(e!==0)throw e}}
+
+/* ---------- Abgabe ---------- */
+let busy=false;
+async function abgabe(){if(busy)return;busy=true;$('#tinfo').textContent='Bewertung';stopTimer();const A=$('#app');const lost=!Object.keys(recs).length&&!ST.noRec&&!FAST;
+ A.innerHTML=`<div class="sheet"><span class="sec">Bewertung</span><p class="big" style="font-size:24px">Ihre Prüfung wird bewertet …</p><p>Das kann eine bis zwei Minuten dauern. Bitte schließen Sie die Seite nicht.</p><div class="prog"><i id="bp" style="width:8%"></i></div><div id="bmsg"></div></div>`;
+ let w=8;const iv=setInterval(()=>{w=Math.min(92,w+2);const e=$('#bp');if(e)e.style.width=w+'%'},1500);
+ const fail=m=>{$('#bmsg').innerHTML=`<div class="warn">${m}</div>${lost?'<p class="note">Die Seite wurde neu geladen, deshalb sind die Aufnahmen vom Teil Sprechen nicht mehr da. Sie können Sprechen wiederholen oder ohne Aufnahmen bewerten lassen (0 Punkte im Teil Sprechen).</p>':''}
+  <button class="btn" id="retry">${lost?'Ohne Aufnahmen bewerten':'Noch einmal versuchen'}</button> ${lost?'<button class="btn ghost" id="redo">Sprechen wiederholen</button>':''} <button class="btn ghost" data-go="home">Zur Übersicht</button>`;
+  bindGo();$('#retry').onclick=()=>{if(lost)ST.noRec=1;abgabe()};const rd=$('#redo');if(rd)rd.onclick=()=>{delete ST.done.s;save();go('sprechen')}};
+ if(lost){clearInterval(iv);busy=false;$('.big').textContent='Aufnahmen fehlen';$('#bp').style.width='0';return fail('<b>Die Prüfung ist noch nicht bewertet.</b>')}
+ try{const r=await fetch(API+'/exam/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({set:SETID,name:fullName(ST.name),h:ST.h,l:ST.l,w:ST.w,sp:D.sprechen.themes?{...recs,th:ST.th||0}:recs})});const j=await r.json().catch(()=>({}));clearInterval(iv);
+  if(!r.ok)throw new Error(j.message||j.error||('Fehler '+r.status));
+  ST.res=j;ST.t0={};save();recs={};const s=j.scores,p=s.parts;
+  saveAttempt({d:j.date,at:Date.now(),p:s.total,h:p.h,l:p.l,w:p.w,s:p.s,ok:!!s.passed,cert:j.cert?j.cert.id:null});busy=false;go('ergebnis')}
+ catch(e){clearInterval(iv);busy=false;if($('#bmsg'))fail(`<b>Die Bewertung hat nicht geklappt.</b> ${esc(e.message&&!/fetch/i.test(e.message)?e.message:'Keine Verbindung zum Server. Prüfen Sie Ihre Internetverbindung.')}`)}}
+
+/* ---------- Ergebnis ---------- */
+function result(){const R=ST.res,s=R.scores,p=s.parts,b1=s.level==='B1',M=b1?100:25;$('#tinfo').textContent='Ergebnis';
+ const max={l:lItems().length,h:hItems().length,w:D.schreiben.max,s:D.sprechen.max};
+ const row=k=>`<tr><td>${NAME[k]}</td><td>${de(s[k])} / ${max[k]}</td><td><div class="bar25"><i style="width:${p[k]/M*100}%"></i></div>${de(p[k])} / ${M}${b1?` · <span class="${p[k]>=60?'good':'wrong'}">${p[k]>=60?'bestanden':'nicht bestanden'}</span>`:''}</td></tr>`;
+ const why=s.passed?(b1?'Bestanden: Sie haben in allen vier Modulen mindestens 60 Punkte.':'Bestanden: Sie haben mindestens 60 Punkte, davon genug im schriftlichen und im mündlichen Teil.')
+  :b1?'Noch nicht alles bestanden: In jedem Modul brauchen Sie mindestens 60 Punkte.':s.rule==='written'?'Nicht bestanden: Im schriftlichen Teil (Lesen, Hören, Schreiben) brauchen Sie mindestens 45 von 75 Punkten.':s.rule==='oral'?'Nicht bestanden: Im Teil Sprechen brauchen Sie mindestens 15 von 25 Punkten.':'Nicht bestanden: Sie brauchen mindestens 60 Punkte. Üben Sie weiter und versuchen Sie es noch einmal.';
+ const crit=(T,v)=>T.map((t,i)=>`<tr><td>${esc(t[0])}</td><td>${t[1].map((c,j)=>`${esc(c[0])}: <b>${de(v[i][j])}</b> / ${de(c[1][0])}`).join(' · ')}</td></tr>`).join('');
+ $('#app').innerHTML=`<div class="sheet"><span class="sec">Ergebnis</span><p class="note" style="margin:8px 0 0">${esc(R.name)} · ${esc(R.date)}</p>
+ <p class="big ${s.passed?'pass':'fail'}">${b1?(s.passed?'Alle Module bestanden':`${Object.values(p).filter(x=>x>=60).length} von 4 Modulen bestanden`):`${s.total} / 100 · ${esc(s.praed)}`}</p><p>${why}</p>
+ ${R.cert?`<div class="say" style="background:#eef8f0;border-color:#9fd3ad"><b>Ihr Zertifikat ist fertig.</b> <a class="btn" href="#zertifikat">Zertifikat ansehen</a></div>`:''}
+ <table class="res"><tr><th>Teil</th><th>Messpunkte</th><th>Ergebnispunkte</th></tr>${D.order.map(row).join('')}${b1?'':`<tr><th>Schriftlich</th><th></th><th>${de(p.l+p.h+p.w)} / 75</th></tr><tr><th>Mündlich</th><th></th><th>${de(p.s)} / 25</th></tr>`}</table>
+ <h3>Schreiben</h3><table class="res">${crit(D.schreiben.teile.map(t=>['Teil '+t.t,t.crit]),s.wt)}</table>${R.feedback.w?`<div class="model">${esc(R.feedback.w)}</div>`:''}
+ <h3>Sprechen</h3><table class="res">${crit(D.sprechen.crit,s.st)}</table>${R.feedback.s?`<div class="model">${esc(R.feedback.s)}</div>`:''}
+ <p class="note">90–100 sehr gut · 80–89 gut · 70–79 befriedigend · 60–69 ausreichend · 0–59 nicht bestanden. Lesen und Hören sind mit dem Lösungsschlüssel bewertet, Schreiben und Sprechen mit KI nach den offiziellen Kriterien. Das Ergebnis ist gespeichert.</p>
+ <div class="sticky"><button class="btn ghost" data-go="loesungen">Lösungen ansehen</button><button class="btn ghost" id="again">Neuer Versuch</button></div></div>`;
+ bindGo();const a=$('#again');a.onclick=()=>{if(a.dataset.c){reset();go('home')}else{a.dataset.c=1;a.textContent='Neuen Versuch beginnen? Noch einmal klicken.'}}}
+
+/* ---------- Lösungen (from the server, after scoring) ---------- */
+function review(){$('#tinfo').textContent='Lösungen';const S=ST.res.solutions;
+ const lab=(i,T,k)=>i.o?ab[k]+' – '+i.o[k]:i.pics?ab[k]+' – '+i.pics[k].l:T.type==='match'?(T.none&&k===mOpts(T).length-1?`${T.none} – keine passende Anzeige`:ab[k]+' – '+(T.pics?T.pics[k].l:T.ads[k].url)):(T.labels||['Richtig','Falsch'])[k];
+ const line=(i,s)=>{const a=ST[s][i.n],c=S[s][i.n];return `<div class="item"><span class="nr">${i.n}</span><div><div class="q">${esc(i.q)}</div><span class="${a===c?'good':'wrong'}">${a===c?'✓ richtig':a==null?'✗ keine Antwort':'✗ falsch'}</span>${a===c||a==null?'':` · Ihre Antwort: ${esc(lab(i,i.T,a))}`} · Lösung: <b>${esc(lab(i,i.T,c))}</b></div></div>`};
+ $('#app').innerHTML=`<div class="sheet"><span class="sec">Lesen · Lösungen</span>${lItems().map(i=>line(i,'l')).join('')}
+ <div style="margin-top:28px"><span class="sec">Hören · Lösungen</span></div>${D.hoeren.teile.map(t=>`<div class="teil"><b>Teil ${t.t}</b></div>${t.texts.map(x=>`${x.items.filter(i=>i.n).map(i=>line({...i,T:t},'h')).join('')}<div class="tr"><button class="btn ghost" data-pl="${x.id}" style="min-height:34px;padding:2px 10px">▶ Anhören</button>\n${esc((S.tr[x.id]||[]).map(y=>(S.tr[x.id].length>1?'– ':'')+y[1]).join('\n'))}</div>`).join('')}`).join('')}
+ <div style="margin-top:28px"><span class="sec">Schreiben · Beispieltexte</span></div>${D.schreiben.teile.map((t,i)=>`<h3>Teil ${t.t}</h3><p class="note">Ihr Text</p><div class="letter">${esc(ST.w['t'+t.t]||'–')}</div><p class="note">Beispieltext</p><div class="model">${esc(S.w[i])}</div>`).join('')}
+ <div style="margin-top:28px"><span class="sec">Sprechen · Beispiele</span></div>${S.sp.map(x=>`<p style="margin:12px 0 2px"><b>Teil ${x[0]}:</b> ${esc(x[1])}</p><div class="model">${esc(x[2])}</div>`).join('')}
+ <div class="sticky"><button class="btn" data-go="ergebnis">Zum Ergebnis</button></div></div>`;
+ bindGo();$$('[data-pl]').forEach(b=>b.onclick=()=>{abort=false;play(b.dataset.pl)})}
+
+/* ---------- Zertifikat ---------- */
+function certPage(){const R=ST.res,c=R.cert;$('#tinfo').textContent='Zertifikat';
+ const url=new URL('verify.html?id='+encodeURIComponent(c.id),location.href).href;
+ const qr=()=>{try{const q=qrcode(0,'M');q.addData(url);q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true,alt:'QR-Code zur Echtheitsprüfung'})}catch(e){return ''}};
+ const COL={'sehr gut':'#1f8a4c','gut':'#2f9e6f','befriedigend':'#1aa0a0','ausreichend':'#d79a2b'},col=COL[c.praed]||'#0e5f78';
+ const mkPos=p=>p<60?p/60*36:Math.min(100,36+(p-60)/10*16);
+ const R0=105,C=2*Math.PI*R0,frac=c.points/100;
+ const gauge=`<svg viewBox="0 0 250 250" role="img" aria-label="${c.points} von 100 Punkten"><circle cx="125" cy="125" r="${R0}" fill="none" stroke="#e9eef0" stroke-width="18"/>
+  <circle cx="125" cy="125" r="${R0}" fill="none" stroke="${col}" stroke-width="18" stroke-linecap="round" stroke-dasharray="${(C*frac).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 125 125)"/>
+  <text x="125" y="135" text-anchor="middle" class="num" fill="#0f2530">${c.points}</text><text x="125" y="168" text-anchor="middle" class="of">von 100 Punkten</text></svg>`;
+ const b1=D.level==='B1',M=b1?100:25;
+ const tile=(n,x)=>`<div class="ctile"><div class="t">${n}</div><div class="v">${de(x)} <small>/ ${M}</small></div><div class="b"><i style="width:${x/M*100}%"></i></div></div>`;
+ $('#app').innerHTML=`<div class="certwrap"><div id="cert" class="cert">
+  <div class="chead"><div class="cbrand"><img src="icons/logo-192.png" alt="" width="40" height="40">Lernbegleiter</div><div class="ckind">Zertifikat<b>Modelltest ${esc(D.level)} · Ergebnis</b></div></div>
+  <div class="cbody"><div class="cgauge">${gauge}<div class="clevel" style="color:${col}">${esc(c.praed)}</div><span class="cpill" style="background:${col}">Bestanden</span></div>
+   <div class="cright"><div class="clab">Hiermit wird bestätigt, dass</div><div class="cname">${esc(R.name)}</div>
+    <div class="ctext">den <b>Modelltest ${esc(D.level)}</b> im Format des Goethe-Zertifikats ${esc(D.level)} ${b1?`in allen vier Modulen bestanden hat. Durchschnitt: <b>${c.points} von 100 Punkten</b>.`:`mit <b>${c.points} von 100 Punkten</b> bestanden hat.`}</div>
+    <div class="cscale"><div class="bar"><span style="background:#d5dde1"></span><span style="background:#e7b24f"></span><span style="background:#34b3b3"></span><span style="background:#45ad7d"></span><span style="background:#1f8a4c"></span><i class="mk" style="left:${mkPos(c.points)}%"></i></div>
+     <div class="lbl"><span>nicht bestanden<br>0–59</span><span>ausreichend<br>60–69</span><span>befriedigend<br>70–79</span><span>gut<br>80–89</span><span>sehr gut<br>90–100</span></div></div>
+    <div class="ctiles">${D.order.map(k=>tile(NAME[k],c.parts[k])).join('')}</div>
+    <div class="csum">${b1?`<span>Vier Module, jedes mit 100 Punkten</span><span>Durchschnitt <b>${c.points}</b> / 100</span>`:`<span>Schriftliche Prüfung <b>${de(c.parts.h+c.parts.l+c.parts.w)}</b> / 75</span><span>Mündliche Prüfung <b>${de(c.parts.s)}</b> / 25</span><span>Gesamt <b>${c.points}</b> / 100</span>`}</div></div></div>
+  <div class="cfoot"><div class="cqr">${window.qrcode?qr():''}<span>Echtheit prüfen</span></div><div class="cmeta"><div><span>Datum</span>${esc(c.date)}</div><div><span>Zertifikat-Nr.</span><code>${esc(c.id)}</code></div></div>
+   <div class="cdis">Automatisch bewertet von Lernbegleiter: Lesen und Hören mit Lösungsschlüssel, Schreiben und Sprechen mit KI nach den offiziellen Bewertungskriterien. ${b1?'Jedes Modul ist ab 60 Punkten bestanden.':'Bestanden ab 60 Punkten (45 schriftlich, 15 mündlich).'} Dies ist kein Zeugnis des Goethe-Instituts.</div></div></div>
+  <div class="noprint" style="display:flex;gap:10px;justify-content:center;margin:16px 0;flex-wrap:wrap"><button class="btn" id="pr">Drucken / als PDF speichern</button><a class="btn ghost" href="${esc(url)}" target="_blank" rel="noopener">Echtheit prüfen</a><button class="btn ghost" data-go="ergebnis">Zum Ergebnis</button></div></div>`;
+ bindGo();$('#pr').onclick=()=>print();
+ const fit=()=>{const c=$('#cert');if(c)c.style.zoom=Math.min(1,(document.querySelector('.certwrap').clientWidth)/1000)};fit();addEventListener('resize',fit);
+ if(!window.qrcode){const t=setInterval(()=>{if(window.qrcode){clearInterval(t);const q=$('.cqr');if(q)q.insertAdjacentHTML('afterbegin',qr())}},200);setTimeout(()=>clearInterval(t),8000)}}
+
+/* ---------- start ---------- */
+fetch(DIR+'set1.json').then(r=>r.json()).then(d=>{D=d;ST=Object.assign(fresh(),load());$('#ttl').textContent='Modelltest '+D.level;$('#back').href='index.html?b='+BID+'#pruefung';document.title=`Modelltest ${D.level} · Format ${D.exam}`;route()})
+ .catch(()=>{$('#app').innerHTML='<div class="sheet">Der Test konnte nicht geladen werden. Bitte prüfen Sie Ihre Internetverbindung.</div>'});
+</script>
+</body>
+</html>

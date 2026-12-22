@@ -1,0 +1,1097 @@
+{
+ "v": 2,
+ "id": "goethe-a2-1",
+ "level": "A2",
+ "title": "Modelltest 1",
+ "exam": "Goethe-Zertifikat A2",
+ "order": [
+  "l",
+  "h",
+  "w",
+  "s"
+ ],
+ "lesen": {
+  "min": 30,
+  "intro": "Dieser Prüfungsteil hat vier Teile: Sie lesen eine E-Mail, Informationen und Artikel aus der Zeitung und dem Internet. Für jede Aufgabe gibt es nur eine richtige Lösung.",
+  "teile": [
+   {
+    "t": 1,
+    "type": "abc",
+    "rubric": "Sie lesen in einer Zeitung diesen Text. Wählen Sie für die Aufgaben 1 bis 5 die richtige Lösung a, b oder c.",
+    "docs": [
+     {
+      "kind": "press",
+      "title": "Reparieren statt wegwerfen",
+      "sub": "Im Repair-Café in Kassel machen Freiwillige alte Dinge wieder ganz – und trinken dabei Kaffee",
+      "body": "Die Lampe ist kaputt, das Radio spielt nicht mehr und die Hose hat ein Loch. Viele Menschen werfen solche Sachen weg und kaufen neue. Im Repair-Café in Kassel geht das anders: Hier kann man jeden ersten Samstag im Monat seine kaputten Sachen mitbringen und zusammen mit Helfern reparieren.\n\nDie Idee hatte Monika Brandt (67). „Ich war früher Lehrerin und hatte als Rentnerin plötzlich viel Zeit“, erzählt sie. „Dann habe ich in einer Zeitschrift einen Artikel über ein Repair-Café in Amsterdam gelesen. Das wollte ich hier auch machen!“\n\nAm Anfang waren sie nur zu dritt, heute helfen zwanzig Leute mit. Geld bekommen sie dafür nicht. Auch die Besucher bezahlen nichts für die Reparatur, nur neue Teile müssen sie selbst kaufen.\n\nSamir Aziz (24) studiert Elektrotechnik und repariert am liebsten alte Radios. „Im Studium lesen wir viel. Hier kann ich endlich etwas mit den Händen machen“, sagt er. Außerdem hat er im Café gute Freunde gefunden.\n\nNicht alles kann man reparieren. „Bei Handys ist es oft schwierig“, sagt Monika Brandt. „Aber die Leute sind trotzdem nicht böse. Sie bleiben, trinken Kaffee und sprechen mit anderen.“ Ein Problem gibt es aber: Der Raum ist zu klein geworden. Frau Brandt sucht deshalb einen größeren."
+     }
+    ],
+    "items": [
+     {
+      "n": 0,
+      "q": "Der Artikel informiert über …",
+      "o": [
+       "ein neues Geschäft für Lampen.",
+       "einen Ort, an dem man Sachen repariert.",
+       "einen Kurs für Elektriker."
+      ],
+      "a": 1
+     },
+     {
+      "n": 1,
+      "q": "Das Repair-Café ist …",
+      "o": [
+       "einmal im Monat geöffnet.",
+       "jeden Samstag geöffnet.",
+       "jeden Tag geöffnet."
+      ]
+     },
+     {
+      "n": 2,
+      "q": "Monika Brandt …",
+      "o": [
+       "arbeitet als Lehrerin.",
+       "hat in Amsterdam gewohnt.",
+       "hat in einer Zeitschrift von der Idee gelesen."
+      ]
+     },
+     {
+      "n": 3,
+      "q": "Die Besucher müssen …",
+      "o": [
+       "den Helfern Geld geben.",
+       "neue Teile selbst bezahlen.",
+       "Kaffee mitbringen."
+      ]
+     },
+     {
+      "n": 4,
+      "q": "Samir Aziz hilft mit, weil er …",
+      "o": [
+       "Geld verdienen möchte.",
+       "alte Radios kaufen will.",
+       "gern praktisch arbeitet."
+      ]
+     },
+     {
+      "n": 5,
+      "q": "Im Moment braucht das Repair-Café …",
+      "o": [
+       "mehr Platz.",
+       "mehr Helfer.",
+       "mehr Besucher."
+      ]
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "abc",
+    "rubric": "Sie sind im Einkaufszentrum „Rheingalerie“. Lesen Sie die Aufgaben 6 bis 10 und den Text. In welchen Stock gehen Sie? Wählen Sie die richtige Lösung a, b oder c.",
+    "docs": [
+     {
+      "kind": "board",
+      "title": "Einkaufszentrum Rheingalerie",
+      "rows": [
+       [
+        "4. Stock",
+        "Restaurant mit Dachterrasse · Fitnessstudio · Zahnarztpraxis · Fundbüro · Toiletten"
+       ],
+       [
+        "3. Stock",
+        "Fernseher, Handys und Computer · Bücher · Geschirr und Töpfe · Möbel und Lampen · Reisebüro"
+       ],
+       [
+        "2. Stock",
+        "Herrenmode · Kindermode · Spielzeug · Sportkleidung · Fahrräder"
+       ],
+       [
+        "1. Stock",
+        "Damenmode · Schuhe für Damen und Herren · Taschen und Koffer · Schmuck und Uhren · Friseur · Toiletten"
+       ],
+       [
+        "Erdgeschoss",
+        "Drogerie · Parfüm · Blumen · Apotheke · Zeitungen und Zeitschriften · Geldautomat · Eiscafé"
+       ],
+       [
+        "Untergeschoss",
+        "Supermarkt · Bäckerei · Getränkemarkt · Schlüsseldienst und Schuhreparatur · Parkhaus"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "n": 0,
+      "q": "Sie möchten Brot kaufen.",
+      "o": [
+       "Untergeschoss",
+       "Erdgeschoss",
+       "anderer Stock"
+      ],
+      "a": 0
+     },
+     {
+      "n": 6,
+      "q": "Ihre Freundin hat Geburtstag. Sie möchten ihr Ohrringe schenken.",
+      "o": [
+       "Erdgeschoss",
+       "1. Stock",
+       "anderer Stock"
+      ]
+     },
+     {
+      "n": 7,
+      "q": "Sie möchten im Sommer nach Spanien fliegen und brauchen Beratung.",
+      "o": [
+       "1. Stock",
+       "2. Stock",
+       "anderer Stock"
+      ]
+     },
+     {
+      "n": 8,
+      "q": "Sie haben im Einkaufszentrum Ihren Schirm verloren.",
+      "o": [
+       "Untergeschoss",
+       "4. Stock",
+       "anderer Stock"
+      ]
+     },
+     {
+      "n": 9,
+      "q": "Ihre Stiefel sind kaputt. Jemand soll sie reparieren.",
+      "o": [
+       "Untergeschoss",
+       "1. Stock",
+       "anderer Stock"
+      ]
+     },
+     {
+      "n": 10,
+      "q": "Ihr kleiner Sohn braucht eine neue Hose für die Schule.",
+      "o": [
+       "1. Stock",
+       "3. Stock",
+       "anderer Stock"
+      ]
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "abc",
+    "rubric": "Sie lesen eine E-Mail. Wählen Sie für die Aufgaben 11 bis 15 die richtige Lösung a, b oder c.",
+    "docs": [
+     {
+      "kind": "letter",
+      "body": "Lieber Karim,\n\nvielen Dank für deine Mail! Entschuldige, dass ich erst heute antworte. Ich war nicht krank, aber ich hatte seit Anfang März keine freie Minute: Ich habe eine neue Stelle!\n\nDu weißt ja, dass ich lange in dem Café am Bahnhof gearbeitet habe. Die Kollegen waren toll und der Chef auch. Aber ich musste jedes Wochenende arbeiten, und das wollte ich nicht mehr. Jetzt bin ich in einem Hotel an der Rezeption. Samstags und sonntags habe ich meistens frei. Ich verdiene nicht mehr als vorher, aber das ist mir egal.\n\nAm ersten Tag war ich sehr nervös, weil ich mit den Gästen oft Englisch sprechen muss. Das Computerprogramm war aber ganz einfach. Eine Kollegin hat mir viel geholfen. Sie heißt Olga und kommt auch aus der Ukraine, so wie ich! Mit dem Englisch klappt es jetzt besser. Zweimal pro Woche lerne ich abends online.\n\nNur der Weg ist ein bisschen lang. Mit dem Bus brauche ich fünfzig Minuten. Deshalb möchte ich jetzt den Führerschein machen. Ein Auto habe ich schon: Mein Onkel hat mir sein altes geschenkt.\n\nUnd du? Hast du die Prüfung geschafft? Im Mai habe ich eine Woche Urlaub und möchte dich in Leipzig besuchen. Passt dir das? Unser Hotel hat dort auch ein Haus, und ich kann da billig übernachten. Du musst für mich also nicht aufräumen. ;-)\n\nLiebe Grüße\nNadja"
+     }
+    ],
+    "items": [
+     {
+      "n": 11,
+      "q": "Nadja antwortet erst jetzt, weil sie …",
+      "o": [
+       "krank war.",
+       "viel zu tun hatte.",
+       "im Urlaub war."
+      ]
+     },
+     {
+      "n": 12,
+      "q": "Nadja hat eine neue Stelle gesucht, weil sie …",
+      "o": [
+       "mehr Geld verdienen wollte.",
+       "Probleme mit ihrem Chef hatte.",
+       "am Wochenende frei haben wollte."
+      ]
+     },
+     {
+      "n": 13,
+      "q": "Am Anfang war für Nadja schwierig, dass sie …",
+      "o": [
+       "Englisch sprechen musste.",
+       "ein neues Computerprogramm hatte.",
+       "keine Hilfe bekam."
+      ]
+     },
+     {
+      "n": 14,
+      "q": "Nadja möchte …",
+      "o": [
+       "ein Auto kaufen.",
+       "Auto fahren lernen.",
+       "näher beim Hotel wohnen."
+      ]
+     },
+     {
+      "n": 15,
+      "q": "In Leipzig möchte Nadja …",
+      "o": [
+       "bei Karim wohnen.",
+       "eine Prüfung machen.",
+       "im Hotel schlafen."
+      ]
+     }
+    ]
+   },
+   {
+    "t": 4,
+    "type": "match",
+    "none": "X",
+    "rubric": "Sechs Personen suchen im Internet ein Angebot für den Urlaub. Lesen Sie die Aufgaben 16 bis 20 und die Anzeigen a bis f. Welche Anzeige passt zu welcher Person? Für eine Aufgabe gibt es keine Lösung. Markieren Sie so: X. Die Anzeige aus dem Beispiel können Sie nicht mehr wählen.",
+    "items": [
+     {
+      "n": 0,
+      "q": "Familie Kaya möchte mit ihren Kindern Urlaub bei Tieren machen.",
+      "a": 0
+     },
+     {
+      "n": 16,
+      "q": "Petra möchte mit ihrem Hund am Wasser Urlaub machen."
+     },
+     {
+      "n": 17,
+      "q": "Herr Novak möchte sich ausruhen und keine kleinen Kinder im Hotel haben."
+     },
+     {
+      "n": 18,
+      "q": "Lina möchte im Ausland wohnen, aber nichts für die Unterkunft bezahlen."
+     },
+     {
+      "n": 19,
+      "q": "Jan möchte im Winter Ski fahren lernen."
+     },
+     {
+      "n": 20,
+      "q": "Frau Berger interessiert sich für Kultur und hat nur ein langes Wochenende Zeit."
+     }
+    ],
+    "ads": [
+     {
+      "url": "www.bauernhof-lindner.de",
+      "body": "Ferien auf dem Bauernhof! Bei uns können Kinder Kühe füttern und reiten. Wohnungen für 4 bis 6 Personen mit eigener Küche. Eigene Haustiere sind leider nicht erlaubt."
+     },
+     {
+      "url": "www.bergwandern-tirol.at",
+      "body": "Wandern Sie mit uns im Sommer eine Woche durch die Alpen. Kleine Gruppen mit Bergführer. Ihr Gepäck fahren wir von Hotel zu Hotel."
+     },
+     {
+      "url": "www.stadt-aktiv.de",
+      "body": "Drei Tage Berlin, Hamburg oder Wien: Hotel im Zentrum, Stadtführung und Theaterkarte sind im Preis inklusive. Abfahrt jeden Freitag."
+     },
+     {
+      "url": "www.camping-seeblick.de",
+      "body": "Ihr Campingplatz direkt am See! Plätze für Zelte und Wohnmobile. Baden, Boote mieten, grillen. Hunde sind willkommen. Geöffnet von April bis Oktober."
+     },
+     {
+      "url": "www.wohnungstausch-europa.eu",
+      "body": "Sie wohnen bei uns, wir wohnen bei Ihnen! Tauschen Sie in den Ferien Ihre Wohnung mit Menschen aus ganz Europa. Keine Miete, keine Hotelkosten."
+     },
+     {
+      "url": "www.hotel-sonnenhof.de",
+      "body": "Endlich Ruhe! Schwimmbad, Sauna und Massage, dazu gesunde Küche. Unser Hotel ist nur für Gäste ab 16 Jahren. Hunde sind leider nicht erlaubt."
+     }
+    ]
+   }
+  ]
+ },
+ "hoeren": {
+  "min": 22,
+  "official": 30,
+  "transfer": 180,
+  "intro": {
+   "id": "h-intro"
+  },
+  "introText": "Dieser Prüfungsteil hat vier Teile: Sie hören Sendungen aus dem Radio, Gespräche, Nachrichten auf dem Anrufbeantworter und Durchsagen. Lesen Sie zuerst die Aufgaben. Hören Sie dann den Text dazu. Für jede Aufgabe gibt es nur eine richtige Lösung.",
+  "teile": [
+   {
+    "t": 1,
+    "type": "abc",
+    "plays": 2,
+    "read": 20,
+    "rubric": "Sie hören fünf kurze Texte. Sie hören jeden Text zweimal. Wählen Sie für die Aufgaben 1 bis 5 die richtige Lösung a, b oder c.",
+    "say": {
+     "id": "h1-say"
+    },
+    "texts": [
+     {
+      "id": "h1-1",
+      "pre": {
+       "id": "h1-1p"
+      },
+      "items": [
+       {
+        "n": 1,
+        "q": "Wann schließt das Museum heute?",
+        "o": [
+         "Um 16:30 Uhr.",
+         "Um 17:00 Uhr.",
+         "Um 18:00 Uhr."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-2",
+      "pre": {
+       "id": "h1-2p"
+      },
+      "items": [
+       {
+        "n": 2,
+        "q": "Was soll Tim machen?",
+        "o": [
+         "Einkaufen gehen.",
+         "Einen Salat machen.",
+         "Kartoffeln kochen."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-3",
+      "pre": {
+       "id": "h1-3p"
+      },
+      "items": [
+       {
+        "n": 3,
+        "q": "Warum kann Frau Yildirim ihr Auto heute nicht abholen? Weil …",
+        "o": [
+         "ein Teil fehlt.",
+         "die Bremsen noch kaputt sind.",
+         "die Werkstatt geschlossen ist."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-4",
+      "pre": {
+       "id": "h1-4p"
+      },
+      "items": [
+       {
+        "n": 4,
+        "q": "Wie wird das Wetter morgen Nachmittag im Süden?",
+        "o": [
+         "Es regnet.",
+         "Es ist neblig.",
+         "Es ist sonnig."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-5",
+      "pre": {
+       "id": "h1-5p"
+      },
+      "items": [
+       {
+        "n": 5,
+        "q": "Was sollen die Reisenden nach Ulm tun?",
+        "o": [
+         "An Gleis 4 warten.",
+         "Zu einem anderen Gleis gehen.",
+         "Mit dem Bus fahren."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "match",
+    "plays": 1,
+    "read": 60,
+    "once": true,
+    "rubric": "Sie hören ein Gespräch. Sie hören den Text einmal. Was hat Jonas in seiner Urlaubswoche gemacht? Wählen Sie für die Aufgaben 6 bis 10 ein passendes Bild aus a bis i. Wählen Sie jeden Buchstaben nur einmal.",
+    "say": {
+     "id": "h2-say"
+    },
+    "pics": [
+     {
+      "e": "🚲",
+      "l": "Fahrrad fahren"
+     },
+     {
+      "e": "🎬",
+      "l": "Kino"
+     },
+     {
+      "e": "🏊",
+      "l": "schwimmen"
+     },
+     {
+      "e": "🍳",
+      "l": "kochen"
+     },
+     {
+      "e": "🎨",
+      "l": "malen"
+     },
+     {
+      "e": "🛍️",
+      "l": "einkaufen"
+     },
+     {
+      "e": "🌷",
+      "l": "Garten"
+     },
+     {
+      "e": "🎂",
+      "l": "Geburtstag feiern"
+     },
+     {
+      "e": "📖",
+      "l": "lesen"
+     }
+    ],
+    "texts": [
+     {
+      "id": "h2-1",
+      "items": [
+       {
+        "n": 0,
+        "q": "Montag",
+        "a": 5
+       },
+       {
+        "n": 6,
+        "q": "Dienstag"
+       },
+       {
+        "n": 7,
+        "q": "Mittwoch"
+       },
+       {
+        "n": 8,
+        "q": "Donnerstag"
+       },
+       {
+        "n": 9,
+        "q": "Freitag"
+       },
+       {
+        "n": 10,
+        "q": "Samstag"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "abc",
+    "plays": 1,
+    "read": 15,
+    "rubric": "Sie hören fünf kurze Gespräche. Sie hören jeden Text einmal. Wählen Sie für die Aufgaben 11 bis 15 die richtige Lösung a, b oder c.",
+    "say": {
+     "id": "h3-say"
+    },
+    "texts": [
+     {
+      "id": "h3-1",
+      "pre": {
+       "id": "h3-1p"
+      },
+      "items": [
+       {
+        "n": 11,
+        "q": "Was bringt die Frau zur Party mit?",
+        "pics": [
+         {
+          "e": "🥗",
+          "l": "Salat"
+         },
+         {
+          "e": "🍰",
+          "l": "Kuchen"
+         },
+         {
+          "e": "🥤",
+          "l": "Getränke"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h3-2",
+      "pre": {
+       "id": "h3-2p"
+      },
+      "items": [
+       {
+        "n": 12,
+        "q": "Wie kommt der Mann zum Flughafen?",
+        "pics": [
+         {
+          "e": "🚆",
+          "l": "Zug"
+         },
+         {
+          "e": "🚗",
+          "l": "Auto"
+         },
+         {
+          "e": "🚕",
+          "l": "Taxi"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h3-3",
+      "pre": {
+       "id": "h3-3p"
+      },
+      "items": [
+       {
+        "n": 13,
+        "q": "Was hat die Frau verloren?",
+        "pics": [
+         {
+          "e": "📱",
+          "l": "Handy"
+         },
+         {
+          "e": "👛",
+          "l": "Portemonnaie"
+         },
+         {
+          "e": "🔑",
+          "l": "Schlüssel"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h3-4",
+      "pre": {
+       "id": "h3-4p"
+      },
+      "items": [
+       {
+        "n": 14,
+        "q": "Was tut dem Mann weh?",
+        "pics": [
+         {
+          "e": "🦷",
+          "l": "Zahn"
+         },
+         {
+          "e": "👂",
+          "l": "Ohr"
+         },
+         {
+          "e": "🦵",
+          "l": "Knie"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h3-5",
+      "pre": {
+       "id": "h3-5p"
+      },
+      "items": [
+       {
+        "n": 15,
+        "q": "Was machen die beiden am Sonntag?",
+        "pics": [
+         {
+          "e": "🎭",
+          "l": "Theater"
+         },
+         {
+          "e": "🥾",
+          "l": "wandern"
+         },
+         {
+          "e": "🖼️",
+          "l": "Museum"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 4,
+    "type": "rf",
+    "labels": [
+     "Ja",
+     "Nein"
+    ],
+    "plays": 2,
+    "read": 60,
+    "rubric": "Sie hören ein Interview. Sie hören den Text zweimal. Wählen Sie für die Aufgaben 16 bis 20 Ja oder Nein.",
+    "say": {
+     "id": "h4-say"
+    },
+    "texts": [
+     {
+      "id": "h4-1",
+      "items": [
+       {
+        "n": 0,
+        "q": "Herr Adam fährt mit Büchern in kleine Orte.",
+        "a": 0
+       },
+       {
+        "n": 16,
+        "q": "Herr Adam hat schon immer mit Büchern gearbeitet."
+       },
+       {
+        "n": 17,
+        "q": "Der Bus kommt jede Woche in jedes Dorf."
+       },
+       {
+        "n": 18,
+        "q": "Für Kinder kostet das Ausleihen nichts."
+       },
+       {
+        "n": 19,
+        "q": "Einige ältere Leute kommen, weil sie sich unterhalten möchten."
+       },
+       {
+        "n": 20,
+        "q": "Herr Adam möchte bald nicht mehr arbeiten."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "id": "h-outro"
+  }
+ },
+ "schreiben": {
+  "min": 30,
+  "intro": "Dieser Prüfungsteil hat zwei Teile: Sie schreiben eine SMS und eine E-Mail.",
+  "max": 20,
+  "teile": [
+   {
+    "t": 1,
+    "kind": "SMS",
+    "words": [
+     20,
+     30
+    ],
+    "situation": "Sie sind diese Woche krank und zu Hause. Schreiben Sie Ihrem Nachbarn Milan eine SMS.",
+    "points": [
+     "Schreiben Sie, wie es Ihnen geht.",
+     "Bitten Sie ihn: Er soll für Sie einkaufen.",
+     "Schreiben Sie, was Sie brauchen."
+    ],
+    "crit": [
+     [
+      "Aufgabenerfüllung",
+      [
+       5,
+       3.5,
+       2,
+       0.5,
+       0
+      ]
+     ],
+     [
+      "Sprache",
+      [
+       5,
+       3.5,
+       2,
+       0.5,
+       0
+      ]
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "kind": "E-Mail",
+    "words": [
+     30,
+     40
+    ],
+    "situation": "Ihre Vermieterin, Frau Krüger, möchte am Donnerstag um 10 Uhr in Ihre Wohnung kommen und die Heizung kontrollieren. Schreiben Sie Frau Krüger eine E-Mail.",
+    "points": [
+     "Danken Sie für die Information.",
+     "Erklären Sie, warum der Termin nicht passt.",
+     "Machen Sie einen Vorschlag für einen neuen Termin."
+    ],
+    "crit": [
+     [
+      "Aufgabenerfüllung",
+      [
+       5,
+       3.5,
+       2,
+       0.5,
+       0
+      ]
+     ],
+     [
+      "Sprache",
+      [
+       5,
+       3.5,
+       2,
+       0.5,
+       0
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "sprechen": {
+  "min": 15,
+  "max": 25,
+  "prep": 0,
+  "pair": "Paarprüfung",
+  "intro": "Dieser Prüfungsteil hat drei Teile: Sie stellen Ihrem Partner oder Ihrer Partnerin Fragen zur Person und antworten. Sie erzählen etwas über sich und Ihr Leben. Sie planen etwas zusammen. Es gibt keine Vorbereitungszeit.",
+  "crit": [
+   [
+    "Teil 1",
+    [
+     [
+      "Aufgabenerfüllung",
+      [
+       2,
+       1.5,
+       1,
+       0.5,
+       0
+      ]
+     ],
+     [
+      "Sprache",
+      [
+       2,
+       1.5,
+       1,
+       0.5,
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    "Teil 2",
+    [
+     [
+      "Aufgabenerfüllung",
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ],
+     [
+      "Sprache",
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    "Teil 3",
+    [
+     [
+      "Aufgabenerfüllung",
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ],
+     [
+      "Sprache",
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    "Aussprache",
+    [
+     [
+      "Aussprache",
+      [
+       5,
+       3.5,
+       2,
+       0.5,
+       0
+      ]
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   {
+    "teil": 1,
+    "head": "Fragen zur Person",
+    "say": {
+     "id": "s1-say"
+    }
+   },
+   {
+    "teil": 1,
+    "head": "Sie fragen",
+    "card": "Sprachen?",
+    "rec": "q1",
+    "sec": 12,
+    "tip": "Stellen Sie eine Frage.",
+    "after": {
+     "id": "s1-r1"
+    }
+   },
+   {
+    "teil": 1,
+    "head": "Sie fragen",
+    "card": "Freunde?",
+    "rec": "q2",
+    "sec": 12,
+    "tip": "Stellen Sie eine Frage.",
+    "after": {
+     "id": "s1-r2"
+    }
+   },
+   {
+    "teil": 1,
+    "head": "Sie fragen",
+    "card": "Kochen?",
+    "rec": "q3",
+    "sec": 12,
+    "tip": "Stellen Sie eine Frage.",
+    "after": {
+     "id": "s1-r3"
+    }
+   },
+   {
+    "teil": 1,
+    "head": "Sie fragen",
+    "card": "Wohnung?",
+    "rec": "q4",
+    "sec": 12,
+    "tip": "Stellen Sie eine Frage.",
+    "after": {
+     "id": "s1-r4"
+    }
+   },
+   {
+    "teil": 1,
+    "head": "Ihre Partnerin fragt",
+    "say": {
+     "id": "s1-q1"
+    },
+    "rec": "a1",
+    "sec": 15,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 1,
+    "head": "Ihre Partnerin fragt",
+    "say": {
+     "id": "s1-q2"
+    },
+    "rec": "a2",
+    "sec": 15,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 1,
+    "head": "Ihre Partnerin fragt",
+    "say": {
+     "id": "s1-q3"
+    },
+    "rec": "a3",
+    "sec": 15,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 1,
+    "head": "Ihre Partnerin fragt",
+    "say": {
+     "id": "s1-q4"
+    },
+    "rec": "a4",
+    "sec": 15,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 2,
+    "head": "Von sich erzählen",
+    "say": {
+     "id": "s2-say"
+    },
+    "map": {
+     "center": "Was machen Sie, wenn Sie Urlaub haben?",
+     "around": [
+      "wegfahren?",
+      "Familie?",
+      "Essen?",
+      "lesen?"
+     ]
+    },
+    "rec": "m",
+    "sec": 90,
+    "tip": "Erzählen Sie. Benutzen Sie die Wörter auf der Karte."
+   },
+   {
+    "teil": 2,
+    "head": "Von sich erzählen",
+    "say": {
+     "id": "s2-f1"
+    },
+    "rec": "f1",
+    "sec": 25,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 2,
+    "head": "Von sich erzählen",
+    "say": {
+     "id": "s2-f2"
+    },
+    "rec": "f2",
+    "sec": 25,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 3,
+    "head": "Etwas zusammen planen",
+    "say": {
+     "id": "s3-say"
+    },
+    "cal": true,
+    "pause": 20
+   },
+   {
+    "teil": 3,
+    "head": "Etwas zusammen planen",
+    "cal": true,
+    "say": {
+     "id": "s3-p1"
+    },
+    "rec": "d1",
+    "sec": 20,
+    "tip": "Antworten Sie und machen Sie einen Vorschlag."
+   },
+   {
+    "teil": 3,
+    "head": "Etwas zusammen planen",
+    "cal": true,
+    "say": {
+     "id": "s3-p2"
+    },
+    "rec": "d2",
+    "sec": 20,
+    "tip": "Reagieren Sie."
+   },
+   {
+    "teil": 3,
+    "head": "Etwas zusammen planen",
+    "cal": true,
+    "say": {
+     "id": "s3-p3"
+    },
+    "rec": "d3",
+    "sec": 20,
+    "tip": "Reagieren Sie."
+   },
+   {
+    "teil": 3,
+    "head": "Etwas zusammen planen",
+    "cal": true,
+    "say": {
+     "id": "s3-p4"
+    },
+    "rec": "d4",
+    "sec": 20,
+    "tip": "Machen Sie einen Vorschlag."
+   },
+   {
+    "teil": 3,
+    "head": "Etwas zusammen planen",
+    "cal": true,
+    "say": {
+     "id": "s3-p5"
+    },
+    "rec": "d5",
+    "sec": 20,
+    "tip": "Antworten Sie.",
+    "after": {
+     "id": "s3-bye"
+    }
+   },
+   {
+    "teil": 3,
+    "head": "Ende",
+    "say": {
+     "id": "s3-end"
+    }
+   }
+  ],
+  "cal": {
+   "title": "Samstag",
+   "rows": [
+    [
+     "8:00–10:00",
+     ""
+    ],
+    [
+     "10:00–12:00",
+     "Wohnung putzen"
+    ],
+    [
+     "12:00–14:00",
+     "Mittagessen mit Oma"
+    ],
+    [
+     "14:00–15:00",
+     ""
+    ],
+    [
+     "15:00–16:00",
+     "Sport"
+    ],
+    [
+     "16:00–18:00",
+     ""
+    ],
+    [
+     "ab 18:00",
+     "Konzert"
+    ]
+   ]
+  }
+ }
+}

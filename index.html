@@ -422,7 +422,7 @@ details.tools{margin:26px 0 8px}details.tools>summary{cursor:pointer;font-size:1
 <footer><div class="wrap" style="padding-block:22px"><span id="foot"></span></div></footer>
 <div class="toast" id="toast"></div>
 <script>window.NW={ch:{},add(d){this.ch[d.n]=d}};</script>
-<script src="books.js?v=1fd5f38ff1"></script>
+<script src="books.js?v=2be52985b8"></script>
 <script>(function(){var q=new URLSearchParams(location.search).get('b'),id=q;try{id=q||localStorage.getItem('lb-book')}catch(e){}
 var b=NW.books.find(function(x){return x.id===id});if(!b){NW.pick=true;b=NW.books.find(function(x){return x.def})||NW.books[0]}
 else{try{localStorage.setItem('lb-book',b.id)}catch(e){}}
@@ -1099,7 +1099,7 @@ let EXM=null;
 function vExam(el){const hist=S.exam.slice(-6).reverse();
  if(EXM&&!EXM.done)return examRun(el);
  el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>${B.level} Prüfungstraining</h2><p class="mute">A mock test in the style of ${B.exam}, put together from the ${B.ens} you choose: Lesen, Hören, Schreiben, Sprechen. Practice material written for this app, not official exam questions.</p></div></div>
-${B.level==='A1'?`<a class="panel" id="goethe-a1" href="goethe-a1.html" style="display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit;margin-bottom:18px;border-left:5px solid var(--hi)"><div style="flex:1"><b style="font-size:18px">Modelltest A1 · Format Goethe-Zertifikat A1: Start Deutsch 1</b><div class="small mute">Full exam in the official format, German only: Hören, Lesen, Schreiben, Sprechen, with the real times and scoring (100 points, pass at 60).</div></div><span class="btn pri">Open</span></a>`:''}
+${GOE?`<a class="panel" id="goethe-${B.level.toLowerCase()}" href="${GOE.url}" style="display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit;margin-bottom:18px;border-left:5px solid var(--hi)"><div style="flex:1"><b style="font-size:18px">Modelltest ${B.level} · Format ${GOE.name}</b><div class="small mute">Full exam in the official format, German only: Hören, Lesen, Schreiben, Sprechen, with the real times and scoring (${GOE.pass}).</div></div><span class="btn pri">Open</span></a>`:''}
  <div class="grid2"><div class="card"><h3>Which lessons?</h3><div class="chips" id="xch">${NW.list.map(m=>`<button class="chip ${m.n<=S.ch?'on':''}" data-xc="${m.n}">${m.n}</button>`).join('')}</div>
   <div class="chips"><button class="chip" id="xall">All</button><button class="chip" id="xnone">None</button></div>
   <h3>Mode</h3><div class="chips"><button class="chip on" data-xm="full">Full mock · about 45 min</button><button class="chip" data-xm="quick">Quick check · about 15 min (Lesen + Hören)</button></div>
@@ -1183,9 +1183,13 @@ function gpathHTML(){return `<div class="gpath">${[1,2,3,4].map(l=>`<div class="
 
 /* ---------- FORTSCHRITT ---------- */
 const GPR=p=>p>=90?'sehr gut':p>=80?'gut':p>=70?'befriedigend':p>=60?'ausreichend':'nicht bestanden';
-function goetheHTML(){if(B.level!=='A1')return '';const g=(Array.isArray(S.goethe)?S.goethe:[]).slice(-5).reverse();
- return `<div class="card" id="goethe-prog" style="margin-bottom:22px"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Modelltest A1 · Goethe format</h3><a class="btn ghost" href="goethe-a1.html">${g.length?'Take it again':'Take the mock exam'}</a></div>
- ${g.length?`<table class="small" style="width:100%;margin-top:10px;border-collapse:collapse"><tr class="mute"><td>Date</td><td>Total</td><td>Hören</td><td>Lesen</td><td>Schreiben</td><td>Sprechen</td></tr>${g.map(a=>`<tr><td>${esc(a.d)}</td><td><b style="color:${a.p>=60?'var(--ok,#1f7a3a)':'var(--bad)'}">${a.p} / 100</b> · ${GPR(a.p)}</td><td>${a.h}/15</td><td>${a.l}/15</td><td>${a.w}/15</td><td>${a.s}/15</td></tr>`).join('')}</table><p class="mute small">Pass mark 60 of 100. Schreiben and Sprechen are self-rated.</p>`:'<p class="mute small">No attempt yet. The full exam takes about 80 minutes: Hören, Lesen, Schreiben, Sprechen.</p>'}</div>`}
+// Goethe-format mock exams: one standalone page per level; attempts are in S.goethe (points per part out of GOE.max)
+const GOE={A1:{url:'goethe-a1.html',name:'Goethe-Zertifikat A1: Start Deutsch 1',max:15,min:80,pass:'100 points, pass at 60'},
+ A2:{url:`goethe.html?x=a2&b=${B.id}`,name:'Goethe-Zertifikat A2',max:25,min:105,pass:'100 points, pass at 60, with 45 written and 15 oral'},
+ B1:{url:`goethe.html?x=b1&b=${B.id}`,name:'Goethe-Zertifikat B1',max:100,min:195,pass:'four modules with 100 points each, pass each at 60'}}[B.level];
+function goetheHTML(){if(!GOE)return '';const g=(Array.isArray(S.goethe)?S.goethe:[]).slice(-5).reverse(),ok=a=>a.ok==null?a.p>=60:a.ok,n=x=>String(x).replace('.',',');
+ return `<div class="card" id="goethe-prog" style="margin-bottom:22px"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Modelltest ${B.level} · Goethe format</h3><a class="btn ghost" href="${GOE.url}">${g.length?'Take it again':'Take the mock exam'}</a></div>
+ ${g.length?`<table class="small" style="width:100%;margin-top:10px;border-collapse:collapse"><tr class="mute"><td>Date</td><td>Total</td><td>Hören</td><td>Lesen</td><td>Schreiben</td><td>Sprechen</td></tr>${g.map(a=>`<tr><td>${esc(a.d)}</td><td><b style="color:${ok(a)?'var(--ok,#1f7a3a)':'var(--bad)'}">${a.p} / 100</b> · ${ok(a)?GPR(a.p):'nicht bestanden'}</td>${['h','l','w','s'].map(k=>`<td>${n(a[k])}/${GOE.max}</td>`).join('')}</tr>`).join('')}</table><p class="mute small">Scored automatically: ${GOE.pass}.</p>`:`<p class="mute small">No attempt yet. The full exam takes about ${GOE.min} minutes: Hören, Lesen, Schreiben, Sprechen.</p>`}</div>`}
 function vProg(el){const all=allV(),m=mastered(all),seen=all.filter(v=>S.box[v.id]).length;const ret=S.rev.n?Math.round(S.rev.ok/S.rev.n*100):null;
  const exd=NW.list.flatMap(c=>CH(c.n).exercises.map(e=>S.ex[c.n+'-'+e.id]).filter(x=>x!=null));const days=Object.keys(S.log).length;
  const skills=[['Wortschatz',['wortschatz','artikel']],['Grammatik',Object.keys(TAGN).filter(t=>!['wortschatz','artikel','lesen','hoeren','schreiben','sprechen','diktat','aussprache','other'].includes(t))],['Lesen',['lesen']],['Hören',['hoeren','diktat']],['Schreiben',['schreiben']],['Dialog (written)',['sprechen']],['Aussprache (listening)',['aussprache']]];

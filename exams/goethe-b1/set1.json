@@ -1,0 +1,1193 @@
+{
+ "v": 2,
+ "id": "goethe-b1-1",
+ "level": "B1",
+ "title": "Modelltest 1",
+ "exam": "Goethe-Zertifikat B1",
+ "order": [
+  "l",
+  "h",
+  "w",
+  "s"
+ ],
+ "lesen": {
+  "min": 65,
+  "intro": "Das Modul Lesen hat fünf Teile. Sie lesen mehrere Texte und lösen Aufgaben dazu. Sie können mit jeder Aufgabe beginnen. Für jede Aufgabe gibt es nur eine richtige Lösung.",
+  "teile": [
+   {
+    "t": 1,
+    "type": "rf",
+    "time": 10,
+    "rubric": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen richtig oder falsch?",
+    "docs": [
+     {
+      "kind": "press",
+      "title": "Miriams Blog",
+      "sub": "Gummistiefel statt Turnschuhe",
+      "body": "Hallo zusammen,\n\nheute muss ich euch unbedingt von meinem letzten Wochenende erzählen. Viele von euch wissen ja, dass mein Bruder Jakob seit dem Herbst auf einem Bauernhof in der Schweiz arbeitet. Seit Monaten lädt er mich ein, und immer hatte ich eine Ausrede: zu viel Arbeit, zu weit, zu teuer. Letzte Woche hat mein Chef dann gesagt, dass ich endlich meine Überstunden nehmen soll. Also bin ich am Freitagmorgen losgefahren.\n\nEigentlich sollte die Fahrt sechs Stunden dauern. Aber in Basel habe ich meinen Anschluss verpasst, weil ich auf dem falschen Gleis gewartet habe. Daran war niemand schuld außer mir! Der nächste Zug fuhr erst zwei Stunden später. Ärgerlich? Zuerst schon. Aber dann habe ich eine Frau kennengelernt, die auch warten musste. Wir haben uns so nett unterhalten, dass ich den nächsten Zug fast auch noch verpasst hätte.\n\nAls ich endlich ankam, war es schon dunkel. Jakob hat gelacht, als er meine weißen Turnschuhe gesehen hat. Am nächsten Morgen wusste ich, warum: Es hatte die ganze Nacht geregnet, und der Weg zum Stall war nur noch Schlamm. Zum Glück konnte ich mir von seiner Chefin Gummistiefel leihen.\n\nUm halb sechs sind wir aufgestanden. Ich schlafe ja sonst gern lange, aber bei den Kühen war es warm und ruhig, und ich habe mich richtig wohlgefühlt. Danach habe ich beim Käsemachen geholfen. Das hatte ich mir ganz einfach vorgestellt. Am Abend haben mir beide Arme wehgetan!\n\nAm Sonntag wollten wir wandern, aber das Wetter war immer noch schlecht. So haben wir den ganzen Tag in der Küche gesessen, Karten gespielt und über früher geredet. Das hatten wir seit Jahren nicht mehr gemacht, und genau das war für mich der schönste Teil der Reise.\n\nIm Sommer fahre ich wieder hin, dann für zwei Wochen. Jakobs Chefin sucht nämlich noch jemanden, der bei der Ernte hilft, und ich habe gleich Ja gesagt. Eigene Gummistiefel habe ich mir gestern schon gekauft!\n\nEure Miriam"
+     }
+    ],
+    "items": [
+     {
+      "n": 0,
+      "q": "Miriam hat ihren Bruder schon oft auf dem Bauernhof besucht.",
+      "a": 1
+     },
+     {
+      "n": 1,
+      "q": "Miriams Chef wollte, dass sie sich freinimmt."
+     },
+     {
+      "n": 2,
+      "q": "Miriam hat den Anschluss verpasst, weil ihr erster Zug Verspätung hatte."
+     },
+     {
+      "n": 3,
+      "q": "Die Wartezeit in Basel war am Ende angenehm für Miriam."
+     },
+     {
+      "n": 4,
+      "q": "Miriam hatte passende Schuhe für den Bauernhof dabei."
+     },
+     {
+      "n": 5,
+      "q": "Das Käsemachen war leichter, als Miriam gedacht hatte."
+     },
+     {
+      "n": 6,
+      "q": "Im Sommer möchte Miriam auf dem Bauernhof mitarbeiten."
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "abc",
+    "time": 20,
+    "rubric": "Lesen Sie die beiden Texte aus der Presse und die Aufgaben 7 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+    "docs": [
+     {
+      "kind": "press",
+      "title": "Bohrmaschine statt Buch",
+      "sub": "",
+      "body": "In der Stadtbibliothek Neustadt stehen seit einem Jahr nicht nur Bücher in den Regalen. Wer einen gültigen Bibliotheksausweis hat, kann dort auch Bohrmaschinen, Zelte, Nähmaschinen oder Musikinstrumente ausleihen, ohne dafür extra zu bezahlen. „Eine Bohrmaschine wird in ihrem ganzen Leben oft nur wenige Minuten benutzt“, sagt Bibliotheksleiterin Renate Voss. „Warum soll sich also jeder eine kaufen?“\n\nDie meisten Gegenstände sind Geschenke von Bürgerinnen und Bürgern, die zu Hause Platz brauchten. Vor der ersten Ausleihe prüft ein Elektriker, ob die Geräte sicher sind. Drei Wochen darf man die Dinge behalten. Besonders gefragt sind im Moment die Zelte: Für die Sommerferien gibt es schon eine lange Warteliste.\n\nAm Anfang waren nicht alle von der Idee begeistert. Einige Geschäfte in der Innenstadt hatten Angst, dass sie weniger verkaufen. Doch das ist nicht passiert. Im Gegenteil: „Viele leihen in der Bibliothek eine Nähmaschine aus, probieren sie und kaufen später bei mir eine eigene“, erzählt ein Händler. Die Bibliothek sucht nun einen größeren Raum, weil die Sammlung ständig wächst."
+     },
+     {
+      "kind": "press",
+      "title": "Wenn Großmütter Lehrerinnen werden",
+      "sub": "",
+      "body": "Freitagabend, 18 Uhr: In der Küche der Volkshochschule Waldau zeigt Ingeborg Lamprecht, 78, zwölf jungen Leuten, wie man Kartoffelklöße macht. Ein Kochbuch benutzt sie nicht. „Das muss man in den Fingern spüren“, sagt sie.\n\nDie Idee zu dem Kurs hatte der Student Emre Yildiz. Nach dem Tod seiner Großmutter merkte er, dass niemand in der Familie ihre Rezepte aufgeschrieben hatte. „Das hat mich traurig gemacht. Ich wollte, dass anderen das nicht passiert.“ Mit einer Anzeige in der Zeitung suchte er ältere Menschen, die gern kochen und zeigen wollen, was sie können. Es meldeten sich mehr als dreißig.\n\nInzwischen findet der Kurs jede Woche statt, und immer steht jemand anderes am Herd. Geld bekommen die Köchinnen und Köche nicht, nur die Lebensmittel werden bezahlt. Für Ingeborg Lamprecht ist das kein Problem: „Seit mein Mann gestorben ist, war es abends oft still bei mir. Jetzt besuchen mich manche Teilnehmer sogar zu Hause.“\n\nIm Herbst soll ein Buch mit den besten Rezepten aus dem Kurs erscheinen. Emre Yildiz arbeitet schon daran. Mit dem Geld aus dem Verkauf will er neue Töpfe und Pfannen kaufen."
+     }
+    ],
+    "items": [
+     {
+      "n": 0,
+      "q": "Wer Geräte ausleihen möchte, braucht …",
+      "o": [
+       "Geld.",
+       "einen Ausweis.",
+       "eine Versicherung."
+      ],
+      "a": 1,
+      "doc": 0
+     },
+     {
+      "n": 7,
+      "q": "In diesem Text geht es um …",
+      "o": [
+       "ein neues Angebot der Bibliothek.",
+       "Probleme der Geschäfte in der Innenstadt.",
+       "Tipps für die Reparatur von Geräten."
+      ],
+      "doc": 0
+     },
+     {
+      "n": 8,
+      "q": "Die meisten Dinge …",
+      "o": [
+       "hat die Bibliothek neu gekauft.",
+       "kommen aus Geschäften.",
+       "haben Leute aus der Stadt geschenkt."
+      ],
+      "doc": 0
+     },
+     {
+      "n": 9,
+      "q": "Die Geschäfte in der Innenstadt …",
+      "o": [
+       "verkaufen heute weniger.",
+       "haben durch das Angebot keinen Nachteil.",
+       "wollen auch Geräte verleihen."
+      ],
+      "doc": 0
+     },
+     {
+      "n": 10,
+      "q": "In diesem Text geht es darum, dass …",
+      "o": [
+       "junge Leute nicht mehr kochen können.",
+       "ältere Menschen ihr Wissen weitergeben.",
+       "eine Volkshochschule Lehrerinnen sucht."
+      ],
+      "doc": 1
+     },
+     {
+      "n": 11,
+      "q": "Emre Yildiz hatte die Idee, weil …",
+      "o": [
+       "er selbst Koch werden möchte.",
+       "er für eine Zeitung arbeitet.",
+       "es die Rezepte seiner Großmutter nicht mehr gibt."
+      ],
+      "doc": 1
+     },
+     {
+      "n": 12,
+      "q": "Ingeborg Lamprecht …",
+      "o": [
+       "hat durch den Kurs neue Kontakte.",
+       "möchte für den Kurs Geld bekommen.",
+       "schreibt ein Kochbuch."
+      ],
+      "doc": 1
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "match",
+    "time": 10,
+    "none": "0",
+    "rubric": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j. Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es keine passende Anzeige. In diesem Fall wählen Sie 0. Verschiedene Personen suchen einen passenden Kurs.",
+    "items": [
+     {
+      "n": 0,
+      "q": "Daniel hat tagsüber keine Zeit und möchte lernen, wie man mit dem Computer arbeitet.",
+      "a": 2
+     },
+     {
+      "n": 13,
+      "q": "Aylin möchte schwimmen lernen, hat aber nur am Wochenende Zeit."
+     },
+     {
+      "n": 14,
+      "q": "Tom möchte Gitarre spielen lernen, ohne dafür aus dem Haus zu gehen."
+     },
+     {
+      "n": 15,
+      "q": "Frau Lenz sucht für ihre neunjährige Tochter einen Kurs, bei dem sie in den Ferien viel draußen ist."
+     },
+     {
+      "n": 16,
+      "q": "Marek sucht eine Arbeitsstelle und braucht Hilfe bei seinen Unterlagen."
+     },
+     {
+      "n": 17,
+      "q": "Julia möchte tanzen lernen, hat aber niemanden, der mitkommt."
+     },
+     {
+      "n": 18,
+      "q": "Herr Osei möchte besser kochen lernen, isst aber kein Fleisch und keinen Fisch."
+     },
+     {
+      "n": 19,
+      "q": "Petra möchte fotografieren lernen, hat aber noch keine Kamera."
+     }
+    ],
+    "ads": [
+     {
+      "url": "Schwimmschule Delfin",
+      "body": "Wasser macht Spaß! Schwimmkurse für Kinder ab 5 Jahren, montags bis freitags am Nachmittag. Kurse für Erwachsene: dienstags um 19 Uhr. Kleine Gruppen, warmes Wasser."
+     },
+     {
+      "url": "Tanzstudio Rosso",
+      "body": "Salsa, Tango, Walzer: Bei uns lernen Sie es in acht Wochen. Kommen Sie ruhig allein! In unseren Kursen wechseln wir alle paar Minuten die Partner."
+     },
+     {
+      "url": "PC-Treff am Markt",
+      "body": "Texte schreiben, E-Mails schicken, sicher im Internet: Grundkurs für Anfänger, mittwochs von 19 bis 21 Uhr. Computer sind vorhanden."
+     },
+     {
+      "url": "Fotoschule Blende 8",
+      "body": "Schöne Bilder sind kein Zufall! An zwei Samstagen lernen Sie alles über Licht und Farben. Anfänger willkommen. Bitte bringen Sie Ihre eigene Kamera mit, wir verleihen keine Geräte."
+     },
+     {
+      "url": "Musikschule-Live.de",
+      "body": "Klavier, Gitarre oder Gesang: Unsere Lehrerinnen und Lehrer unterrichten Sie per Video. Sie brauchen nur Ihr Instrument und einen Internetanschluss. Erste Stunde kostenlos."
+     },
+     {
+      "url": "Hallenbad Nord",
+      "body": "Nie schwimmen gelernt? Dafür ist es nie zu spät! Anfängerkurs für Erwachsene, samstags und sonntags von 9 bis 10 Uhr. Anmeldung an der Kasse."
+     },
+     {
+      "url": "Kochstudio Grüner Löffel",
+      "body": "Gemüse kann mehr! In unseren Abendkursen kochen wir Gerichte aus aller Welt, alle vegetarisch. Für Anfänger und Fortgeschrittene."
+     },
+     {
+      "url": "Waldwoche",
+      "body": "Ferienprogramm im August für Kinder von 8 bis 12 Jahren: Hütten bauen, Tiere beobachten und am Feuer kochen. Wir sind bei jedem Wetter im Wald."
+     },
+     {
+      "url": "Start in den Beruf",
+      "body": "Lebenslauf, Anschreiben, Vorstellungsgespräch: Wir üben mit Ihnen, bis alles passt. Auch für Menschen, die erst seit Kurzem Deutsch sprechen."
+     },
+     {
+      "url": "Kochschule am Hafen",
+      "body": "Ran an den Grill! Unsere Profis zeigen Ihnen, wie Steaks und frischer Fisch perfekt gelingen. Jeden Freitag, Getränke inklusive."
+     }
+    ]
+   },
+   {
+    "t": 4,
+    "type": "rf",
+    "labels": [
+     "Ja",
+     "Nein"
+    ],
+    "time": 15,
+    "rubric": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für ein Verbot? In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über ein Verbot von privatem Feuerwerk an Silvester.",
+    "items": [
+     {
+      "n": 0,
+      "q": "Einmal im Jahr darf man doch Spaß haben. Wer den Lärm nicht mag, kann ja zu Hause bleiben. Man muss nicht immer gleich alles verbieten.",
+      "a": 1,
+      "head": "Lukas, 24, Bonn"
+     },
+     {
+      "n": 20,
+      "q": "Ich arbeite seit zwölf Jahren in der Notaufnahme. In jeder Silvesternacht sehe ich verletzte Hände und Augen, auch bei Kindern. Die vielen Warnungen haben nichts geändert. Deshalb hilft nur noch eins: Raketen für private Feiern dürfen nicht mehr verkauft werden.",
+      "head": "Martina, 41, Dresden"
+     },
+     {
+      "n": 21,
+      "q": "Mich stört der Müll am Neujahrsmorgen auch. Aber dafür brauchen wir doch kein neues Gesetz! Wer Raketen kauft, soll danach einfach aufräumen. In unserer Straße klappt das seit Jahren sehr gut.",
+      "head": "Jürgen, 58, Kiel"
+     },
+     {
+      "n": 22,
+      "q": "Früher habe ich selbst gern Raketen gekauft. Jetzt haben wir einen Hund, der sich jedes Jahr stundenlang unter dem Bett versteckt, und ich denke anders. Ein großes Feuerwerk, das die Stadt organisiert, reicht völlig. Alles andere sollte nicht mehr erlaubt sein.",
+      "head": "Selma, 35, Graz"
+     },
+     {
+      "n": 23,
+      "q": "Ich gebe für so etwas kein Geld aus, und den Lärm finde ich schrecklich. Trotzdem soll jeder selbst entscheiden, wie er feiert. Wohin kommen wir, wenn uns der Staat alles vorschreibt?",
+      "head": "Paul, 63, Ulm"
+     },
+     {
+      "n": 24,
+      "q": "Immer heißt es, dass dann eine Tradition verloren geht. Na und? Traditionen ändern sich. Die Luft ist in dieser Nacht so schlecht wie an keinem anderen Tag im Jahr. Ich hoffe, dass die Politiker endlich den Mut haben, damit Schluss zu machen.",
+      "head": "Nina, 29, Bern"
+     },
+     {
+      "n": 25,
+      "q": "Ich verkaufe Feuerwerk und kenne die Diskussion. Natürlich passieren Unfälle, aber meistens mit Raketen, die illegal aus dem Internet kommen. Diese muss man stärker kontrollieren. Die geprüften Produkte aus dem Geschäft sollen die Leute aber weiter benutzen dürfen.",
+      "head": "Georg, 50, Halle"
+     },
+     {
+      "n": 26,
+      "q": "Meine Großmutter hat als Kind den Krieg erlebt. Für sie ist dieser Lärm jedes Jahr furchtbar, und sie ist nicht die Einzige. Darauf müssen wir Rücksicht nehmen. Von mir aus gibt es eine Show mit Licht und Musik, aber bitte keine privaten Raketen mehr!",
+      "head": "Hatice, 32, Essen"
+     }
+    ]
+   },
+   {
+    "t": 5,
+    "type": "abc",
+    "time": 10,
+    "rubric": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Sie übernachten in einer Jugendherberge und lesen die Hausordnung.",
+    "docs": [
+     {
+      "kind": "board",
+      "title": "Hausordnung · Jugendherberge Seeblick",
+      "rows": [
+       [
+        "Anreise",
+        "Ihr Zimmer ist ab 15 Uhr für Sie bereit. Wenn Sie erst nach 20 Uhr ankommen können, rufen Sie uns bitte am selben Tag an. Ihr Gepäck können Sie schon ab 10 Uhr kostenlos im Keller abstellen."
+       ],
+       [
+        "Essen",
+        "Das Frühstück (7 bis 9:30 Uhr) ist im Preis enthalten. Ein Abendessen kochen wir gern für Sie, wenn Sie es bis 12 Uhr mittags an der Rezeption bestellen. In den Zimmern darf nicht gegessen werden. Für eigene Speisen gibt es im Erdgeschoss eine Gästeküche."
+       ],
+       [
+        "Ruhe",
+        "Von 22 bis 6 Uhr ist Nachtruhe. Bitte nehmen Sie dann auch im Garten und auf den Fluren Rücksicht auf die anderen Gäste. Ab 23 Uhr ist die Haustür geschlossen. Sie öffnen sie mit der Nummer, die Sie bei der Anreise bekommen haben."
+       ],
+       [
+        "Wäsche",
+        "Die Bettwäsche liegt in Ihrem Zimmer. Bitte beziehen Sie Ihr Bett selbst. Handtücher bringen Sie bitte mit oder leihen sie für 3 Euro an der Rezeption."
+       ],
+       [
+        "Abreise",
+        "Bitte verlassen Sie Ihr Zimmer bis 10 Uhr und geben Sie den Schlüssel ab. Für einen verlorenen Schlüssel müssen Sie 25 Euro bezahlen."
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "n": 27,
+      "q": "Wer spät am Abend ankommt, …",
+      "o": [
+       "muss vorher Bescheid sagen.",
+       "muss mehr bezahlen.",
+       "bekommt kein Zimmer mehr."
+      ]
+     },
+     {
+      "n": 28,
+      "q": "Das Abendessen …",
+      "o": [
+       "ist im Preis enthalten.",
+       "muss man vorher bestellen.",
+       "kocht man selbst in der Gästeküche."
+      ]
+     },
+     {
+      "n": 29,
+      "q": "Nach 23 Uhr …",
+      "o": [
+       "darf niemand mehr ins Haus.",
+       "braucht man für die Haustür eine Nummer.",
+       "ist die Rezeption noch geöffnet."
+      ]
+     },
+     {
+      "n": 30,
+      "q": "Handtücher …",
+      "o": [
+       "liegen im Zimmer.",
+       "sind kostenlos.",
+       "kann man gegen Geld leihen."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "hoeren": {
+  "min": 33,
+  "official": 40,
+  "transfer": 300,
+  "introText": "Das Modul Hören hat vier Teile. Sie hören mehrere Texte und lösen Aufgaben dazu. Lesen Sie immer zuerst die Aufgaben und hören Sie dann den Text. Am Ende haben Sie fünf Minuten Zeit, um Ihre Lösungen zu prüfen.",
+  "intro": {
+   "id": "h-intro"
+  },
+  "teile": [
+   {
+    "t": 1,
+    "type": "rf",
+    "plays": 2,
+    "read": 10,
+    "rubric": "Sie hören fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+    "say": {
+     "id": "h1-say"
+    },
+    "texts": [
+     {
+      "id": "h1-0",
+      "items": [
+       {
+        "n": 0,
+        "q": "Die Feier findet in einem Café statt.",
+        "a": 1
+       },
+       {
+        "n": 0,
+        "q": "Stefan soll …",
+        "o": [
+         "einen Kuchen backen.",
+         "Getränke mitbringen.",
+         "später kommen."
+        ],
+        "a": 1
+       }
+      ]
+     },
+     {
+      "id": "h1-1",
+      "pre": {
+       "id": "h1-1p"
+      },
+      "items": [
+       {
+        "n": 1,
+        "q": "Herr Baumann kann am Mittwoch zu einem anderen Arzt gehen."
+       },
+       {
+        "n": 2,
+        "q": "Herr Baumann soll heute …",
+        "o": [
+         "in der Praxis anrufen.",
+         "seine Medikamente abholen.",
+         "um achtzehn Uhr in die Praxis kommen."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-2",
+      "pre": {
+       "id": "h1-2p"
+      },
+      "items": [
+       {
+        "n": 3,
+        "q": "Heute fahren keine Straßenbahnen in die Innenstadt."
+       },
+       {
+        "n": 4,
+        "q": "Am Stadion …",
+        "o": [
+         "beginnt der Stadtlauf.",
+         "kann man sich anmelden.",
+         "muss man heute nichts für das Parken bezahlen."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-3",
+      "pre": {
+       "id": "h1-3p"
+      },
+      "items": [
+       {
+        "n": 5,
+        "q": "Reisende nach Göttingen müssen umsteigen."
+       },
+       {
+        "n": 6,
+        "q": "Im Bordbistro gibt es heute …",
+        "o": [
+         "keine warmen Gerichte.",
+         "nichts zu trinken.",
+         "kostenlose Getränke."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-4",
+      "pre": {
+       "id": "h1-4p"
+      },
+      "items": [
+       {
+        "n": 7,
+        "q": "Die Führung beginnt heute bei den alten Autos."
+       },
+       {
+        "n": 8,
+        "q": "Die Besucher …",
+        "o": [
+         "dürfen keine Fotos machen.",
+         "sollen große Taschen einschließen.",
+         "müssen nach der Führung das Museum verlassen."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-5",
+      "pre": {
+       "id": "h1-5p"
+      },
+      "items": [
+       {
+        "n": 9,
+        "q": "Am Samstag soll es trocken bleiben."
+       },
+       {
+        "n": 10,
+        "q": "Die Besucher sollen …",
+        "o": [
+         "einen Stuhl mitbringen.",
+         "eine Decke mitbringen.",
+         "Essen mitbringen."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "abc",
+    "plays": 1,
+    "read": 60,
+    "rubric": "Sie hören einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Sie nehmen an einem Informationsabend für neue Helfer in einem Tierheim teil.",
+    "say": {
+     "id": "h2-say"
+    },
+    "texts": [
+     {
+      "id": "h2-1",
+      "items": [
+       {
+        "n": 11,
+        "q": "Birgit Kolbe …",
+        "o": [
+         "hat früher selbst freiwillig im Tierheim geholfen.",
+         "hat das Tierheim gegründet.",
+         "arbeitet nur am Wochenende."
+        ]
+       },
+       {
+        "n": 12,
+        "q": "Im Tierheim leben heute vor allem …",
+        "o": [
+         "Hunde.",
+         "Katzen.",
+         "Vögel."
+        ]
+       },
+       {
+        "n": 13,
+        "q": "Die meisten Tiere sind im Tierheim, weil ihre Besitzer …",
+        "o": [
+         "kein Interesse mehr an ihnen haben.",
+         "zu wenig Geld haben.",
+         "sich nicht mehr um sie kümmern können."
+        ]
+       },
+       {
+        "n": 14,
+        "q": "Wer mit den Hunden spazieren gehen will, …",
+        "o": [
+         "muss zuerst einen Kurs machen.",
+         "muss jeden Tag kommen.",
+         "kann sofort anfangen."
+        ]
+       },
+       {
+        "n": 15,
+        "q": "Mit dem Geld vom Sommerfest möchte das Tierheim …",
+        "o": [
+         "Futter kaufen.",
+         "ein Dach bezahlen.",
+         "den Garten größer machen."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "rf",
+    "plays": 1,
+    "read": 60,
+    "rubric": "Sie hören ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen richtig oder falsch? Sie sitzen in einem Café und hören, wie sich ein Mann und eine Frau unterhalten.",
+    "say": {
+     "id": "h3-say"
+    },
+    "texts": [
+     {
+      "id": "h3-1",
+      "items": [
+       {
+        "n": 16,
+        "q": "Jens und Carla haben sich vor zwei Jahren kennengelernt."
+       },
+       {
+        "n": 17,
+        "q": "Jens hat gekündigt, weil er Probleme mit den Kollegen hatte."
+       },
+       {
+        "n": 18,
+        "q": "Jens macht sich Sorgen wegen der kalten Jahreszeit."
+       },
+       {
+        "n": 19,
+        "q": "Carla arbeitet heute weniger als früher."
+       },
+       {
+        "n": 20,
+        "q": "Carlas Tochter geht schon in den Kindergarten."
+       },
+       {
+        "n": 21,
+        "q": "Jens weiß von einer Wohnung, die bald frei wird."
+       },
+       {
+        "n": 22,
+        "q": "Carla möchte am Samstag ein neues Fahrrad kaufen."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 4,
+    "type": "rf",
+    "labels": [
+     "Moderatorin",
+     "Frau Sommer",
+     "Herr Keller"
+    ],
+    "plays": 2,
+    "read": 60,
+    "rubric": "Sie hören eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Die Moderatorin der Radiosendung „Thema des Tages“ spricht mit der Lehrerin Frau Sommer und mit Herrn Keller, Vater von drei Kindern, über das Thema „Schule ohne Hausaufgaben?“.",
+    "say": {
+     "id": "h4-say"
+    },
+    "texts": [
+     {
+      "id": "h4-1",
+      "items": [
+       {
+        "n": 0,
+        "q": "Ich habe die Hausaufgaben früher auf dem Weg zur Schule gemacht.",
+        "a": 0
+       },
+       {
+        "n": 23,
+        "q": "Nicht alle Kinder bekommen zu Hause Hilfe beim Lernen."
+       },
+       {
+        "n": 24,
+        "q": "Durch die Hausaufgaben erfahre ich etwas über den Unterricht."
+       },
+       {
+        "n": 25,
+        "q": "In vielen Familien gibt es wegen der Hausaufgaben schlechte Stimmung."
+       },
+       {
+        "n": 26,
+        "q": "Hausaufgaben helfen Kindern, ihre Zeit zu planen."
+       },
+       {
+        "n": 27,
+        "q": "Jüngere Kinder brauchen nach der Schule freie Zeit."
+       },
+       {
+        "n": 28,
+        "q": "Die Leistungen der Schüler sind nicht schlechter geworden."
+       },
+       {
+        "n": 29,
+        "q": "Manche Schulen haben nicht genug Personal."
+       },
+       {
+        "n": 30,
+        "q": "Die Schulen sollten selbst eine Lösung finden."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "id": "h-outro"
+  }
+ },
+ "schreiben": {
+  "min": 60,
+  "max": 100,
+  "intro": "Das Modul Schreiben hat drei Teile. In den Teilen 1 und 3 schreiben Sie E-Mails. In Teil 2 schreiben Sie einen Diskussionsbeitrag. Sie können mit jeder Aufgabe beginnen.",
+  "teile": [
+   {
+    "t": 1,
+    "kind": "E-Mail an eine Freundin",
+    "time": 20,
+    "words": [
+     80,
+     80
+    ],
+    "situation": "Sie sind vor einem Monat in eine neue Wohnung gezogen. Eine Freundin konnte Ihnen beim Umzug nicht helfen, weil sie im Ausland war. Schreiben Sie ihr eine E-Mail. Achten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Punkte, Schluss).",
+    "points": [
+     "Beschreiben Sie: Wie ist Ihre neue Wohnung?",
+     "Begründen Sie: Was gefällt Ihnen an der neuen Umgebung besonders gut und warum?",
+     "Machen Sie einen Vorschlag für einen Besuch."
+    ],
+    "crit": [
+     [
+      "Erfüllung",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ],
+     [
+      "Kohärenz",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ],
+     [
+      "Wortschatz",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ],
+     [
+      "Strukturen",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "kind": "Diskussionsbeitrag im Online-Gästebuch",
+    "time": 25,
+    "words": [
+     80,
+     80
+    ],
+    "situation": "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Arbeiten von zu Hause“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+    "opinion": "Robert, 18:42 Uhr\nIch arbeite seit einem Jahr nur noch zu Hause. Alle sagen, das ist bequem. Aber mir fehlen die Kollegen! Man sitzt allein vor dem Computer und hat nie richtig Feierabend. Für mich ist das keine gute Lösung. Arbeit gehört ins Büro!",
+    "points": [
+     "Schreiben Sie nun Ihre Meinung zum Thema."
+    ],
+    "crit": [
+     [
+      "Erfüllung",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ],
+     [
+      "Kohärenz",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ],
+     [
+      "Wortschatz",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ],
+     [
+      "Strukturen",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ]
+    ]
+   },
+   {
+    "t": 3,
+    "kind": "formelle E-Mail an den Vermieter",
+    "time": 15,
+    "words": [
+     40,
+     40
+    ],
+    "situation": "Ihr Vermieter, Herr Albrecht, möchte am Freitag in Ihre Wohnung kommen, um die Heizung zu kontrollieren. Sie können an diesem Tag aber nicht zu Hause sein. Schreiben Sie an Herrn Albrecht. Vergessen Sie nicht die Anrede und den Gruß am Schluss.",
+    "points": [
+     "Entschuldigen Sie sich höflich und erklären Sie, warum Sie nicht da sein können.",
+     "Bitten Sie um einen anderen Termin."
+    ],
+    "crit": [
+     [
+      "Erfüllung",
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ],
+     [
+      "Kohärenz",
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ],
+     [
+      "Wortschatz",
+      [
+       6,
+       4.5,
+       3,
+       1.5,
+       0
+      ]
+     ],
+     [
+      "Strukturen",
+      [
+       6,
+       4.5,
+       3,
+       1.5,
+       0
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "sprechen": {
+  "min": 15,
+  "max": 100,
+  "prep": 15,
+  "pair": "Paarprüfung, 15 Minuten Vorbereitung",
+  "intro": "Das Modul Sprechen hat drei Teile. In Teil 1 planen Sie etwas gemeinsam mit Ihrer Partnerin. In Teil 2 präsentieren Sie ein Thema. In Teil 3 sprechen Sie über Ihr Thema und über das Thema Ihrer Partnerin. Vorher haben Sie 15 Minuten Zeit für die Vorbereitung. Sie können sich Notizen machen, sollen in der Prüfung aber frei sprechen.",
+  "crit": [
+   [
+    "Teil 1",
+    [
+     [
+      "Erfüllung",
+      [
+       8,
+       6,
+       4,
+       2,
+       0
+      ]
+     ],
+     [
+      "Interaktion",
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ],
+     [
+      "Wortschatz",
+      [
+       8,
+       6,
+       4,
+       2,
+       0
+      ]
+     ],
+     [
+      "Strukturen",
+      [
+       8,
+       6,
+       4,
+       2,
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    "Teil 2",
+    [
+     [
+      "Erfüllung",
+      [
+       12,
+       9,
+       6,
+       3,
+       0
+      ]
+     ],
+     [
+      "Kohärenz",
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ],
+     [
+      "Wortschatz",
+      [
+       12,
+       9,
+       6,
+       3,
+       0
+      ]
+     ],
+     [
+      "Strukturen",
+      [
+       12,
+       9,
+       6,
+       3,
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    "Teil 3",
+    [
+     [
+      "Erfüllung",
+      [
+       16,
+       12,
+       8,
+       4,
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    "Aussprache",
+    [
+     [
+      "Aussprache",
+      [
+       16,
+       12,
+       8,
+       4,
+       0
+      ]
+     ]
+    ]
+   ]
+  ],
+  "plan": {
+   "title": "Abschiedsfeier für Ihre Kursleiterin",
+   "text": "Ihre Deutschlehrerin, Frau Petersen, hört am Ende des Monats auf zu arbeiten. Sie möchten mit dem ganzen Kurs eine Abschiedsfeier für sie organisieren. Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Partnerin. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+   "points": [
+    "Wann und wo feiern?",
+    "Essen und Getränke?",
+    "Welches Geschenk?",
+    "Programm? (Musik, Rede, Spiele …)",
+    "Wer macht was?"
+   ]
+  },
+  "themes": [
+   {
+    "t": "Haustiere in der Stadt",
+    "q": "Sollte man in der Stadt ein Haustier haben?",
+    "slides": [
+     {
+      "h": "Sollte man in der Stadt ein Haustier haben?",
+      "do": "Stellen Sie Ihr Thema vor. Erklären Sie, was Sie in Ihrer Präsentation sagen und wie sie aufgebaut ist."
+     },
+     {
+      "h": "Haustiere: meine persönlichen Erfahrungen",
+      "do": "Erzählen Sie von Ihrer eigenen Situation oder von einem Erlebnis, das zum Thema passt."
+     },
+     {
+      "h": "Haustiere in meinem Heimatland",
+      "do": "Erzählen Sie, wie das in Ihrem Heimatland ist, und geben Sie Beispiele."
+     },
+     {
+      "h": "Vor- und Nachteile, meine Meinung",
+      "do": "Nennen Sie Vorteile und Nachteile und sagen Sie Ihre Meinung. Geben Sie auch hier Beispiele."
+     },
+     {
+      "h": "Abschluss und Dank",
+      "do": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörern."
+     }
+    ]
+   },
+   {
+    "t": "Einkaufen im Internet",
+    "q": "Einkaufen im Internet statt im Geschäft?",
+    "slides": [
+     {
+      "h": "Einkaufen im Internet statt im Geschäft?",
+      "do": "Stellen Sie Ihr Thema vor. Erklären Sie, was Sie in Ihrer Präsentation sagen und wie sie aufgebaut ist."
+     },
+     {
+      "h": "Einkaufen: meine persönlichen Erfahrungen",
+      "do": "Erzählen Sie von Ihrer eigenen Situation oder von einem Erlebnis, das zum Thema passt."
+     },
+     {
+      "h": "Einkaufen in meinem Heimatland",
+      "do": "Erzählen Sie, wie das in Ihrem Heimatland ist, und geben Sie Beispiele."
+     },
+     {
+      "h": "Vor- und Nachteile, meine Meinung",
+      "do": "Nennen Sie Vorteile und Nachteile und sagen Sie Ihre Meinung. Geben Sie auch hier Beispiele."
+     },
+     {
+      "h": "Abschluss und Dank",
+      "do": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörern."
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "teil": 1,
+    "head": "Gemeinsam etwas planen",
+    "plan": true,
+    "pause": 10,
+    "say": {
+     "id": "s1-say"
+    }
+   },
+   {
+    "teil": 1,
+    "head": "Gemeinsam etwas planen",
+    "plan": true,
+    "say": {
+     "id": "s1-p1"
+    },
+    "rec": "d1",
+    "sec": 25,
+    "tip": "Machen Sie einen Vorschlag."
+   },
+   {
+    "teil": 1,
+    "head": "Gemeinsam etwas planen",
+    "plan": true,
+    "say": {
+     "id": "s1-p2"
+    },
+    "rec": "d2",
+    "sec": 25,
+    "tip": "Reagieren Sie auf den Vorschlag."
+   },
+   {
+    "teil": 1,
+    "head": "Gemeinsam etwas planen",
+    "plan": true,
+    "say": {
+     "id": "s1-p3"
+    },
+    "rec": "d3",
+    "sec": 25,
+    "tip": "Reagieren Sie und machen Sie einen Vorschlag."
+   },
+   {
+    "teil": 1,
+    "head": "Gemeinsam etwas planen",
+    "plan": true,
+    "say": {
+     "id": "s1-p4"
+    },
+    "rec": "d4",
+    "sec": 25,
+    "tip": "Reagieren Sie und machen Sie einen Vorschlag."
+   },
+   {
+    "teil": 1,
+    "head": "Gemeinsam etwas planen",
+    "plan": true,
+    "say": {
+     "id": "s1-p5"
+    },
+    "rec": "d5",
+    "sec": 30,
+    "tip": "Antworten Sie und verteilen Sie die Aufgaben.",
+    "after": {
+     "id": "s1-bye"
+    }
+   },
+   {
+    "teil": 2,
+    "head": "Ein Thema präsentieren",
+    "slides": true,
+    "say": {
+     "id": "s2-say"
+    },
+    "rec": "p",
+    "sec": 200,
+    "tip": "Präsentieren Sie Ihr Thema (circa drei Minuten)."
+   },
+   {
+    "teil": 3,
+    "head": "Über ein Thema sprechen",
+    "say": [
+     {
+      "id": "s3-q1a"
+     },
+     {
+      "id": "s3-q1b"
+     }
+    ],
+    "rec": "r1",
+    "sec": 30,
+    "tip": "Reagieren Sie auf die Rückmeldung und antworten Sie auf die Frage."
+   },
+   {
+    "teil": 3,
+    "head": "Über ein Thema sprechen",
+    "say": [
+     {
+      "id": "s3-q2a"
+     },
+     {
+      "id": "s3-q2b"
+     }
+    ],
+    "rec": "r2",
+    "sec": 30,
+    "tip": "Antworten Sie auf die Frage des Prüfers."
+   },
+   {
+    "teil": 3,
+    "head": "Die Präsentation Ihrer Partnerin",
+    "listen": true,
+    "pause": 15,
+    "tip": "Überlegen Sie: Was sagen Sie zu der Präsentation? Was fragen Sie?",
+    "say": {
+     "id": "s3-pres"
+    }
+   },
+   {
+    "teil": 3,
+    "head": "Über ein Thema sprechen",
+    "say": {
+     "id": "s3-g"
+    },
+    "rec": "g",
+    "sec": 40,
+    "tip": "Geben Sie eine Rückmeldung und stellen Sie eine Frage.",
+    "after": {
+     "id": "s3-thx"
+    }
+   },
+   {
+    "teil": 3,
+    "head": "Ende",
+    "say": {
+     "id": "s3-end"
+    }
+   }
+  ]
+ }
+}
