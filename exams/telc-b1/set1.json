@@ -1,0 +1,988 @@
+{
+ "v": 3,
+ "org": "telc",
+ "id": "telc-b1-1",
+ "level": "B1",
+ "title": "Modelltest 1",
+ "exam": "telc Deutsch B1 (Zertifikat Deutsch)",
+ "order": [
+  "l",
+  "h",
+  "w",
+  "s"
+ ],
+ "max": {
+  "l": 75,
+  "b": 30,
+  "h": 75,
+  "w": 45,
+  "s": 75
+ },
+ "total": 300,
+ "lesen": {
+  "min": 90,
+  "intro": "Sie haben 90 Minuten Zeit für das Leseverstehen (drei Teile) und die Sprachbausteine (zwei Teile). Sie können die Aufgaben in jeder Reihenfolge lösen.",
+  "teile": [
+   {
+    "t": 1,
+    "type": "match",
+    "pts": 5,
+    "rubric": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen.",
+    "opts": [
+     "Backen lernen wie die Profis: Kurse für Anfänger",
+     "Am Samstag kostenlos mit dem Bus ins Zentrum",
+     "Rückenprobleme: Immer mehr Gärtner werden krank",
+     "Museum lädt Familien zum Übernachten ein",
+     "Später anfangen, besser lernen",
+     "Busfahren wird ab Januar teurer",
+     "Arbeit im Garten hält gesund",
+     "Weniger Unterricht für ältere Schüler",
+     "Aus altem Brot entstehen neue Produkte",
+     "Museum schließt wegen fehlender Besucher"
+    ],
+    "items": [
+     {
+      "n": 1,
+      "q": "Text 1",
+      "text": "Wenn die letzten Besucher gegangen sind, wird es im Naturkundemuseum von Lindenau erst richtig spannend. Einmal im Monat dürfen Eltern und Kinder dort ihre Schlafsäcke zwischen Dinosauriern und Bären ausrollen. Vorher gibt es eine Führung mit Taschenlampen, am nächsten Morgen ein gemeinsames Frühstück. Das Angebot ist so beliebt, dass man sich schon mehrere Monate vorher anmelden muss."
+     },
+     {
+      "n": 2,
+      "q": "Text 2",
+      "text": "Am Gymnasium in Bergheim entscheiden die Jugendlichen ab der zehnten Klasse selbst, ob ihr Schultag um acht oder erst um neun Uhr beginnt. Wer länger schläft, holt die Stunde am Nachmittag nach. Nach dem ersten Jahr sind alle zufrieden: Die Lehrer berichten, dass die Schüler wacher sind und sich besser konzentrieren. Auch die Noten sind etwas besser geworden."
+     },
+     {
+      "n": 3,
+      "q": "Text 3",
+      "text": "Wer regelmäßig pflanzt, gräbt und gießt, braucht vielleicht gar kein Fitnessstudio. Ärzte weisen darauf hin, dass schon eine halbe Stunde im Grünen so gut für Herz und Muskeln sein kann wie ein leichtes Training. Auch die Laune wird besser. Wichtig ist nur, dass man schwere Dinge richtig hebt und genug Pausen macht."
+     },
+     {
+      "n": 4,
+      "q": "Text 4",
+      "text": "Seit diesem Monat braucht man in Kirchberg an einem Tag in der Woche keine Fahrkarte mehr. Die Stadt möchte erreichen, dass weniger Menschen mit dem Auto zum Einkaufen kommen. Die Geschäfte in der Innenstadt unterstützen das Projekt mit Geld, denn sie hoffen auf mehr Kunden am Wochenende. Ob es im nächsten Jahr weitergeht, entscheidet der Stadtrat im Dezember."
+     },
+     {
+      "n": 5,
+      "q": "Text 5",
+      "text": "In vielen Bäckereien bleibt am Abend etwas übrig. Bei Paul Krämer landet es nicht im Müll. Der Bäcker aus Altdorf trocknet die Reste und macht daraus knusprige Chips, Knödel und sogar einen süßen Nachtisch. „Zuerst haben die Kunden gelacht“, erzählt er. Inzwischen verkauft er die Sachen auch an zwei Restaurants in der Umgebung."
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "abc",
+    "pts": 5,
+    "rubric": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig?",
+    "docs": [
+     {
+      "kind": "press",
+      "title": "Ein Dorf rettet seinen Laden",
+      "body": "Als vor vier Jahren die letzte Bäckerei in Hollenbach schloss, war die Enttäuschung groß. Schon zwei Jahre vorher hatte der Supermarkt zugemacht, weil er zu wenige Kunden hatte. Die 900 Einwohner mussten nun für jedes Brötchen zwölf Kilometer in die nächste Kleinstadt fahren. Für die Jüngeren war das nur unbequem. Für die Älteren aber, die kein Auto mehr haben, wurde es ein echtes Problem, denn der Bus fährt nur dreimal am Tag.\n\n„Irgendwann saßen wir nach einer Chorprobe zusammen und haben uns geärgert“, erinnert sich Renate Voss, die früher Lehrerin war. „Dann sagte jemand: Statt zu schimpfen, könnten wir doch selbst einen Laden eröffnen.“ Zuerst lachten alle. Aber die Idee ließ Renate Voss nicht mehr los. Sie sprach mit dem Bürgermeister, besuchte Läden in anderen Dörfern und rechnete. Am Ende war klar: Ohne 60 000 Euro ging es nicht. Die Bank wollte das Geld nicht leihen, das Risiko war ihr zu hoch. Also fragte die Gruppe die Leute im Dorf. Jeder konnte für 200 Euro einen Anteil kaufen. Nach nur drei Monaten war die Summe zusammen.\n\nHeute ist der Laden in der alten Schule jeden Tag außer Sonntag geöffnet. Zwei Verkäuferinnen sind fest angestellt, die übrige Arbeit machen 25 Freiwillige. Obst, Eier und Käse kommen von Bauern aus der Umgebung. Deshalb ist manches etwas teurer als im Supermarkt, doch die meisten Kunden akzeptieren das. „Ich weiß, woher meine Eier kommen, und ich spare das Benzin“, sagt ein Kunde.\n\nAm wichtigsten ist vielen aber die kleine Kaffee-Ecke neben der Kasse. Drei Tische, eine Kaffeemaschine, mehr nicht, und trotzdem ist hier fast immer jemand. „Manche kommen jeden Morgen, auch wenn sie gar nichts brauchen“, erzählt Voss. Eine Nachbarin hat ihr gesagt, dass sie vorher oft tagelang mit niemandem gesprochen hat.\n\nViel Geld verdient der Laden nicht. Im letzten Jahr blieben 2 000 Euro übrig. Davon wurde ein Fahrrad mit Anhänger gekauft. Damit bringen Jugendliche nun den Kunden, die nicht mehr gut laufen können, ihre Einkäufe nach Hause. Inzwischen bekommt Renate Voss Anrufe aus ganz Deutschland. Ihr Rat ist immer derselbe: „Fangt nicht mit dem Laden an, sondern mit den Leuten. Wenn das Dorf nicht mitmacht, hilft auch das beste Geschäft nichts.“"
+     }
+    ],
+    "items": [
+     {
+      "n": 6,
+      "q": "Als die Bäckerei schloss,",
+      "o": [
+       "hatten vor allem ältere Menschen Schwierigkeiten.",
+       "fuhr kein Bus mehr in die Stadt.",
+       "zogen viele junge Leute weg."
+      ]
+     },
+     {
+      "n": 7,
+      "q": "Das Geld für den neuen Laden kam",
+      "o": [
+       "von der Bank.",
+       "vom Bürgermeister.",
+       "von den Einwohnern."
+      ]
+     },
+     {
+      "n": 8,
+      "q": "In dem Laden",
+      "o": [
+       "arbeiten nur Freiwillige.",
+       "sind einige Waren teurer als im Supermarkt.",
+       "kann man auch am Sonntag einkaufen."
+      ]
+     },
+     {
+      "n": 9,
+      "q": "Die Kaffee-Ecke ist für viele wichtig, weil",
+      "o": [
+       "sie dort andere Menschen treffen.",
+       "der Kaffee dort billig ist.",
+       "sie dort auf den Bus warten können."
+      ]
+     },
+     {
+      "n": 10,
+      "q": "Renate Voss ist der Meinung, dass",
+      "o": [
+       "jedes Dorf einen Laden braucht.",
+       "ein Laden zuerst Gewinn machen muss.",
+       "ein Dorfladen die Hilfe der Bewohner braucht."
+      ]
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "match",
+    "pts": 2.5,
+    "none": "x",
+    "rubric": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x.",
+    "ads": [
+     {
+      "url": "Klavier oder Gitarre?",
+      "body": "Erfahrener Musiklehrer gibt Unterricht für Anfänger jeden Alters. Ich komme zu Ihnen nach Hause. Die erste Stunde ist kostenlos."
+     },
+     {
+      "url": "Sprachreise nach Andalusien",
+      "body": "Zwei Wochen Spanisch lernen und bei einer Gastfamilie wohnen. Nächster Termin im Oktober. Für Erwachsene ab 18."
+     },
+     {
+      "url": "Haushaltshilfe gesucht",
+      "body": "Berufstätiges Paar sucht zuverlässige Person zum Putzen und Bügeln, einmal pro Woche vier Stunden."
+     },
+     {
+      "url": "Notdienst Schlüssel-König",
+      "body": "Tür zu und Schlüssel weg? Wir öffnen Ihre Wohnungstür Tag und Nacht, auch an Sonn- und Feiertagen. Fester Preis."
+     },
+     {
+      "url": "Tierpension Pfotenhof",
+      "body": "Sie fahren in Urlaub, Ihr Hund macht Ferien bei uns. Viel Platz und tägliche Spaziergänge. Auch Katzen sind willkommen."
+     },
+     {
+      "url": "Technik ohne Angst",
+      "body": "Geduldig und verständlich zeigen wir Seniorinnen und Senioren, wie man Smartphone und Computer benutzt. Kleine Gruppen am Vormittag."
+     },
+     {
+      "url": "Vegetarisch kochen",
+      "body": "Abendkurs an der Volkshochschule, vier Termine, mittwochs von 18 bis 21 Uhr. Die Lebensmittel sind im Preis enthalten."
+     },
+     {
+      "url": "Partyservice Lecker",
+      "body": "Wir liefern kalte und warme Speisen für Feste ab 20 Personen, auf Wunsch mit Geschirr und Bedienung."
+     },
+     {
+      "url": "Mitfahren und sparen",
+      "body": "Fahre jeden Freitag um 15 Uhr von Stuttgart nach München und sonntags zurück. Noch zwei Plätze frei. 12 Euro pro Fahrt."
+     },
+     {
+      "url": "Nachmieter gesucht",
+      "body": "Zweizimmerwohnung, 54 m², Balkon, zentrale Lage, ab 1. April frei. 690 Euro mit Heizung."
+     },
+     {
+      "url": "Schneiderei am Markt",
+      "body": "Wir machen Ihre Kleidung passend: Hosen kürzen, Röcke enger machen, Knöpfe annähen. Meistens bis zum nächsten Tag."
+     },
+     {
+      "url": "Ferienjob im Freibad",
+      "body": "Für Juli und August suchen wir Schülerinnen und Schüler ab 16 Jahren für den Verkauf am Kiosk. 13 Euro pro Stunde."
+     }
+    ],
+    "items": [
+     {
+      "n": 11,
+      "q": "Ihre Großmutter hat ein neues Handy bekommen und versteht nicht, wie es funktioniert."
+     },
+     {
+      "n": 12,
+      "q": "Sie haben eine Hose gekauft, die zu lang ist. Übermorgen möchten Sie sie anziehen."
+     },
+     {
+      "n": 13,
+      "q": "Ein Freund möchte in seiner Stadt einen Spanischkurs am Abend besuchen."
+     },
+     {
+      "n": 14,
+      "q": "Sie wohnen in Stuttgart und möchten am Wochenende billig zu Freunden nach München fahren."
+     },
+     {
+      "n": 15,
+      "q": "Ihre siebzehnjährige Tochter möchte in den Sommerferien Geld verdienen."
+     },
+     {
+      "n": 16,
+      "q": "Sie machen zwei Wochen Urlaub im Ausland und können Ihre Katze nicht mitnehmen."
+     },
+     {
+      "n": 17,
+      "q": "Sie feiern Ihren 50. Geburtstag mit 40 Gästen und möchten nicht selbst kochen."
+     },
+     {
+      "n": 18,
+      "q": "Ihr Nachbar steht an einem Sonntag vor seiner Wohnung. Der Schlüssel liegt drinnen."
+     },
+     {
+      "n": 19,
+      "q": "Sie arbeiten den ganzen Tag und suchen jemanden, der Ihre Wohnung putzt."
+     },
+     {
+      "n": 20,
+      "q": "Ihr Sohn möchte ein Instrument lernen. Sie können ihn aber nicht zum Unterricht fahren."
+     }
+    ]
+   },
+   {
+    "t": 1,
+    "part": "b",
+    "type": "abc",
+    "pts": 1.5,
+    "rubric": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig?",
+    "gap": "Liebe Carla,\n\nvielen Dank für deine E-Mail! Ich habe [21] sehr darüber gefreut. Entschuldige bitte, [22] ich erst heute antworte. In den letzten Wochen hatte ich so viel zu tun, [23] ich kaum Zeit für meine Freunde hatte. Du weißt ja, dass ich im Mai eine neue Stelle angefangen [24]. Die Arbeit gefällt mir gut, und mit [25] Kollegen verstehe ich mich prima.\n\nDu fragst, [26] ich im Sommer schon etwas vorhabe. Eigentlich wollte ich zu Hause bleiben, aber [27] Vorschlag, zusammen an die Ostsee zu fahren, finde ich toll! Kannst du dich schon mal [28] einer Ferienwohnung erkundigen? Ich [29] dann die Fahrkarten besorgen. Am liebsten würde ich im August fahren, weil es dann am [30] ist.\n\nMelde dich bald!\n\nViele Grüße\ndeine Miriam",
+    "items": [
+     {
+      "n": 21,
+      "q": "",
+      "o": [
+       "mich",
+       "mir",
+       "sich"
+      ]
+     },
+     {
+      "n": 22,
+      "q": "",
+      "o": [
+       "wenn",
+       "dass",
+       "ob"
+      ]
+     },
+     {
+      "n": 23,
+      "q": "",
+      "o": [
+       "damit",
+       "denn",
+       "dass"
+      ]
+     },
+     {
+      "n": 24,
+      "q": "",
+      "o": [
+       "habe",
+       "bin",
+       "werde"
+      ]
+     },
+     {
+      "n": 25,
+      "q": "",
+      "o": [
+       "meine",
+       "meinen",
+       "meiner"
+      ]
+     },
+     {
+      "n": 26,
+      "q": "",
+      "o": [
+       "dass",
+       "was",
+       "ob"
+      ]
+     },
+     {
+      "n": 27,
+      "q": "",
+      "o": [
+       "dein",
+       "deinem",
+       "deinen"
+      ]
+     },
+     {
+      "n": 28,
+      "q": "",
+      "o": [
+       "nach",
+       "für",
+       "um"
+      ]
+     },
+     {
+      "n": 29,
+      "q": "",
+      "o": [
+       "könnte",
+       "hätte",
+       "wäre"
+      ]
+     },
+     {
+      "n": 30,
+      "q": "",
+      "o": [
+       "warm",
+       "wärmsten",
+       "wärmer"
+      ]
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "part": "b",
+    "type": "match",
+    "pts": 1.5,
+    "rubric": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal.",
+    "opts": [
+     "AB",
+     "AUCH",
+     "BRIEF",
+     "DESHALB",
+     "ERFAHRUNG",
+     "GEHÖRT",
+     "GELESEN",
+     "GESPRÄCH",
+     "HOCH",
+     "INTERESSIERE",
+     "SEIT",
+     "TEUER",
+     "VERFÜGUNG",
+     "VOR",
+     "WEIL"
+    ],
+    "gap": "Sehr geehrte Damen und Herren,\n\nin der Zeitung habe ich Ihre Anzeige [31], in der Sie eine Aushilfe für Ihr Gartencenter suchen. Ich [32] mich sehr für diese Stelle und möchte mich Ihnen kurz vorstellen.\n\nIch bin 29 Jahre alt und wohne [33] zwei Jahren in Bonn. In meiner Heimat habe ich in einer Gärtnerei gearbeitet und dort viel [34] gesammelt. [35] mit seltenen Pflanzen kenne ich mich gut aus. Zurzeit besuche ich jeden Vormittag einen Deutschkurs, [36] könnte ich nur am Nachmittag und am Samstag arbeiten.\n\nIn Ihrer Anzeige steht leider nicht, wie [37] der Stundenlohn ist. Außerdem würde ich gern wissen, [38] wann Sie jemanden brauchen. Für ein persönliches [39] stehe ich Ihnen jederzeit gern zur [40].\n\nMit freundlichen Grüßen\nDaniel Ferreira",
+    "items": [
+     {
+      "n": 31,
+      "q": ""
+     },
+     {
+      "n": 32,
+      "q": ""
+     },
+     {
+      "n": 33,
+      "q": ""
+     },
+     {
+      "n": 34,
+      "q": ""
+     },
+     {
+      "n": 35,
+      "q": ""
+     },
+     {
+      "n": 36,
+      "q": ""
+     },
+     {
+      "n": 37,
+      "q": ""
+     },
+     {
+      "n": 38,
+      "q": ""
+     },
+     {
+      "n": 39,
+      "q": ""
+     },
+     {
+      "n": 40,
+      "q": ""
+     }
+    ]
+   }
+  ]
+ },
+ "hoeren": {
+  "min": 26,
+  "official": 30,
+  "transfer": 120,
+  "introText": "Das Hörverstehen hat drei Teile. Sie hören kurze Meinungen, ein Gespräch und Ansagen. Entscheiden Sie beim Hören, ob die Aussagen richtig (+) oder falsch (–) sind.",
+  "intro": {
+   "id": "h-intro"
+  },
+  "teile": [
+   {
+    "t": 1,
+    "type": "rf",
+    "labels": [
+     "Richtig (+)",
+     "Falsch (–)"
+    ],
+    "pts": 5,
+    "plays": 1,
+    "readAll": 30,
+    "rubric": "Sie hören nun fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind.",
+    "say": {
+     "id": "h1-say"
+    },
+    "lead": {
+     "id": "h1-lead"
+    },
+    "texts": [
+     {
+      "id": "h1-41",
+      "items": [
+       {
+        "n": 41,
+        "q": "Die Sprecherin fährt ohne Handy in den Urlaub."
+       }
+      ]
+     },
+     {
+      "id": "h1-42",
+      "items": [
+       {
+        "n": 42,
+        "q": "Der Sprecher ist auch im Urlaub für seine Mitarbeiter da."
+       }
+      ]
+     },
+     {
+      "id": "h1-43",
+      "items": [
+       {
+        "n": 43,
+        "q": "Der Sprecherin hat der Urlaub ohne Telefon gutgetan."
+       }
+      ]
+     },
+     {
+      "id": "h1-44",
+      "items": [
+       {
+        "n": 44,
+        "q": "Der Sprecher liest auf Reisen jeden Tag seine Mails."
+       }
+      ]
+     },
+     {
+      "id": "h1-45",
+      "items": [
+       {
+        "n": 45,
+        "q": "Die Handy-Regel in der Familie gilt nur für die Töchter."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "rf",
+    "labels": [
+     "Richtig (+)",
+     "Falsch (–)"
+    ],
+    "pts": 2.5,
+    "plays": 2,
+    "read": 60,
+    "rubric": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind.",
+    "say": {
+     "id": "h2-say"
+    },
+    "texts": [
+     {
+      "id": "h2-1",
+      "items": [
+       {
+        "n": 46,
+        "q": "Frau Jansen arbeitet hauptberuflich als Imkerin."
+       },
+       {
+        "n": 47,
+        "q": "Ein Patient hat Frau Jansens Interesse an Bienen geweckt."
+       },
+       {
+        "n": 48,
+        "q": "Der Besitzer des Parkhauses verlangt Geld für den Platz."
+       },
+       {
+        "n": 49,
+        "q": "In der Stadt finden Bienen länger Blüten als auf dem Land."
+       },
+       {
+        "n": 50,
+        "q": "Bei der Untersuchung des Honigs gab es keine Probleme."
+       },
+       {
+        "n": 51,
+        "q": "Eine Frau, die Angst vor den Bienen hatte, ist heute Kundin."
+       },
+       {
+        "n": 52,
+        "q": "Frau Jansen muss sich das ganze Jahr jede Woche um die Bienen kümmern."
+       },
+       {
+        "n": 53,
+        "q": "Frau Jansen reagiert allergisch auf Bienen."
+       },
+       {
+        "n": 54,
+        "q": "Frau Jansen verkauft den größten Teil ihres Honigs."
+       },
+       {
+        "n": 55,
+        "q": "Anfänger sollten zuerst mit erfahrenen Imkern zusammenarbeiten."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "rf",
+    "labels": [
+     "Richtig (+)",
+     "Falsch (–)"
+    ],
+    "pts": 5,
+    "plays": 2,
+    "read": 8,
+    "rubric": "Sie hören nun fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind.",
+    "say": {
+     "id": "h3-say"
+    },
+    "texts": [
+     {
+      "id": "h3-56",
+      "items": [
+       {
+        "n": 56,
+        "q": "Wer im Urlaub der Praxis dringend Hilfe braucht, soll zu Frau Dr. Simon gehen."
+       }
+      ]
+     },
+     {
+      "id": "h3-57",
+      "items": [
+       {
+        "n": 57,
+        "q": "Der Intercity nach Dresden fährt heute mit Verspätung."
+       }
+      ]
+     },
+     {
+      "id": "h3-58",
+      "items": [
+       {
+        "n": 58,
+        "q": "Am Samstagnachmittag bleibt es trocken."
+       }
+      ]
+     },
+     {
+      "id": "h3-59",
+      "items": [
+       {
+        "n": 59,
+        "q": "Das Kinderkonzert ist kostenlos."
+       }
+      ]
+     },
+     {
+      "id": "h3-60",
+      "items": [
+       {
+        "n": 60,
+        "q": "Die Wanderschuhe sind nur an einem Tag billiger."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "id": "h-outro"
+  }
+ },
+ "schreiben": {
+  "min": 30,
+  "mult": 3,
+  "intro": "Sie haben 30 Minuten Zeit für den Schriftlichen Ausdruck. Sie schreiben eine E-Mail.",
+  "kind": "E-Mail",
+  "words": null,
+  "situation": "Sie haben von einem Freund folgende E-Mail erhalten:",
+  "mail": "Liebe/r …,\n\nstell dir vor, ich habe eine neue Stelle in deiner Stadt gefunden! Ich fange schon am ersten September an. Jetzt suche ich natürlich eine Wohnung, aber das ist gar nicht so einfach. Außerdem kenne ich dort außer dir noch niemanden. Wie hast du denn damals nette Leute kennengelernt? Und wo wohnt man bei euch am besten?\n\nIch würde mich sehr freuen, wenn du mir ein paar Tipps geben könntest.\n\nHerzliche Grüße\nLukas",
+  "points": [
+   "in welchem Stadtteil Lukas wohnen könnte",
+   "wie er eine Wohnung finden kann",
+   "wo er Leute kennenlernen kann",
+   "wann Sie sich treffen könnten"
+  ],
+  "ask": "Antworten Sie auf die E-Mail. Schreiben Sie etwas zu allen vier Punkten:",
+  "hint": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, eine Einleitung und einen passenden Schluss.",
+  "crit": [
+   [
+    "Aufgabenbewältigung",
+    [
+     5,
+     3,
+     1,
+     0
+    ]
+   ],
+   [
+    "Kommunikative Gestaltung",
+    [
+     5,
+     3,
+     1,
+     0
+    ]
+   ],
+   [
+    "Formale Richtigkeit",
+    [
+     5,
+     3,
+     1,
+     0
+    ]
+   ]
+  ]
+ },
+ "sprechen": {
+  "min": 15,
+  "prep": 20,
+  "pair": "Paarprüfung, 20 Minuten Vorbereitung",
+  "intro": "Der Mündliche Ausdruck hat drei Teile: Sie lernen Ihre Partnerin kennen, Sie sprechen über ein Thema und Sie planen gemeinsam etwas. Vorher haben Sie 20 Minuten Zeit für die Vorbereitung. Sie können sich Notizen machen, sollen in der Prüfung aber frei sprechen.",
+  "sheets": [
+   {
+    "t": 1,
+    "head": "Einander kennenlernen · circa 3 Minuten",
+    "text": "Unterhalten Sie sich mit Ihrer Partnerin über folgende Themen:",
+    "points": [
+     "Name",
+     "Woher Sie kommen",
+     "Wie Sie wohnen (Wohnung, Haus, Garten …)",
+     "Familie",
+     "Wo Sie Deutsch gelernt haben",
+     "Was Sie machen (Schule, Studium, Beruf …)",
+     "Sprachen (welche? wie lange? warum?)"
+    ],
+    "foot": "Die Prüfenden können außerdem noch weitere Fragen stellen."
+   },
+   {
+    "t": 2,
+    "head": "Über ein Thema sprechen · circa 6 Minuten",
+    "text": "Sie haben in einer Zeitschrift etwas zum Thema „Leben ohne Auto“ gelesen. Berichten Sie Ihrer Partnerin darüber. Ihre Partnerin hat eine andere Meinung dazu gelesen und berichtet Ihnen auch darüber. Unterhalten Sie sich dann über das Thema. Sagen Sie Ihre Meinung und erzählen Sie von eigenen Erfahrungen.",
+    "quote": [
+     "Leben ohne Auto",
+     "„Vor zwei Jahren habe ich mein Auto verkauft und vermisse es kein bisschen. Zur Arbeit fahre ich mit dem Rad, für längere Strecken nehme ich die Bahn. Ich spare im Monat mindestens 250 Euro, bin fitter als früher und muss nie einen Parkplatz suchen.“",
+     "Nina Brandt, 35 Jahre, Grafikerin"
+    ]
+   },
+   {
+    "t": 3,
+    "head": "Gemeinsam etwas planen · circa 6 Minuten",
+    "text": "Ihr Deutschkurs möchte an einem Samstag zusammen einen Tagesausflug machen. Sie haben die Aufgabe, zusammen mit Ihrer Partnerin diesen Ausflug zu planen. Überlegen Sie sich, was alles zu tun ist und wer welche Aufgaben übernimmt. Sie haben sich schon diese Liste gemacht:",
+    "title": "Tagesausflug",
+    "points": [
+     "Wohin?",
+     "Wann treffen?",
+     "Mit Bus, Bahn oder Rad?",
+     "Essen und Getränke?",
+     "Was tun bei schlechtem Wetter?",
+     "Wer macht was?",
+     "…"
+    ],
+    "foot": "Tragen Sie Ihrer Partnerin Ihre Ideen vor und begründen Sie sie. Reagieren Sie auf ihre Ideen. Einigen Sie sich auf ein gemeinsames Programm."
+   }
+  ],
+  "crit": [
+   [
+    "Teil 1",
+    [
+     [
+      "Ausdrucksfähigkeit",
+      [
+       4,
+       3,
+       1,
+       0
+      ]
+     ],
+     [
+      "Aufgabenbewältigung",
+      [
+       4,
+       3,
+       1,
+       0
+      ]
+     ],
+     [
+      "Formale Richtigkeit",
+      [
+       4,
+       3,
+       1,
+       0
+      ]
+     ],
+     [
+      "Aussprache und Intonation",
+      [
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    "Teil 2",
+    [
+     [
+      "Ausdrucksfähigkeit",
+      [
+       8,
+       6,
+       2,
+       0
+      ]
+     ],
+     [
+      "Aufgabenbewältigung",
+      [
+       8,
+       6,
+       2,
+       0
+      ]
+     ],
+     [
+      "Formale Richtigkeit",
+      [
+       8,
+       6,
+       2,
+       0
+      ]
+     ],
+     [
+      "Aussprache und Intonation",
+      [
+       6,
+       4,
+       2,
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    "Teil 3",
+    [
+     [
+      "Ausdrucksfähigkeit",
+      [
+       8,
+       6,
+       2,
+       0
+      ]
+     ],
+     [
+      "Aufgabenbewältigung",
+      [
+       8,
+       6,
+       2,
+       0
+      ]
+     ],
+     [
+      "Formale Richtigkeit",
+      [
+       8,
+       6,
+       2,
+       0
+      ]
+     ],
+     [
+      "Aussprache und Intonation",
+      [
+       6,
+       4,
+       2,
+       0
+      ]
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   {
+    "teil": 1,
+    "head": "Einander kennenlernen",
+    "say": {
+     "id": "s1-say"
+    },
+    "sheet": 1
+   },
+   {
+    "teil": 1,
+    "head": "Einander kennenlernen",
+    "sheet": 1,
+    "say": {
+     "id": "s1-p1"
+    },
+    "rec": "k1",
+    "sec": 40,
+    "tip": "Stellen Sie sich vor."
+   },
+   {
+    "teil": 1,
+    "head": "Einander kennenlernen",
+    "sheet": 1,
+    "say": {
+     "id": "s1-p2"
+    },
+    "rec": "k2",
+    "sec": 40,
+    "tip": "Erzählen Sie, wie Sie wohnen."
+   },
+   {
+    "teil": 1,
+    "head": "Einander kennenlernen",
+    "sheet": 1,
+    "say": {
+     "id": "s1-p3"
+    },
+    "rec": "k3",
+    "sec": 25,
+    "tip": "Stellen Sie Ihrer Partnerin eine Frage zu ihrer Arbeit.",
+    "after": {
+     "id": "s1-r3"
+    }
+   },
+   {
+    "teil": 1,
+    "head": "Einander kennenlernen",
+    "sheet": 1,
+    "say": {
+     "id": "s1-x"
+    },
+    "rec": "k4",
+    "sec": 40,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 2,
+    "head": "Über ein Thema sprechen",
+    "sheet": 2,
+    "say": {
+     "id": "s2-say"
+    },
+    "rec": "t1",
+    "sec": 90,
+    "tip": "Berichten Sie, was Nina Brandt sagt. Sprechen Sie frei."
+   },
+   {
+    "teil": 2,
+    "head": "Über ein Thema sprechen",
+    "sheet": 2,
+    "say": {
+     "id": "s2-p1"
+    },
+    "rec": "t2",
+    "sec": 90,
+    "tip": "Sagen Sie Ihre Meinung und nennen Sie Gründe."
+   },
+   {
+    "teil": 2,
+    "head": "Über ein Thema sprechen",
+    "sheet": 2,
+    "say": {
+     "id": "s2-p2"
+    },
+    "rec": "t3",
+    "sec": 60,
+    "tip": "Reagieren Sie und erzählen Sie von eigenen Erfahrungen."
+   },
+   {
+    "teil": 2,
+    "head": "Über ein Thema sprechen",
+    "sheet": 2,
+    "say": {
+     "id": "s2-p3"
+    },
+    "rec": "t4",
+    "sec": 60,
+    "tip": "Erzählen Sie von Ihrem Heimatland."
+   },
+   {
+    "teil": 3,
+    "head": "Gemeinsam etwas planen",
+    "sheet": 3,
+    "say": {
+     "id": "s3-say"
+    },
+    "rec": "d1",
+    "sec": 60,
+    "tip": "Machen Sie Vorschläge und begründen Sie sie."
+   },
+   {
+    "teil": 3,
+    "head": "Gemeinsam etwas planen",
+    "sheet": 3,
+    "say": {
+     "id": "s3-p1"
+    },
+    "rec": "d2",
+    "sec": 45,
+    "tip": "Reagieren Sie auf die Idee."
+   },
+   {
+    "teil": 3,
+    "head": "Gemeinsam etwas planen",
+    "sheet": 3,
+    "say": {
+     "id": "s3-p2"
+    },
+    "rec": "d3",
+    "sec": 45,
+    "tip": "Schlagen Sie Treffpunkt und Uhrzeit vor."
+   },
+   {
+    "teil": 3,
+    "head": "Gemeinsam etwas planen",
+    "sheet": 3,
+    "say": {
+     "id": "s3-p3"
+    },
+    "rec": "d4",
+    "sec": 45,
+    "tip": "Sagen Sie Ihre Meinung und begründen Sie sie."
+   },
+   {
+    "teil": 3,
+    "head": "Gemeinsam etwas planen",
+    "sheet": 3,
+    "say": {
+     "id": "s3-p4"
+    },
+    "rec": "d5",
+    "sec": 45,
+    "tip": "Verteilen Sie die Aufgaben und fassen Sie den Plan kurz zusammen.",
+    "after": {
+     "id": "s3-bye"
+    }
+   },
+   {
+    "teil": 3,
+    "head": "Ende",
+    "say": {
+     "id": "s3-end"
+    }
+   }
+  ]
+ }
+}

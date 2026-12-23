@@ -1,0 +1,925 @@
+{
+ "v": 3,
+ "org": "telc",
+ "id": "telc-a2-1",
+ "level": "A2",
+ "title": "Modelltest 1",
+ "exam": "telc Deutsch A2 (Start Deutsch 2)",
+ "order": [
+  "h",
+  "lw",
+  "s"
+ ],
+ "max": {
+  "h": 15,
+  "l": 15,
+  "w": 15,
+  "s": 15
+ },
+ "total": 60,
+ "lwmin": 50,
+ "hoeren": {
+  "min": 20,
+  "transfer": 120,
+  "introText": "Der Test Hören hat drei Teile. Sie hören Ansagen am Telefon, Informationen aus dem Radio und ein Gespräch. Lesen Sie zuerst die Aufgaben, hören Sie dann den Text dazu.",
+  "intro": {
+   "id": "h-intro"
+  },
+  "teile": [
+   {
+    "t": 1,
+    "type": "fill",
+    "pts": 1,
+    "plays": 2,
+    "read": 8,
+    "rubric": "Sie hören fünf Ansagen am Telefon. Zu jedem Text gibt es eine Aufgabe. Ergänzen Sie die Telefonnotizen. Sie hören jeden Text zweimal.",
+    "say": {
+     "id": "h1-say"
+    },
+    "texts": [
+     {
+      "id": "h1-0",
+      "items": [
+       {
+        "n": 0,
+        "q": "Stadtbibliothek",
+        "memo": [
+         "Buch abholen",
+         "morgen ab ___ Uhr"
+        ],
+        "acc": [
+         "10"
+        ],
+        "show": "10"
+       }
+      ]
+     },
+     {
+      "id": "h1-1",
+      "items": [
+       {
+        "n": 1,
+        "q": "Frau Lindner, neue Nummer",
+        "memo": [
+         "Vorwahl: 0221",
+         "Nummer: ___"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-2",
+      "items": [
+       {
+        "n": 2,
+        "q": "Kino mit Ines",
+        "memo": [
+         "Treffen um 19.30 Uhr",
+         "Wo? Am ___"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-3",
+      "items": [
+       {
+        "n": 3,
+        "q": "Möbelhaus Sander",
+        "memo": [
+         "Schrank kommt zwischen 9 und 12 Uhr",
+         "Tag: ___"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-4",
+      "items": [
+       {
+        "n": 4,
+        "q": "Reisebüro, Flug nach Lissabon",
+        "memo": [
+         "Preis mit Gepäck: ___ Euro"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-5",
+      "items": [
+       {
+        "n": 5,
+        "q": "Opas Geburtstag am Sonntag",
+        "memo": [
+         "mitbringen: ___"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "abc",
+    "pts": 1,
+    "plays": 1,
+    "read": 8,
+    "rubric": "Sie hören fünf Informationen aus dem Radio. Zu jedem Text gibt es eine Aufgabe. Kreuzen Sie an: a, b oder c. Sie hören jeden Text einmal.",
+    "say": {
+     "id": "h2-say"
+    },
+    "texts": [
+     {
+      "id": "h2-6",
+      "items": [
+       {
+        "n": 6,
+        "q": "Wie wird das Wetter morgen im Norden?",
+        "o": [
+         "Es regnet.",
+         "Es schneit.",
+         "Die Sonne scheint."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h2-7",
+      "items": [
+       {
+        "n": 7,
+        "q": "Was sollen die Autofahrer tun?",
+        "o": [
+         "Langsam fahren.",
+         "Eine andere Straße nehmen.",
+         "Die Polizei anrufen."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h2-8",
+      "items": [
+       {
+        "n": 8,
+        "q": "Was gibt es am Samstag im Stadtpark?",
+        "o": [
+         "Einen Flohmarkt.",
+         "Ein Konzert.",
+         "Ein Sportfest."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h2-9",
+      "items": [
+       {
+        "n": 9,
+        "q": "Was kann man heute gewinnen?",
+        "o": [
+         "Eine Reise.",
+         "Kinokarten.",
+         "Ein Radio."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h2-10",
+      "items": [
+       {
+        "n": 10,
+        "q": "Wann beginnt die Sendung über gesundes Essen?",
+        "o": [
+         "Um 17 Uhr.",
+         "Um 18 Uhr.",
+         "Um 19 Uhr."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "match",
+    "pts": 1,
+    "plays": 2,
+    "read": 30,
+    "rubric": "Sie hören ein Gespräch. Zu diesem Gespräch gibt es fünf Aufgaben. Ordnen Sie zu und notieren Sie den Buchstaben. Sie hören den Text zweimal. Wer macht was beim Straßenfest?",
+    "say": {
+     "id": "h3-say"
+    },
+    "opts": [
+     "schreibt Einladungen",
+     "kauft Getränke",
+     "grillt",
+     "macht Musik",
+     "bringt Tische und Bänke",
+     "backt Kuchen",
+     "spielt mit den Kindern",
+     "macht Fotos",
+     "räumt auf"
+    ],
+    "texts": [
+     {
+      "id": "h3-1",
+      "items": [
+       {
+        "n": 0,
+        "q": "Herr Albers",
+        "a": 4
+       },
+       {
+        "n": 11,
+        "q": "Familie Costa"
+       },
+       {
+        "n": 12,
+        "q": "Frau Rieger"
+       },
+       {
+        "n": 13,
+        "q": "Jonas"
+       },
+       {
+        "n": 14,
+        "q": "Frau Nowak"
+       },
+       {
+        "n": 15,
+        "q": "Herr Okoye"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "id": "h-outro"
+  }
+ },
+ "lesen": {
+  "min": 30,
+  "intro": "Lesen: Dieser Test hat drei Teile. Sie lesen eine Information, einen Artikel und Anzeigen.",
+  "teile": [
+   {
+    "t": 1,
+    "type": "abc",
+    "pts": 1,
+    "rubric": "Lesen Sie die Aufgaben 1–5 und die Information. Kreuzen Sie an: a, b oder c.",
+    "docs": [
+     {
+      "kind": "board",
+      "title": "Freizeitzentrum Seepark: Was finden Sie wo?",
+      "rows": [
+       [
+        "Haus A",
+        "Information, Kasse, Fundbüro, Bankautomat, Fahrradverleih"
+       ],
+       [
+        "Haus B",
+        "Hallenbad, Sauna, Schwimmkurse, Bademode und Handtücher"
+       ],
+       [
+        "Haus C",
+        "Café, Restaurant „Seeblick“, Eis, Räume für Geburtstage und Feste"
+       ],
+       [
+        "Haus D",
+        "Bibliothek, Zeitschriften, Computer und Internet, Kindertheater"
+       ],
+       [
+        "Haus E",
+        "Fitnessstudio, Tischtennis, Tanzkurse, Yoga"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "n": 0,
+      "q": "Sie möchten etwas essen.",
+      "o": [
+       "Haus C",
+       "Haus B",
+       "anderes Haus"
+      ],
+      "a": 0
+     },
+     {
+      "n": 1,
+      "q": "Sie haben gestern im Hallenbad Ihre Uhr verloren.",
+      "o": [
+       "Haus B",
+       "Haus A",
+       "anderes Haus"
+      ]
+     },
+     {
+      "n": 2,
+      "q": "Sie möchten mit Ihrem Mann tanzen lernen.",
+      "o": [
+       "Haus D",
+       "Haus C",
+       "anderes Haus"
+      ]
+     },
+     {
+      "n": 3,
+      "q": "Sie möchten Ihre E-Mails lesen, aber Sie haben keinen Computer dabei.",
+      "o": [
+       "Haus A",
+       "Haus D",
+       "anderes Haus"
+      ]
+     },
+     {
+      "n": 4,
+      "q": "Ihr Sohn wird acht. Sie möchten mit zehn Kindern feiern.",
+      "o": [
+       "Haus C",
+       "Haus E",
+       "anderes Haus"
+      ]
+     },
+     {
+      "n": 5,
+      "q": "Sie möchten eine Radtour machen, aber Sie haben kein Fahrrad.",
+      "o": [
+       "Haus E",
+       "Haus C",
+       "anderes Haus"
+      ]
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "rf",
+    "labels": [
+     "Richtig (+)",
+     "Falsch (–)"
+    ],
+    "pts": 1,
+    "rubric": "Lesen Sie den Text und die Aufgaben 6–10. Sind die Aussagen richtig (+) oder falsch (–)? Kreuzen Sie an.",
+    "docs": [
+     {
+      "kind": "press",
+      "title": "Ein Café ohne Preise",
+      "body": "Wer das Café „Kleine Pause“ in Freiburg besucht, findet auf der Karte keine Preise. Hier bezahlt jeder Gast so viel, wie er möchte oder kann. „Am Anfang haben alle gesagt: Das funktioniert nie“, erzählt Mira Lorenz und lacht. Die 41-Jährige hat früher in einer Bank gearbeitet. Dort hat sie gut verdient, aber sie hatte wenig Kontakt zu Menschen. Deshalb hat sie gekündigt und vor drei Jahren das Café eröffnet.\n\nDie ersten Monate waren schwierig. Manche Gäste haben nur ein paar Cent auf den Tisch gelegt. Heute bezahlen die meisten einen normalen Preis, und einige geben sogar mehr. So können auch Leute kommen, die wenig Geld haben, zum Beispiel Studenten oder ältere Menschen.\n\nDen Kuchen backt Mira Lorenz nicht selbst. Das machen drei Nachbarinnen. Sie bekommen dafür jeden Tag ein kostenloses Mittagessen. Am Sonntag ist das Café geschlossen, denn dann möchte die Chefin Zeit für ihre zwei Kinder haben. Und die Zukunft? „Viele wünschen sich ein zweites Café“, sagt sie. „Aber dann sitze ich wieder nur im Büro. Nein, eins ist genug.“"
+     }
+    ],
+    "items": [
+     {
+      "n": 0,
+      "q": "Das Café von Frau Lorenz ist in Freiburg.",
+      "a": 0
+     },
+     {
+      "n": 6,
+      "q": "Die Gäste entscheiden selbst, wie viel sie bezahlen."
+     },
+     {
+      "n": 7,
+      "q": "Frau Lorenz hat bei der Bank zu wenig verdient."
+     },
+     {
+      "n": 8,
+      "q": "Die meisten Gäste bezahlen heute nur ein paar Cent."
+     },
+     {
+      "n": 9,
+      "q": "Nachbarinnen backen die Kuchen für das Café."
+     },
+     {
+      "n": 10,
+      "q": "Frau Lorenz möchte bald noch ein Café eröffnen."
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "match",
+    "pts": 1,
+    "none": "x",
+    "rubric": "Lesen Sie die Anzeigen a–h und die Aufgaben 11–15. Welche Anzeige passt zu welcher Situation? Für eine Aufgabe gibt es keine Lösung. Wählen Sie hier den Buchstaben x.",
+    "ads": [
+     {
+      "url": "Umzug leicht gemacht",
+      "body": "Zwei starke Männer und ein großer Wagen: Wir helfen bei Ihrem Umzug, auch am Wochenende. Ab 45 Euro pro Stunde."
+     },
+     {
+      "url": "Werkstatt Rad & Tat",
+      "body": "Ihr Fahrrad ist kaputt? Wir reparieren es in 24 Stunden. Montag bis Samstag geöffnet."
+     },
+     {
+      "url": "Babysitter gesucht",
+      "body": "Familie mit zwei Kindern (3 und 5) sucht Studentin für zwei Abende pro Woche. 13 Euro pro Stunde."
+     },
+     {
+      "url": "Möbel aus zweiter Hand",
+      "body": "Tische, Stühle, Betten und Schränke, gut und günstig. Wir bringen alles kostenlos zu Ihnen."
+     },
+     {
+      "url": "Deutsch im Park",
+      "body": "Im Sommer treffen wir uns jeden Mittwoch um 18 Uhr und sprechen Deutsch. Kostenlos und ohne Anmeldung."
+     },
+     {
+      "url": "Nachhilfe",
+      "body": "Lehrer, 66, hilft Schülerinnen und Schülern in Mathematik und Englisch. Ich komme auch zu Ihnen nach Hause."
+     },
+     {
+      "url": "Ferienhaus an der Nordsee",
+      "body": "Platz für 6 Personen, 5 Minuten bis zum Strand. Hunde sind willkommen!"
+     },
+     {
+      "url": "Hotel Alpenblick",
+      "body": "Ruhige Zimmer in den Bergen, großes Frühstück, Wanderwege direkt vor der Tür. Leider keine Haustiere."
+     }
+    ],
+    "items": [
+     {
+      "n": 0,
+      "q": "Sie wollen morgen mit dem Rad zur Arbeit fahren, aber es fährt nicht mehr.",
+      "a": 1
+     },
+     {
+      "n": 11,
+      "q": "Ihr Sohn hat in der Schule Probleme in Mathematik."
+     },
+     {
+      "n": 12,
+      "q": "Sie möchten mit Ihrer Familie und Ihrem Hund ans Meer fahren."
+     },
+     {
+      "n": 13,
+      "q": "Sie haben eine neue Wohnung und brauchen billige Möbel."
+     },
+     {
+      "n": 14,
+      "q": "Ihre Freundin möchte am Freitag ins Theater. Sie sucht jemanden für ihre Kinder."
+     },
+     {
+      "n": 15,
+      "q": "Sie möchten mit anderen Leuten Deutsch sprechen, aber nichts bezahlen."
+     }
+    ]
+   }
+  ]
+ },
+ "schreiben": {
+  "min": 20,
+  "mult": 1,
+  "intro": "Schreiben: Dieser Test hat zwei Teile. Sie füllen ein Formular aus und schreiben eine E-Mail.",
+  "form": {
+   "situation": "Ihre Bekannte Elena Popescu möchte in der Stadtbibliothek einen Ausweis haben. Sie bittet Sie um Hilfe. Schreiben Sie die fünf fehlenden Informationen in das Formular.",
+   "info": "PERSONALAUSWEIS: Popescu, Elena, geboren am 14.03.1991 in Cluj\nADRESSE: Mozartstraße 27, 04107 Leipzig\n\nElena kommt aus Rumänien. Sie ist verheiratet und hat einen Sohn (7). Sie arbeitet als Köchin in einem Hotel. Elena möchte Kinderbücher für ihren Sohn und Filme ausleihen. Sie braucht den Ausweis für ein ganzes Jahr.",
+   "title": "Stadtbibliothek Leipzig",
+   "sub": "Antrag für einen Bibliotheksausweis",
+   "fields": [
+    {
+     "l": "Familienname",
+     "v": "Popescu"
+    },
+    {
+     "l": "Vorname",
+     "v": "Elena"
+    },
+    {
+     "l": "Geburtsdatum",
+     "n": 1
+    },
+    {
+     "l": "Nationalität",
+     "v": "rumänisch"
+    },
+    {
+     "l": "Familienstand",
+     "n": 2
+    },
+    {
+     "l": "Beruf",
+     "n": 3
+    },
+    {
+     "l": "Straße, Hausnummer",
+     "v": "Mozartstraße 27"
+    },
+    {
+     "l": "PLZ",
+     "n": 4
+    },
+    {
+     "l": "Wohnort",
+     "v": "Leipzig"
+    },
+    {
+     "l": "Ausweis für",
+     "n": 5,
+     "choice": [
+      "3 Monate",
+      "12 Monate"
+     ]
+    }
+   ]
+  },
+  "kind": "E-Mail",
+  "words": [
+   40,
+   40
+  ],
+  "choose": 3,
+  "situation": "Ihr Freund Jan zieht nächsten Monat in eine andere Stadt. Er hat Sie zu seiner Abschiedsparty eingeladen. Antworten Sie Jan mit einer E-Mail.",
+  "points": [
+   "etwas zum Essen mitbringen",
+   "Hilfe beim Umzug",
+   "die neue Wohnung",
+   "Besuch in der neuen Stadt"
+  ],
+  "hint": "Hier finden Sie vier Punkte. Wählen Sie drei aus. Schreiben Sie zu jedem dieser drei Punkte ein bis zwei Sätze (circa 40 Wörter). Vergessen Sie nicht den passenden Anfang und den Gruß am Schluss.",
+  "crit": [
+   [
+    "Inhaltspunkt 1",
+    [
+     3,
+     1.5,
+     0
+    ]
+   ],
+   [
+    "Inhaltspunkt 2",
+    [
+     3,
+     1.5,
+     0
+    ]
+   ],
+   [
+    "Inhaltspunkt 3",
+    [
+     3,
+     1.5,
+     0
+    ]
+   ],
+   [
+    "Kommunikative Gestaltung",
+    [
+     1,
+     0.5,
+     0
+    ]
+   ]
+  ]
+ },
+ "sprechen": {
+  "min": 15,
+  "prep": 0,
+  "pair": "Paarprüfung",
+  "intro": "Dieser Test hat drei Teile: Sie stellen sich vor. Sie führen ein Alltagsgespräch. Sie handeln mit Ihrer Partnerin etwas aus. Es gibt keine Vorbereitungszeit.",
+  "crit": [
+   [
+    "Teil 1",
+    [
+     [
+      "Vorstellen",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "v"
+      ]
+     ],
+     [
+      "Zusatzfragen",
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       "z1",
+       "z2"
+      ]
+     ]
+    ]
+   ],
+   [
+    "Teil 2",
+    [
+     [
+      "Frage 1",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "q1"
+      ]
+     ],
+     [
+      "Antwort 1",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "a1"
+      ]
+     ],
+     [
+      "Frage 2",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "q2"
+      ]
+     ],
+     [
+      "Antwort 2",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "a2"
+      ]
+     ],
+     [
+      "Frage 3",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "q3"
+      ]
+     ],
+     [
+      "Antwort 3",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "a3"
+      ]
+     ]
+    ]
+   ],
+   [
+    "Teil 3",
+    [
+     [
+      "Erfüllung der Aufgabenstellung",
+      [
+       3,
+       1.5,
+       0
+      ]
+     ],
+     [
+      "Sprachliche Realisierung",
+      [
+       3,
+       1.5,
+       0
+      ]
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   {
+    "teil": 1,
+    "head": "Sich vorstellen",
+    "keys": [
+     "Name?",
+     "Alter?",
+     "Land?",
+     "Wohnort?",
+     "Sprachen?",
+     "Beruf?",
+     "Hobby?"
+    ],
+    "say": {
+     "id": "s1-say"
+    },
+    "rec": "v",
+    "sec": 75,
+    "tip": "Stellen Sie sich vor."
+   },
+   {
+    "teil": 1,
+    "head": "Zusatzfrage",
+    "say": {
+     "id": "s1-z1"
+    },
+    "rec": "z1",
+    "sec": 25,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 1,
+    "head": "Zusatzfrage",
+    "say": {
+     "id": "s1-z2"
+    },
+    "rec": "z2",
+    "sec": 25,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 2,
+    "head": "Ein Alltagsgespräch führen",
+    "say": {
+     "id": "s2-say"
+    }
+   },
+   {
+    "teil": 2,
+    "head": "Thema: Einkaufen",
+    "card": "Wo …?",
+    "rec": "q1",
+    "sec": 15,
+    "tip": "Stellen Sie eine Frage.",
+    "after": {
+     "id": "s2-r1"
+    }
+   },
+   {
+    "teil": 2,
+    "head": "Thema: Einkaufen",
+    "say": {
+     "id": "s2-q1"
+    },
+    "rec": "a1",
+    "sec": 20,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 2,
+    "head": "Thema: Einkaufen",
+    "card": "Wie oft …?",
+    "rec": "q2",
+    "sec": 15,
+    "tip": "Stellen Sie eine Frage.",
+    "after": {
+     "id": "s2-r2"
+    }
+   },
+   {
+    "teil": 2,
+    "head": "Thema: Einkaufen",
+    "say": {
+     "id": "s2-q2"
+    },
+    "rec": "a2",
+    "sec": 20,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 2,
+    "head": "Thema: Einkaufen",
+    "card": "…?",
+    "rec": "q3",
+    "sec": 15,
+    "tip": "Stellen Sie eine freie Frage zum Thema Einkaufen.",
+    "after": {
+     "id": "s2-r3"
+    }
+   },
+   {
+    "teil": 2,
+    "head": "Thema: Einkaufen",
+    "say": {
+     "id": "s2-q3"
+    },
+    "rec": "a3",
+    "sec": 20,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 3,
+    "head": "Etwas aushandeln",
+    "say": {
+     "id": "s3-say"
+    },
+    "map": {
+     "center": "Sonntag: Was machen wir zusammen?",
+     "around": [
+      "Rad fahren",
+      "ein Schloss besichtigen",
+      "ins Schwimmbad gehen",
+      "Picknick machen",
+      "? (eigene Idee)"
+     ]
+    },
+    "pause": 20
+   },
+   {
+    "teil": 3,
+    "head": "Etwas aushandeln",
+    "map": {
+     "center": "Was? · Wann? · Warum? · Warum nicht?",
+     "around": [
+      "Rad fahren",
+      "ein Schloss besichtigen",
+      "ins Schwimmbad gehen",
+      "Picknick machen",
+      "? (eigene Idee)"
+     ]
+    },
+    "say": {
+     "id": "s3-p1"
+    },
+    "rec": "d1",
+    "sec": 30,
+    "tip": "Machen Sie einen Vorschlag und sagen Sie, warum."
+   },
+   {
+    "teil": 3,
+    "head": "Etwas aushandeln",
+    "map": {
+     "center": "Was? · Wann? · Warum? · Warum nicht?",
+     "around": [
+      "Rad fahren",
+      "ein Schloss besichtigen",
+      "ins Schwimmbad gehen",
+      "Picknick machen",
+      "? (eigene Idee)"
+     ]
+    },
+    "say": {
+     "id": "s3-p2"
+    },
+    "rec": "d2",
+    "sec": 30,
+    "tip": "Reagieren Sie auf den Vorschlag."
+   },
+   {
+    "teil": 3,
+    "head": "Etwas aushandeln",
+    "map": {
+     "center": "Was? · Wann? · Warum? · Warum nicht?",
+     "around": [
+      "Rad fahren",
+      "ein Schloss besichtigen",
+      "ins Schwimmbad gehen",
+      "Picknick machen",
+      "? (eigene Idee)"
+     ]
+    },
+    "say": {
+     "id": "s3-p3"
+    },
+    "rec": "d3",
+    "sec": 30,
+    "tip": "Reagieren Sie und einigen Sie sich."
+   },
+   {
+    "teil": 3,
+    "head": "Etwas aushandeln",
+    "map": {
+     "center": "Was? · Wann? · Warum? · Warum nicht?",
+     "around": [
+      "Rad fahren",
+      "ein Schloss besichtigen",
+      "ins Schwimmbad gehen",
+      "Picknick machen",
+      "? (eigene Idee)"
+     ]
+    },
+    "say": {
+     "id": "s3-p4"
+    },
+    "rec": "d4",
+    "sec": 25,
+    "tip": "Schlagen Sie Zeit und Ort vor.",
+    "after": {
+     "id": "s3-bye"
+    }
+   },
+   {
+    "teil": 3,
+    "head": "Ende",
+    "say": {
+     "id": "s3-end"
+    }
+   }
+  ]
+ }
+}

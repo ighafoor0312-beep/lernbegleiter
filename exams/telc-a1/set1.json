@@ -1,0 +1,925 @@
+{
+ "v": 3,
+ "org": "telc",
+ "id": "telc-a1-1",
+ "level": "A1",
+ "title": "Modelltest 1",
+ "exam": "telc Deutsch A1 (Start Deutsch 1)",
+ "order": [
+  "h",
+  "lw",
+  "s"
+ ],
+ "max": {
+  "h": 15,
+  "l": 15,
+  "w": 15,
+  "s": 15
+ },
+ "total": 60,
+ "lwmin": 45,
+ "hoeren": {
+  "min": 20,
+  "transfer": 120,
+  "introText": "Dieser Test hat drei Teile. Sie hören kurze Gespräche und Ansagen. Zu jedem Text gibt es eine Aufgabe. Lesen Sie zuerst die Aufgabe, hören Sie dann den Text dazu.",
+  "intro": {
+   "id": "h-intro"
+  },
+  "teile": [
+   {
+    "t": 1,
+    "type": "abc",
+    "pts": 1,
+    "plays": 2,
+    "read": 8,
+    "rubric": "Kreuzen Sie an: a, b oder c. Sie hören jeden Text zweimal.",
+    "say": {
+     "id": "h1-say"
+    },
+    "texts": [
+     {
+      "id": "h1-0",
+      "items": [
+       {
+        "n": 0,
+        "q": "Was möchte Herr Lang?",
+        "o": [
+         "Einen Tee.",
+         "Einen Kaffee.",
+         "Ein Glas Milch."
+        ],
+        "a": 0
+       }
+      ]
+     },
+     {
+      "id": "h1-1",
+      "items": [
+       {
+        "n": 1,
+        "q": "Wann fährt der Bus heute?",
+        "o": [
+         "Um 8.10 Uhr.",
+         "Um 8.20 Uhr.",
+         "Um 8.30 Uhr."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-2",
+      "items": [
+       {
+        "n": 2,
+        "q": "Was kostet die braune Tasche?",
+        "o": [
+         "19 Euro.",
+         "25 Euro.",
+         "29 Euro."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-3",
+      "items": [
+       {
+        "n": 3,
+        "q": "Was bringt Eva mit?",
+        "o": [
+         "Einen Kuchen.",
+         "Getränke.",
+         "Einen Salat."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-4",
+      "items": [
+       {
+        "n": 4,
+        "q": "Was ist Herr Demir von Beruf?",
+        "o": [
+         "Koch.",
+         "Lehrer.",
+         "Taxifahrer."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-5",
+      "items": [
+       {
+        "n": 5,
+        "q": "Wo ist die Post?",
+        "o": [
+         "Neben dem Bahnhof.",
+         "Gegenüber der Bank.",
+         "Hinter dem Supermarkt."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-6",
+      "items": [
+       {
+        "n": 6,
+        "q": "Wann hat Lena Geburtstag?",
+        "o": [
+         "Am 3. Mai.",
+         "Am 13. Mai.",
+         "Am 30. Mai."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "rf",
+    "labels": [
+     "Richtig (+)",
+     "Falsch (–)"
+    ],
+    "pts": 1,
+    "plays": 1,
+    "read": 8,
+    "rubric": "Kreuzen Sie an: Richtig (+) oder falsch (–)? Sie hören jeden Text einmal.",
+    "say": {
+     "id": "h2-say"
+    },
+    "texts": [
+     {
+      "id": "h2-0",
+      "items": [
+       {
+        "n": 0,
+        "q": "Die Kunden sollen zur Kasse gehen.",
+        "a": 0
+       }
+      ]
+     },
+     {
+      "id": "h2-7",
+      "items": [
+       {
+        "n": 7,
+        "q": "Der Zug nach Bremen fährt heute von Gleis 8."
+       }
+      ]
+     },
+     {
+      "id": "h2-8",
+      "items": [
+       {
+        "n": 8,
+        "q": "Herr Yilmaz soll zum Ausgang kommen."
+       }
+      ]
+     },
+     {
+      "id": "h2-9",
+      "items": [
+       {
+        "n": 9,
+        "q": "Im Bus darf man nicht essen."
+       }
+      ]
+     },
+     {
+      "id": "h2-10",
+      "items": [
+       {
+        "n": 10,
+        "q": "Das Schwimmbad ist heute bis 22 Uhr geöffnet."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "abc",
+    "pts": 1,
+    "plays": 2,
+    "read": 8,
+    "rubric": "Kreuzen Sie an: a, b oder c. Sie hören jeden Text zweimal.",
+    "say": {
+     "id": "h3-say"
+    },
+    "texts": [
+     {
+      "id": "h3-11",
+      "items": [
+       {
+        "n": 11,
+        "q": "Wo treffen sich Jana und Paul?",
+        "o": [
+         "Im Café.",
+         "Vor dem Kino.",
+         "Bei Paul zu Hause."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h3-12",
+      "items": [
+       {
+        "n": 12,
+        "q": "Wann soll Herr Novak kommen?",
+        "o": [
+         "Am Montag.",
+         "Am Dienstag.",
+         "Am Donnerstag."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h3-13",
+      "items": [
+       {
+        "n": 13,
+        "q": "Was soll Tim kaufen?",
+        "o": [
+         "Eier.",
+         "Brot.",
+         "Milch."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h3-14",
+      "items": [
+       {
+        "n": 14,
+        "q": "Welche Telefonnummer hat Frau Berg?",
+        "o": [
+         "4 78 15",
+         "4 87 15",
+         "4 78 51"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h3-15",
+      "items": [
+       {
+        "n": 15,
+        "q": "Was ist kaputt?",
+        "o": [
+         "Das Auto.",
+         "Der Computer.",
+         "Das Handy."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "id": "h-outro"
+  }
+ },
+ "lesen": {
+  "min": 25,
+  "intro": "Lesen, circa 25 Minuten: Dieser Test hat drei Teile. Sie lesen kurze Briefe, Anzeigen und Schilder. Zu jedem Text gibt es Aufgaben.",
+  "teile": [
+   {
+    "t": 1,
+    "type": "rf",
+    "labels": [
+     "Richtig (+)",
+     "Falsch (–)"
+    ],
+    "pts": 1,
+    "rubric": "Lesen Sie die beiden Texte und die Aufgaben 1–5. Kreuzen Sie an: Richtig (+) oder falsch (–)?",
+    "docs": [
+     {
+      "kind": "letter",
+      "body": "Liebe Nina,\n\nich bin gut in Salzburg angekommen. Die Stadt ist sehr schön, aber das Wetter ist schlecht: Es regnet jeden Tag. Mein Hotel ist klein und liegt direkt am Fluss. Am Vormittag lerne ich in der Sprachschule Deutsch und am Nachmittag besuche ich Museen. Am Sonntag fahre ich nach Hause. Kannst du mich um 17 Uhr am Bahnhof abholen?\n\nLiebe Grüße\nMarta"
+     },
+     {
+      "kind": "letter",
+      "body": "Sehr geehrter Herr Haddad,\n\nvielen Dank für Ihre E-Mail. Die Wohnung in der Lindenstraße ist noch frei. Sie hat zwei Zimmer, eine Küche und ein Bad, aber keinen Balkon. Sie kostet 620 Euro im Monat. Möchten Sie die Wohnung sehen? Ich habe am Mittwoch um 18 Uhr Zeit. Bitte rufen Sie mich morgen an. Ich bin von 8 bis 12 Uhr im Büro.\n\nMit freundlichen Grüßen\nKarin Vogt"
+     }
+    ],
+    "items": [
+     {
+      "n": 0,
+      "q": "Marta ist in Salzburg.",
+      "a": 0,
+      "doc": 0
+     },
+     {
+      "n": 1,
+      "q": "In Salzburg ist das Wetter gut.",
+      "doc": 0
+     },
+     {
+      "n": 2,
+      "q": "Marta macht einen Deutschkurs.",
+      "doc": 0
+     },
+     {
+      "n": 3,
+      "q": "Herr Haddad sucht eine Wohnung.",
+      "doc": 1
+     },
+     {
+      "n": 4,
+      "q": "Die Wohnung hat einen Balkon.",
+      "doc": 1
+     },
+     {
+      "n": 5,
+      "q": "Herr Haddad soll am Mittwoch anrufen.",
+      "doc": 1
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "two",
+    "pts": 1,
+    "rubric": "Lesen Sie die Texte und die Aufgaben 6–10. Welche Anzeige ist interessant für Sie? Kreuzen Sie an: a oder b.",
+    "items": [
+     {
+      "n": 0,
+      "q": "Sie möchten am Wochenende wandern und suchen eine Gruppe.",
+      "two": [
+       [
+        "Wandern am Sonntag",
+        "Wir treffen uns jeden Sonntag um 9 Uhr am Bahnhof. Neue Leute sind willkommen!"
+       ],
+       [
+        "Alles für den Berg",
+        "Schuhe, Rucksäcke und Jacken. Diese Woche 20 % billiger!"
+       ]
+      ],
+      "a": 0
+     },
+     {
+      "n": 6,
+      "q": "Sie möchten ein Fahrrad kaufen, aber Sie haben nicht viel Geld.",
+      "two": [
+       [
+        "Rad-Station am Bahnhof",
+        "Fahrräder mieten: ein Tag 12 Euro, eine Woche 50 Euro."
+       ],
+       [
+        "Radmarkt Nord",
+        "Gebrauchte Fahrräder ab 40 Euro. Jeden Samstag von 9 bis 14 Uhr."
+       ]
+      ]
+     },
+     {
+      "n": 7,
+      "q": "Ihre Tochter ist sechs Jahre alt und möchte schwimmen lernen.",
+      "two": [
+       [
+        "Stadtbad",
+        "Schwimmkurse für Kinder ab 5 Jahren. Montag und Mittwoch um 15 Uhr."
+       ],
+       [
+        "Sportbad West",
+        "Schwimmen macht fit! Kurse für Erwachsene, jeden Abend ab 19 Uhr."
+       ]
+      ]
+     },
+     {
+      "n": 8,
+      "q": "Sie suchen Arbeit. Sie haben nur am Abend Zeit.",
+      "two": [
+       [
+        "Café Morgenrot",
+        "Wir suchen eine Kellnerin oder einen Kellner. Montag bis Freitag von 6 bis 11 Uhr."
+       ],
+       [
+        "Restaurant Olive",
+        "Wir suchen Hilfe für die Küche. Täglich von 18 bis 22 Uhr."
+       ]
+      ]
+     },
+     {
+      "n": 9,
+      "q": "Sie möchten heute mit dem Zug nach Berlin fahren. Wann fahren die Züge?",
+      "two": [
+       [
+        "Berlin für Touristen",
+        "Stadtpläne, Museen, Hotels und Restaurants."
+       ],
+       [
+        "Reise-Info",
+        "Fahrpläne und Fahrkarten für alle Züge in Deutschland."
+       ]
+      ]
+     },
+     {
+      "n": 10,
+      "q": "Ihre Freundin wohnt in einer anderen Stadt. Sie möchten ihr Blumen schicken.",
+      "two": [
+       [
+        "Blumen Rosa",
+        "Heute bestellen, morgen da! Wir bringen Ihre Blumen in jede Stadt in Deutschland."
+       ],
+       [
+        "Gärtnerei Grün",
+        "Blumen und Pflanzen für Ihren Garten. Nur bei uns im Geschäft, Montag bis Samstag."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "rf",
+    "labels": [
+     "Richtig (+)",
+     "Falsch (–)"
+    ],
+    "pts": 1,
+    "rubric": "Lesen Sie die Texte und die Aufgaben 11–15. Kreuzen Sie an: Richtig (+) oder falsch (–)?",
+    "docs": [
+     {
+      "kind": "sign",
+      "where": "An der Tür der Sprachschule",
+      "body": "Das Büro ist im August geschlossen.\nAb 1. September sind wir wieder für Sie da!"
+     },
+     {
+      "kind": "sign",
+      "where": "Im Supermarkt",
+      "body": "Nur heute im Angebot:\nÄpfel aus der Region, 1 kg nur 1,49 €"
+     },
+     {
+      "kind": "sign",
+      "where": "In der Arztpraxis",
+      "body": "WARTEZIMMER\nBitte telefonieren Sie nur draußen!"
+     },
+     {
+      "kind": "sign",
+      "where": "Im Haus am Aufzug",
+      "body": "Aufzug kaputt!\nBitte nehmen Sie heute die Treppe.\nReparatur: morgen ab 8 Uhr"
+     },
+     {
+      "kind": "sign",
+      "where": "An der Bushaltestelle",
+      "body": "Linie 4: am Wochenende kein Verkehr.\nBitte nehmen Sie die Linie 7."
+     },
+     {
+      "kind": "sign",
+      "where": "Im Museum",
+      "body": "EINTRITT\nErwachsene 8 €\nKinder bis 12 Jahre frei\nMontag geschlossen"
+     }
+    ],
+    "items": [
+     {
+      "n": 0,
+      "q": "Im September ist das Büro wieder geöffnet.",
+      "a": 0,
+      "doc": 0
+     },
+     {
+      "n": 11,
+      "q": "Die Äpfel sind auch morgen im Angebot.",
+      "doc": 1
+     },
+     {
+      "n": 12,
+      "q": "Im Wartezimmer darf man telefonieren.",
+      "doc": 2
+     },
+     {
+      "n": 13,
+      "q": "Heute kann man nicht mit dem Aufzug fahren.",
+      "doc": 3
+     },
+     {
+      "n": 14,
+      "q": "Am Sonntag kann man mit der Linie 7 fahren.",
+      "doc": 4
+     },
+     {
+      "n": 15,
+      "q": "Ein Kind mit zehn Jahren bezahlt nichts.",
+      "doc": 5
+     }
+    ]
+   }
+  ]
+ },
+ "schreiben": {
+  "min": 20,
+  "mult": 1,
+  "intro": "Schreiben, circa 20 Minuten: Dieser Test hat zwei Teile. Sie füllen ein Formular aus und schreiben eine kurze Mitteilung.",
+  "form": {
+   "situation": "Ihre Freundin Leyla Aydin möchte einen Computerkurs machen. Sie arbeitet zum ersten Mal mit einem Computer. Schreiben Sie die fünf fehlenden Informationen in das Formular.",
+   "info": "Leyla kommt aus der Türkei und ist 26 Jahre alt. Sie wohnt in Köln, in der Rosenstraße 8. Am Tag arbeitet sie. Sie hat kein Bargeld und bezahlt den Kurs mit der Bankkarte.",
+   "title": "Volkshochschule",
+   "sub": "Anmeldung Computerkurs",
+   "fields": [
+    {
+     "l": "Familienname",
+     "v": "Aydin"
+    },
+    {
+     "l": "Vorname",
+     "v": "Leyla"
+    },
+    {
+     "l": "Alter",
+     "n": 1
+    },
+    {
+     "l": "Heimatland",
+     "n": 2
+    },
+    {
+     "l": "Straße, Hausnummer",
+     "v": "Rosenstraße 8"
+    },
+    {
+     "l": "PLZ",
+     "v": "50667"
+    },
+    {
+     "l": "Wohnort",
+     "n": 3
+    },
+    {
+     "l": "Kurs für",
+     "n": 4,
+     "choice": [
+      "Anfänger",
+      "Fortgeschrittene"
+     ]
+    },
+    {
+     "l": "Kurszeit",
+     "v": "am Abend"
+    },
+    {
+     "l": "Zahlung",
+     "n": 5,
+     "choice": [
+      "bar",
+      "mit Karte"
+     ]
+    }
+   ]
+  },
+  "kind": "E-Mail",
+  "words": [
+   30,
+   30
+  ],
+  "situation": "Schreiben Sie an Ihre Freundin Katrin:",
+  "points": [
+   "Sie haben eine neue Wohnung.",
+   "Laden Sie Katrin am Samstag ein.",
+   "Katrin soll etwas mitbringen. Was?"
+  ],
+  "hint": "Schreiben Sie zu jedem Punkt ein bis zwei Sätze (circa 30 Wörter). Vergessen Sie nicht den passenden Anfang und den Gruß am Schluss.",
+  "crit": [
+   [
+    "Inhaltspunkt 1",
+    [
+     3,
+     1.5,
+     0
+    ]
+   ],
+   [
+    "Inhaltspunkt 2",
+    [
+     3,
+     1.5,
+     0
+    ]
+   ],
+   [
+    "Inhaltspunkt 3",
+    [
+     3,
+     1.5,
+     0
+    ]
+   ],
+   [
+    "Kommunikative Gestaltung",
+    [
+     1,
+     0.5,
+     0
+    ]
+   ]
+  ]
+ },
+ "sprechen": {
+  "min": 15,
+  "prep": 0,
+  "pair": "Gruppen- oder Paarprüfung",
+  "intro": "Dieser Test hat drei Teile: Sie stellen sich vor. Sie bitten um Informationen und geben Informationen. Sie formulieren Bitten und reagieren darauf.",
+  "crit": [
+   [
+    "Teil 1",
+    [
+     [
+      "Sich vorstellen",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "v"
+      ]
+     ],
+     [
+      "Buchstabieren",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "b"
+      ]
+     ],
+     [
+      "Zahlen",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "z"
+      ]
+     ]
+    ]
+   ],
+   [
+    "Teil 2",
+    [
+     [
+      "Frage 1",
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       "q1"
+      ]
+     ],
+     [
+      "Antwort 1",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "a1"
+      ]
+     ],
+     [
+      "Frage 2",
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       "q2"
+      ]
+     ],
+     [
+      "Antwort 2",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "a2"
+      ]
+     ]
+    ]
+   ],
+   [
+    "Teil 3",
+    [
+     [
+      "Bitte 1",
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       "b1"
+      ]
+     ],
+     [
+      "Reaktion 1",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "r1"
+      ]
+     ],
+     [
+      "Bitte 2",
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       "b2"
+      ]
+     ],
+     [
+      "Reaktion 2",
+      [
+       1,
+       0.5,
+       0
+      ],
+      [
+       "r2"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   {
+    "teil": 1,
+    "head": "Sich vorstellen",
+    "keys": [
+     "Name?",
+     "Alter?",
+     "Land?",
+     "Wohnort?",
+     "Sprachen?",
+     "Beruf?",
+     "Hobby?"
+    ],
+    "say": {
+     "id": "s1-say"
+    },
+    "rec": "v",
+    "sec": 60,
+    "tip": "Stellen Sie sich vor."
+   },
+   {
+    "teil": 1,
+    "head": "Buchstabieren",
+    "say": {
+     "id": "s1-b"
+    },
+    "rec": "b",
+    "sec": 25,
+    "tip": "Buchstabieren Sie."
+   },
+   {
+    "teil": 1,
+    "head": "Zahlen",
+    "say": {
+     "id": "s1-z"
+    },
+    "rec": "z",
+    "sec": 20,
+    "tip": "Sagen Sie die Nummer."
+   },
+   {
+    "teil": 2,
+    "head": "Um Informationen bitten und Informationen geben",
+    "say": {
+     "id": "s2-say"
+    }
+   },
+   {
+    "teil": 2,
+    "head": "Thema: Essen und Trinken",
+    "card": "Frühstück",
+    "rec": "q1",
+    "sec": 15,
+    "tip": "Stellen Sie eine Frage.",
+    "after": {
+     "id": "s2-r1"
+    }
+   },
+   {
+    "teil": 2,
+    "head": "Thema: Essen und Trinken",
+    "say": {
+     "id": "s2-q1"
+    },
+    "rec": "a1",
+    "sec": 15,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 2,
+    "head": "Thema: Arbeit",
+    "card": "Kollegen",
+    "say": {
+     "id": "s2-t2"
+    },
+    "rec": "q2",
+    "sec": 15,
+    "tip": "Stellen Sie eine Frage.",
+    "after": {
+     "id": "s2-r2"
+    }
+   },
+   {
+    "teil": 2,
+    "head": "Thema: Arbeit",
+    "say": {
+     "id": "s2-q2"
+    },
+    "rec": "a2",
+    "sec": 15,
+    "tip": "Antworten Sie."
+   },
+   {
+    "teil": 3,
+    "head": "Bitten formulieren und darauf reagieren",
+    "say": {
+     "id": "s3-say"
+    }
+   },
+   {
+    "teil": 3,
+    "head": "Ihre Bitte",
+    "emo": [
+     "🪑",
+     "Stuhl"
+    ],
+    "rec": "b1",
+    "sec": 15,
+    "tip": "Formulieren Sie eine Bitte.",
+    "after": {
+     "id": "s3-r1"
+    }
+   },
+   {
+    "teil": 3,
+    "head": "Die Bitte Ihrer Partnerin",
+    "say": {
+     "id": "s3-q1"
+    },
+    "rec": "r1",
+    "sec": 12,
+    "tip": "Reagieren Sie auf die Bitte."
+   },
+   {
+    "teil": 3,
+    "head": "Ihre Bitte",
+    "emo": [
+     "☂️",
+     "Regenschirm"
+    ],
+    "rec": "b2",
+    "sec": 15,
+    "tip": "Formulieren Sie eine Bitte.",
+    "after": {
+     "id": "s3-r2"
+    }
+   },
+   {
+    "teil": 3,
+    "head": "Die Bitte Ihrer Partnerin",
+    "say": {
+     "id": "s3-q2"
+    },
+    "rec": "r2",
+    "sec": 12,
+    "tip": "Reagieren Sie auf die Bitte."
+   },
+   {
+    "teil": 3,
+    "head": "Ende",
+    "say": {
+     "id": "s3-end"
+    }
+   }
+  ]
+ }
+}
