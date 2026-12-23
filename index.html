@@ -459,7 +459,7 @@ details.tools{margin:26px 0 8px}details.tools>summary{cursor:pointer;font-size:1
 <footer><div class="wrap" style="padding-block:22px"><span id="foot"></span></div></footer>
 <div class="toast" id="toast"></div>
 <script>window.NW={ch:{},add(d){this.ch[d.n]=d}};</script>
-<script src="books.js?v=5addcbba35"></script>
+<script src="books.js?v=0c8e654204"></script>
 <script>(function(){var q=new URLSearchParams(location.search).get('b'),id=q;try{id=q||localStorage.getItem('lb-book')}catch(e){}
 var b=NW.books.find(function(x){return x.id===id});if(!b){NW.pick=true;b=NW.books.find(function(x){return x.def})||NW.books[0]}
 else{try{localStorage.setItem('lb-book',b.id)}catch(e){}}
@@ -1866,7 +1866,7 @@ let ld=0;const L0=NW.list;if(!L0.length){$('#ldmsg').textContent='No lessons fou
 L0.forEach(m=>{const s=document.createElement('script');s.src=`${B.dir}data/k${m.n}.js?v=${NW.ver||''}`;s.async=false;s.onload=s.onerror=()=>{ld++;$('#ldbar').style.width=(ld/L0.length*100)+'%';$('#ldmsg').textContent=`Loading lesson ${ld} of ${L0.length}…`;if(ld===L0.length){NW.list=NW.list.filter(x=>NW.ch[x.n]);boot()}};document.body.append(s)});
 try{speechSynthesis.getVoices()}catch(e){}
 /* keep Latin (German/English) runs inside Dari text in their own left-to-right box */
-const LAT=/[A-Za-zÀ-ÖØ-öø-ÿß0-9](?:[A-Za-zÀ-ÖØ-öø-ÿß0-9.\-–/+'’…*|→=]|\s(?=[A-Za-zÀ-ÖØ-öø-ÿß0-9→=]))*/g;
+const LAT=/[A-Za-zÀ-ÖØ-öø-ÿß0-9](?:[A-Za-zÀ-ÖØ-öø-ÿß0-9.\-–/+'’…*|→=]|,(?=\s[A-Za-zÀ-ÖØ-öø-ÿß…])|\s(?=[A-Za-zÀ-ÖØ-öø-ÿß0-9→=…]))*/g;
 function bidi(){$$('.fa:not([data-bd])').forEach(el=>{el.dataset.bd=1;const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);const ns=[];while(w.nextNode())ns.push(w.currentNode);
  ns.forEach(t=>{if(t.parentNode.closest('.lt'))return;const d=t.data;LAT.lastIndex=0;if(!LAT.test(d))return;LAT.lastIndex=0;const f=document.createDocumentFragment();let last=0,m;
   while((m=LAT.exec(d))){if(m.index>last)f.append(d.slice(last,m.index));const sp=document.createElement('span');sp.className='lt';sp.dir='ltr';sp.textContent=m[0];f.append(sp);last=m.index+m[0].length}
