@@ -459,7 +459,7 @@ details.tools{margin:26px 0 8px}details.tools>summary{cursor:pointer;font-size:1
 <footer><div class="wrap" style="padding-block:22px"><span id="foot"></span></div></footer>
 <div class="toast" id="toast"></div>
 <script>window.NW={ch:{},add(d){this.ch[d.n]=d}};</script>
-<script src="books.js?v=0c8e654204"></script>
+<script src="books.js?v=9970529aba"></script>
 <script>(function(){var q=new URLSearchParams(location.search).get('b'),id=q;try{id=q||localStorage.getItem('lb-book')}catch(e){}
 var b=NW.books.find(function(x){return x.id===id});if(!b){NW.pick=true;b=NW.books.find(function(x){return x.def})||NW.books[0]}
 else{try{localStorage.setItem('lb-book',b.id)}catch(e){}}
@@ -753,7 +753,7 @@ function vGram(el){const c=CH(S.ch);let gi=0;S.gv=S.gv||{};if(!S.gv[c.n]){S.gv[c
   return `<div class="card" id="g-${esc(g.id)}" data-gtag="${esc(g.tag)}" style="scroll-margin-top:120px"><div class="row" style="justify-content:space-between"><h3 style="font-size:24px">${esc(g.title)}</h3><span class="pill">${esc(TAGN[g.tag]||g.tag)}${acc(g.tag)!=null?` · ${Math.round(acc(g.tag)*100)}% correct`:''}</span></div>
   <div class="gcols"><div>${S.lang!=='fa'?`<p>${esc(g.en)}</p>`:''}${S.lang!=='en'?`<span class="fa fabox">${esc(g.fa)}</span>`:''}
    ${t?`<div class="scroll" style="margin-top:12px"><table><tr>${t.head.map(h=>`<th>${esc(h)}</th>`).join('')}</tr>${t.rows.map(r=>`<tr>${r.map(x=>`<td>${mark(x)}</td>`).join('')}</tr>`).join('')}</table></div>`:''}
-   <p style="margin-top:12px"><b>Tip:</b> ${S.lang!=='fa'?esc(g.tip):''} ${S.lang!=='en'?`<span class="fa">${esc(g.tipFa)}</span>`:''}</p>
+   <p style="margin-top:12px"><b>Tip:</b> ${S.lang!=='fa'?esc(g.tip):''} ${S.lang!=='en'?`<span class="fa" style="display:block">${esc(g.tipFa)}</span>`:''}</p>
    ${n?`<button class="btn sea" data-gt="${g.tag}">Practise: ${n} exercise${n>1?'s':''}</button>`:''}</div>
    <div class="exs">${exs}</div></div></div>`}).join('')}
  <div class="card"><h3 style="font-size:24px">Redemittel</h3><p class="mute">Useful phrases for speaking and writing in this lesson.</p><div class="rm">${c.redemittel.map(r=>`<div><b>${esc(r.t)}</b><ul>${r.items.map(i=>`<li>${esc(i)} <button class="ic" style="width:36px;height:36px;display:inline-grid;vertical-align:middle" data-au="t|0|0" data-t="${esc(i.replace(/…/g,''))}" aria-label="Play">${SPK}</button></li>`).join('')}</ul></div>`).join('')}</div></div>
