@@ -3,7 +3,7 @@
 // Lessons (…/data/*.js?v=<hash>) and fonts never change under the same address: saved copy first ("lb-data", filled by the app).
 // Everything else (exam pages, teacher, exam sets …): network first, but a slow network falls back to the saved copy after 4 s.
 // Audio is only cached when the learner saves it in Einstellungen › Offline (mobile data!); then it is served from the cache.
-const V = "46b0120151";
+const V = "5bbd501668";
 const SHELL = "lb-shell-" + V, EXT = "lb-ext", DATA = "lb-data";
 const PRE = ["index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/logo-192.png", "icons/favicon.png", "vendor/qrcode.js"];
 self.addEventListener("install", e => e.waitUntil(caches.open(SHELL).then(c => c.addAll(PRE.map(u => new Request(u, { cache: "no-cache" })))).then(() => self.skipWaiting())));
