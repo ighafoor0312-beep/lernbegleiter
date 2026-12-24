@@ -1,0 +1,4 @@
+The fonts in this folder (Alex Brush, DM Mono, Instrument Sans, Instrument Serif, Inter, Jura, Montserrat, Outfit, Vazirmatn)
+are the unmodified web font files served by Google Fonts. They are licensed under the SIL Open Font License, Version 1.1:
+https://openfontlicense.org
+Copyright of each font: its project authors, see https://fonts.google.com

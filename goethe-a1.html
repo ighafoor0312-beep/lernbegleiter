@@ -6,7 +6,7 @@
 <title>Modelltest A1 · Format Goethe-Zertifikat A1: Start Deutsch 1</title>
 <link rel="icon" href="icons/favicon.png">
 <meta name="theme-color" content="#2b2f33">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Alex+Brush&family=Jura:wght@500;600&family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;600&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 :root{color-scheme:light;--ink:#111;--mute:#555;--line:#bdbdbd;--bar:#2b2f33;--bar2:#5c636a;--pap:#fff;--bg:#e7e9eb;--hi:#0e5f78;--ok:#1f7a3a;--bad:#b3261e;--sel:#fff3c4}
 *{box-sizing:border-box}
@@ -170,7 +170,8 @@ table.res th{background:#eceff1}
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const FAST=/[?&]fast=1/.test(location.search);           // tests: no audio, no microphone, short pauses
-const SETID='goethe-a1-1', SET='exams/goethe-a1/set1', KEY='lb-goethe-a1';
+// Two sets on one page: ?s=2 is Modelltest 2, with its own audio folder and its own saved state (set 1 keeps the old key).
+const N=/[?&]s=2(&|$)/.test(location.search)?2:1, SETID='goethe-a1-'+N, SET='exams/goethe-a1/set'+N, AUD='exams/goethe-a1/audio'+(N>1?'-'+N:''), KEY='lb-goethe-a1'+(N>1?'-'+N:'');
 const API='https://lernbegleiter-certs.ighafoor0312.workers.dev';
 let D=null, ST=null, timer=null, abort=false;
 const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}};
@@ -191,7 +192,7 @@ function saveAttempt(a){ST.att=(ST.att||[]).concat(a).slice(-20);save();
 /* ---------- audio ---------- */
 const au=$('#au');
 function play(id){if(FAST||abort)return wait(20);return new Promise(res=>{let done=false;const fin=()=>{if(done)return;done=true;au.onended=au.onerror=null;res()};
- au.onended=fin;au.onerror=()=>setTimeout(fin,800);au.src=`exams/goethe-a1/audio/${id}.mp3`;au.play().catch(()=>setTimeout(fin,800))})}
+ au.onended=fin;au.onerror=()=>setTimeout(fin,800);au.src=`${AUD}/${id}.mp3`;au.play().catch(()=>setTimeout(fin,800))})}
 function stopAudio(){abort=true;try{au.pause()}catch(e){}}
 
 /* ---------- timer ---------- */
@@ -223,7 +224,7 @@ function home(){stopAudio();stopTimer();$('#tinfo').textContent='';
  const d=ST.done,nm=fullName(ST.name);
  const part=(k,title,info,can)=>`<div class="part"><div class="st"><h3>${title}</h3><div class="note">${info}</div><div>${d[k]?'<b>✓ erledigt</b>':'noch nicht gemacht'}</div></div>${d[k]?'':`<button class="btn" data-go="${k==='h'?'hoeren':k==='l'?'lesen':'sprechen'}" ${can?'':'disabled'}>Beginnen</button>`}</div>`;
  $('#app').innerHTML=`<div class="sheet cover"><span class="k">Start Deutsch 1</span><span class="k2">${esc(D.title)}</span>
- <h1>Modelltest A1</h1><p>im Format <b>Goethe-Zertifikat A1: Start Deutsch 1</b></p>
+ <h1>Modelltest A1</h1><p id="sets">${[1,2].map(n=>n===N?`<b aria-current="page">Modelltest ${n}</b>`:`<a href="goethe-a1.html${n>1?'?s='+n:''}">Modelltest ${n}</a>`).join(' · ')}</p><p>im Format <b>Goethe-Zertifikat A1: Start Deutsch 1</b></p>
  <div class="nmbox"><label for="nm">Vor- und Nachname (so steht er auf dem Zertifikat)</label>
   <input id="nm" type="text" autocomplete="name" value="${esc(ST.name||'')}" placeholder="z. B. Sara Ahmadi" ${d.h?'readonly':''}><div class="note" id="nmmsg">${nm?'':'Bitte geben Sie Ihren vollständigen Namen ein.'}</div></div>
  ${d.s?'':aiBox()}
@@ -235,7 +236,7 @@ function home(){stopAudio();stopTimer();$('#tinfo').textContent='';
  ${d.s&&!ST.res?'<div class="warn">Die Prüfung ist fertig, aber noch nicht bewertet. <button class="btn" data-go="abgabe">Jetzt bewerten lassen</button></div>':''}
  <p class="note" style="margin-top:14px">Die Teile kommen nacheinander, wie in der Prüfung. Die Bewertung macht die App automatisch: Hören, Lesen und das Formular mit dem Lösungsschlüssel, Schreiben und Sprechen mit KI nach den offiziellen Kriterien. Ab 60 von 100 Punkten bekommen Sie ein Zertifikat.</p>
  <div style="margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">${d.h?'<button class="btn ghost" id="reset">Neu beginnen</button>':''}</div>
- ${hist().length?`<h3 style="text-align:left;margin-top:22px">Frühere Versuche</h3><table class="res">${hist().slice(-5).reverse().map(a=>`<tr><td>${esc(a.d)}</td><td>${a.p} Punkte</td><td>${PRAED(a.p)}</td><td>${a.cert?`<a href="verify.html?id=${encodeURIComponent(a.cert)}" target="_blank" rel="noopener">Zertifikat</a>`:''}</td></tr>`).join('')}</table>`:''}
+ ${hist().length?`<h3 style="text-align:left;margin-top:22px">Frühere Versuche</h3><table class="res">${hist().slice(-5).reverse().map(a=>`<tr><td>${esc(a.d)}</td><td>Modelltest ${a.t===2?2:1}</td><td>${a.p} Punkte</td><td>${PRAED(a.p)}</td><td>${a.cert?`<a href="verify.html?id=${encodeURIComponent(a.cert)}" target="_blank" rel="noopener">Zertifikat</a>`:''}</td></tr>`).join('')}</table>`:''}
  <p class="note" style="margin-top:22px">Inoffizieller Übungstest. Aufbau, Zeiten und Bewertung wie in der Prüfung (Durchführungsbestimmungen, Stand 1. September 2025). Die Texte und Aufgaben sind neu geschrieben. Kein Angebot des Goethe-Instituts. Offizielle Übungsmaterialien: <a href="https://www.goethe.de/de/spr/prf/ueb/pa1.html" target="_blank" rel="noopener">goethe.de</a></p></div>`;
  bindGo();
  const ni=$('#nm');ni.oninput=()=>{ST.name=ni.value;save();const ok=fullName(ni.value);$('#nmmsg').textContent=ok?'':'Bitte geben Sie Ihren vollständigen Namen ein.';const b=$('[data-go="hoeren"]');if(b)b.disabled=!(ok&&ST.ai)};
@@ -391,7 +392,7 @@ async function abgabe(){if(!ST.ai)return askAi();$('#tinfo').textContent='Bewert
  try{const r=await fetch(API+'/exam/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));clearInterval(iv);
   if(!r.ok)throw new Error(j.message||j.error||('Fehler '+r.status));
   ST.res=j;delete ST.lt;save();recs={};
-  saveAttempt({d:j.date,at:Date.now(),p:j.scores.total,h:j.scores.h,l:j.scores.l,w:j.scores.w,s:j.scores.s,cert:j.cert?j.cert.id:null});
+  saveAttempt({t:N,d:j.date,at:Date.now(),p:j.scores.total,h:j.scores.h,l:j.scores.l,w:j.scores.w,s:j.scores.s,cert:j.cert?j.cert.id:null});
   go('ergebnis')}
  catch(e){clearInterval(iv);$('#bmsg').innerHTML=`<div class="warn"><b>Die Bewertung hat nicht geklappt.</b> ${esc(e.message&&!/fetch/i.test(e.message)?e.message:'Keine Verbindung zum Server. Prüfen Sie Ihre Internetverbindung.')}</div>
   ${lost?'<p class="note">Hinweis: Die Seite wurde neu geladen, deshalb sind die Sprechen-Aufnahmen nicht mehr da. Sie können den Teil Sprechen wiederholen oder ohne Aufnahmen bewerten lassen (0 Punkte im Teil Sprechen).</p>':''}

@@ -1,0 +1,902 @@
+{
+ "id": "goethe-a1-2",
+ "title": "Modelltest 2",
+ "voices": {
+  "F1": "de-DE-KatjaNeural",
+  "M1": "de-DE-ConradNeural",
+  "F2": "de-DE-AmalaNeural",
+  "M2": "de-DE-KillianNeural",
+  "A": "de-DE-SeraphinaMultilingualNeural",
+  "X": "de-DE-FlorianMultilingualNeural"
+ },
+ "hoeren": {
+  "intro": {
+   "id": "h-intro",
+   "s": [
+    [
+     "X",
+     "Start Deutsch 1. Modelltest 2. Hören. Dieser Test hat drei Teile. Sie hören kurze Gespräche und Ansagen. Zu jedem Text gibt es eine Aufgabe. Lesen Sie zuerst die Aufgabe, hören Sie dann den Text dazu. Kreuzen Sie die richtige Lösung an."
+    ]
+   ]
+  },
+  "teile": [
+   {
+    "t": 1,
+    "rubric": "Was ist richtig? Kreuzen Sie an: a, b oder c. Sie hören jeden Text zweimal.",
+    "plays": 2,
+    "type": "abc",
+    "say": {
+     "id": "h1-say",
+     "s": [
+      [
+       "X",
+       "Teil eins. Was ist richtig? Kreuzen Sie an: a, b oder c. Sie hören jeden Text zweimal. Hören Sie zuerst ein Beispiel."
+      ]
+     ]
+    },
+    "items": [
+     {
+      "n": 0,
+      "q": "Was trinkt der Mann?",
+      "o": [
+       "Kaffee.",
+       "Tee.",
+       "Wasser."
+      ],
+      "a": 2,
+      "id": "h1-0",
+      "s": [
+       [
+        "F1",
+        "Möchten Sie einen Kaffee oder einen Tee?"
+       ],
+       [
+        "M1",
+        "Nein, danke. Kaffee hatte ich heute schon. Haben Sie vielleicht ein Glas Wasser?"
+       ],
+       [
+        "F1",
+        "Ja, natürlich. Bitte schön."
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "q": "Wo wohnt Karim jetzt?",
+      "o": [
+       "In Bonn.",
+       "In Berlin.",
+       "In Dresden."
+      ],
+      "id": "h1-1",
+      "s": [
+       [
+        "F2",
+        "Karim, wohnst du noch in Bonn?"
+       ],
+       [
+        "M2",
+        "Nein, seit März wohne ich in Dresden. Ich arbeite jetzt dort."
+       ],
+       [
+        "F2",
+        "Und deine Schwester?"
+       ],
+       [
+        "M2",
+        "Die wohnt in Berlin."
+       ]
+      ]
+     },
+     {
+      "n": 2,
+      "q": "Was kostet der Pullover?",
+      "o": [
+       "19,90 €",
+       "29,90 €",
+       "39,90 €"
+      ],
+      "id": "h1-2",
+      "s": [
+       [
+        "M1",
+        "Entschuldigung, kostet dieser Pullover neununddreißig Euro neunzig?"
+       ],
+       [
+        "F1",
+        "Nein, das ist der alte Preis. Der Pullover kostet jetzt nur noch neunzehn Euro neunzig."
+       ],
+       [
+        "M1",
+        "Super! Und die Hose hier?"
+       ],
+       [
+        "F1",
+        "Die Hose kostet neunundzwanzig Euro neunzig."
+       ]
+      ]
+     },
+     {
+      "n": 3,
+      "q": "Was isst Frau Kraus heute Mittag?",
+      "o": [
+       "Suppe.",
+       "Fisch.",
+       "Nudeln."
+      ],
+      "id": "h1-3",
+      "s": [
+       [
+        "M2",
+        "Frau Kraus, was möchten Sie essen? Die Suppe?"
+       ],
+       [
+        "F2",
+        "Nein, Suppe esse ich lieber am Abend. Gibt es heute auch Fisch?"
+       ],
+       [
+        "M2",
+        "Ja, Fisch mit Kartoffeln. Oder Nudeln mit Tomaten."
+       ],
+       [
+        "F2",
+        "Dann nehme ich den Fisch, bitte."
+       ]
+      ]
+     },
+     {
+      "n": 4,
+      "q": "Was sucht die Frau?",
+      "o": [
+       "Ihre Brille.",
+       "Ihre Tasche.",
+       "Ihre Schlüssel."
+      ],
+      "id": "h1-4",
+      "s": [
+       [
+        "M1",
+        "Was suchst du denn? Deine Brille?"
+       ],
+       [
+        "F1",
+        "Nein, die Brille habe ich hier. Aber meine Schlüssel sind weg!"
+       ],
+       [
+        "M1",
+        "Sind sie vielleicht in deiner Tasche?"
+       ],
+       [
+        "F1",
+        "Nein, in der Tasche sind sie auch nicht."
+       ]
+      ]
+     },
+     {
+      "n": 5,
+      "q": "Wie alt ist der Sohn von Mia?",
+      "o": [
+       "Fünf Jahre.",
+       "Sechs Jahre.",
+       "Sieben Jahre."
+      ],
+      "id": "h1-5",
+      "s": [
+       [
+        "M2",
+        "Mia, geht dein Sohn schon in die Schule?"
+       ],
+       [
+        "F2",
+        "Nein, noch nicht. Er ist erst fünf. Im August wird er sechs, dann geht er in die Schule."
+       ],
+       [
+        "M2",
+        "Ach so. Meine Tochter ist sieben. Sie geht gern in die Schule."
+       ]
+      ]
+     },
+     {
+      "n": 6,
+      "q": "Welche Zimmernummer hat Herr Voss?",
+      "o": [
+       "112",
+       "211",
+       "212"
+      ],
+      "id": "h1-6",
+      "s": [
+       [
+        "M1",
+        "Guten Abend. Mein Name ist Voss. Ich habe ein Zimmer reserviert."
+       ],
+       [
+        "F1",
+        "Guten Abend, Herr Voss. Sie haben Zimmer zweihundertelf."
+       ],
+       [
+        "M1",
+        "Zweihundertzwölf?"
+       ],
+       [
+        "F1",
+        "Nein, zweihundertelf. Im zweiten Stock. Hier ist Ihr Schlüssel."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "rubric": "Kreuzen Sie an: Richtig oder Falsch. Sie hören jeden Text einmal.",
+    "plays": 1,
+    "type": "rf",
+    "say": {
+     "id": "h2-say",
+     "s": [
+      [
+       "X",
+       "Teil zwei. Kreuzen Sie an: Richtig oder Falsch. Sie hören jeden Text einmal. Hören Sie zuerst ein Beispiel."
+      ]
+     ]
+    },
+    "items": [
+     {
+      "n": 0,
+      "q": "Das Kaufhaus ist heute bis 21 Uhr geöffnet.",
+      "a": 1,
+      "id": "h2-0",
+      "s": [
+       [
+        "A",
+        "Liebe Kundinnen und Kunden, es ist Viertel vor acht. Unser Kaufhaus schließt um zwanzig Uhr. Bitte gehen Sie jetzt zur Kasse. Vielen Dank und auf Wiedersehen."
+       ]
+      ]
+     },
+     {
+      "n": 7,
+      "q": "Die Gäste sollen um 13 Uhr wieder am Bus sein.",
+      "id": "h2-7",
+      "s": [
+       [
+        "A",
+        "Meine Damen und Herren, wir sind jetzt am Dom. Sie haben zwei Stunden Zeit für die Stadt. Um dreizehn Uhr fahren wir weiter. Bitte kommen Sie pünktlich zum Bus zurück."
+       ]
+      ]
+     },
+     {
+      "n": 8,
+      "q": "Heute fährt die S-Bahn zum Flughafen.",
+      "id": "h2-8",
+      "s": [
+       [
+        "A",
+        "Liebe Fahrgäste, heute fährt leider keine S-Bahn zum Flughafen. Bitte nehmen Sie den Bus. Die Busse stehen vor dem Bahnhof und fahren alle zehn Minuten."
+       ]
+      ]
+     },
+     {
+      "n": 9,
+      "q": "Das Programm für Kinder kostet Geld.",
+      "id": "h2-9",
+      "s": [
+       [
+        "A",
+        "Liebe Eltern! Heute gibt es ab fünfzehn Uhr im dritten Stock ein Programm für Kinder: Musik, Spiele und Malen. Alles ist kostenlos. Wir freuen uns auf Ihre Kinder!"
+       ]
+      ]
+     },
+     {
+      "n": 10,
+      "q": "Der Fahrer soll zu seinem Auto kommen.",
+      "id": "h2-10",
+      "s": [
+       [
+        "A",
+        "Achtung, bitte: Auf Parkplatz zwei steht ein rotes Auto direkt vor dem Ausgang. Der Fahrer soll bitte sofort zum Parkplatz kommen. Vielen Dank."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "rubric": "Was ist richtig? Kreuzen Sie an: a, b oder c. Sie hören jeden Text zweimal.",
+    "plays": 2,
+    "type": "abc",
+    "say": {
+     "id": "h3-say",
+     "s": [
+      [
+       "X",
+       "Teil drei. Was ist richtig? Kreuzen Sie an: a, b oder c. Sie hören jeden Text zweimal. Hören Sie zuerst ein Beispiel."
+      ]
+     ]
+    },
+    "items": [
+     {
+      "n": 0,
+      "q": "Wann feiert Felix?",
+      "o": [
+       "Am Freitag.",
+       "Am Samstag.",
+       "Am Sonntag."
+      ],
+      "a": 0,
+      "id": "h3-0",
+      "s": [
+       [
+        "M2",
+        "Hallo Nina, hier ist Felix. Du, ich feiere nicht am Samstag, da muss ich arbeiten. Die Party ist schon am Freitag um sieben Uhr. Hast du Zeit? Ruf mich bitte an. Tschüs!"
+       ]
+      ]
+     },
+     {
+      "n": 11,
+      "q": "Wo wartet Sofia?",
+      "o": [
+       "Am Bahnhof.",
+       "Im Café.",
+       "An der Haltestelle."
+      ],
+      "id": "h3-11",
+      "s": [
+       [
+        "F2",
+        "Hallo Ben, hier ist Sofia. Ich bin schon in der Stadt. Am Bahnhof ist es so kalt, dort warte ich nicht. Ich sitze im Café Central. Das ist gleich neben der Haltestelle. Komm bitte ins Café! Bis gleich."
+       ]
+      ]
+     },
+     {
+      "n": 12,
+      "q": "Was kann Frau Arslan ab morgen abholen?",
+      "o": [
+       "Den Tisch.",
+       "Die Stühle.",
+       "Den Schrank."
+      ],
+      "id": "h3-12",
+      "s": [
+       [
+        "M1",
+        "Guten Tag, Frau Arslan. Hier ist Keller vom Möbelhaus Nord. Ihr Tisch ist jetzt da. Sie können ihn ab morgen abholen. Die Stühle kommen leider erst nächste Woche. Und den Schrank bringen wir am Montag zu Ihnen nach Hause. Auf Wiederhören."
+       ]
+      ]
+     },
+     {
+      "n": 13,
+      "q": "Wie lange bleibt die Oma?",
+      "o": [
+       "Drei Tage.",
+       "Fünf Tage.",
+       "Eine Woche."
+      ],
+      "id": "h3-13",
+      "s": [
+       [
+        "F1",
+        "Hallo Emma, hier ist Oma. Ich komme am Montag zu euch. Und ich bleibe nicht nur drei Tage, ich habe jetzt mehr Zeit: Ich bleibe eine Woche! Mein Zug kommt um fünf Uhr an. Holt ihr mich ab? Bis Montag!"
+       ]
+      ]
+     },
+     {
+      "n": 14,
+      "q": "Was möchte Lukas heute Abend machen?",
+      "o": [
+       "Kochen.",
+       "Ins Konzert gehen.",
+       "Fernsehen."
+      ],
+      "id": "h3-14",
+      "s": [
+       [
+        "M2",
+        "Hallo Amira, hier ist Lukas. Ich habe zwei Karten für ein Konzert heute Abend. Kommst du mit? Kochen müssen wir nicht, wir essen vorher eine Pizza. Und fernsehen können wir auch morgen. Ruf mich schnell an!"
+       ]
+      ]
+     },
+     {
+      "n": 15,
+      "q": "Wohin soll Herr Petrov am Montag zuerst kommen?",
+      "o": [
+       "Ins Büro.",
+       "In die Werkstatt.",
+       "Ins Hotel."
+      ],
+      "id": "h3-15",
+      "s": [
+       [
+        "F1",
+        "Guten Tag, Herr Petrov. Hier ist Busch von der Firma Technik Plus. Am Montag ist Ihr erster Arbeitstag. Bitte gehen Sie nicht gleich in die Werkstatt. Kommen Sie zuerst zu mir ins Büro, um acht Uhr. Das Büro ist gegenüber vom Hotel Krone. Bis Montag!"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "id": "h-outro",
+   "s": [
+    [
+     "X",
+     "Ende des Tests Hören. Schreiben Sie jetzt Ihre Lösungen eins bis fünfzehn auf den Antwortbogen."
+    ]
+   ]
+  }
+ },
+ "lesen": {
+  "teil1": {
+   "rubric": "Lesen Sie die beiden Texte und die Aufgaben 1 bis 5. Kreuzen Sie an: Richtig oder Falsch.",
+   "texts": [
+    {
+     "kind": "mail",
+     "from": "tarek.saidi@mail.de",
+     "to": "sandra.koch@web.de",
+     "subj": "Deine Einladung",
+     "body": "Liebe Sandra,\n\nvielen Dank für deine Einladung! Ich komme am Samstag gern zu deiner Geburtstagsfeier. Meine Frau muss leider arbeiten. Aber ich bringe unsere Tochter mit. Wir nehmen den Zug und sind um 16 Uhr am Bahnhof. Kannst du uns dort abholen?\n\nSollen wir etwas zu essen mitbringen?\n\nLiebe Grüße\nTarek",
+     "items": [
+      {
+       "n": 0,
+       "q": "Sandra feiert am Sonntag.",
+       "a": 1
+      },
+      {
+       "n": 1,
+       "q": "Tarek kommt mit seiner Tochter."
+      },
+      {
+       "n": 2,
+       "q": "Tarek kommt mit dem Auto."
+      }
+     ]
+    },
+    {
+     "kind": "note",
+     "body": "Liebe Frau Hoffmann,\n\nab morgen sind wir für zwei Wochen in Spanien. Können Sie unseren Blumen bitte einmal pro Woche Wasser geben? Unsere Katze ist bei meiner Schwester. Der Schlüssel für die Wohnung liegt in Ihrem Briefkasten. Haben Sie Fragen? Meine Handynummer ist 0170 4482916.\n\nVielen Dank und herzliche Grüße\nIhre Nachbarin Eva Wagner",
+     "items": [
+      {
+       "n": 3,
+       "q": "Frau Hoffmann macht Urlaub in Spanien."
+      },
+      {
+       "n": 4,
+       "q": "Die Blumen brauchen jede Woche Wasser."
+      },
+      {
+       "n": 5,
+       "q": "Frau Hoffmann muss auch der Katze Essen geben."
+      }
+     ]
+    }
+   ]
+  },
+  "teil2": {
+   "rubric": "Lesen Sie die Texte und die Aufgaben 6 bis 10. Wo finden Sie Informationen? Kreuzen Sie an: a oder b.",
+   "items": [
+    {
+     "n": 0,
+     "q": "Sie möchten in Köln schlafen. Das Zimmer soll billig sein.",
+     "a": 1,
+     "o": [
+      {
+       "url": "www.hotel-am-dom-koeln.de",
+       "title": "Hotel am Dom",
+       "body": "Schöne, große Zimmer direkt im Zentrum. Ab 145 € pro Nacht."
+      },
+      {
+       "url": "www.gaestehaus-rhein.de",
+       "title": "Gästehaus Rhein",
+       "body": "Kleine Zimmer in Köln, ab 32 € pro Nacht. Dusche und WC im Flur."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "q": "Sie möchten heute Abend Pizza essen, aber Sie möchten zu Hause bleiben.",
+     "o": [
+      {
+       "url": "www.pizza-schnell.de",
+       "title": "Pizza Schnell",
+       "body": "Online bestellen! Wir bringen Ihre Pizza nach Hause. Jeden Tag von 17 bis 23 Uhr."
+      },
+      {
+       "url": "www.ristorante-sole.de",
+       "title": "Ristorante Sole",
+       "body": "Pizza und Pasta. Essen Sie bei uns im Garten! Täglich 12 – 22 Uhr. Kein Bringdienst."
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "q": "Sie möchten Gitarre lernen. Sie haben nur am Samstag Zeit.",
+     "o": [
+      {
+       "url": "www.musikschule-klang.de",
+       "title": "Musikschule Klang",
+       "body": "Gitarre und Klavier für Kinder und Erwachsene. Montag – Freitag, 14 – 19 Uhr."
+      },
+      {
+       "url": "www.gitarre-mit-tom.de",
+       "title": "Gitarre lernen mit Tom",
+       "body": "Ich komme zu Ihnen nach Hause, auch am Wochenende. 25 € pro Stunde."
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "q": "Sie haben zwei Kinder und suchen eine Wohnung.",
+     "o": [
+      {
+       "url": "www.wohnen-neustadt.de",
+       "title": "Wohnung in Neustadt",
+       "body": "4 Zimmer, Küche, Bad, Balkon, 95 m². Die Schule ist gleich um die Ecke. 980 € im Monat."
+      },
+      {
+       "url": "www.apartment-uni.de",
+       "title": "Apartment an der Universität",
+       "body": "1 Zimmer mit kleiner Küche, 24 m². Nur für Studentinnen und Studenten. 390 € im Monat."
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "q": "Sie haben am Montag frei und möchten mit Ihren Kindern Tiere sehen.",
+     "o": [
+      {
+       "url": "www.tierpark-waldsee.de",
+       "title": "Tierpark Waldsee",
+       "body": "Jeden Tag von 9 bis 18 Uhr geöffnet. Kinder bis 6 Jahre frei."
+      },
+      {
+       "url": "www.stadtzoo.de",
+       "title": "Stadtzoo",
+       "body": "Über 200 Tiere! Dienstag – Sonntag 9 – 17 Uhr. Montag geschlossen."
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "q": "Sie möchten am Sonntag mit dem Schiff fahren.",
+     "o": [
+      {
+       "url": "www.rheinschiff.de",
+       "title": "Rheinschiff",
+       "body": "Mit dem Schiff von Mainz nach Koblenz. Montag – Freitag, Abfahrt 9.30 Uhr."
+      },
+      {
+       "url": "www.schifffahrt-am-see.de",
+       "title": "Schifffahrt am See",
+       "body": "Zwei Stunden auf dem Wasser, mit Kaffee und Kuchen. Nur Samstag und Sonntag, 14 Uhr."
+      }
+     ]
+    }
+   ]
+  },
+  "teil3": {
+   "rubric": "Lesen Sie die Texte und die Aufgaben 11 bis 15. Kreuzen Sie an: Richtig oder Falsch.",
+   "items": [
+    {
+     "n": 0,
+     "where": "An der Bushaltestelle",
+     "sign": "Haltestelle Marktplatz\nVom 1. bis 30. Juni hält hier kein Bus.\nBitte gehen Sie zur Haltestelle Rathaus (200 m).",
+     "q": "Im Juni hält der Bus am Marktplatz.",
+     "a": 1
+    },
+    {
+     "n": 11,
+     "where": "Im Restaurant",
+     "sign": "Mittagsmenü\nMontag – Freitag, 12 – 14 Uhr\nSuppe, Hauptgericht und ein Getränk: zusammen 9,90 €",
+     "q": "Für das Getränk bezahlen Sie nicht extra."
+    },
+    {
+     "n": 12,
+     "where": "Im Park",
+     "sign": "Spielplatz\nNur für Kinder bis 12 Jahre\nHunde und Fahrräder verboten!",
+     "q": "Sie dürfen mit Ihrem Hund auf den Spielplatz gehen."
+    },
+    {
+     "n": 13,
+     "where": "An der Tür des Friseursalons",
+     "sign": "Nur heute: Haare schneiden ohne Termin!\nAb morgen wieder nur mit Termin.\nTelefon: 0221 445590",
+     "q": "Sie brauchen heute keinen Termin."
+    },
+    {
+     "n": 14,
+     "where": "Im Hausflur",
+     "sign": "Liebe Mieterinnen und Mieter,\nam Donnerstag gibt es von 8 bis 12 Uhr kein warmes Wasser.\nIhre Hausverwaltung",
+     "q": "Am Donnerstagnachmittag gibt es kein warmes Wasser."
+    },
+    {
+     "n": 15,
+     "where": "Im Sportverein",
+     "sign": "Fußball für Erwachsene\nNeue Zeit ab Oktober: Dienstag, 17 Uhr\n(bis September: Dienstag, 18 Uhr)",
+     "q": "Ab Oktober beginnt das Training früher."
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "teil1": {
+   "rubric": "Helfen Sie Ihrer Freundin und schreiben Sie die fünf fehlenden Informationen in das Formular. Am Ende schreiben Sie Ihre Lösungen bitte auf den Antwortbogen.",
+   "situation": "Ihre Freundin Elena Popescu möchte mit ihrem Mann und ihrem Sohn Urlaub am Bodensee machen. Sie möchten vom 4. August bis zum 11. August im Hotel Seeblick bleiben. Elena wohnt in der Schillerstraße 22 in 99084 Erfurt. Die Familie fährt mit dem Auto und braucht einen Parkplatz. Elena hat nicht gern viel Geld in der Tasche, sie bezahlt immer mit Karte.",
+   "title": "Hotel Seeblick",
+   "sub": "Reservierung",
+   "fields": [
+    {
+     "l": "Familienname",
+     "v": "Popescu",
+     "n": 0
+    },
+    {
+     "l": "Vorname",
+     "v": "Elena"
+    },
+    {
+     "l": "Straße, Hausnummer",
+     "v": "Schillerstraße 22"
+    },
+    {
+     "l": "PLZ, Wohnort",
+     "n": 1
+    },
+    {
+     "l": "Anzahl der Personen",
+     "n": 2
+    },
+    {
+     "l": "Ankunft",
+     "v": "4. August"
+    },
+    {
+     "l": "Abreise",
+     "n": 3
+    },
+    {
+     "l": "Parkplatz",
+     "n": 4,
+     "choice": [
+      "ja",
+      "nein"
+     ]
+    },
+    {
+     "l": "Bezahlung",
+     "n": 5,
+     "choice": [
+      "bar",
+      "mit Karte"
+     ]
+    }
+   ]
+  },
+  "teil2": {
+   "rubric": "Schreiben Sie zu jedem Punkt ein bis zwei Sätze auf den Antwortbogen (circa 30 Wörter). Vergessen Sie nicht die Anrede und den Gruß.",
+   "situation": "Sie möchten am Wochenende Ihre Freundin Maria in Leipzig besuchen. Schreiben Sie Maria eine E-Mail:",
+   "points": [
+    "Warum schreiben Sie?",
+    "Wann kommen Sie an?",
+    "Fragen Sie nach einem Hotel."
+   ],
+   "model": "Liebe Maria,\nich möchte dich am Wochenende in Leipzig besuchen. Hast du Zeit? Ich komme am Samstag um 11 Uhr mit dem Zug an. Kennst du ein gutes Hotel? Es soll nicht teuer sein.\nViele Grüße\nAhmad"
+  }
+ },
+ "sprechen": {
+  "teil1": {
+   "keys": [
+    "Name?",
+    "Alter?",
+    "Land?",
+    "Wohnort?",
+    "Sprachen?",
+    "Beruf?",
+    "Hobby?"
+   ],
+   "say": {
+    "id": "s1-say",
+    "s": [
+     [
+      "X",
+      "Guten Tag. Herzlich willkommen zur Prüfung Start Deutsch eins. Diese Prüfung hat drei Teile. Wir beginnen mit Teil eins. Wir möchten uns kennenlernen. Erzählen Sie uns: Wer sind Sie? Hier sind ein paar Wörter als Hilfe. Bitte, beginnen Sie."
+     ]
+    ]
+   },
+   "spell": {
+    "id": "s1-spell",
+    "s": [
+     [
+      "X",
+      "Danke. Wie ist Ihr Familienname? Können Sie das bitte buchstabieren?"
+     ]
+    ]
+   },
+   "num": {
+    "id": "s1-num",
+    "s": [
+     [
+      "X",
+      "Danke. Und haben Sie ein Handy? Wie ist bitte Ihre Nummer?"
+     ]
+    ]
+   },
+   "model": "Mein Name ist Omid Karimi. Ich bin 34 Jahre alt. Ich komme aus Afghanistan und ich wohne in Leipzig. Ich spreche Dari, Paschtu und ein bisschen Deutsch. Ich bin Fahrer von Beruf. Mein Hobby ist Fußball."
+  },
+  "teil2": {
+   "say": {
+    "id": "s2-say",
+    "s": [
+     [
+      "X",
+      "Danke. Das war Teil eins. Nun kommt Teil zwei. In Teil zwei sollen Sie zu einem Thema Fragen stellen und antworten. Nehmen Sie bitte eine Karte und fragen Sie Ihren Partner oder Ihre Partnerin."
+     ]
+    ]
+   },
+   "themes": [
+    {
+     "t": "Wohnen",
+     "say": {
+      "id": "s2-t1",
+      "s": [
+       [
+        "X",
+        "Unser erstes Thema ist Wohnen."
+       ]
+      ]
+     },
+     "cards": [
+      {
+       "w": "Zimmer",
+       "m": "Wie viele Zimmer hat Ihre Wohnung?"
+      },
+      {
+       "w": "Küche",
+       "m": "Ist Ihre Küche groß?"
+      },
+      {
+       "w": "Nachbarn",
+       "m": "Sind Ihre Nachbarn nett?"
+      },
+      {
+       "w": "Garten",
+       "m": "Haben Sie einen Garten?"
+      }
+     ],
+     "partner": {
+      "w": "Straße",
+      "id": "s2-p1",
+      "s": [
+       [
+        "F2",
+        "In welcher Straße wohnen Sie?"
+       ]
+      ],
+      "m": "Ich wohne in der Gartenstraße. Die Straße ist sehr ruhig."
+     }
+    },
+    {
+     "t": "Reisen",
+     "say": {
+      "id": "s2-t2",
+      "s": [
+       [
+        "X",
+        "Danke. Unser zweites Thema ist Reisen. Bitte fragen Sie noch einmal nach Informationen."
+       ]
+      ]
+     },
+     "cards": [
+      {
+       "w": "Zug",
+       "m": "Fahren Sie gern mit dem Zug?"
+      },
+      {
+       "w": "Hotel",
+       "m": "Schlafen Sie im Urlaub im Hotel?"
+      },
+      {
+       "w": "Koffer",
+       "m": "Ist Ihr Koffer groß oder klein?"
+      },
+      {
+       "w": "Sommer",
+       "m": "Wohin fahren Sie im Sommer?"
+      }
+     ],
+     "partner": {
+      "w": "Urlaub",
+      "id": "s2-p2",
+      "s": [
+       [
+        "M2",
+        "Wohin möchten Sie gern in Urlaub fahren?"
+       ]
+      ],
+      "m": "Ich möchte gern nach Italien fahren. Dort ist es warm und das Essen ist gut."
+     }
+    }
+   ]
+  },
+  "teil3": {
+   "say": {
+    "id": "s3-say",
+    "s": [
+     [
+      "X",
+      "Danke. Das war Teil zwei. Wir kommen jetzt zum dritten Teil. In Teil drei sprechen Sie wieder mit Ihrem Partner oder Ihrer Partnerin. Sie haben eine Bitte. Hier ein Beispiel: Ich habe Durst. Bitte geben Sie mir ein Glas Wasser. Nun Sie. Nehmen Sie eine Karte. Beginnen Sie!"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "e": "🚪",
+     "l": "Tür",
+     "m": "Es ist kalt hier. Machen Sie bitte die Tür zu."
+    },
+    {
+     "e": "📱",
+     "l": "Handy",
+     "m": "Ich muss meine Frau anrufen. Geben Sie mir bitte Ihr Handy."
+    },
+    {
+     "e": "🧂",
+     "l": "Salz",
+     "m": "Die Suppe schmeckt nicht. Geben Sie mir bitte das Salz."
+    },
+    {
+     "e": "🧳",
+     "l": "Koffer",
+     "m": "Mein Koffer ist so schwer. Helfen Sie mir bitte."
+    },
+    {
+     "e": "🍎",
+     "l": "Apfel",
+     "m": "Ich habe Hunger. Geben Sie mir bitte einen Apfel."
+    },
+    {
+     "e": "📷",
+     "l": "Kamera",
+     "m": "Machen Sie bitte ein Foto von uns."
+    }
+   ],
+   "partner": [
+    {
+     "id": "s3-p1",
+     "s": [
+      [
+       "F2",
+       "Können Sie mir bitte einen Kugelschreiber geben? Ich muss etwas schreiben."
+      ]
+     ],
+     "m": "Ja, natürlich. Hier, bitte."
+    },
+    {
+     "id": "s3-p2",
+     "s": [
+      [
+       "M2",
+       "Sprechen Sie bitte etwas lauter. Ich höre Sie nicht gut."
+      ]
+     ],
+     "m": "Oh, Entschuldigung. Ist es jetzt besser?"
+    }
+   ],
+   "rounds": {
+    "id": "s3-r2",
+    "s": [
+     [
+      "X",
+      "Bitte noch einmal."
+     ]
+    ]
+   },
+   "end": {
+    "id": "s3-end",
+    "s": [
+     [
+      "X",
+      "Danke. Das war der dritte Teil. Wir sind nun fertig. Herzlichen Dank. Auf Wiedersehen."
+     ]
+    ]
+   }
+  }
+ }
+}
