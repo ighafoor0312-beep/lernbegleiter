@@ -1811,6 +1811,45 @@ function syncCardHTML(){return SY?`<h3>🔑 Your personal code</h3><p>Your progr
  :`<h3>🔑 Save your progress online</h3><p>Right now your progress is saved only on this device. Get a <b>personal code</b> to keep it safe and continue on any phone or computer. No email or password needed.</p>
  <div class="row" style="margin-top:10px"><button class="btn pri" id="sync-new">Get my personal code</button></div>
  <p class="small mute" style="margin:16px 0 6px">Already have a code?</p><div class="row"><input type="text" id="sync-in" placeholder="LB-XXXX-XXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" style="flex:1 1 180px;font-family:'DM Mono',monospace;letter-spacing:1px" aria-label="Personal code"><button class="btn" id="sync-use">Connect</button></div><p class="small" id="sync-msg" aria-live="polite"></p>`}
+// ---- Browser storage protection: ask the browser not to clear saved progress when the device is low on space ----
+const keepOK=()=>!!(navigator.storage&&navigator.storage.persist&&navigator.storage.persisted);
+async function keepData(){try{return keepOK()&&(await navigator.storage.persisted()||await navigator.storage.persist())}catch(e){return false}}
+// Firefox shows a question, so there it is only asked with the button in Einstellungen.
+if(Object.keys(S.log).length&&!/Firefox/.test(navigator.userAgent))keepData();
+async function keepShow(){const e=$('#keepst');if(!e)return;let on=false;try{on=keepOK()&&await navigator.storage.persisted()}catch(x){}
+ e.innerHTML=on?'✓ This browser protects your saved progress when the device runs out of space.':`This browser may delete saved progress when the device runs out of space.${keepOK()?' <button class="btn ghost" id="keepgo">Protect it</button>':''}`;
+ const b=$('#keepgo');if(b)b.onclick=async()=>{if(await keepData())keepShow();else toast('The browser said no. Install the app or get a personal code to keep your progress safe.')}}
+// ---- Delete my data (server) ----
+const lsJ=(k,d)=>{try{return JSON.parse(localStorage.getItem(k)||'null')||d}catch(e){return d}};
+const examKeys=()=>Object.keys(localStorage).filter(k=>/^lb-(goethe|telc)-/.test(k));
+function myRecords(){const ex={};const add=x=>{if(x&&x.id&&x.name)ex[x.id]={id:x.id,name:x.name}};const l=lsJ('lb-exams',[]);if(Array.isArray(l))l.forEach(add);examKeys().forEach(k=>add(lsJ(k,{}).res));
+ const certs=NW.books.map(b=>{const o=bkState(b);return o&&o.cert&&o.cert.srv?o.cert.id:null}).filter(Boolean);return{exams:Object.values(ex).slice(-50),certs}}
+function delCardHTML(){const r=myRecords(),n=r.exams.length,c=r.certs.length,any=SY||n;
+ return `<h3>Delete my data</h3><p>This deletes your data from the Lernbegleiter server. The progress on this device stays.</p>${any?`
+ ${SY?`<label style="display:flex;gap:8px;align-items:flex-start;margin:8px 0"><input type="checkbox" id="del-p" checked><span>My online progress and my class membership (code ${esc(SY.code)}). Other devices with this code stop syncing.</span></label>`:''}
+ ${n||c?`<label style="display:flex;gap:8px;align-items:flex-start;margin:8px 0"><input type="checkbox" id="del-r"><span>My exam results (${n}) and my certificates. Their QR codes stop working.</span></label>`:''}
+ <div class="row"><button class="btn ghost" id="del-go">Delete</button></div>`:'<p class="mute small">Nothing from this device is saved online.</p>'}<p class="small" id="del-msg" role="status"></p>
+ <p class="small mute">Exam results sent from another device can only be deleted there. To delete the progress on this device, use <a href="#fortschritt">Reset everything</a>.</p>`}
+function wireDel(el){const b=$('#del-go');if(!b)return;const m=$('#del-msg'),P=$('#del-p'),Q=$('#del-r');const calm=()=>{delete b.dataset.sure;b.textContent='Delete'};[P,Q].forEach(x=>x&&(x.onchange=calm));
+ b.onclick=async()=>{const p=!!(P&&P.checked),q=!!(Q&&Q.checked);if(!p&&!q){m.textContent='Choose what to delete.';return}
+  if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to delete for good';m.textContent='This cannot be undone.';return}
+  b.disabled=true;m.textContent='Deleting…';clearTimeout(syT);
+  for(let i=0;syBusy&&i<50;i++)await new Promise(r=>setTimeout(r,200));
+  const rec=q?myRecords():{exams:[],certs:[]};
+  try{const send=async body=>{const r=await fetch(CERT_API+'/data/delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Could not delete. Try again later.');return j};
+   const withCode=SY&&(p||rec.certs.length);let left=rec.certs.length;
+   if(withCode||rec.exams.length){const j=await send({...(p?{code:SY.code}:withCode?{certCode:SY.code}:{}),records:rec});
+    if(p){SY=null;syncStore();KL=null;klStore();HW=null;try{localStorage.removeItem('lb-hw');localStorage.removeItem('lb-hwc')}catch(e){}}
+    const gone=new Set(j.certs);left=rec.certs.filter(c=>!gone.has(c)).length;if(q)forgetRecords(gone)}
+   toast(left?'Deleted, except '+left+' certificate'+(left>1?'s':'')+'.':'✓ Your data was deleted from the server.');vSet(el);
+   if(left){const x=$('#del-msg');if(x)x.textContent='A certificate can only be deleted with the personal code it was made with. Connect that code above and try again.'}
+  }catch(e){b.disabled=false;calm();m.textContent=/fetch|network/i.test(e.message)?'Could not reach the server. Nothing was changed on this device. Try again later.':e.message}}}
+/* results and certificates are gone on the server: remove the links to them on this device */
+function forgetRecords(gone){try{localStorage.removeItem('lb-exams')}catch(e){}
+ examKeys().forEach(k=>{const o=lsJ(k,null);if(!o||!o.res)return;delete o.res.id;if(o.res.cert&&gone.has(o.res.cert.id))o.res.cert=null;try{localStorage.setItem(k,JSON.stringify(o))}catch(e){}});
+ NW.books.forEach(b=>{const o=bkState(b);if(!o)return;let ch=false;if(o.cert&&gone.has(o.cert.id)){delete o.cert;ch=true}
+  ['goethe','telc'].forEach(f=>Array.isArray(o[f])&&o[f].forEach(a=>{if(a&&gone.has(a.cert)){a.cert=null;ch=true}}));if(!ch)return;
+  if(b.key===B.key)save();else{o.mt=Date.now();try{localStorage.setItem(b.key+'-v1',JSON.stringify(o))}catch(e){}if(SY)syncSoon()}})}
 // ---- Class membership (teacher panel) ----
 let KL=null;try{KL=JSON.parse(localStorage.getItem('lb-class')||'null')}catch(e){}
 const KLQ=(location.search.match(/[?&]class=(KL-[A-Za-z2-9]{4})\b/i)||[])[1];
@@ -1849,6 +1888,7 @@ function vSet(el){let th='system';try{th=localStorage.getItem('lb-theme')||'syst
  el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Einstellungen</h2><p class="mute">Settings are saved in this browser. The theme applies to every book; the rest is saved per book.</p></div></div>
  <div class="card" id="synccard" style="margin-bottom:22px">${syncCardHTML()}</div>
  <div class="card" id="classcard" style="margin-bottom:22px">${classCardHTML()}</div>
+ <p class="small" id="keepst" style="margin:-10px 0 22px"></p>
  <div class="grid2"><div class="card"><h3>Appearance</h3><p class="small mute" style="margin-bottom:6px">Theme</p>${seg('sth',[['system','System'],['light','Light'],['dark','Dark']],th)}
   <p class="small mute" style="margin:16px 0 6px">Explanations and translations</p>${seg('slang',[['en','English'],['fa','دری'],['both','Both']],S.lang)}
   <h3 style="margin-top:22px">Daily goal</h3><p class="small mute" style="margin-bottom:6px">Minutes per day. The start page shows how far you are today.</p>${seg('sgoal',[[10,'10 min'],[15,'15 min'],[20,'20 min'],[30,'30 min']],S.goal||15)}
@@ -1857,10 +1897,11 @@ function vSet(el){let th='system';try{th=localStorage.getItem('lb-theme')||'syst
   <h3 style="margin-top:22px">Offline</h3><p class="small mute">The app and every ${B.en} you have opened work without internet. Audio is big, so it is only saved when you ask. Use Wi-Fi.</p>${S.auOld?'<p class="small"><b>The audio was updated.</b> Save it again to use it offline.</p>':''}<p class="small" id="offst">Checking saved audio…</p>
   <div class="row"><button class="btn sea" id="oflL">Save audio: ${B.unit} ${S.ch} (≈${Math.max(1,Math.round((NW.auMB||60)/NW.list.length))} MB)</button><button class="btn" id="oflA">Save all audio (≈${NW.auMB||60} MB)</button><button class="btn ghost" id="oflD">Delete saved audio</button></div><p class="small" id="oflmsg" role="status"></p>
   <h3 style="margin-top:22px">Install as an app</h3>${matchMedia('(display-mode: standalone)').matches?'<p class="small">✓ You are using the installed app.</p>':''}<p class="small mute">Install the Lernbegleiter on your phone or computer. It opens like an app and works offline for the lessons you have already opened (audio needs a connection the first time).</p>${instEv?'<button class="btn pri" id="sinst">Install app</button>':'<p class="small">On a phone: open the browser menu and choose <b>Add to Home screen</b> / <b>Install app</b>. On iPhone: Share › <b>Add to Home Screen</b>.</p>'}
-  <h3 style="margin-top:22px">Help</h3><div class="row"><button class="btn" id="stour">Show the welcome tour again</button><a class="btn ghost" href="#fortschritt">Backup and reset ›</a></div></div></div></div></div>`;
+  <h3 style="margin-top:22px">Help</h3><div class="row"><button class="btn" id="stour">Show the welcome tour again</button><a class="btn ghost" href="#fortschritt">Backup and reset ›</a></div></div></div>
+ <div class="card" id="delcard" style="margin-top:22px">${delCardHTML()}</div></div></div>`;
  const wire=(id,f)=>$$(`#${id} button`).forEach(b=>b.onclick=()=>{f(b.dataset.v);vSet(el)});
  wire('sth',v=>{try{localStorage.setItem('lb-theme',v)}catch(e){}applyTheme()});wire('slang',v=>{S.lang=v;save();drawLang()});wire('sgoal',v=>{S.goal=+v;save()});
- $('#sauto').onchange=e=>{S.auto=e.target.checked;save()};wireSync(el);wireClass();
+ $('#sauto').onchange=e=>{S.auto=e.target.checked;save()};wireSync(el);wireClass();wireDel(el);keepShow();
  $('#stour').onclick=()=>{S.onb=0;save();try{localStorage.removeItem('lb-onb')}catch(e){}onboard()};
  const msg=t=>{const m=$('#oflmsg');if(m)m.textContent=t};
  const stat=()=>{if(!('caches' in window)){$('#offst').textContent='This browser cannot save audio offline.';return}caches.open(AUC()).then(c=>c.keys()).then(k=>{const e=$('#offst');if(e)e.textContent=`${k.length} of ${(NW.au||[]).length} audio files of this book are saved on this device.`}).catch(()=>{})};stat();
