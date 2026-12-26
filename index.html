@@ -1578,7 +1578,7 @@ function gpathHTML(){return `<div class="gpath">${[1,2,3,4].map(l=>`<div class="
 
 /* ---------- PRÜFUNGSWORTSCHATZ: exam word lists per level and board (exams/words/<lv>.json) ---------- */
 // A word the current book also teaches is the book's own card (same progress); other words are cards with id "x:<word>".
-const XWL={A1:'a1'}[B.level];const XW={lv:XWL,d:null,items:null,busy:null};
+const XWL={A1:'a1',A2:'a2'}[B.level];const XW={lv:XWL,d:null,items:null,busy:null};
 const XWB={goethe:'Goethe-Zertifikat',telc:'telc Deutsch'},XWT={o:'official word list',p:'in the practice test',t:'topic word'};
 function xwLoad(){if(!XWL)return Promise.resolve(null);if(XW.items)return Promise.resolve(XW);
  return XW.busy||(XW.busy=new Promise(res=>whenFull(()=>fetch(`exams/words/${XWL}.json`).then(r=>r.json()).then(d=>{
