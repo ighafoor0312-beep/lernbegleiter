@@ -456,6 +456,81 @@ details.tools{margin:26px 0 8px}details.tools>summary{cursor:pointer;font-size:1
  .fband .sechead{margin-bottom:10px}.fband .sechead>div{flex:1 1 100%}.fhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}.fkeys{display:none}
  .pmodes{grid-template-columns:repeat(4,auto);gap:2px;padding:4px}.pmodes button{font-size:14px;padding:0 4px}}
 .pwords .pc{background:transparent;border:1px solid var(--line)}.pwords .pword{font-size:26px}
+
+/* ===== Design 2026-12: Lingora-style layout in the Lernbegleiter palette =====
+   Light: white page, white cards, sand #f6efe0 second surface, sea #0e5f78 primary, ink #11232c, mute #53666f, lines #dfe6e8, sun #ffc531.
+   Dark: page #0b1a22, cards #11252f, second surface #16262e, primary #8fd0e2, navigation stays sea #0e5f78 with white text, lines #24404c, sun #ffc531. */
+:root{--sea3:#0b4c60;--onSun:#10232b;--acc:light-dark(#0e5f78,#8fd0e2);--on-acc:light-dark(#ffffff,#0b1a22);
+ --sh1:light-dark(0 1px 2px #0b1a220d,0 1px 2px #0006);--sh2:light-dark(0 6px 20px -8px #0b1a2230,0 6px 20px -8px #000a);--sh3:light-dark(0 20px 50px -18px #0b1a2266,0 20px 50px -18px #000c)}
+body{line-height:1.6;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{letter-spacing:-.01em;line-height:1.1}h2{font-weight:800}h3{font-weight:700}
+#app>*{animation:rise .35s ease-out both}@keyframes rise{from{transform:translateY(6px)}to{transform:none}}
+@media(prefers-reduced-motion:reduce){#app>*{animation:none}}
+/* top bar */
+nav:not(.bnav){background:linear-gradient(180deg,#0e5f78,#0c566d);box-shadow:0 1px 0 #ffffff14,0 6px 18px -12px #0b1a2299}
+nav .r1{padding-block:10px;gap:10px}
+nav .brand#bkpick{display:inline-flex;align-items:center;gap:8px;font:800 18px/1 Outfit,sans-serif;letter-spacing:-.01em}
+nav .brand .bmk{height:34px;width:auto;flex:none;filter:drop-shadow(0 2px 4px #0003)}
+nav .r2{gap:4px;padding-bottom:8px}
+nav .r2 a{border:0;border-radius:99px;padding:8px 16px;min-height:40px;display:inline-flex;align-items:center;color:#d8eef5;transition:background .15s,color .15s}
+nav .r2 a:hover{background:#ffffff14;color:#fff}
+nav .r2 a.on{background:#fff;color:var(--sea)}
+nav .r3{gap:4px 22px;padding:0;margin-top:-2px}
+nav .r3 a{background:none;border-radius:0;padding:11px 2px 9px;min-height:44px;color:#cfe6ee;font-weight:700;border-bottom:3px solid transparent}
+nav .r3 a:hover{color:#fff}nav .r3 a.on{background:none;color:#fff;border-bottom-color:var(--sun)}
+nav .r4{gap:6px;padding:4px 0 10px;margin-top:0}nav .r4 a{border:1px solid #ffffff33;border-radius:99px;padding:5px 12px;min-height:34px;font-size:13px;color:#e6f4f8}nav .r4 a.on{background:var(--sun);color:var(--onSun);border-color:var(--sun)}
+.chbtn{border-radius:99px;background:#ffffff14;border:1px solid #ffffff2e;padding:4px 12px 4px 5px;transition:background .15s}
+.chbtn:hover{background:#ffffff22}.chbtn .chn{border-radius:99px;min-width:32px;height:32px;display:grid;place-items:center;padding:0 9px;font-weight:900;font-size:13px}
+.chbtn .cht2{font-weight:700}
+nav .srchbtn,nav .thbtn,.bookbtn,nav .sideo{border-radius:99px!important;background:#ffffff14!important;border:1px solid #ffffff2e!important;min-height:40px!important;min-width:40px}
+nav .srchbtn:hover,nav .thbtn:hover,.bookbtn:hover{background:#ffffff26!important}.bookbtn.on{background:var(--sun)!important;color:var(--onSun)!important;border-color:var(--sun)!important}
+nav .thbtn{display:inline-flex;align-items:center;justify-content:center;color:#fff;flex:none;padding:0;cursor:pointer}
+nav .thbtn svg{width:19px;height:19px;fill:currentColor}nav .thbtn .sun{display:none}:root.dk nav .thbtn .sun{display:block}:root.dk nav .thbtn .moon{display:none}
+nav .lang{background:#ffffff14;border:1px solid #ffffff2e}
+@media(min-width:1000px){nav .srchbtn::after{content:"Ctrl K";font-size:11px;font-weight:700;border:1px solid #ffffff44;border-radius:6px;padding:1px 5px;margin-left:8px;color:#cfe6ee}nav .srchbtn{padding:0 12px}}
+/* bottom tab bar: floating */
+@media(max-width:700px){
+ .bnav{left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));padding:6px;border-radius:24px;background:#0e5f78f2;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 12px 30px -8px #0b1a22a0;border:1px solid #ffffff1a}
+ .bnav a{gap:3px;font-size:11.5px;font-weight:700;padding:4px 0 3px;min-height:54px;border-radius:16px;justify-content:center;color:#d5ebf2}
+ .bnav a svg{width:52px;height:30px;padding:4px 15px;border-radius:99px;transition:background .2s}
+ .bnav a.on{background:none;color:#fff}.bnav a.on svg{background:var(--sun);fill:var(--onSun)}}
+/* start: hero as a rounded panel */
+.hero{background:none;color:#fff;padding:clamp(14px,2.4vw,28px) max(16px,4vw) 0;overflow:visible}
+.hero>.wrap{max-width:calc(1240px - 8vw);padding:clamp(20px,3.6vw,44px);border-radius:28px;position:relative;overflow:hidden;isolation:isolate;
+ background:radial-gradient(120% 90% at 100% 0%,#1d84a3 0%,transparent 55%),linear-gradient(160deg,#0e5f78,#0a4558);box-shadow:var(--sh3);border:1px solid light-dark(transparent,#8fd0e233)}
+@media(max-width:600px){.hero>.wrap{padding-bottom:22px}}
+.hero .kicker{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--sun)}
+.hero .kicker::before{content:"";width:22px;height:2px;background:var(--sun);border-radius:2px}
+.greet h1{font-weight:800;letter-spacing:-.02em}
+.streak{background:#ffc53126;border:1px solid #ffc53166;color:#ffe3a0}
+.cont{border-radius:22px;box-shadow:0 14px 34px -12px #0008;padding:20px 22px}
+.stat{background:#ffffff14;border:1px solid #ffffff22;border-radius:16px;padding:12px 14px}
+.hero details.more summary{color:#d6ecf3}
+/* buttons, chips, cards */
+.btn{border-radius:14px;font-weight:700;transition:transform .08s,filter .15s,box-shadow .15s}
+.btn:active{transform:translateY(1px)}
+.btn.pri{box-shadow:0 3px 0 #d9a000,0 8px 18px -8px #ffc531aa}.btn.pri:hover{filter:brightness(1.04)}
+.btn.sea{background:var(--acc);color:var(--on-acc);box-shadow:0 3px 0 light-dark(#0a4558,#5fa9bd)}
+.btn.ghost{border:1.5px solid var(--line);background:var(--card)}
+.btn.ghost:hover{border-color:var(--acc)}
+.chip{border:1.5px solid var(--line);font-weight:700;transition:border-color .15s,background .15s}
+.chip:hover{border-color:var(--acc)}.chip.on{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+input[type=search],input[type=text],select,textarea{border:1.5px solid var(--line);border-radius:14px}
+input[type=search]:focus,input[type=text]:focus,textarea:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px light-dark(#0e5f7822,#8fd0e233)}
+.card{border-radius:22px;box-shadow:var(--sh1)}
+.panel{border-radius:20px}
+.pl{border-radius:18px;box-shadow:var(--sh1);transition:border-color .15s,box-shadow .15s}a.pl:hover{border-color:var(--acc);box-shadow:var(--sh2)}
+.vc{border-radius:20px;box-shadow:var(--sh1)}
+.kpi div{border-radius:18px}
+.cht{border-radius:20px;box-shadow:var(--sh1)}
+.chead{background:linear-gradient(160deg,var(--ch,var(--sea)),color-mix(in srgb,var(--ch,var(--sea)) 78%,#000))}
+.bar{background:light-dark(#e8eef0,#24404c)}
+.chbtn .chn{white-space:nowrap;width:auto;display:inline-flex;align-items:center;justify-content:center;gap:4px}
+.exnav button{border-radius:14px}.exnav button .ub{grid-column:1/-1;justify-self:start}
+.stat span{line-height:1.35;display:block;margin-top:4px}
+.hero svg,.hero img{border-radius:20px}
+@media(max-width:560px){nav .r1{gap:6px}nav .srchbtn,nav .thbtn,nav .sideo{min-width:38px!important;min-height:38px!important;padding:0!important}.bookbtn{padding:0 12px!important;min-height:38px!important}nav .brand .bmk{height:30px}}
+@media(max-width:400px){nav .thbtn{display:none!important}}
 </style>
 </head>
 <body>
@@ -463,7 +538,7 @@ details.tools{margin:26px 0 8px}details.tools>summary{cursor:pointer;font-size:1
 <nav aria-label="Main"><div class="wrap">
  <div class="r1"><button class="brand" id="bkpick" title="Change book" style="border:0;background:none;color:inherit;cursor:pointer;font:inherit"></button><select id="chsel" class="sro" aria-label="Lesson" tabindex="-1"></select><button class="chbtn" id="chbtn" aria-haspopup="dialog" title="Change lesson"></button>
   <button class="sideo" id="sideo" aria-label="Show the side menu">☰</button><button class="srchbtn" id="srch" aria-label="Search (Ctrl+K)" title="Search (Ctrl+K)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg></button>
-  <button class="bookbtn" id="bookbtn" aria-expanded="false" aria-controls="book">Buch</button>
+  <button class="thbtn" id="thbtn" type="button" aria-label="Dark or light mode" title="Dark / light mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.8v2.6M12 19.6v2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M1.8 12h2.6M19.6 12h2.6M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z"/></svg></button><button class="bookbtn" id="bookbtn" aria-expanded="false" aria-controls="book">Buch</button>
   <div class="lang" role="group" aria-label="Translation language"><button data-l="en">EN</button><button data-l="fa">دری</button><button data-l="both">EN+دری</button></div></div>
  <div class="r2" id="groups"></div>
  <div class="r3" id="subnav"></div>
@@ -1848,8 +1923,10 @@ function pickBook(){if($('.ovl.bkp'))return;const o=document.createElement('div'
  const x=$('[data-bkx]',o);if(x)x.onclick=close;o.addEventListener('keydown',e=>{if(e.key==='Escape'&&!NW.pick)close()});$('[data-book]',o).focus()}
 
 /* ---------- boot ---------- */
-function fitBnav(){const b=$('#bnav');if(!b)return;const h=getComputedStyle(b).display==='none'?0:b.offsetHeight;document.body.style.paddingBottom=h?(h+8)+'px':''}
-const applyTheme=()=>{let t='system';try{t=localStorage.getItem('lb-theme')||'system'}catch(e){}document.documentElement.style.colorScheme=t==='system'?'':t};applyTheme();
+function fitBnav(){const b=$('#bnav');if(!b)return;const h=getComputedStyle(b).display==='none'?0:Math.max(b.offsetHeight,innerHeight-b.getBoundingClientRect().top);document.body.style.paddingBottom=h?(h+8)+'px':''}
+const isDark=()=>{let t='system';try{t=localStorage.getItem('lb-theme')||'system'}catch(e){}return t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches)};
+const applyTheme=()=>{let t='system';try{t=localStorage.getItem('lb-theme')||'system'}catch(e){}document.documentElement.style.colorScheme=t==='system'?'':t;document.documentElement.classList.toggle('dk',isDark())};applyTheme();matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',applyTheme);
+document.getElementById('thbtn').onclick=()=>{try{localStorage.setItem('lb-theme',isDark()?'light':'dark')}catch(e){}applyTheme();if(R==='einstellungen')route()};
 let instEv=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEv=e});
 function syncCardHTML(){return SY?`<h3>🔑 Your personal code</h3><p>Your progress in all books is saved online under this code. Type it on another phone or computer to continue there.</p>
  <div class="row" style="align-items:center;margin:10px 0"><code id="sync-code" style="font:700 24px 'DM Mono',monospace;letter-spacing:2px;background:var(--warnbg);padding:8px 14px;border-radius:10px">${esc(SY.code)}</code><button class="btn" id="sync-copy">Copy</button></div>
@@ -1986,7 +2063,7 @@ addEventListener('online',offUI);addEventListener('offline',offUI);
 function auClean(){if(!('caches' in window))return;caches.keys().then(ks=>ks.filter(k=>k.startsWith(`lb-audio-${B.id}-`)&&k!==AUC()).forEach(k=>{caches.delete(k);S.auOld=1;save()})).catch(()=>{})}
 function boot(){offUI();auClean();try{if(localStorage.getItem('lb-side')==='min')document.body.classList.add('side-min')}catch(e){}
  $('#srch').onclick=openSearch;$('#sideo').onclick=()=>{document.body.classList.remove('side-min');try{localStorage.removeItem('lb-side')}catch(e){}};
- document.title=B.title+' · Lernbegleiter';$('#bkpick').innerHTML=`<img src="icons/logo-192.png" alt="" width="26" height="26" style="vertical-align:-7px;margin-inline-end:7px;border-radius:7px"><span class="bkf">${esc(B.title)}</span><span class="bks">${esc(B.level)}</span> ▾`;$('#bkpick').setAttribute('aria-label',`Book: ${B.title}. Change book`);$('#bkub').textContent=B.ab;$('#foot').innerHTML=B.own?`<i>${esc(B.title)}</i>: an original German course for level ${esc(B.level)}. No book needed. Not affiliated with the Goethe-Institut or telc. Audio is neural text-to-speech.`:`Study companion for <i>${esc(B.title)}</i> (Kursbuch and ${B.ab}, ${B.pub}). Use it with your books. All exercises and texts are original practice material. Audio is neural text-to-speech. The books' own recordings are at <a href="${B.media}">${esc(B.media.replace(/^https:\/\/(www\.)?/,''))}</a>.`;$('#bkpick').onclick=pickBook;if(NW.pick)pickBook();const wp=document.createElement('div');wp.id='wpop';wp.className='wpop hide';wp.setAttribute('role','dialog');document.body.append(wp);snapshot();$('#chsel').innerHTML=NW.list.map(m=>`<option value="${m.n}">${B.unit} ${m.n} · ${esc(m.title)}</option>`).join('');if(!CH(S.ch))S.ch=NW.list[0].n;$('#chsel').value=S.ch;chLabel();$('#chbtn').onclick=pickLesson;drawLang();route();
+ document.title=B.title+' · Lernbegleiter';$('#bkpick').innerHTML=`<img class="bmk" src="icons/mark-dark.png" alt="" width="31" height="34"><span class="bkf">${esc(B.title)}</span><span class="bks">${esc(B.level)}</span> ▾`;$('#bkpick').setAttribute('aria-label',`Book: ${B.title}. Change book`);$('#bkub').textContent=B.ab;$('#foot').innerHTML=B.own?`<i>${esc(B.title)}</i>: an original German course for level ${esc(B.level)}. No book needed. Not affiliated with the Goethe-Institut or telc. Audio is neural text-to-speech.`:`Study companion for <i>${esc(B.title)}</i> (Kursbuch and ${B.ab}, ${B.pub}). Use it with your books. All exercises and texts are original practice material. Audio is neural text-to-speech. The books' own recordings are at <a href="${B.media}">${esc(B.media.replace(/^https:\/\/(www\.)?/,''))}</a>.`;$('#bkpick').onclick=pickBook;if(NW.pick)pickBook();const wp=document.createElement('div');wp.id='wpop';wp.className='wpop hide';wp.setAttribute('role','dialog');document.body.append(wp);snapshot();$('#chsel').innerHTML=NW.list.map(m=>`<option value="${m.n}">${B.unit} ${m.n} · ${esc(m.title)}</option>`).join('');if(!CH(S.ch))S.ch=NW.list[0].n;$('#chsel').value=S.ch;chLabel();$('#chbtn').onclick=pickLesson;drawLang();route();
  window.claude?.hot?.snapshot?.(()=>S);bookWire();if(!NW.pick)onboard();fitBnav();const bro=new ResizeObserver(fitBnav);bro.observe($('#bnav'));addEventListener('resize',fitBnav)}
 /* ---------- lesson loading ----------
    The start page needs only NW.light (ids, titles, German words), so it shows at once. The learner's lesson loads first, the others behind it.
