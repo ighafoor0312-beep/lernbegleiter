@@ -37,7 +37,7 @@ const api=async(p,o={})=>{const r=await fetch(API+p,{...o,headers:{'Content-Type
 function login(msg){$('#app').innerHTML=`<div class="card"><p>Enter the admin token (the same one used for revoking and issuing certificates).</p><div class="row"><input id="k" type="password" autocomplete="off" style="flex:1 1 260px" aria-label="Admin token"><button class="btn" id="go">Sign in</button></div><p class="err" id="m">${esc(msg||'')}</p></div>`;
  const go=()=>{tok=$('#k').value.trim();load()};$('#go').onclick=go;$('#k').onkeydown=e=>{if(e.key==='Enter')go()}}
 async function load(){$('#app').innerHTML='<p class="mute">Loading results…</p>';try{ROWS=(await api('/admin/exams')).results;localStorage.setItem(TK,tok);render()}catch(e){if(e.auth){localStorage.removeItem(TK);return login(e.message)}$('#app').innerHTML=`<p class="err">${esc(e.message)}</p>`}}
-const lv=r=>(/-([ab]\d)-/.exec(r.exam)||[0,'a1'])[1].toUpperCase(),kind=r=>/^telc/.test(r.exam)?'telc':'Goethe',of=r=>r.of||100,mx=(r,k)=>r.max?r.max[k]:lv(r)==='A1'?15:lv(r)==='B1'?(k==='h'||k==='l'?30:100):k==='s'?25:20;
+const lv=r=>(/-([ab]\d)-/.exec(r.exam)||[0,'a1'])[1].toUpperCase(),kind=r=>/^telc/.test(r.exam)?'telc':'Goethe',of=r=>r.of||100,mx=(r,k)=>r.max?r.max[k]:lv(r)==='A1'?15:/^B[12]$/.test(lv(r))?(k==='h'||k==='l'?30:100):k==='s'?25:20;
 const when=t=>new Date(t).toLocaleString();
 function shown(){const q=F.q.toLowerCase();return ROWS.filter(r=>(!q||r.name.toLowerCase().includes(q))&&(F.p==='all'||(F.p==='pass')===r.passed))}
 function render(){const R=shown(),n=ROWS.length,pass=ROWS.filter(r=>r.passed).length,people=new Set(ROWS.map(r=>r.name.toLowerCase())).size;

@@ -1625,7 +1625,8 @@ const GPR=p=>p>=90?'sehr gut':p>=80?'gut':p>=70?'befriedigend':p>=60?'ausreichen
 // Goethe-format mock exams: one standalone page per level; attempts are in S.goethe (points per part out of GOE.max)
 const GOE={A1:{url:'goethe-a1.html',url2:'goethe-a1.html?s=2',name:'Goethe-Zertifikat A1: Start Deutsch 1',max:15,min:80,pass:'100 points, pass at 60'},
  A2:{url:`goethe.html?x=a2&b=${B.id}`,name:'Goethe-Zertifikat A2',max:25,min:105,pass:'100 points, pass at 60, with 45 written and 15 oral'},
- B1:{url:`goethe.html?x=b1&b=${B.id}`,name:'Goethe-Zertifikat B1',max:100,min:195,pass:'four modules with 100 points each, pass each at 60'}}[B.level];
+ B1:{url:`goethe.html?x=b1&b=${B.id}`,name:'Goethe-Zertifikat B1',max:100,min:195,pass:'four modules with 100 points each, pass each at 60'},
+ B2:{url:`goethe.html?x=b2&b=${B.id}`,name:'Goethe-Zertifikat B2',max:100,min:225,pass:'four modules with 100 points each, pass each at 60'}}[B.level];
 // telc-format mock exams: telc.html, attempts in S.telc with telc's own points (a.p of a.of)
 const TELC={A1:{x:'a1',name:'telc Deutsch A1 (Start Deutsch 1)',min:85,max:{h:15,l:15,w:15,s:15},pass:'60 points, pass at 36'},
  A2:{x:'a2',name:'telc Deutsch A2 (Start Deutsch 2)',min:85,max:{h:15,l:15,w:15,s:15},pass:'60 points, pass at 36'},

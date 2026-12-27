@@ -71,7 +71,7 @@ dd{margin:0;font-weight:600}dd.mono{font:400 14px "DM Mono",monospace;letter-spa
     if(res.status===404)return fail('Not found','There is no Lernbegleiter certificate with the ID <b class="mono">'+esc(id)+'</b>. It may have been typed or copied incorrectly, or it is not genuine.');
     if(!res.ok)throw new Error('HTTP '+res.status);
     const j=await res.json();const r={id:j.id,n:j.name,b:j.book,l:j.level,a:j.avg,k:j.lessons,d:j.date};
-    if(j.kind==='exam'){const P=j.parts||{},LV=/a1$/.test(j.exam||'goethe-a1')?'A1':String(j.exam).slice(-2).toUpperCase(),TE=/^telc/.test(j.exam||''),MX=j.max||{},row=(n,x,k)=>`<dt>${n}</dt><dd>${esc(String(x).replace('.',','))} / ${esc(MX[k]||(LV==='B1'?100:25))}</dd>`;
+    if(j.kind==='exam'){const P=j.parts||{},LV=/a1$/.test(j.exam||'goethe-a1')?'A1':String(j.exam).slice(-2).toUpperCase(),TE=/^telc/.test(j.exam||''),MX=j.max||{},row=(n,x,k)=>`<dt>${n}</dt><dd>${esc(String(x).replace('.',','))} / ${esc(MX[k]||(/^B[12]$/.test(LV)?100:25))}</dd>`;
      const body=(badge,note)=>{out.innerHTML=`${badge}<h1>Modelltest ${LV} – Score Certificate</h1><div class="aw">Awarded to</div><div class="nm">${esc(j.name)}</div>
       <div class="bk"><span>passed the</span>Modelltest ${LV} in the format of ${TE?`telc Deutsch ${LV}`:`the Goethe-Zertifikat ${LV}${LV==='A1'?': Start Deutsch 1':''}`}</div>
       <div class="medal">${esc(String(j.points).replace('.',','))} / ${esc(j.of||100)} · ${esc(j.praed)}</div>

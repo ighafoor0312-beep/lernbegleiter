@@ -1,0 +1,1149 @@
+{
+ "v": 2,
+ "id": "goethe-b2-1",
+ "level": "B2",
+ "title": "Modelltest 1",
+ "exam": "Goethe-Zertifikat B2",
+ "order": [
+  "l",
+  "h",
+  "w",
+  "s"
+ ],
+ "lesen": {
+  "min": 65,
+  "intro": "Das Modul Lesen hat fünf Teile. Sie lesen mehrere Texte und lösen Aufgaben dazu. Sie können mit jedem Teil beginnen. Für jede Aufgabe gibt es nur eine richtige Lösung.",
+  "teile": [
+   {
+    "t": 1,
+    "type": "rf",
+    "time": 18,
+    "labels": [
+     "Lena",
+     "Markus",
+     "Yasemin",
+     "Herr Brandt"
+    ],
+    "rubric": "Sie lesen in einem Forum, wie Menschen über ehrenamtliche Arbeit denken. Auf welche der vier Personen treffen die einzelnen Aussagen zu? Die Personen können mehrmals gewählt werden.",
+    "docs": [
+     {
+      "kind": "press",
+      "title": "a  Lena",
+      "sub": "",
+      "body": "Seit drei Jahren lese ich jeden Dienstag in einer Grundschule mit Kindern, die zu Hause wenig Deutsch sprechen. Anfangs dachte ich, ich müsste dafür eine pädagogische Ausbildung haben, aber die Lehrerinnen haben mich gut vorbereitet. Was ich dafür bekomme? Kein Geld, aber jede Menge Dankbarkeit – und manchmal ein selbst gemaltes Bild. Natürlich gibt es Wochen, in denen ich lieber zu Hause bliebe, weil im Büro alles drunter und drüber geht. Trotzdem gehe ich hin, denn die Kinder verlassen sich auf mich. Ich finde, wer Zeit hat, sollte der Gesellschaft etwas zurückgeben. Mir selbst wurde als Kind auch geholfen, als meine Familie neu in Deutschland war."
+     },
+     {
+      "kind": "press",
+      "title": "b  Markus",
+      "sub": "",
+      "body": "Ich halte nichts davon, wenn der Staat immer mehr Aufgaben auf Freiwillige abschiebt. In unserer Stadt wurde die Bücherei nur deshalb nicht geschlossen, weil sich Rentnerinnen und Rentner bereit erklärt haben, sie ohne Bezahlung zu betreiben. Das ist zwar lobenswert, aber eigentlich ein Skandal: Eine Bibliothek gehört zur Grundversorgung und muss mit Steuergeld finanziert werden. Ich engagiere mich selbst bei der freiwilligen Feuerwehr, das ist etwas anderes, weil es ohne Freiwillige auf dem Land gar nicht ginge. Aber wo echte Arbeitsplätze verloren gehen, sollte man genau hinschauen, statt das Ehrenamt nur zu feiern."
+     },
+     {
+      "kind": "press",
+      "title": "c  Yasemin",
+      "sub": "",
+      "body": "Mein Ehrenamt hat mir beruflich mehr gebracht als jedes Praktikum. Ich habe zwei Jahre lang im Vorstand unseres Sportvereins die Finanzen betreut, Sponsoren gesucht und ein Turnier mit dreihundert Teilnehmenden organisiert. In meinem Vorstellungsgespräch bei einer Bank wollten sie fast nur darüber sprechen. Allerdings muss ich zugeben, dass es am Ende zu viel wurde: Abends Sitzungen, am Wochenende Spiele, dazu das Studium. Irgendwann habe ich gemerkt, dass ich ständig erschöpft war, und habe mein Amt abgegeben. Heute helfe ich nur noch bei einzelnen Veranstaltungen, und genau das ist für mich das richtige Maß."
+     },
+     {
+      "kind": "press",
+      "title": "d  Herr Brandt",
+      "sub": "",
+      "body": "Als ich in Rente ging, fiel mir die Decke auf den Kopf. Vierzig Jahre lang hatte ich in einer Werkstatt gearbeitet, und plötzlich wusste ich nicht, wofür ich morgens aufstehen soll. Meine Tochter hat mich dann auf ein Reparaturcafé aufmerksam gemacht. Dort reparieren wir einmal im Monat kostenlos Toaster, Fahrräder und Lampen. Ich habe dort Menschen kennengelernt, mit denen ich sonst nie ins Gespräch gekommen wäre, zum Beispiel junge Studenten, die mich nach Tipps fragen. Dass wir nebenbei noch Müll vermeiden, ist ein schöner Nebeneffekt. Ich würde mir nur wünschen, dass die Stadt uns einen festen Raum zur Verfügung stellt."
+     }
+    ],
+    "items": [
+     {
+      "n": 0,
+      "q": "Wer hat früher selbst Unterstützung bekommen?",
+      "a": 0
+     },
+     {
+      "n": 1,
+      "q": "Wer kritisiert, dass öffentliche Aufgaben von Freiwilligen übernommen werden?"
+     },
+     {
+      "n": 2,
+      "q": "Wer hat durch das Ehrenamt eine neue Aufgabe im Ruhestand gefunden?"
+     },
+     {
+      "n": 3,
+      "q": "Wer hat sein Engagement reduziert, weil es zu anstrengend wurde?"
+     },
+     {
+      "n": 4,
+      "q": "Wer hält in manchen Bereichen freiwillige Arbeit für unverzichtbar?"
+     },
+     {
+      "n": 5,
+      "q": "Wer hatte zunächst Zweifel, ob er oder sie geeignet ist?"
+     },
+     {
+      "n": 6,
+      "q": "Wer konnte durch das Ehrenamt bei der Jobsuche punkten?"
+     },
+     {
+      "n": 7,
+      "q": "Wer wünscht sich mehr Unterstützung von der Gemeinde?"
+     },
+     {
+      "n": 8,
+      "q": "Wer engagiert sich auch dann, wenn er oder sie keine Lust hat?"
+     },
+     {
+      "n": 9,
+      "q": "Wer schätzt den Kontakt zwischen den Generationen?"
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "match",
+    "time": 12,
+    "rubric": "Sie lesen in einer Zeitschrift einen Artikel über öffentliche Bibliotheken. Welche Sätze passen in die Lücken? Zwei Sätze passen nicht. Der Satz aus dem Beispiel kann nicht noch einmal verwendet werden.",
+    "docs": [
+     {
+      "kind": "press",
+      "title": "Mehr als Bücher",
+      "sub": "Wie sich öffentliche Bibliotheken neu erfinden",
+      "body": "Lange Zeit galten Bibliotheken als Orte der Stille, an denen man flüstern musste und für jedes verspätete Buch eine Gebühr zahlte. (0) … Wer heute die Stadtbibliothek in Leipzig, Köln oder Stuttgart betritt, sieht Jugendliche, die an 3D-Druckern arbeiten, Familien, die gemeinsam Brettspiele ausprobieren, und Seniorinnen, die sich ihr neues Smartphone erklären lassen.\n\nDer Grund für diesen Wandel ist einfach: Die Zahl der klassischen Ausleihen sinkt seit Jahren. (10) … Viele Bibliotheken haben deshalb begriffen, dass sie nicht mit dem Internet konkurrieren können, wohl aber mit dem, was das Internet nicht bietet: einen Ort, an dem Menschen sich begegnen.\n\nFachleute sprechen vom „dritten Ort“ – einem Raum zwischen Wohnung und Arbeitsplatz, an dem man sich aufhalten kann, ohne etwas kaufen zu müssen. (11) … Gerade für Menschen mit kleiner Wohnung oder geringem Einkommen ist das von großer Bedeutung.\n\nIn Skandinavien ist man auf diesem Weg schon weiter. In Dänemark etwa gibt es „offene Bibliotheken“, die auch ohne Personal bis spät in die Nacht zugänglich sind. (12) … Inzwischen probieren auch einige deutsche Städte dieses Modell aus, bisher mit guten Erfahrungen.\n\nNicht alle sind von der Entwicklung begeistert. Manche Stammleserinnen und -leser beklagen, dass es lauter geworden ist und dass für neue Angebote Regale mit Büchern weichen mussten. (13) … Die Bibliotheken reagieren darauf, indem sie ruhige Lesezonen von lebhafteren Bereichen trennen.\n\nUmstritten ist auch die Frage der Finanzierung. Neue Technik, längere Öffnungszeiten und Veranstaltungen kosten Geld, während viele Kommunen sparen müssen. (14) … Andere Städte setzen auf Kooperationen mit Volkshochschulen oder Vereinen, die einen Teil des Programms übernehmen.\n\nEines aber scheint sicher: Die Bibliothek der Zukunft wird weniger ein Lager für Bücher sein als ein Treffpunkt für alle. (15) … Und wer weiß – vielleicht greift der eine oder andere Besucher, der eigentlich nur zum Spieleabend gekommen ist, auf dem Weg nach draußen doch noch zu einem Roman."
+     }
+    ],
+    "ads": [
+     {
+      "url": "Dieses Bild hat mit der Wirklichkeit vieler Häuser kaum noch etwas zu tun.",
+      "body": ""
+     },
+     {
+      "url": "Romane und Sachbücher lädt man sich heute oft auf das Tablet herunter.",
+      "body": ""
+     },
+     {
+      "url": "Hier kann man lernen, arbeiten oder einfach Zeitung lesen, und zwar kostenlos.",
+      "body": ""
+     },
+     {
+      "url": "Der Zugang erfolgt mit dem Bibliotheksausweis, Kameras sorgen für Sicherheit.",
+      "body": ""
+     },
+     {
+      "url": "Ein Leseausweis kostet in vielen Städten weniger als zwanzig Euro im Jahr.",
+      "body": ""
+     },
+     {
+      "url": "Für sie ist die Bibliothek vor allem ein Ort der Konzentration.",
+      "body": ""
+     },
+     {
+      "url": "Einige Bibliotheken finanzieren Zusatzangebote deshalb über Fördervereine und Spenden.",
+      "body": ""
+     },
+     {
+      "url": "Das Buch wird dabei aber nicht verschwinden, sondern nur einen anderen Platz bekommen.",
+      "body": ""
+     },
+     {
+      "url": "In Deutschland ist ein solches Modell bisher gesetzlich verboten.",
+      "body": ""
+     }
+    ],
+    "items": [
+     {
+      "n": 0,
+      "q": "Lücke 0",
+      "a": 0
+     },
+     {
+      "n": 10,
+      "q": "Lücke 10"
+     },
+     {
+      "n": 11,
+      "q": "Lücke 11"
+     },
+     {
+      "n": 12,
+      "q": "Lücke 12"
+     },
+     {
+      "n": 13,
+      "q": "Lücke 13"
+     },
+     {
+      "n": 14,
+      "q": "Lücke 14"
+     },
+     {
+      "n": 15,
+      "q": "Lücke 15"
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "abc",
+    "time": 12,
+    "rubric": "Sie lesen in einer Zeitung einen Artikel über Schlaf in der modernen Gesellschaft. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+    "docs": [
+     {
+      "kind": "press",
+      "title": "Hellwach um drei Uhr nachts",
+      "sub": "Warum so viele Menschen schlecht schlafen – und was wirklich hilft",
+      "body": "Fast jeder dritte Erwachsene in Deutschland klagt über Schlafprobleme. Das ergab eine Befragung im Auftrag einer großen Krankenkasse. Besonders häufig betroffen sind Menschen zwischen 35 und 55 Jahren, also genau jene, die gleichzeitig im Beruf stark gefordert sind und sich um Kinder oder pflegebedürftige Eltern kümmern. Die Folgen reichen von Konzentrationsschwäche über Gereiztheit bis zu einem erhöhten Risiko für Herz-Kreislauf-Erkrankungen.\n\n„Viele unterschätzen, wie sehr unser Alltag den Schlaf beeinflusst“, sagt die Schlafforscherin Dr. Miriam Ostrowski. Das Problem sei weniger das berühmte Licht des Smartphones, über das so viel geschrieben werde. Zwar könne helles Licht am Abend das Einschlafen etwas verzögern, entscheidender sei aber, was man auf dem Bildschirm tue. „Wer kurz vor dem Schlafengehen noch dienstliche E-Mails liest oder sich über Nachrichten aufregt, bringt seinen Körper in Alarmbereitschaft. Dann hilft auch kein Nachtmodus.“\n\nEin weiterer Faktor sei die Unregelmäßigkeit. Wer unter der Woche um sechs aufsteht, am Wochenende aber bis elf schläft, mute seinem Körper jedes Mal eine Art Zeitverschiebung zu – Fachleute sprechen vom „sozialen Jetlag“. Ostrowski rät daher, auch an freien Tagen höchstens eine Stunde länger im Bett zu bleiben, selbst wenn das zunächst schwerfällt.\n\nÜberraschend ist ihre Haltung zu Schlafmitteln. Viele Betroffene greifen zu Tabletten aus der Apotheke, die ohne Rezept erhältlich sind. Diese könnten in Ausnahmesituationen sinnvoll sein, etwa nach einem Trauerfall. Auf Dauer jedoch lösten sie das Problem nicht, sondern verdeckten nur dessen Ursachen. Am wirksamsten sei nach heutigem Wissen eine spezielle Form der Verhaltenstherapie, in der Patientinnen und Patienten lernen, ihre Gedanken über den Schlaf zu verändern. „Wer nachts aufwacht und sofort denkt: Morgen bin ich wieder völlig kaputt, der schläft garantiert nicht mehr ein.“\n\nDazu gehört eine Regel, die vielen zunächst merkwürdig vorkommt: Wer länger als etwa zwanzig Minuten wach liegt, soll aufstehen und etwas Ruhiges tun, bis er wieder müde ist. Das Bett soll so wieder mit Schlaf verbunden werden und nicht mit Grübeln. In Studien schliefen Teilnehmende nach einigen Wochen deutlich besser – und zwar dauerhaft, anders als bei Medikamenten.\n\nDas Problem: Therapieplätze sind knapp, und die Wartezeiten betragen oft Monate. Einige Krankenkassen übernehmen inzwischen die Kosten für Online-Programme, die auf denselben Prinzipien beruhen. Ostrowski sieht darin eine sinnvolle Ergänzung, warnt aber vor Apps, deren Wirksamkeit nie überprüft wurde. „Nicht alles, was Schlaf verspricht, hält, was es verspricht.“"
+     }
+    ],
+    "items": [
+     {
+      "n": 16,
+      "q": "Laut der Befragung haben vor allem Menschen Schlafprobleme, die …",
+      "o": [
+       "älter als 55 Jahre sind.",
+       "mehrfach belastet sind.",
+       "im Schichtdienst arbeiten."
+      ]
+     },
+     {
+      "n": 17,
+      "q": "Nach Meinung von Dr. Ostrowski ist beim Smartphone am Abend vor allem problematisch, …",
+      "o": [
+       "wie hell der Bildschirm ist.",
+       "dass man es zu lange benutzt.",
+       "womit man sich beschäftigt."
+      ]
+     },
+     {
+      "n": 18,
+      "q": "Der „soziale Jetlag“ entsteht, wenn man …",
+      "o": [
+       "am Wochenende deutlich länger schläft.",
+       "oft in andere Zeitzonen reist.",
+       "abends zu spät ins Bett geht."
+      ]
+     },
+     {
+      "n": 19,
+      "q": "Schlafmittel ohne Rezept sind nach Ansicht der Expertin …",
+      "o": [
+       "auf Dauer keine Lösung.",
+       "grundsätzlich gefährlich.",
+       "wirksamer als eine Therapie."
+      ]
+     },
+     {
+      "n": 20,
+      "q": "Wer nachts lange wach liegt, sollte …",
+      "o": [
+       "im Bett liegen bleiben und sich entspannen.",
+       "das Schlafzimmer verlassen, bis er müde wird.",
+       "aufschreiben, worüber er nachdenkt."
+      ]
+     },
+     {
+      "n": 21,
+      "q": "Online-Programme gegen Schlafprobleme …",
+      "o": [
+       "ersetzen eine Therapie vollständig.",
+       "werden von allen Krankenkassen bezahlt.",
+       "können hilfreich sein, wenn sie geprüft sind."
+      ]
+     }
+    ]
+   },
+   {
+    "t": 4,
+    "type": "match",
+    "time": 12,
+    "rubric": "Sie lesen in einer Zeitschrift Meinungsäußerungen zur Vier-Tage-Woche. Welche Äußerung passt zu welcher Überschrift? Eine Äußerung passt nicht. Die Äußerung a ist das Beispiel und kann nicht noch einmal verwendet werden.",
+    "ads": [
+     {
+      "url": "a  Corinna, 41, Pflegedienstleiterin",
+      "body": "Bei uns wurde die Vier-Tage-Woche vor einem Jahr eingeführt, und seitdem haben wir keine offenen Stellen mehr. Früher haben wir monatelang Personal gesucht. Jetzt bewerben sich Fachkräfte von sich aus, weil sich herumgesprochen hat, dass man bei uns drei Tage frei hat."
+     },
+     {
+      "url": "b  Jens, 29, Softwareentwickler",
+      "body": "Ich arbeite jetzt an vier Tagen je zehn Stunden. Ehrlich gesagt bin ich am Donnerstagabend völlig erledigt, und der freie Freitag geht oft für die Erholung drauf. Weniger Stunden insgesamt wären mir lieber als dieselben Stunden auf weniger Tage verteilt."
+     },
+     {
+      "url": "c  Petra, 53, Inhaberin einer Bäckerei",
+      "body": "Für Großkonzerne mag das funktionieren. Aber meine Kundschaft will an sechs Tagen frische Brötchen. Wenn meine Leute nur noch vier Tage arbeiten, brauche ich mehr Personal, und das kann ich mir bei den aktuellen Preisen für Strom und Mehl schlicht nicht leisten."
+     },
+     {
+      "url": "d  Dr. Felix Amann, Arbeitsforscher",
+      "body": "Die bisherigen Pilotprojekte sind ermutigend: Die Beschäftigten waren seltener krank, die Leistung blieb gleich. Man darf aber nicht vergessen, dass vor allem Firmen mitgemacht haben, die ohnehin von dem Modell überzeugt waren. Ob die Ergebnisse für die ganze Wirtschaft gelten, ist noch offen."
+     },
+     {
+      "url": "e  Svenja, 35, Mutter von zwei Kindern",
+      "body": "Für mich ist der freie Mittwoch ein Segen. Ich kann Arzttermine erledigen, mit den Kindern zum Schwimmen gehen und muss nicht jede Kleinigkeit am Wochenende machen. Mein Mann und ich teilen uns die Hausarbeit jetzt viel gerechter auf."
+     },
+     {
+      "url": "f  Tobias, 47, Busfahrer",
+      "body": "Schöne Idee, aber wer fährt dann die Busse? Schon jetzt fallen bei uns Fahrten aus, weil Fahrerinnen und Fahrer fehlen. Bevor man über weniger Arbeitstage redet, sollte man erst einmal dafür sorgen, dass in Berufen wie meinem genug Menschen arbeiten wollen."
+     },
+     {
+      "url": "g  Aylin, 24, Studentin",
+      "body": "Ich habe mich bei meiner Jobsuche bewusst nur bei Firmen beworben, die flexible Modelle anbieten. Für meine Generation ist das Gehalt nicht mehr alles. Wer heute junge Leute gewinnen will, muss zeigen, dass ein Leben neben der Arbeit möglich ist."
+     },
+     {
+      "url": "h  Karl, 62, Rentner",
+      "body": "Zu meiner Zeit hat man sechs Tage gearbeitet, und niemand hat sich beschwert. Ich verstehe zwar, dass sich die Welt verändert, aber manchmal frage ich mich, ob man es sich nicht zu bequem macht. Wohlstand fällt nun einmal nicht vom Himmel."
+     }
+    ],
+    "items": [
+     {
+      "n": 0,
+      "q": "Fachkräftemangel lässt sich lindern",
+      "a": 0
+     },
+     {
+      "n": 22,
+      "q": "Kleine Betriebe können sich das nicht leisten"
+     },
+     {
+      "n": 23,
+      "q": "Erst einmal Personal in wichtigen Berufen finden"
+     },
+     {
+      "n": 24,
+      "q": "Lange Arbeitstage sind keine Lösung"
+     },
+     {
+      "n": 25,
+      "q": "Studienergebnisse noch nicht verallgemeinern"
+     },
+     {
+      "n": 26,
+      "q": "Mehr Zeit für Familie und Alltag"
+     },
+     {
+      "n": 27,
+      "q": "Junge Beschäftigte legen Wert auf Freizeit"
+     }
+    ]
+   },
+   {
+    "t": 5,
+    "type": "match",
+    "time": 6,
+    "rubric": "Sie möchten einen Platz in einem Coworking-Space mieten und lesen die Nutzungsbedingungen. Welche der Überschriften aus dem Inhaltsverzeichnis passen zu den Paragrafen? Vier Überschriften werden nicht gebraucht.",
+    "ads": [
+     {
+      "url": "Kündigung und Vertragsende",
+      "body": ""
+     },
+     {
+      "url": "Haftung für persönliche Gegenstände",
+      "body": ""
+     },
+     {
+      "url": "Öffnungszeiten und Zugang",
+      "body": ""
+     },
+     {
+      "url": "Nutzung der Besprechungsräume",
+      "body": ""
+     },
+     {
+      "url": "Telefonieren und Lautstärke",
+      "body": ""
+     },
+     {
+      "url": "Preise und Zahlungsweise",
+      "body": ""
+     },
+     {
+      "url": "Gäste und Besucher",
+      "body": ""
+     },
+     {
+      "url": "Reinigung der Küche",
+      "body": ""
+     }
+    ],
+    "items": [
+     {
+      "n": 0,
+      "q": "§ 0  Die Räume sind montags bis freitags von 7 bis 22 Uhr geöffnet. Mitglieder mit Monatsvertrag erhalten eine Chipkarte, mit der sie auch am Wochenende Zutritt haben. Bei Verlust der Karte ist dies unverzüglich mitzuteilen; für eine Ersatzkarte wird eine Gebühr von 15 Euro erhoben.",
+      "a": 2
+     },
+     {
+      "n": 28,
+      "q": "§ 1  Besprechungsräume können über die Online-Plattform bis zu zwei Wochen im Voraus gebucht werden. Jedem Mitglied stehen monatlich acht Stunden ohne Aufpreis zur Verfügung; darüber hinaus wird jede angefangene Stunde gesondert berechnet. Nicht genutzte Buchungen sind spätestens 24 Stunden vorher zu stornieren."
+     },
+     {
+      "n": 29,
+      "q": "§ 2  Im offenen Arbeitsbereich ist auf andere Rücksicht zu nehmen. Längere Gespräche am Handy sowie Videokonferenzen sind ausschließlich in den dafür vorgesehenen Telefonkabinen zu führen. Die Nutzung von Kopfhörern wird empfohlen."
+     },
+     {
+      "n": 30,
+      "q": "§ 3  Mitglieder dürfen pro Tag bis zu zwei Personen mitbringen, sofern diese sich am Empfang anmelden. Für Personen, die den Arbeitsbereich länger als einen Tag nutzen möchten, ist eine eigene Tageskarte erforderlich."
+     }
+    ]
+   }
+  ]
+ },
+ "hoeren": {
+  "min": 36,
+  "official": 40,
+  "transfer": 300,
+  "outro": {
+   "id": "h-outro"
+  },
+  "introText": "Das Modul Hören hat vier Teile. Sie hören mehrere Texte und lösen Aufgaben dazu. Lesen Sie immer zuerst die Aufgaben und hören Sie dann den Text. Am Ende haben Sie fünf Minuten Zeit, um Ihre Lösungen zu prüfen.",
+  "intro": {
+   "id": "h-intro"
+  },
+  "teile": [
+   {
+    "t": 1,
+    "type": "rf",
+    "plays": 1,
+    "read": 15,
+    "rubric": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+    "say": {
+     "id": "h1-say"
+    },
+    "texts": [
+     {
+      "id": "h1-0",
+      "items": [
+       {
+        "n": 0,
+        "q": "Die Frau fragt nach Freizeitaktivitäten im Sommer.",
+        "a": 0
+       },
+       {
+        "n": 0,
+        "q": "Die Frau …",
+        "o": [
+         "meldet sich für den Erwachsenenkurs an.",
+         "interessiert sich für einen Kurs mit ihrer Tochter.",
+         "muss die Ausrüstung selbst mitbringen."
+        ],
+        "a": 1
+       }
+      ]
+     },
+     {
+      "id": "h1-1",
+      "pre": {
+       "id": "h1-1p"
+      },
+      "items": [
+       {
+        "n": 1,
+        "q": "Herr Kraus hat noch nicht alle Unterlagen von Frau Weber."
+       },
+       {
+        "n": 2,
+        "q": "Für die Kosten des Abendessens …",
+        "o": [
+         "braucht Herr Kraus eine Unterschrift der Vorgesetzten.",
+         "bekommt Frau Weber kein Geld zurück.",
+         "muss Frau Weber eine neue Rechnung besorgen."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-2",
+      "pre": {
+       "id": "h1-2p"
+      },
+      "items": [
+       {
+        "n": 3,
+        "q": "Auf der A7 ist nur eine Fahrtrichtung betroffen."
+       },
+       {
+        "n": 4,
+        "q": "Morgen in der Region Frankfurt …",
+        "o": [
+         "fahren keine Busse.",
+         "beginnt der Streik am Nachmittag.",
+         "fallen die S-Bahnen aus."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-3",
+      "pre": {
+       "id": "h1-3p"
+      },
+      "items": [
+       {
+        "n": 5,
+        "q": "Timo war mit dem ganzen Workshop sehr zufrieden."
+       },
+       {
+        "n": 6,
+        "q": "Timo empfiehlt seiner Kollegin, …",
+        "o": [
+         "sich nicht anzumelden.",
+         "vor allem den praktischen Teil zu besuchen.",
+         "zuerst die Theorie zu lernen."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-4",
+      "pre": {
+       "id": "h1-4p"
+      },
+      "items": [
+       {
+        "n": 7,
+        "q": "Ein Teil der Ausstellung kann heute nicht besichtigt werden."
+       },
+       {
+        "n": 8,
+        "q": "Für die Führung …",
+        "o": [
+         "muss man sich vorher anmelden.",
+         "gibt es nur eine begrenzte Anzahl an Plätzen.",
+         "zahlt man einen kleinen Betrag."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "h1-5",
+      "pre": {
+       "id": "h1-5p"
+      },
+      "items": [
+       {
+        "n": 9,
+        "q": "Die Frau hat ihre Entscheidung für die Ausbildung bereut."
+       },
+       {
+        "n": 10,
+        "q": "Am schwersten fällt der Frau …",
+        "o": [
+         "die Arbeit im Schichtdienst.",
+         "das Lernen für die Schule.",
+         "der Kontakt mit den Patienten."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "abc",
+    "plays": 2,
+    "read": 90,
+    "rubric": "Sie hören im Radio ein Interview mit einer Stadtplanerin. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+    "say": {
+     "id": "h2-say"
+    },
+    "texts": [
+     {
+      "id": "h2-1",
+      "items": [
+       {
+        "n": 11,
+        "q": "Frau Krüger hält in heißen Städten vor allem für gefährlich, dass …",
+        "o": [
+         "es tagsüber sehr heiß wird.",
+         "es zu wenig regnet.",
+         "es nachts nicht genug abkühlt."
+        ]
+       },
+       {
+        "n": 12,
+        "q": "Hitze ist nach Frau Krüger auch eine soziale Frage, weil …",
+        "o": [
+         "ärmere Menschen sich schlechter schützen können.",
+         "vor allem junge Menschen in den Städten leben.",
+         "Klimaanlagen in Mietwohnungen verboten sind."
+        ]
+       },
+       {
+        "n": 13,
+        "q": "Über Klimaanlagen sagt Frau Krüger, dass sie …",
+        "o": [
+         "die Umgebung zusätzlich erwärmen.",
+         "die beste Lösung für ältere Menschen sind.",
+         "in Deutschland zu teuer sind."
+        ]
+       },
+       {
+        "n": 14,
+        "q": "Am wichtigsten ist es nach Frau Krüger, …",
+        "o": [
+         "möglichst viele junge Bäume zu pflanzen.",
+         "vorhandene Bäume nicht zu fällen.",
+         "Bäume nur in Parks zu pflanzen."
+        ]
+       },
+       {
+        "n": 15,
+        "q": "Das Konzept der „Schwammstadt“ …",
+        "o": [
+         "hilft bei Hitze und bei starkem Regen.",
+         "ist günstiger als herkömmliche Kanalisation.",
+         "wurde zuerst in Frankreich entwickelt."
+        ]
+       },
+       {
+        "n": 16,
+        "q": "Frau Krüger rät den Hörerinnen und Hörern, …",
+        "o": [
+         "bei Hitze die Stadt zu verlassen.",
+         "eine Klimaanlage gemeinsam zu kaufen.",
+         "sich um ältere Nachbarn zu kümmern."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "rf",
+    "labels": [
+     "Moderator",
+     "Frau Lehmann",
+     "Herr Özdemir"
+    ],
+    "plays": 1,
+    "read": 60,
+    "rubric": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über das Leben auf dem Land. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das?",
+    "say": {
+     "id": "h3-say"
+    },
+    "texts": [
+     {
+      "id": "h3-1",
+      "items": [
+       {
+        "n": 0,
+        "q": "In den letzten Jahren ziehen wieder mehr Menschen aufs Land.",
+        "a": 0
+       },
+       {
+        "n": 17,
+        "q": "Die hohen Wohnkosten waren der Hauptgrund für den Umzug."
+       },
+       {
+        "n": 18,
+        "q": "Eine teure Entscheidung der Gemeinde hat sich gelohnt."
+       },
+       {
+        "n": 19,
+        "q": "Wegen der schlechten Verbindungen braucht die Familie mehrere Fahrzeuge."
+       },
+       {
+        "n": 20,
+        "q": "Ein flexibles Verkehrsangebot wird gut genutzt."
+       },
+       {
+        "n": 21,
+        "q": "Neue Bewohner sollten nicht erwarten, dass sich das Dorf an sie anpasst."
+       },
+       {
+        "n": 22,
+        "q": "Ein kulturelles Angebot in der Nähe ist für mich wichtig."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 4,
+    "type": "abc",
+    "plays": 2,
+    "read": 90,
+    "rubric": "Sie hören einen kurzen Vortrag. Die Rednerin spricht über das Thema „Wie wir Entscheidungen treffen“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+    "say": {
+     "id": "h4-say"
+    },
+    "texts": [
+     {
+      "id": "h4-1",
+      "items": [
+       {
+        "n": 23,
+        "q": "Die meisten unserer täglichen Entscheidungen …",
+        "o": [
+         "kosten uns viel Zeit.",
+         "bereuen wir später.",
+         "treffen wir, ohne es zu merken."
+        ]
+       },
+       {
+        "n": 24,
+        "q": "Das schnelle, intuitive Denken ist vor allem dann verlässlich, wenn …",
+        "o": [
+         "man viel Erfahrung in einem Bereich hat.",
+         "man unter Zeitdruck steht.",
+         "man sich gut fühlt."
+        ]
+       },
+       {
+        "n": 25,
+        "q": "Über die Studie zur Mittagspause sagt die Rednerin, dass …",
+        "o": [
+         "Einzelheiten heute in Frage gestellt werden.",
+         "sie eindeutig bewiesen ist.",
+         "sie mit Ärzten durchgeführt wurde."
+        ]
+       },
+       {
+        "n": 26,
+        "q": "Eine große Auswahl führt oft dazu, dass Menschen …",
+        "o": [
+         "schneller entscheiden.",
+         "mit ihrer Wahl weniger zufrieden sind.",
+         "mehr Geld ausgeben."
+        ]
+       },
+       {
+        "n": 27,
+        "q": "Routinen sind nach der Rednerin nützlich, weil …",
+        "o": [
+         "erfolgreiche Menschen sie empfehlen.",
+         "sie Energie für wichtige Entscheidungen sparen.",
+         "man damit beim Einkaufen Geld spart."
+        ]
+       },
+       {
+        "n": 28,
+        "q": "Bei wichtigen Entscheidungen rät die Rednerin, …",
+        "o": [
+         "sich bewusst Zeit zu lassen.",
+         "sofort zu handeln.",
+         "nur mit der Familie zu sprechen."
+        ]
+       },
+       {
+        "n": 29,
+        "q": "Was sagt die Rednerin über Gefühle?",
+        "o": [
+         "Man sollte sie bei Entscheidungen ignorieren.",
+         "Sie sind wichtiger als Argumente.",
+         "Sie enthalten oft wertvolle Erfahrung."
+        ]
+       },
+       {
+        "n": 30,
+        "q": "Am Ende betont die Rednerin, dass …",
+        "o": [
+         "man jede Entscheidung gut vorbereiten kann.",
+         "falsche Entscheidungen meist schlimme Folgen haben.",
+         "es wichtiger ist zu entscheiden, als perfekt zu entscheiden."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "schreiben": {
+  "min": 75,
+  "max": 100,
+  "intro": "Das Modul Schreiben hat zwei Teile. In Teil 1 schreiben Sie einen Forumsbeitrag. In Teil 2 schreiben Sie eine Nachricht. Sie können mit jedem Teil beginnen.",
+  "teile": [
+   {
+    "t": 1,
+    "kind": "Forumsbeitrag",
+    "time": 50,
+    "words": [
+     150,
+     150
+    ],
+    "situation": "Sie schreiben einen Forumsbeitrag zum Thema Lebensmittelverschwendung. Denken Sie an eine Einleitung und einen Schluss. Bei der Bewertung wird darauf geachtet, wie genau die Inhaltspunkte bearbeitet sind, wie korrekt der Text ist und wie gut die Sätze und Abschnitte sprachlich miteinander verknüpft sind.",
+    "points": [
+     "Äußern Sie Ihre Meinung dazu, dass in Privathaushalten viele Lebensmittel weggeworfen werden.",
+     "Nennen Sie Gründe, warum so viele Lebensmittel im Müll landen.",
+     "Nennen Sie Möglichkeiten, wie man weniger Lebensmittel wegwerfen kann.",
+     "Nennen Sie Vorteile, wenn weniger Lebensmittel verschwendet werden."
+    ],
+    "crit": [
+     [
+      "Erfüllung",
+      [
+       14,
+       10.5,
+       7,
+       3.5,
+       0
+      ]
+     ],
+     [
+      "Kohärenz",
+      [
+       14,
+       10.5,
+       7,
+       3.5,
+       0
+      ]
+     ],
+     [
+      "Wortschatz",
+      [
+       16,
+       12,
+       8,
+       4,
+       0
+      ]
+     ],
+     [
+      "Strukturen",
+      [
+       16,
+       12,
+       8,
+       4,
+       0
+      ]
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "kind": "Nachricht an eine Kollegin",
+    "time": 25,
+    "words": [
+     100,
+     100
+    ],
+    "situation": "Sie arbeiten in einer Firma. Ihre Kollegin, Frau Lorenz, hat Sie gebeten, am kommenden Samstag den Messestand Ihrer Firma zu betreuen, weil sie selbst krank ist. Sie können an diesem Tag aber nicht. Schreiben Sie Frau Lorenz eine Nachricht. Überlegen Sie sich eine passende Reihenfolge für die Inhaltspunkte. Vergessen Sie nicht Anrede und Gruß.",
+    "points": [
+     "Drücken Sie Ihr Bedauern aus.",
+     "Erklären Sie, warum Sie am Samstag nicht können.",
+     "Machen Sie einen Vorschlag, wie das Problem gelöst werden kann.",
+     "Bitten Sie um eine kurze Rückmeldung."
+    ],
+    "crit": [
+     [
+      "Erfüllung",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ],
+     [
+      "Kohärenz",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ],
+     [
+      "Wortschatz",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ],
+     [
+      "Strukturen",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "sprechen": {
+  "min": 15,
+  "max": 100,
+  "prep": 15,
+  "pair": "Paarprüfung, 15 Minuten Vorbereitung",
+  "intro": "Das Modul Sprechen hat zwei Teile. In Teil 1 halten Sie einen kurzen Vortrag zu einem Thema, das Sie auswählen, und beantworten danach Fragen. In Teil 2 diskutieren Sie mit Ihrer Partnerin über eine Frage. Vorher haben Sie 15 Minuten Zeit für die Vorbereitung. Sie können sich Notizen machen, sollen in der Prüfung aber frei sprechen.",
+  "crit": [
+   [
+    "Teil 1",
+    [
+     [
+      "Erfüllung",
+      [
+       8,
+       6,
+       4,
+       2,
+       0
+      ]
+     ],
+     [
+      "Kohärenz",
+      [
+       8,
+       6,
+       4,
+       2,
+       0
+      ]
+     ],
+     [
+      "Wortschatz",
+      [
+       8,
+       6,
+       4,
+       2,
+       0
+      ]
+     ],
+     [
+      "Strukturen",
+      [
+       8,
+       6,
+       4,
+       2,
+       0
+      ]
+     ],
+     [
+      "Fragen/Antworten",
+      [
+       12,
+       9,
+       6,
+       3,
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    "Teil 2",
+    [
+     [
+      "Erfüllung",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ],
+     [
+      "Interaktion",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ],
+     [
+      "Wortschatz",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ],
+     [
+      "Strukturen",
+      [
+       10,
+       7.5,
+       5,
+       2.5,
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    "Aussprache",
+    [
+     [
+      "Aussprache",
+      [
+       16,
+       12,
+       8,
+       4,
+       0
+      ]
+     ]
+    ]
+   ]
+  ],
+  "plan": {
+   "title": "Sollen Autos in Innenstädten verboten werden?",
+   "text": "Sie sind Teilnehmende eines Debattierclubs und diskutieren über die Frage. Tauschen Sie Ihren Standpunkt und Ihre Argumente aus. Reagieren Sie auf die Argumente Ihrer Gesprächspartnerin. Fassen Sie am Ende zusammen: Sind Sie dafür oder dagegen? Sie können diese Stichpunkte zu Hilfe nehmen.",
+   "points": [
+    "Luft und Lärm besser?",
+    "Geschäfte verlieren Kundschaft?",
+    "Menschen mit Behinderung, Lieferverkehr?",
+    "Gute Alternativen vorhanden?",
+    "…"
+   ]
+  },
+  "themes": [
+   {
+    "t": "Wohnen im Alter",
+    "q": "Wohnen im Alter",
+    "slides": [
+     {
+      "h": "Wohnen im Alter",
+      "do": "Einleitung: Stellen Sie Ihr Thema vor und sagen Sie, wie Ihr Vortrag aufgebaut ist."
+     },
+     {
+      "h": "Mehrere Wohnformen",
+      "do": "Beschreiben Sie mehrere Möglichkeiten, wie Menschen im Alter wohnen können (z. B. allein, bei der Familie, im Heim, in einer Wohngemeinschaft)."
+     },
+     {
+      "h": "Eine Möglichkeit genauer",
+      "do": "Beschreiben Sie eine dieser Möglichkeiten genauer."
+     },
+     {
+      "h": "Vor- und Nachteile",
+      "do": "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+     },
+     {
+      "h": "Schluss",
+      "do": "Fassen Sie zusammen und beenden Sie Ihren Vortrag."
+     }
+    ]
+   },
+   {
+    "t": "Digitale Medien in der Schule",
+    "q": "Digitale Medien in der Schule",
+    "slides": [
+     {
+      "h": "Digitale Medien in der Schule",
+      "do": "Einleitung: Stellen Sie Ihr Thema vor und sagen Sie, wie Ihr Vortrag aufgebaut ist."
+     },
+     {
+      "h": "Mehrere Bereiche",
+      "do": "Beschreiben Sie mehrere Bereiche, in denen digitale Medien in der Schule eingesetzt werden (z. B. Tablets im Unterricht, Lernplattformen)."
+     },
+     {
+      "h": "Ein Bereich genauer",
+      "do": "Beschreiben Sie einen Bereich genauer."
+     },
+     {
+      "h": "Vor- und Nachteile",
+      "do": "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+     },
+     {
+      "h": "Schluss",
+      "do": "Fassen Sie zusammen und beenden Sie Ihren Vortrag."
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "teil": 1,
+    "head": "Vortrag halten",
+    "slides": true,
+    "say": {
+     "id": "s1-say"
+    },
+    "rec": "v",
+    "sec": 240,
+    "tip": "Halten Sie Ihren Vortrag (circa vier Minuten)."
+   },
+   {
+    "teil": 1,
+    "head": "Fragen zum Vortrag",
+    "say": [
+     {
+      "id": "s1-q1a"
+     },
+     {
+      "id": "s1-q1b"
+     }
+    ],
+    "rec": "q1",
+    "sec": 45,
+    "tip": "Beantworten Sie die Frage Ihrer Partnerin."
+   },
+   {
+    "teil": 1,
+    "head": "Fragen zum Vortrag",
+    "say": [
+     {
+      "id": "s1-q2a"
+     },
+     {
+      "id": "s1-q2b"
+     }
+    ],
+    "rec": "q2",
+    "sec": 45,
+    "tip": "Beantworten Sie die Frage des Prüfers."
+   },
+   {
+    "teil": 2,
+    "head": "Diskussion führen",
+    "plan": true,
+    "pause": 15,
+    "say": {
+     "id": "s2-say"
+    }
+   },
+   {
+    "teil": 2,
+    "head": "Diskussion führen",
+    "plan": true,
+    "say": {
+     "id": "s2-p1"
+    },
+    "rec": "d1",
+    "sec": 50,
+    "tip": "Sagen Sie Ihren Standpunkt und begründen Sie ihn."
+   },
+   {
+    "teil": 2,
+    "head": "Diskussion führen",
+    "plan": true,
+    "say": {
+     "id": "s2-p2"
+    },
+    "rec": "d2",
+    "sec": 50,
+    "tip": "Reagieren Sie auf die Argumente Ihrer Partnerin."
+   },
+   {
+    "teil": 2,
+    "head": "Diskussion führen",
+    "plan": true,
+    "say": {
+     "id": "s2-p3"
+    },
+    "rec": "d3",
+    "sec": 35,
+    "tip": "Fassen Sie zusammen: Sind Sie dafür oder dagegen?"
+   },
+   {
+    "teil": 2,
+    "head": "Ende",
+    "say": {
+     "id": "s2-end"
+    }
+   }
+  ]
+ }
+}

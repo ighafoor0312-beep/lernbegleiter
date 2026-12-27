@@ -197,9 +197,10 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const Q=new URLSearchParams(location.search);
 const FAST=Q.get('fast')==='1';                          // tests: no audio, no microphone, short pauses
-// ?x=a2 | b1 ; attempts are saved in the state of the matching book, so they sync and reach the teacher panel
-const EX={a2:{books:{'stw-a2':'stwa2-v1'}},b1:{books:{'stw-b1':'stwb1-v1','nw-b1':'nwb1-v1'}}}, XID=EX[Q.get('x')]?Q.get('x'):'a2', CFG=EX[XID];
+// ?x=a2 | b1 | b2 ; attempts are saved in the state of the matching book, so they sync and reach the teacher panel
+const EX={a2:{books:{'stw-a2':'stwa2-v1'}},b1:{books:{'stw-b1':'stwb1-v1','nw-b1':'nwb1-v1'}},b2:{books:{'lb-b2':'lbb2-v1'}}}, XID=EX[Q.get('x')]?Q.get('x'):'a2', CFG=EX[XID];
 const BID=CFG.books[Q.get('b')]?Q.get('b'):Object.keys(CFG.books)[0], BKEY=CFG.books[BID];
+const B2=XID==='b2';
 const DIR='exams/goethe-'+XID+'/', SETID='goethe-'+XID+'-1', KEY='lb-goethe-'+XID;
 // Random device ID, only used to count daily limits per learner instead of per internet address. The server keeps it (hashed) for about a day.
 function devId(){let d='';try{d=localStorage.getItem('lb-dev')||''}catch(e){}if(!/^[a-z0-9-]{16,40}$/i.test(d)){d=[...crypto.getRandomValues(new Uint8Array(12))].map(x=>x.toString(16).padStart(2,'0')).join('');try{localStorage.setItem('lb-dev',d)}catch(e){}}return d}
@@ -264,7 +265,7 @@ function home(){stopAudio();stopTimer();$('#tinfo').textContent='';
  ${d.s?'':aiBox()}
  <div class="parts">${O.map((k,i)=>`<div class="part"><div class="st"><h3>${i+1} · ${NAME[k]}</h3><div class="note">${info(k)}</div><div>${d[k]?'<b>✓ erledigt</b>':'noch nicht gemacht'}</div></div>${d[k]?'':`<button class="btn" data-go="${RT[k]}" ${nm&&ST.ai&&k===next?'':'disabled'}>${ST.t0[k]?'Weitermachen':'Beginnen'}</button>`}</div>`).join('')}</div>
  ${d.s?'<div class="warn">Die Prüfung ist fertig, aber noch nicht bewertet. <button class="btn" data-go="abgabe">Jetzt bewerten lassen</button></div>':''}
- <p class="note" style="margin-top:14px">Die Teile kommen nacheinander, wie in der Prüfung. Wörterbücher und Mobiltelefone sind nicht erlaubt. Die Bewertung macht die App automatisch: Lesen und Hören mit dem Lösungsschlüssel, Schreiben und Sprechen mit KI nach den offiziellen Kriterien. ${D.level==='B1'?'Jedes Modul hat 100 Punkte und ist ab 60 Punkten bestanden.':'Bestanden: mindestens 60 von 100 Punkten, davon 45 im schriftlichen und 15 im mündlichen Teil.'}</p>
+ <p class="note" style="margin-top:14px">Die Teile kommen nacheinander, wie in der Prüfung. Wörterbücher und Mobiltelefone sind nicht erlaubt. Die Bewertung macht die App automatisch: Lesen und Hören mit dem Lösungsschlüssel, Schreiben und Sprechen mit KI nach den offiziellen Kriterien. ${/^B[12]$/.test(D.level)?'Jedes Modul hat 100 Punkte und ist ab 60 Punkten bestanden.':'Bestanden: mindestens 60 von 100 Punkten, davon 45 im schriftlichen und 15 im mündlichen Teil.'}</p>
  <div style="margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">${Object.keys(d).length||Object.keys(ST.t0).length?'<button class="btn ghost" id="reset">Neu beginnen</button>':''}</div>
  ${hist().length?`<h3 style="text-align:left;margin-top:22px">Frühere Versuche</h3><table class="res">${hist().slice(-5).reverse().map(a=>`<tr><td>${esc(a.d)}</td><td>${a.p} Punkte</td><td>${a.ok?'bestanden':'nicht bestanden'}</td><td>${a.cert?`<a href="verify.html?id=${encodeURIComponent(a.cert)}" target="_blank" rel="noopener">Zertifikat</a>`:''}</td></tr>`).join('')}</table>`:''}
  <p class="note" style="margin-top:22px">Inoffizieller Übungstest. Aufbau, Zeiten und Bewertung wie in der Prüfung (Durchführungsbestimmungen, Stand 1. September 2025). Die Texte und Aufgaben sind neu geschrieben. Kein Angebot des Goethe-Instituts. Offizielle Übungsmaterialien: <a href="https://www.goethe.de/de/spr/prf/ueb.html" target="_blank" rel="noopener">goethe.de</a></p></div>`;
@@ -299,7 +300,8 @@ const docHTML=x=>x.kind==='board'?`<div class="board"><h4>${esc(x.title)}</h4>${
  :x.kind==='letter'?`<div class="letter">${esc(x.body)}</div>`:`<div class="press"><h4>${esc(x.title)}</h4>${x.sub?`<div class="sub">${esc(x.sub)}</div>`:''}${esc(x.body)}</div>`;
 function bindMarks(){$$('[data-s][data-n]').forEach(b=>b.onclick=()=>{const s=b.dataset.s,n=+b.dataset.n,v=+b.dataset.v;if(!n)return;
  const paint=m=>$$(`[data-s="${s}"][data-n="${m}"]`).forEach(x=>{const on=ST[s][m]===+x.dataset.v;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});
- if(b.dataset.once)$$(`[data-s="${s}"][data-v="${v}"].on[data-once="1"]`).forEach(x=>{const m=+x.dataset.n;if(m&&m!==n){delete ST[s][m];paint(m)}});   // every letter only once
+ const teilOf=m=>(s==='l'?D.lesen:D.hoeren).teile.find(t=>(t.items||t.texts.flatMap(x=>x.items)).some(i=>i.n===m));
+ if(b.dataset.once)$$(`[data-s="${s}"][data-v="${v}"].on[data-once="1"]`).forEach(x=>{const m=+x.dataset.n;if(m&&m!==n&&teilOf(m)===teilOf(n)){delete ST[s][m];paint(m)}});   // every letter only once within one Teil
  ST[s][n]=v;save();paint(n)})}
 const cover=(k,txt,warn,id)=>{$('#app').innerHTML=`<div class="sheet"><span class="sec">${NAME[k]}</span><br><span class="sec2">${k==='h'||k==='s'?'circa ':''}${D[SEC[k]].min} Minuten</span><p>${esc(txt)}</p><div class="warn">${warn}</div><button class="btn" id="${id}">Beginnen</button> <button class="btn ghost" data-go="home">Zurück</button></div>`;bindGo()};
 const finish=k=>{stopTimer();ST.done[k]=1;save();go('home')};
@@ -332,7 +334,7 @@ async function hoerenRun(){const H=D.hoeren;const total=H.teile.flatMap(t=>t.tex
    doneN++;hp.style.width=Math.round(doneN/total*100)+'%'}}
  if(abort)return;now(null,'Ende des Prüfungsteils Hören.');await play(H.outro.id);if(!abort)antwortbogenH()}
 function antwortbogenH(){const H=D.hoeren;
- const lab=(i,t)=>i.o||i.pics?['a','b','c']:t.type==='match'?mOpts(t):who(t)?['a','b','c']:labs(t).map(x=>x[0]);
+ const lab=(i,t)=>i.o||i.pics?['a','b','c']:t.type==='match'?mOpts(t):who(t)?labs(t).map((x,k)=>ab[k]):labs(t).map(x=>x[0]);
  $('#app').innerHTML=`<div class="sheet"><span class="sec">Antwortbogen · Hören</span><p>Prüfen Sie Ihre Lösungen 1 bis ${hItems().length}. Sie haben dafür ${H.transfer/60} Minuten Zeit.</p>
  <div class="ab" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">${H.teile.map(t=>`<div><h4>Teil ${t.t}</h4>${t.texts.flatMap(x=>x.items).filter(i=>i.n).map(i=>`<div class="abr" id="ab-h-${i.n}" style="flex-wrap:wrap"><b>${i.n}</b>${lab(i,t).map((o,k)=>`<button class="${ST.h[i.n]===k?'on':''}" data-k="${k}" aria-label="${i.n} ${o}" aria-pressed="${ST.h[i.n]===k}">${o}</button>`).join('')}</div>`).join('')}</div>`).join('')}</div>
  <div class="sticky"><span id="smsg" class="note" style="align-self:center"></span><button class="btn" id="hsub">Abgeben</button></div></div>`;
@@ -373,16 +375,18 @@ function turn(key,el,max){
 // Preparation (B1): 15 minutes, choice of topic, notes. The notes stay on the screen during the exam.
 const notes=()=>ST.notes||(ST.notes={});
 const note=(k,edit,l)=>edit?`<textarea data-nt="${k}" aria-label="Notizen: ${esc(l)}" placeholder="Notizen">${esc(notes()[k]||'')}</textarea>`:`<div class="nt">${esc(notes()[k]||'')}</div>`;
-const planHTML=(P,edit)=>`<div class="plan"><p style="margin-top:0">${esc(P.plan.text)}</p><h4>${esc(P.plan.title)}</h4><ul class="pts">${P.plan.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${note('plan',edit,'Teil 1')}</div>`;
-const slidesHTML=(P,th,edit)=>`<div class="slides">${P.themes[th].slides.map((s,k)=>`<div class="slide"><div class="sl"><small>Folie ${k+1}</small><b>${esc(s.h)}</b></div><div class="sr"><div class="note">${esc(s.do)}</div>${note('s'+th+k,edit,'Folie '+(k+1))}</div></div>`).join('')}</div>`;
+const planHTML=(P,edit)=>`<div class="plan"><p style="margin-top:0">${esc(P.plan.text)}</p><h4>${esc(P.plan.title)}</h4><ul class="pts">${P.plan.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${note('plan',edit,B2?'Teil 2':'Teil 1')}</div>`;
+const slidesHTML=(P,th,edit)=>`<div class="slides">${P.themes[th].slides.map((s,k)=>`<div class="slide"><div class="sl"><small>${B2?'Punkt':'Folie'} ${k+1}</small><b>${esc(s.h)}</b></div><div class="sr"><div class="note">${esc(s.do)}</div>${note('s'+th+k,edit,(B2?'Punkt ':'Folie ')+(k+1))}</div></div>`).join('')}</div>`;
+const themesHTML=P=>`<div class="themes">${P.themes.map((t,k)=>`<button class="${ST.th===k?'on':''}" data-th="${k}" aria-pressed="${ST.th===k}">Thema ${k+1}: ${esc(t.q)}</button>`).join('')}</div>${ST.th!=null?slidesHTML(P,ST.th,true):''}`;
 function prep(P){if(ST.prepped)return Promise.resolve();if(!ST.t0.s){ST.t0.s=Date.now();save()}
  return new Promise(res=>{const A=$('#app');let sure=0;
   const end=()=>{if(ST.th==null)ST.th=0;ST.prepped=1;save();stopTimer();res()};
   const draw=()=>{A.innerHTML=`<div class="sheet"><span class="sec">Sprechen · Vorbereitung</span><br><span class="sec2">${P.prep} Minuten</span><p>Bereiten Sie sich allein vor und machen Sie Notizen. Sie sehen Ihre Notizen auch in der Prüfung, aber lesen Sie nicht alles ab.</p>
-   <div class="teil"><b>Teil 1</b><span>Gemeinsam etwas planen · circa drei Minuten</span></div>${planHTML(P,true)}
-   <div class="teil"><b>Teil 2</b><span>Ein Thema präsentieren · circa drei Minuten. Wählen Sie ein Thema.</span></div>
-   <div class="themes">${P.themes.map((t,k)=>`<button class="${ST.th===k?'on':''}" data-th="${k}" aria-pressed="${ST.th===k}">Thema ${k+1}: ${esc(t.q)}</button>`).join('')}</div>${ST.th!=null?slidesHTML(P,ST.th,true):''}
-   <div class="teil"><b>Teil 3</b><span>Über ein Thema sprechen</span></div><p>Nach Ihrer Präsentation reagieren Sie auf die Rückmeldung und auf Fragen. Nach der Präsentation Ihrer Partnerin sagen Sie, wie sie Ihnen gefallen hat, und stellen eine Frage.</p>
+   ${B2?`<div class="teil"><b>Teil 1</b><span>Vortrag halten · circa vier Minuten. Wählen Sie ein Thema.</span></div>${themesHTML(P)}<p>Danach beantworten Sie Fragen Ihrer Partnerin und des Prüfers zu Ihrem Vortrag.</p>
+   <div class="teil"><b>Teil 2</b><span>Diskussion führen · circa fünf Minuten</span></div>${planHTML(P,true)}`
+   :`<div class="teil"><b>Teil 1</b><span>Gemeinsam etwas planen · circa drei Minuten</span></div>${planHTML(P,true)}
+   <div class="teil"><b>Teil 2</b><span>Ein Thema präsentieren · circa drei Minuten. Wählen Sie ein Thema.</span></div>${themesHTML(P)}
+   <div class="teil"><b>Teil 3</b><span>Über ein Thema sprechen</span></div><p>Nach Ihrer Präsentation reagieren Sie auf die Rückmeldung und auf Fragen. Nach der Präsentation Ihrer Partnerin sagen Sie, wie sie Ihnen gefallen hat, und stellen eine Frage.</p>`}
    <div class="sticky"><span id="smsg" class="note" style="align-self:center"></span><button class="btn" id="pgo">Prüfung beginnen</button></div></div>`;
    $$('[data-nt]').forEach(t=>t.oninput=()=>{notes()[t.dataset.nt]=t.value;save()});
    $$('[data-th]').forEach(b=>b.onclick=()=>{const y=scrollY;ST.th=+b.dataset.th;save();draw();scrollTo(0,y)});
@@ -425,7 +429,7 @@ async function abgabe(){if(busy)return;if(!ST.ai)return askAi();busy=true;$('#ti
  catch(e){clearInterval(iv);busy=false;if($('#bmsg'))fail(`<b>Die Bewertung hat nicht geklappt.</b> ${esc(e.message&&!/fetch/i.test(e.message)?e.message:'Keine Verbindung zum Server. Prüfen Sie Ihre Internetverbindung.')}`)}}
 
 /* ---------- Ergebnis ---------- */
-function result(){const R=ST.res,s=R.scores,p=s.parts,b1=s.level==='B1',M=b1?100:25;$('#tinfo').textContent='Ergebnis';
+function result(){const R=ST.res,s=R.scores,p=s.parts,b1=/^B[12]$/.test(s.level),M=b1?100:25;$('#tinfo').textContent='Ergebnis';
  const max={l:lItems().length,h:hItems().length,w:D.schreiben.max,s:D.sprechen.max};
  const row=k=>`<tr><td>${NAME[k]}</td><td>${de(s[k])} / ${max[k]}</td><td><div class="bar25"><i style="width:${p[k]/M*100}%"></i></div>${de(p[k])} / ${M}${b1?` · <span class="${p[k]>=60?'good':'wrong'}">${p[k]>=60?'bestanden':'nicht bestanden'}</span>`:''}</td></tr>`;
  const why=s.passed?(b1?'Bestanden: Sie haben in allen vier Modulen mindestens 60 Punkte.':'Bestanden: Sie haben mindestens 60 Punkte, davon genug im schriftlichen und im mündlichen Teil.')
@@ -462,7 +466,7 @@ function certPage(){const R=ST.res,c=R.cert;$('#tinfo').textContent='Zertifikat'
  const gauge=`<svg viewBox="0 0 250 250" role="img" aria-label="${c.points} von 100 Punkten"><circle cx="125" cy="125" r="${R0}" fill="none" stroke="#e9eef0" stroke-width="18"/>
   <circle cx="125" cy="125" r="${R0}" fill="none" stroke="${col}" stroke-width="18" stroke-linecap="round" stroke-dasharray="${(C*frac).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 125 125)"/>
   <text x="125" y="135" text-anchor="middle" class="num" fill="#0f2530">${c.points}</text><text x="125" y="168" text-anchor="middle" class="of">von 100 Punkten</text></svg>`;
- const b1=D.level==='B1',M=b1?100:25;
+ const b1=/^B[12]$/.test(D.level),M=b1?100:25;
  const tile=(n,x)=>`<div class="ctile"><div class="t">${n}</div><div class="v">${de(x)} <small>/ ${M}</small></div><div class="b"><i style="width:${x/M*100}%"></i></div></div>`;
  $('#app').innerHTML=`<div class="certwrap"><div id="cert" class="cert">
   <div class="chead"><div class="cbrand"><img src="icons/logo-192.png" alt="" width="40" height="40">Lernbegleiter</div><div class="ckind">Zertifikat<b>Modelltest ${esc(D.level)} · Ergebnis</b></div></div>
