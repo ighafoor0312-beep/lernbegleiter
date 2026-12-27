@@ -610,7 +610,7 @@ function seg(name,off,text,rate=1){clearTimeout(segT);if(curA)curA.pause();if(!o
  const go=()=>{a.currentTime=off[0];a.playbackRate=rate;a.play().then(()=>{segT=setTimeout(()=>a.pause(),(off[1]+.15)*1000/rate)}).catch(()=>tts(text,rate))};
  if(a.readyState<1){a.addEventListener('loadedmetadata',go,{once:true});a.addEventListener('error',()=>{if(navigator.onLine===false&&!offT){offT=1;toast('Offline: this audio is not saved, so your phone’s voice reads it. Einstellungen › Offline')}tts(text,rate)},{once:true});a.load()}else go()}
 const CH=n=>NW.ch[n];
-const A=(n,k,i,text)=>n==='x'?seg(`xw:${XW.lv}-${k}`,XW.d?.audio?.[k]?.[i],text):seg(`k${n}-${k}`,CH(n)?.audio?.[k]?.[i],text);
+const A=(n,k,i,text)=>n==='x'?seg(`xw:${XW.lv}-${k}${XW.d?.audio?.chunk?Math.floor(i/XW.d.audio.chunk):''}`,XW.d?.audio?.[k]?.[i],text):seg(`k${n}-${k}`,CH(n)?.audio?.[k]?.[i],text);
 document.addEventListener('click',e=>{const g=e.target.closest('[data-bkgo],[data-bkopen]');if(g){const c=CH(S.ch);if(g.dataset.bkgo){const[b,pg]=g.dataset.bkgo.split(':');bkGo(+pg,b)}else if(!B.own)bkGo(c.ub[0],'ub');return}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-au]');if(!b)return;const[n,k,i]=b.dataset.au.split('|');if(n==='g')seg('g-'+k,NW.global.audio[k]?.[+i],b.dataset.t);else if(n==='t')tts(b.dataset.t);else A(n==='x'?n:+n,k,+i,b.dataset.t)});
 const spk=(au,t,big)=>`<button class="ic ${big?'big':''}" data-au="${au}" data-t="${esc(t)}" aria-label="Play audio">${SPK}</button>`;
