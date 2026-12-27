@@ -1630,7 +1630,8 @@ const GOE={A1:{url:'goethe-a1.html',url2:'goethe-a1.html?s=2',name:'Goethe-Zerti
 // telc-format mock exams: telc.html, attempts in S.telc with telc's own points (a.p of a.of)
 const TELC={A1:{x:'a1',name:'telc Deutsch A1 (Start Deutsch 1)',min:85,max:{h:15,l:15,w:15,s:15},pass:'60 points, pass at 36'},
  A2:{x:'a2',name:'telc Deutsch A2 (Start Deutsch 2)',min:85,max:{h:15,l:15,w:15,s:15},pass:'60 points, pass at 36'},
- B1:{x:'b1',name:'telc Deutsch B1 (Zertifikat Deutsch)',min:185,max:{h:75,l:75,b:30,w:45,s:75},pass:'300 points, pass with 135 of 225 written and 45 of 75 oral'}}[B.level];
+ B1:{x:'b1',name:'telc Deutsch B1 (Zertifikat Deutsch)',min:185,max:{h:75,l:75,b:30,w:45,s:75},pass:'300 points, pass with 135 of 225 written and 45 of 75 oral'},
+ B2:{x:'b2',name:'telc Deutsch B2',min:175,max:{h:75,l:75,b:30,w:45,s:75},pass:'300 points, pass with 135 of 225 written and 45 of 75 oral'}}[B.level];
 if(TELC)TELC.url=`telc.html?x=${TELC.x}&b=${B.id}`;
 function telcHTML(){if(!TELC)return '';const g=(Array.isArray(S.telc)?S.telc:[]).slice(-5).reverse(),n=x=>String(x).replace('.',','),K=[['h','Hören'],['l','Lesen'],...(TELC.max.b?[['b','Sprachbausteine']]:[]),['w','Schreiben'],['s','Sprechen']];
  return `<div class="card" id="telc-prog" style="margin-bottom:22px"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Modelltest ${B.level} · telc format</h3><a class="btn ghost" href="${TELC.url}">${g.length?'Take it again':'Take the mock exam'}</a></div>

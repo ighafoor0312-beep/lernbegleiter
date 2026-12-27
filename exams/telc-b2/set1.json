@@ -1,0 +1,974 @@
+{
+ "v": 3,
+ "org": "telc",
+ "id": "telc-b2-1",
+ "level": "B2",
+ "title": "Modelltest 1",
+ "exam": "telc Deutsch B2",
+ "order": [
+  "l",
+  "h",
+  "w",
+  "s"
+ ],
+ "max": {
+  "l": 75,
+  "b": 30,
+  "h": 75,
+  "w": 45,
+  "s": 75
+ },
+ "total": 300,
+ "lesen": {
+  "min": 90,
+  "intro": "Sie haben 90 Minuten Zeit für das Leseverstehen (drei Teile) und die Sprachbausteine (zwei Teile). Sie können die Aufgaben in jeder Reihenfolge lösen.",
+  "teile": [
+   {
+    "t": 1,
+    "type": "match",
+    "pts": 5,
+    "rubric": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen.",
+    "opts": [
+     "Mehr Grün auf Flachdächern: Stadt zahlt Zuschuss",
+     "Bewerbung per Video kommt bei Firmen schlecht an",
+     "Weniger Lebensmittel im Müll dank neuer App",
+     "Wenn Großeltern auf Zeit gesucht werden",
+     "Firmen testen Bewerbungen ohne Lebenslauf",
+     "Neue Regeln für private Gärten in der Innenstadt",
+     "Senioren lernen Programmieren",
+     "Restaurants dürfen Reste nicht mehr verschenken",
+     "Mehrgenerationenhaus muss schließen",
+     "Begrünte Dächer sind teurer als gedacht"
+    ],
+    "items": [
+     {
+      "n": 1,
+      "q": "Text 1",
+      "text": "Wer als junge Familie in eine fremde Stadt zieht, vermisst oft vor allem eines: die Großeltern, die schnell einspringen, wenn das Kind krank ist oder die Kita schließt. Genau hier setzt der Verein „Generationenbrücke“ in Kassel an. Er bringt ältere Menschen, die Zeit und Lust auf Kontakt haben, mit Familien zusammen, die Unterstützung suchen. Bezahlt wird niemand. Stattdessen treffen sich beide Seiten zunächst mehrmals im Vereinscafé, bevor sie entscheiden, ob sie zueinander passen. „Es geht nicht um einen billigen Babysitter“, betont die Vorsitzende Gisela Hartmann. „Es geht um eine Beziehung, die beiden Seiten etwas gibt.“ Tatsächlich berichten viele der älteren Mitglieder, dass sie sich seitdem weniger einsam fühlen. Inzwischen sind mehr als 80 solcher Patenschaften entstanden, einige bestehen schon seit über zehn Jahren. Weil die Nachfrage der Familien deutlich größer ist als das Angebot, sucht der Verein dringend weitere Leihgroßeltern."
+     },
+     {
+      "n": 2,
+      "q": "Text 2",
+      "text": "Eine Nachbarin hat zu viel Brot gekauft, ein Café hat am Abend noch Kuchen übrig, und im Kühlschrank einer Studenten-WG wird der Joghurt bald schlecht: Bisher landeten solche Lebensmittel häufig in der Mülltonne. Eine kostenlose App, die zwei Studentinnen aus Leipzig entwickelt haben, soll das ändern. Wer etwas abgeben möchte, fotografiert es und stellt es mit dem Abholort online. Interessierte in der Nähe bekommen eine Nachricht und können sich melden. Nach Angaben der Gründerinnen haben die Nutzer im ersten Jahr bereits über 40 Tonnen Lebensmittel weitergegeben. Auch viele Bäckereien machen inzwischen mit, denn sie sparen dadurch Entsorgungskosten. Kritiker weisen allerdings darauf hin, dass man sich bei privaten Angeboten nicht immer sicher sein kann, wie lange ein Produkt schon offen ist. Die Entwicklerinnen empfehlen deshalb, bei Fleisch und Fisch besonders vorsichtig zu sein."
+     },
+     {
+      "n": 3,
+      "q": "Text 3",
+      "text": "Ab dem kommenden Frühjahr unterstützt die Stadt Freiburg Hausbesitzer, die ihr Flachdach bepflanzen lassen. Bis zur Hälfte der Kosten, höchstens aber 10 000 Euro, übernimmt die Stadtkasse. Die Idee dahinter: Grüne Dächer speichern Regenwasser, kühlen im Sommer die Umgebung und bieten Insekten einen Lebensraum. Außerdem schützen die Pflanzen das Dach vor starker Hitze und Frost, sodass es länger hält. Fachleute der Stadt beraten kostenlos, welche Pflanzen für welches Dach geeignet sind, und prüfen vorher, ob das Gebäude das zusätzliche Gewicht tragen kann. Bei älteren Häusern ist das nicht immer der Fall. Anträge können ab März online gestellt werden. Die Stadt rechnet mit großem Interesse und weist darauf hin, dass das Geld nach der Reihenfolge der Anträge verteilt wird. Wer zu spät kommt, muss möglicherweise bis zum nächsten Jahr warten."
+     },
+     {
+      "n": 4,
+      "q": "Text 4",
+      "text": "Konzentriert schauen die zwölf Teilnehmerinnen und Teilnehmer auf ihre Bildschirme. Der Jüngste ist 64, die Älteste 81 Jahre alt. In einem Kurs der Volkshochschule Bremen lernen sie, wie man kleine Computerprogramme schreibt. „Am Anfang dachte ich, das ist nur etwas für junge Leute“, gesteht die ehemalige Buchhalterin Ursula Meinke. „Aber logisches Denken habe ich mein ganzes Berufsleben gebraucht.“ Inzwischen hat sie ein Programm geschrieben, das die Ausgaben ihres Haushalts sortiert. Der Kursleiter, selbst Mitte zwanzig, ist begeistert von der Geduld seiner Gruppe. Fehler würden hier nicht als Niederlage gesehen, sondern als Rätsel, das man gemeinsam löst. Wissenschaftler halten solche Angebote für sinnvoll, weil geistige Herausforderungen im Alter das Gedächtnis trainieren. Wegen der hohen Nachfrage will die Volkshochschule im Herbst zwei weitere Kurse anbieten."
+     },
+     {
+      "n": 5,
+      "q": "Text 5",
+      "text": "Zeugnisse, Lebenslauf und ein Anschreiben, in dem man sich möglichst gut verkauft: So sah eine Bewerbung jahrzehntelang aus. Einige Unternehmen gehen nun einen anderen Weg. Bei einer Drogeriekette in Süddeutschland beantworten Bewerberinnen und Bewerber für Ausbildungsplätze nur noch einige Fragen online und lösen kleine Aufgaben aus dem Arbeitsalltag. Schulnoten, Alter und Herkunft spielen zunächst keine Rolle. Erst wer diese erste Runde besteht, wird zu einem Gespräch eingeladen. Die Personalchefin ist mit den Ergebnissen zufrieden: Man entdecke so Talente, die man früher wegen schlechter Noten aussortiert hätte. Auch die Zahl der Bewerbungen sei gestiegen, vor allem von jungen Leuten, die sich vorher nicht getraut hätten. Gewerkschaften begrüßen den Versuch grundsätzlich, fordern aber, dass die Online-Aufgaben für alle verständlich sein müssen und nicht nur Menschen mit perfekten Deutschkenntnissen eine Chance haben."
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "abc",
+    "pts": 5,
+    "rubric": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig?",
+    "docs": [
+     {
+      "kind": "press",
+      "title": "Warum wir Pausen unterschätzen",
+      "body": "Viele Menschen kennen das Gefühl: Der Schreibtisch ist voll, der Kalender auch, und eine Pause erscheint wie verlorene Zeit. Wer durcharbeitet, so die verbreitete Annahme, schafft mehr. Arbeitsforscher kommen jedoch zu einem anderen Ergebnis. In zahlreichen Studien hat sich gezeigt, dass die Leistung ohne Unterbrechungen schon nach etwa 90 Minuten deutlich nachlässt. Die Zahl der Fehler steigt, und Aufgaben, die morgens in zehn Minuten erledigt waren, dauern am Nachmittag doppelt so lang.\n\nEntscheidend ist dabei nicht nur, ob man Pausen macht, sondern auch wann. „Die meisten warten, bis sie völlig erschöpft sind“, erklärt die Psychologin Dr. Anja Reuter, die seit Jahren das Verhalten von Büroangestellten untersucht. „Dann ist es eigentlich schon zu spät. Eine kurze Pause, bevor die Müdigkeit spürbar wird, bringt viel mehr als eine lange am Ende des Tages.“ Ihre Untersuchungen zeigen, dass schon fünf Minuten genügen können, wenn man sie regelmäßig einlegt.\n\nAllerdings ist nicht jede Pause gleich erholsam. Wer in der Unterbrechung Nachrichten auf dem Smartphone liest, gibt dem Gehirn kaum Gelegenheit, sich zu erholen, denn es muss weiter Informationen verarbeiten. Deutlich wirksamer sind Bewegung und ein Ortswechsel. Ein paar Schritte durch den Flur, ein Blick aus dem Fenster oder ein kurzes Gespräch mit Kollegen über etwas ganz anderes helfen, den Kopf freizubekommen. Besonders gut wirkt nach Reuters Erkenntnissen ein Aufenthalt im Freien, selbst wenn er nur wenige Minuten dauert.\n\nDass Pausen trotzdem oft ausfallen, liegt nicht nur an den Beschäftigten selbst. In manchen Firmen gilt es noch immer als Zeichen von Einsatz, das Mittagessen am Schreibtisch einzunehmen. Wer aufsteht und geht, fürchtet, als weniger engagiert zu gelten. Hier sieht die Psychologin vor allem die Führungskräfte in der Verantwortung. Nur wenn Vorgesetzte selbst Pausen machen und darüber sprechen, ändere sich etwas an der Kultur im Unternehmen.\n\nEinige Arbeitgeber haben das inzwischen erkannt. Ein Softwareunternehmen in Hamburg etwa hat feste Pausenzeiten eingeführt, in denen keine Besprechungen stattfinden dürfen, und einen Ruheraum eingerichtet. Nach einem Jahr meldeten sich die Mitarbeiter seltener krank, und die Zufriedenheit stieg. Ob sich diese Ergebnisse auf andere Branchen übertragen lassen, ist allerdings noch nicht ausreichend untersucht. Reuter ist dennoch überzeugt: „Pausen sind kein Luxus. Sie sind ein Teil der Arbeit.“"
+     }
+    ],
+    "items": [
+     {
+      "n": 6,
+      "q": "Nach Ansicht der Arbeitsforscher",
+      "o": [
+       "sollte man erst nach der Arbeit eine längere Pause machen.",
+       "arbeitet man ohne Pause auf Dauer schlechter.",
+       "hängt die Leistung vor allem von der Tageszeit ab."
+      ]
+     },
+     {
+      "n": 7,
+      "q": "Dr. Reuter empfiehlt,",
+      "o": [
+       "eine Pause zu machen, bevor man sich müde fühlt.",
+       "mindestens eine halbe Stunde Pause am Stück zu machen.",
+       "erst dann zu unterbrechen, wenn eine Aufgabe fertig ist."
+      ]
+     },
+     {
+      "n": 8,
+      "q": "Besonders erholsam ist eine Pause,",
+      "o": [
+       "in der man aktuelle Nachrichten liest.",
+       "in der man sich bewegt und vielleicht nach draußen geht.",
+       "in der man über die Arbeit spricht."
+      ]
+     },
+     {
+      "n": 9,
+      "q": "Dass viele Beschäftigte keine Pause machen, liegt laut Text auch daran, dass",
+      "o": [
+       "die Arbeitszeiten zu kurz sind.",
+       "es zu wenige Räume für Pausen gibt.",
+       "sie nicht den Eindruck erwecken wollen, wenig engagiert zu sein."
+      ]
+     },
+     {
+      "n": 10,
+      "q": "Über das Hamburger Softwareunternehmen erfährt man, dass",
+      "o": [
+       "die Erfahrungen dort für alle Branchen gelten.",
+       "sich dort die Gesundheit der Mitarbeiter verbessert hat.",
+       "Besprechungen dort jetzt in der Mittagspause stattfinden."
+      ]
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "match",
+    "pts": 2.5,
+    "none": "x",
+    "rubric": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x.",
+    "ads": [
+     {
+      "url": "Rhetorik für Berufstätige",
+      "body": "Sicher präsentieren in Besprechungen und vor Kunden. Wochenendseminar mit Videoanalyse, maximal acht Teilnehmende. Kosten können oft über den Arbeitgeber abgerechnet werden."
+     },
+     {
+      "url": "Mieterberatung Nord",
+      "body": "Nebenkostenabrechnung unklar? Vermieter will die Miete erhöhen? Unsere Juristinnen beraten Mitglieder persönlich und telefonisch. Jahresbeitrag 85 Euro."
+     },
+     {
+      "url": "Repair-Café im Stadtteilzentrum",
+      "body": "Kaputter Toaster, wackeliger Stuhl, Loch in der Jacke? Ehrenamtliche helfen Ihnen jeden ersten Samstag im Monat, Dinge selbst zu reparieren. Kostenlos, Spenden willkommen."
+     },
+     {
+      "url": "Steuererklärung leicht gemacht",
+      "body": "Lohnsteuerhilfeverein berät Arbeitnehmer, Rentner und Studierende bei der Einkommensteuererklärung. Termine auch abends und in mehreren Sprachen."
+     },
+     {
+      "url": "Coworking am Hafen",
+      "body": "Flexible Arbeitsplätze mit schnellem Internet, Besprechungsraum und Kaffee. Tageskarte 18 Euro, Monatsvertrag ab 190 Euro. Kinderbetreuung im Haus nach Anmeldung."
+     },
+     {
+      "url": "Gesucht: Lesepaten",
+      "body": "Die Grundschule am Park sucht Erwachsene, die einmal pro Woche mit einzelnen Kindern lesen. Keine pädagogische Ausbildung nötig, nur Geduld und Freude an Büchern."
+     },
+     {
+      "url": "Fahrsicherheitstraining",
+      "body": "Schnee, Glätte, Notbremsung: Üben Sie gefährliche Situationen auf unserem Trainingsgelände. Für Auto- und Motorradfahrer. Gutscheine erhältlich."
+     },
+     {
+      "url": "Gemeinschaftsgarten sucht Mitglieder",
+      "body": "Gemüse anbauen, ohne einen eigenen Garten zu haben: In unserem Garten am Stadtrand teilen sich 30 Familien die Beete und die Arbeit. Einstieg jederzeit möglich."
+     },
+     {
+      "url": "Übersetzungsbüro Klar",
+      "body": "Beglaubigte Übersetzungen von Zeugnissen, Urkunden und Führerscheinen in über 30 Sprachen. Meist innerhalb von drei Werktagen. Auch per Post."
+     },
+     {
+      "url": "Schlafberatung für Eltern",
+      "body": "Ihr Baby schläft nicht durch? Eine erfahrene Hebamme besucht Sie zu Hause und erarbeitet mit Ihnen einen Plan. Erstgespräch am Telefon kostenlos."
+     },
+     {
+      "url": "Berufliche Neuorientierung",
+      "body": "Sie möchten nach vielen Jahren den Beruf wechseln? In acht Einzelsitzungen klären wir Ihre Stärken und Ziele. Förderung durch die Agentur für Arbeit möglich."
+     },
+     {
+      "url": "Umzugshelfer Express",
+      "body": "Zwei kräftige Helfer mit Transporter, auch kurzfristig und am Wochenende. Möbelmontage und Entsorgung alter Möbel gegen Aufpreis."
+     }
+    ],
+    "items": [
+     {
+      "n": 11,
+      "q": "Ihr Kollege muss nächsten Monat zum ersten Mal ein Projekt vor der Geschäftsleitung vorstellen und ist sehr nervös."
+     },
+     {
+      "n": 12,
+      "q": "Eine Bekannte möchte ihr ausländisches Abschlusszeugnis bei einer deutschen Behörde vorlegen."
+     },
+     {
+      "n": 13,
+      "q": "Sie sind Rentnerin und möchten sich ehrenamtlich für Kinder engagieren."
+     },
+     {
+      "n": 14,
+      "q": "Ihr Nachbar hat eine Mieterhöhung bekommen und weiß nicht, ob sie rechtens ist."
+     },
+     {
+      "n": 15,
+      "q": "Sie arbeiten freiberuflich, zu Hause ist es aber zu laut, und Sie brauchen ab und zu einen ruhigen Platz zum Arbeiten."
+     },
+     {
+      "n": 16,
+      "q": "Ein Freund möchte günstig einen Kurs machen, um seinen Motorradführerschein zu bekommen."
+     },
+     {
+      "n": 17,
+      "q": "Ihre Waschmaschine ist kaputt, und Sie suchen einen Techniker, der noch heute kommt."
+     },
+     {
+      "n": 18,
+      "q": "Ihre Schwester ist seit 15 Jahren Bankkauffrau und denkt darüber nach, etwas völlig anderes zu machen."
+     },
+     {
+      "n": 19,
+      "q": "Sie möchten eigenes Gemüse ernten, wohnen aber in einer Wohnung ohne Balkon."
+     },
+     {
+      "n": 20,
+      "q": "Ihre Lampe funktioniert nicht mehr, und Sie möchten lernen, sie selbst wieder in Ordnung zu bringen."
+     }
+    ]
+   },
+   {
+    "t": 1,
+    "part": "b",
+    "type": "abc",
+    "pts": 1.5,
+    "rubric": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig?",
+    "gap": "Sehr geehrte Frau Albers,\n\nvielen Dank für Ihr Angebot vom 12. März, [21] ich mit großem Interesse gelesen habe. Bevor ich mich endgültig entscheide, hätte ich allerdings noch einige Fragen.\n\nIn Ihrem Schreiben erwähnen Sie, dass der Kurs [22] erfahrenen Trainern geleitet wird. Könnten Sie mir mitteilen, [23] die Gruppe höchstens sein wird? Für mich ist das wichtig, [24] ich in kleinen Gruppen erfahrungsgemäß mehr lerne.\n\nAußerdem würde ich gern wissen, ob die Unterlagen im Preis [25] sind. Falls nicht, wäre ich Ihnen dankbar, [26] Sie mir die zusätzlichen Kosten nennen könnten. Da mein Arbeitgeber einen Teil der Gebühr übernimmt, [27] ich eine genaue Rechnung.\n\nSchließlich möchte ich Sie bitten, mir mitzuteilen, bis zu [28] Termin eine Anmeldung möglich ist. [29] ich im April beruflich viel unterwegs bin, könnte ich erst danach beginnen.\n\nIch freue mich auf Ihre Antwort und verbleibe [30] freundlichen Grüßen\nTomasz Nowak",
+    "items": [
+     {
+      "n": 21,
+      "q": "",
+      "o": [
+       "den",
+       "das",
+       "was"
+      ]
+     },
+     {
+      "n": 22,
+      "q": "",
+      "o": [
+       "von",
+       "durch",
+       "mit"
+      ]
+     },
+     {
+      "n": 23,
+      "q": "",
+      "o": [
+       "wie viel",
+       "wie groß",
+       "wie lange"
+      ]
+     },
+     {
+      "n": 24,
+      "q": "",
+      "o": [
+       "weil",
+       "denn",
+       "deshalb"
+      ]
+     },
+     {
+      "n": 25,
+      "q": "",
+      "o": [
+       "enthalten",
+       "erhalten",
+       "behalten"
+      ]
+     },
+     {
+      "n": 26,
+      "q": "",
+      "o": [
+       "dass",
+       "wenn",
+       "ob"
+      ]
+     },
+     {
+      "n": 27,
+      "q": "",
+      "o": [
+       "brauche",
+       "brauchte",
+       "gebraucht"
+      ]
+     },
+     {
+      "n": 28,
+      "q": "",
+      "o": [
+       "welchem",
+       "welchen",
+       "welcher"
+      ]
+     },
+     {
+      "n": 29,
+      "q": "",
+      "o": [
+       "Obwohl",
+       "Trotzdem",
+       "Da"
+      ]
+     },
+     {
+      "n": 30,
+      "q": "",
+      "o": [
+       "in",
+       "mit",
+       "zu"
+      ]
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "part": "b",
+    "type": "match",
+    "pts": 1.5,
+    "rubric": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal.",
+    "opts": [
+     "ALLERDINGS",
+     "ANLASS",
+     "BEREITS",
+     "BETEILIGEN",
+     "DAMIT",
+     "ERFAHRUNGEN",
+     "FALLS",
+     "INSBESONDERE",
+     "SONDERN",
+     "MÖGLICHKEIT",
+     "STATT",
+     "UNTERSTÜTZUNG",
+     "VERANTWORTUNG",
+     "VORAUS",
+     "WÄHREND"
+    ],
+    "gap": "Liebe Nachbarinnen und Nachbarn,\n\nwie viele von Ihnen [31] wissen, soll der Spielplatz in unserer Straße im Sommer neu gestaltet werden. Die Stadt hat uns die [32] gegeben, bei der Planung mitzureden. Das ist für uns ein guter [33], uns als Hausgemeinschaft besser kennenzulernen.\n\nWir möchten deshalb alle Interessierten zu einem Treffen einladen. [34] des Abends sammeln wir Ideen und überlegen gemeinsam, welche Spielgeräte sich die Kinder wünschen. [35] Eltern kleiner Kinder sind herzlich willkommen, denn ihre [36] sind für die Planung besonders wertvoll. Wir freuen uns [37] auch über alle anderen, die sich [38] möchten.\n\n[39] Sie an diesem Abend keine Zeit haben, können Sie Ihre Vorschläge gern in den Briefkasten von Familie Yıldız werfen. Vielen Dank schon im [40] für Ihre Hilfe!\n\nHerzliche Grüße\nIhr Nachbarschaftsteam",
+    "items": [
+     {
+      "n": 31,
+      "q": ""
+     },
+     {
+      "n": 32,
+      "q": ""
+     },
+     {
+      "n": 33,
+      "q": ""
+     },
+     {
+      "n": 34,
+      "q": ""
+     },
+     {
+      "n": 35,
+      "q": ""
+     },
+     {
+      "n": 36,
+      "q": ""
+     },
+     {
+      "n": 37,
+      "q": ""
+     },
+     {
+      "n": 38,
+      "q": ""
+     },
+     {
+      "n": 39,
+      "q": ""
+     },
+     {
+      "n": 40,
+      "q": ""
+     }
+    ]
+   }
+  ]
+ },
+ "hoeren": {
+  "min": 22,
+  "official": 20,
+  "transfer": 120,
+  "introText": "Das Hörverstehen hat drei Teile. Sie hören Nachrichten, ein Interview und kurze Ansagen. Sie hören jeden Text nur einmal. Entscheiden Sie beim Hören, ob die Aussagen richtig (+) oder falsch (–) sind.",
+  "intro": {
+   "id": "h-intro"
+  },
+  "teile": [
+   {
+    "t": 1,
+    "type": "rf",
+    "labels": [
+     "Richtig (+)",
+     "Falsch (–)"
+    ],
+    "pts": 5,
+    "plays": 1,
+    "readAll": 40,
+    "rubric": "Sie hören nun Nachrichten mit sechs Meldungen. Dazu sollen Sie fünf Aufgaben lösen. Zu einer Meldung gibt es keine Aufgabe. Sie hören die Nachrichten nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind.",
+    "say": {
+     "id": "h1-say"
+    },
+    "lead": {
+     "id": "h1-lead"
+    },
+    "texts": [
+     {
+      "id": "h1-41",
+      "items": [
+       {
+        "n": 41,
+        "q": "Die meisten Befragten fahren aus Umweltgründen mit dem Rad zur Arbeit."
+       }
+      ]
+     },
+     {
+      "id": "h1-42",
+      "items": [
+       {
+        "n": 42,
+        "q": "Bei dem Hochwasser in Bayern wurden keine Menschen verletzt."
+       }
+      ]
+     },
+     {
+      "id": "h1-43",
+      "items": []
+     },
+     {
+      "id": "h1-44",
+      "items": [
+       {
+        "n": 43,
+        "q": "Die Ausstellung über die Geschichte der Arbeit ist bald zu Ende."
+       }
+      ]
+     },
+     {
+      "id": "h1-45",
+      "items": [
+       {
+        "n": 44,
+        "q": "Milchprodukte kosten mehr als im Vormonat."
+       }
+      ]
+     },
+     {
+      "id": "h1-46",
+      "items": [
+       {
+        "n": 45,
+        "q": "Die Leipziger Mannschaft hat zum ersten Mal ein Finale erreicht."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 2,
+    "type": "rf",
+    "labels": [
+     "Richtig (+)",
+     "Falsch (–)"
+    ],
+    "pts": 2.5,
+    "plays": 1,
+    "read": 60,
+    "rubric": "Sie hören nun ein Interview. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Interview nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind.",
+    "say": {
+     "id": "h2-say"
+    },
+    "texts": [
+     {
+      "id": "h2-1",
+      "items": [
+       {
+        "n": 46,
+        "q": "Herr Rao wollte von Anfang an unbedingt nach Deutschland."
+       },
+       {
+        "n": 47,
+        "q": "Im Büro konnte Herr Rao zuerst gut ohne Deutsch arbeiten."
+       },
+       {
+        "n": 48,
+        "q": "Herr Rao hat Deutsch in einem Abendkurs gelernt."
+       },
+       {
+        "n": 49,
+        "q": "Herr Rao hat seine erste Wohnung über eine Anzeige im Internet gefunden."
+       },
+       {
+        "n": 50,
+        "q": "Die Idee zur Beratung kam durch Fragen von Kollegen."
+       },
+       {
+        "n": 51,
+        "q": "Herr Rao arbeitet heute als Angestellter bei einer Beratungsfirma."
+       },
+       {
+        "n": 52,
+        "q": "Im ersten Jahr als Berater hat Herr Rao weniger Geld verdient."
+       },
+       {
+        "n": 53,
+        "q": "Meistens bezahlen die Klienten die Beratung selbst."
+       },
+       {
+        "n": 54,
+        "q": "Herr Rao empfiehlt, Dokumente schon vor der Ausreise anerkennen zu lassen."
+       },
+       {
+        "n": 55,
+        "q": "Herr Rao mag das deutsche Wetter inzwischen das ganze Jahr."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "type": "rf",
+    "labels": [
+     "Richtig (+)",
+     "Falsch (–)"
+    ],
+    "pts": 5,
+    "plays": 1,
+    "read": 10,
+    "rubric": "Sie hören nun fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind.",
+    "say": {
+     "id": "h3-say"
+    },
+    "texts": [
+     {
+      "id": "h3-56",
+      "items": [
+       {
+        "n": 56,
+        "q": "Frau Becker soll sich einen von zwei neuen Terminen aussuchen."
+       }
+      ]
+     },
+     {
+      "id": "h3-57",
+      "items": [
+       {
+        "n": 57,
+        "q": "Während der Bauarbeiten fahren auch die Nachtlinien anders."
+       }
+      ]
+     },
+     {
+      "id": "h3-58",
+      "items": [
+       {
+        "n": 58,
+        "q": "Eine Reklamation kann man am Samstag telefonisch melden."
+       }
+      ]
+     },
+     {
+      "id": "h3-59",
+      "items": [
+       {
+        "n": 59,
+        "q": "Eine Anmeldung am Lauftag ist teurer."
+       }
+      ]
+     },
+     {
+      "id": "h3-60",
+      "items": [
+       {
+        "n": 60,
+        "q": "In dringenden Fällen soll man Frau Hoffmann eine Nachricht hinterlassen."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "id": "h-outro"
+  }
+ },
+ "schreiben": {
+  "min": 30,
+  "mult": 3,
+  "intro": "Sie haben 30 Minuten Zeit für den Schriftlichen Ausdruck. Sie wählen eine von zwei Aufgaben und schreiben eine halbformelle E-Mail.",
+  "kind": "E-Mail",
+  "words": [
+   150
+  ],
+  "choose": true,
+  "situation": "Wählen Sie Aufgabe A oder Aufgabe B.",
+  "points": [],
+  "ask": "",
+  "hint": "",
+  "tasks": [
+   {
+    "title": "Aufgabe A",
+    "situation": "Sie haben im Internet folgende Anzeige gelesen:",
+    "mail": "Sprachschule Weltoffen\nIntensivkurse Deutsch B2/C1 für Berufstätige\n\n• Abendkurse (Mo.–Do., 18.30–21.00 Uhr) oder Samstagskurse\n• kleine Gruppen, erfahrene Lehrkräfte\n• Vorbereitung auf alle anerkannten Prüfungen\n• Online-Teilnahme möglich\n• Rabatt für Frühbucher\n\nAnmeldung und Beratung: info@sprachschule-weltoffen.de",
+    "ask": "Sie möchten Ihr Deutsch für den Beruf verbessern und interessieren sich für einen Kurs. Schreiben Sie eine E-Mail an die Sprachschule. Behandeln Sie darin entweder drei der folgenden Punkte oder zwei der Punkte und einen weiteren Aspekt Ihrer Wahl:",
+    "points": [
+     "Erklären Sie, warum Sie Ihr Deutsch verbessern möchten.",
+     "Beschreiben Sie, welche Kurszeiten für Sie in Frage kommen und warum.",
+     "Fragen Sie nach der Größe der Gruppen und den Kosten.",
+     "Erkundigen Sie sich, wie die Online-Teilnahme funktioniert."
+    ],
+    "hint": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Schreiben Sie mindestens 150 Wörter."
+   },
+   {
+    "title": "Aufgabe B",
+    "situation": "Sie haben vor drei Wochen bei einem Online-Möbelhaus einen Schreibtisch bestellt. Dazu haben Sie folgende Bestellbestätigung bekommen:",
+    "mail": "Möbel Direkt – Ihre Bestellung Nr. 48213\n\nArtikel: Schreibtisch „Office Plus“, Eiche hell, höhenverstellbar\nPreis: 389,00 € (inkl. Lieferung)\nLieferung: innerhalb von 5 Werktagen, Aufbau auf Wunsch gegen Aufpreis\n\nZufriedenheitsgarantie: 30 Tage Rückgaberecht\nKundenservice: service@moebel-direkt.de",
+    "ask": "Der Schreibtisch kam zehn Tage zu spät, eine Platte ist beschädigt, und die Höhenverstellung funktioniert nicht. Schreiben Sie eine Beschwerde an den Kundenservice. Behandeln Sie darin entweder drei der folgenden Punkte oder zwei der Punkte und einen weiteren Aspekt Ihrer Wahl:",
+    "points": [
+     "Beschreiben Sie, was nicht in Ordnung ist.",
+     "Erklären Sie, welche Folgen das für Sie hat.",
+     "Nehmen Sie Bezug auf die Versprechen in der Bestellbestätigung.",
+     "Sagen Sie, was Sie jetzt vom Unternehmen erwarten."
+    ],
+    "hint": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Schreiben Sie mindestens 150 Wörter."
+   }
+  ],
+  "crit": [
+   [
+    "Behandlung des Schreibanlasses",
+    [
+     5,
+     3,
+     1,
+     0
+    ]
+   ],
+   [
+    "Kommunikative Gestaltung",
+    [
+     5,
+     3,
+     1,
+     0
+    ]
+   ],
+   [
+    "Formale Richtigkeit",
+    [
+     5,
+     3,
+     1,
+     0
+    ]
+   ]
+  ]
+ },
+ "sprechen": {
+  "min": 15,
+  "prep": 20,
+  "pair": "Paarprüfung, 20 Minuten Vorbereitung",
+  "intro": "Der Mündliche Ausdruck hat drei Teile: Sie sprechen über Erfahrungen, Sie diskutieren über ein Thema und Sie planen gemeinsam etwas. Vorher haben Sie 20 Minuten Zeit für die Vorbereitung. Sie können sich Notizen machen, sollen in der Prüfung aber frei sprechen.",
+  "sheets": [
+   {
+    "t": 1,
+    "head": "Über Erfahrungen sprechen · circa 4 Minuten",
+    "text": "Sie haben in einer Zeitschrift einen kurzen Text zum Thema „Ehrenamt“ gelesen. Berichten Sie Ihrer Partnerin kurz, worum es geht, und erzählen Sie dann von eigenen Erfahrungen. Ihre Partnerin stellt Ihnen dazu Fragen.",
+    "quote": [
+     "Freiwillig und unbezahlt",
+     "Fast jeder dritte Erwachsene in Deutschland engagiert sich in seiner Freizeit ehrenamtlich, zum Beispiel im Sportverein, in der Nachbarschaftshilfe oder bei der Tafel. Viele sagen, dass sie dabei neue Menschen kennenlernen und das Gefühl haben, etwas Sinnvolles zu tun. Gleichzeitig klagen Vereine, dass es immer schwieriger wird, Freiwillige für feste Aufgaben zu finden.",
+     "aus einer Wochenzeitung"
+    ],
+    "points": [
+     "Worum geht es in dem Text?",
+     "Welche Erfahrungen haben Sie mit Ehrenamt (in Deutschland oder in Ihrem Heimatland)?",
+     "Was spricht für, was gegen ein Ehrenamt?"
+    ]
+   },
+   {
+    "t": 2,
+    "head": "Diskussion · circa 6 Minuten",
+    "text": "Diskutieren Sie mit Ihrer Partnerin über die folgende Frage. Begründen Sie Ihre Meinung, reagieren Sie auf die Argumente Ihrer Partnerin und kommen Sie am Ende, wenn möglich, zu einem Ergebnis.",
+    "quote": [
+     "Sollen Arbeitnehmer das Recht haben, zwei Tage pro Woche von zu Hause zu arbeiten?",
+     "Immer mehr Beschäftigte wünschen sich, regelmäßig im Homeoffice zu arbeiten. Befürworter verweisen auf kürzere Wege und mehr Zeit für die Familie. Kritiker fürchten, dass der Zusammenhalt im Team leidet und dass Arbeit und Freizeit nicht mehr klar getrennt sind.",
+     "aus einer Tageszeitung"
+    ],
+    "points": [
+     "Vorteile für Beschäftigte und Firmen",
+     "Nachteile und Risiken",
+     "Berufe, in denen das (nicht) möglich ist",
+     "Ihre eigenen Erfahrungen"
+    ]
+   },
+   {
+    "t": 3,
+    "head": "Gemeinsam etwas planen · circa 5 Minuten",
+    "text": "Eine Kollegin aus Ihrem Team geht nach 25 Jahren in Rente. Sie sollen zusammen mit Ihrer Partnerin eine Abschiedsfeier organisieren. Überlegen Sie, was alles zu tun ist, und machen Sie gemeinsam einen Plan. Sie haben sich schon diese Notizen gemacht:",
+    "title": "Abschiedsfeier",
+    "points": [
+     "Wann und wo?",
+     "Wer wird eingeladen?",
+     "Essen und Getränke",
+     "Geschenk",
+     "Programm (Rede, Musik …)",
+     "Wer übernimmt welche Aufgabe?"
+    ]
+   }
+  ],
+  "crit": [
+   [
+    "Teil 1",
+    [
+     [
+      "Ausdrucksfähigkeit",
+      [
+       4,
+       3,
+       1,
+       0
+      ]
+     ],
+     [
+      "Aufgabenbewältigung",
+      [
+       4,
+       3,
+       1,
+       0
+      ]
+     ],
+     [
+      "Formale Richtigkeit",
+      [
+       4,
+       3,
+       1,
+       0
+      ]
+     ],
+     [
+      "Aussprache und Intonation",
+      [
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    "Teil 2",
+    [
+     [
+      "Ausdrucksfähigkeit",
+      [
+       8,
+       6,
+       2,
+       0
+      ]
+     ],
+     [
+      "Aufgabenbewältigung",
+      [
+       8,
+       6,
+       2,
+       0
+      ]
+     ],
+     [
+      "Formale Richtigkeit",
+      [
+       8,
+       6,
+       2,
+       0
+      ]
+     ],
+     [
+      "Aussprache und Intonation",
+      [
+       6,
+       4,
+       2,
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    "Teil 3",
+    [
+     [
+      "Ausdrucksfähigkeit",
+      [
+       8,
+       6,
+       2,
+       0
+      ]
+     ],
+     [
+      "Aufgabenbewältigung",
+      [
+       8,
+       6,
+       2,
+       0
+      ]
+     ],
+     [
+      "Formale Richtigkeit",
+      [
+       8,
+       6,
+       2,
+       0
+      ]
+     ],
+     [
+      "Aussprache und Intonation",
+      [
+       6,
+       4,
+       2,
+       0
+      ]
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   {
+    "teil": 1,
+    "head": "Über Erfahrungen sprechen",
+    "say": {
+     "id": "s1-say"
+    },
+    "sheet": 1,
+    "rec": "e1",
+    "sec": 75,
+    "tip": "Fassen Sie den Text kurz zusammen und erzählen Sie von eigenen Erfahrungen."
+   },
+   {
+    "teil": 1,
+    "head": "Über Erfahrungen sprechen",
+    "sheet": 1,
+    "say": {
+     "id": "s1-p1"
+    },
+    "rec": "e2",
+    "sec": 45,
+    "tip": "Beantworten Sie die Fragen Ihrer Partnerin."
+   },
+   {
+    "teil": 1,
+    "head": "Über Erfahrungen sprechen",
+    "sheet": 1,
+    "say": {
+     "id": "s1-p2"
+    },
+    "rec": "e3",
+    "sec": 50,
+    "tip": "Nennen Sie Vor- und Nachteile und begründen Sie Ihre Meinung."
+   },
+   {
+    "teil": 2,
+    "head": "Diskussion",
+    "sheet": 2,
+    "say": {
+     "id": "s2-say"
+    },
+    "rec": "d1",
+    "sec": 75,
+    "tip": "Sagen Sie Ihre Meinung und begründen Sie sie."
+   },
+   {
+    "teil": 2,
+    "head": "Diskussion",
+    "sheet": 2,
+    "say": {
+     "id": "s2-p1"
+    },
+    "rec": "d2",
+    "sec": 60,
+    "tip": "Reagieren Sie auf das Gegenargument."
+   },
+   {
+    "teil": 2,
+    "head": "Diskussion",
+    "sheet": 2,
+    "say": {
+     "id": "s2-p2"
+    },
+    "rec": "d3",
+    "sec": 60,
+    "tip": "Gehen Sie auf das Argument ein und versuchen Sie, zu einem Ergebnis zu kommen."
+   },
+   {
+    "teil": 3,
+    "head": "Gemeinsam etwas planen",
+    "sheet": 3,
+    "say": {
+     "id": "s3-say"
+    },
+    "rec": "p1",
+    "sec": 60,
+    "tip": "Machen Sie Vorschläge zu Zeit und Ort und begründen Sie sie."
+   },
+   {
+    "teil": 3,
+    "head": "Gemeinsam etwas planen",
+    "sheet": 3,
+    "say": {
+     "id": "s3-p1"
+    },
+    "rec": "p2",
+    "sec": 50,
+    "tip": "Reagieren Sie auf den Vorschlag und sagen Sie, wen Sie einladen möchten."
+   },
+   {
+    "teil": 3,
+    "head": "Gemeinsam etwas planen",
+    "sheet": 3,
+    "say": {
+     "id": "s3-p2"
+    },
+    "rec": "p3",
+    "sec": 45,
+    "tip": "Machen Sie einen Vorschlag für das Geschenk."
+   },
+   {
+    "teil": 3,
+    "head": "Gemeinsam etwas planen",
+    "sheet": 3,
+    "say": {
+     "id": "s3-p3"
+    },
+    "rec": "p4",
+    "sec": 45,
+    "tip": "Übernehmen Sie Aufgaben und fassen Sie den Plan zusammen."
+   },
+   {
+    "teil": 3,
+    "head": "Ende",
+    "say": {
+     "id": "s3-end"
+    }
+   }
+  ]
+ }
+}

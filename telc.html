@@ -209,7 +209,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const Q=new URLSearchParams(location.search);
 const FAST=Q.get('fast')==='1';                          // tests: no audio, no microphone, short pauses
 // ?x=a1 | a2 | b1 ; attempts are saved in the state of the matching book (field "telc"), so they sync and reach the teacher panel
-const EX={a1:{books:{'stw-a1':'stwa1-v1'}},a2:{books:{'stw-a2':'stwa2-v1'}},b1:{books:{'stw-b1':'stwb1-v1','nw-b1':'nwb1-v1'}}}, XID=EX[Q.get('x')]?Q.get('x'):'a1', CFG=EX[XID], B1=XID==='b1';
+const EX={a1:{books:{'stw-a1':'stwa1-v1'}},a2:{books:{'stw-a2':'stwa2-v1'}},b1:{books:{'stw-b1':'stwb1-v1','nw-b1':'nwb1-v1'}},b2:{books:{'lb-b2':'lbb2-v1'}}}, XID=EX[Q.get('x')]?Q.get('x'):'a1', CFG=EX[XID], B1=XID==='b1'||XID==='b2';
 const BID=CFG.books[Q.get('b')]?Q.get('b'):Object.keys(CFG.books)[0], BKEY=CFG.books[BID];
 const DIR='exams/telc-'+XID+'/', SETID='telc-'+XID+'-1', KEY='lb-telc-'+XID;
 // Random device ID, only used to count daily limits per learner instead of per internet address. The server keeps it (hashed) for about a day.
@@ -281,7 +281,7 @@ function home(){stopAudio();stopTimer();$('#tinfo').textContent='';
  <p class="note" style="margin-top:14px">Die Teile kommen nacheinander, wie in der Prüfung. Wörterbücher und Mobiltelefone sind nicht erlaubt. Die Bewertung macht die App automatisch: Lesen und Hören mit dem Lösungsschlüssel, Schreiben und Sprechen mit KI nach den veröffentlichten Kriterien von telc. ${B1?'Bestanden: mindestens 135 von 225 Punkten in der Schriftlichen Prüfung und mindestens 45 von 75 Punkten in der Mündlichen Prüfung.':'Bestanden: mindestens 36 von 60 Punkten.'}</p>
  <div style="margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">${Object.keys(d).length||Object.keys(ST.t0).length?'<button class="btn ghost" id="reset">Neu beginnen</button>':''}</div>
  ${hist().length?`<h3 style="text-align:left;margin-top:22px">Frühere Versuche</h3><table class="res">${hist().slice(-5).reverse().map(a=>`<tr><td>${esc(a.d)}</td><td>${de(a.p)} / ${a.of} Punkte</td><td>${a.ok?'bestanden':'nicht bestanden'}</td><td>${a.cert?`<a href="verify.html?id=${encodeURIComponent(a.cert)}" target="_blank" rel="noopener">Zertifikat</a>`:''}</td></tr>`).join('')}</table>`:''}
- <p class="note" style="margin-top:22px">Inoffizieller Übungstest. Aufbau, Zeiten und Punkte wie im offiziellen Übungstest (${{A1:'Auflage 2021',A2:'Auflage 2024',B1:'Auflage 2020'}[D.level]}). Die Texte und Aufgaben sind neu geschrieben. Kein Angebot der telc gGmbH. Offizielle Übungsmaterialien: <a href="https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/" target="_blank" rel="noopener">telc.net</a></p></div>`;
+ <p class="note" style="margin-top:22px">Inoffizieller Übungstest. Aufbau, Zeiten und Punkte wie im offiziellen Übungstest (${{A1:'Auflage 2021',A2:'Auflage 2024',B1:'Auflage 2020',B2:'Auflage 2019'}[D.level]}). Die Texte und Aufgaben sind neu geschrieben. Kein Angebot der telc gGmbH. Offizielle Übungsmaterialien: <a href="https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/" target="_blank" rel="noopener">telc.net</a></p></div>`;
  bindGo();
  const ni=$('#nm'),upd=()=>{const b=$(`[data-go="${RT[next]}"]`);if(b)b.disabled=!(fullName(ST.name)&&ST.ai)};
  ni.oninput=()=>{ST.name=ni.value;save();$('#nmmsg').textContent=fullName(ni.value)?'':'Bitte geben Sie Ihren vollständigen Namen ein.';upd()};bindAi(upd);
@@ -337,17 +337,20 @@ const formHTML=F=>`<div class="teil" id="w1"><b>Teil 1</b><span>${esc(F.situatio
  <div class="form"><div class="fh"><b>${esc(F.title)}</b>${esc(F.sub)}</div>${F.fields.map(f=>`<div class="frow"><span>${esc(f.l)}:</span><span>${!f.n?`<b>${esc(f.v)}</b>`:f.choice?f.choice.map((c,k)=>`<label><input type="radio" name="f${f.n}" data-ch="${f.n}" value="${k}" ${ST.w['f'+f.n]===k?'checked':''}> ${esc(c)}</label>`).join(''):`<input type="text" data-in="w" data-k="f${f.n}" value="${esc(ST.w['f'+f.n]||'')}" aria-label="${esc(f.l)}" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="60">`}</span><span class="n">${f.n?`(${f.n})`:''}</span></div>`).join('')}</div>`;
 const textHTML=S=>{const o=S.words?`circa ${S.words[0]}`:'';return `${S.form?`<div class="teil" id="w2"><b>Teil 2</b><span>${esc(S.situation)}</span></div>`:`<p>${esc(S.situation)}</p>`}${S.mail?`<div class="letter">${esc(S.mail)}</div><p>${esc(S.ask)}</p>`:''}
  <ul class="pts">${S.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><p>${esc(S.hint)}</p><textarea id="t1" aria-label="Ihr Text" spellcheck="false" autocapitalize="off" autocorrect="off" style="${B1?'min-height:420px':''}">${esc(ST.w.t1||'')}</textarea><div class="cnt" id="c1"></div>`};
+const WT=S=>S.tasks?{...S,...S.tasks[ST.w.task===1?1:0]}:S;
+const chooseHTML=S=>S.tasks?`<div class="wchoose" id="wch"><p><b>${esc(S.situation)}</b></p>${S.tasks.map((t,i)=>`<label style="display:block;margin:8px 0;cursor:pointer"><input type="radio" name="wt" data-wt="${i}" ${ST.w.task===i?'checked':''}> <b>${esc(t.title)}</b> · ${esc(t.ask.split(/\.\s/)[0])}.</label>`).join('')}</div>`:'';
 function paper(k){const S=D.schreiben,R=D.lesen,rd=k!=='w',wr=k!=='l',secs=[...(rd?R.teile.map(t=>[(t.part||'l')+t.t,`${t.part?'Sprachbausteine':B1?'Leseverstehen':'Lesen'} ${t.t}`]):[]),...(k==='lw'?[['w1','Schreiben 1'],['w2','Schreiben 2']]:[])];
  $('#tinfo').textContent=k==='w'&&B1?'Schreiben':k==='l'?'Lesen':NAME[k];
  if(!ST.t0[k]){cover(k,k==='lw'?[R.intro,S.intro]:[k==='l'?R.intro:S.intro],`Sie haben ${minOf(k)} Minuten${k==='lw'?' für Lesen und Schreiben zusammen':''}. Die Zeit läuft weiter, auch wenn Sie die Seite schließen.`,'pstart');$('#pstart').onclick=()=>{ST.t0[k]=Date.now();save();paper(k)};return}
  const main=R.teile.filter(t=>!t.part),bs=R.teile.filter(t=>t.part);
  $('#app').innerHTML=`<div class="sheet">${secs.length?`<div class="tabs">${secs.map(x=>`<a href="#" data-j="${x[0]}">${x[1]}</a>`).join('')}</div>`:''}
  ${rd?`<span class="sec">${PN.l}</span>${main.map(teilHTML).join('')}`:''}${rd&&bs.length?`<div style="margin-top:34px"><span class="sec">${PN.b}</span></div>${bs.map(teilHTML).join('')}`:''}
- ${wr?`<div style="margin-top:${rd?34:0}px"><span class="sec">${PN.w}</span></div>${S.form?formHTML(S.form):''}${textHTML(S)}`:''}
+ ${wr?`<div style="margin-top:${rd?34:0}px"><span class="sec">${PN.w}</span></div>${S.form?formHTML(S.form):''}${chooseHTML(S)}${S.tasks&&ST.w.task==null?'':textHTML(WT(S))}`:''}
  <div class="sticky"><span id="smsg" class="note" style="align-self:center"></span><button class="btn" id="psub">Abgeben</button></div></div>`;
  bindMarks();$$('[data-j]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.j).scrollIntoView({block:'start'})});
- if(wr){const ta=$('#t1'),c=()=>{$('#c1').textContent=`${cnt(ta.value)} Wörter${S.words?` (circa ${S.words[0]})`:''}`};ta.oninput=()=>{ST.w.t1=ta.value;save();c()};c()}
- const open=()=>(rd?lItems().filter(i=>ST.l[i.n]==null).length:0)+(wr?(S.form?S.form.fields.filter(f=>f.n&&(ST.w['f'+f.n]==null||ST.w['f'+f.n]==='')).length:0)+(cnt(ST.w.t1)?0:1):0);
+ $$('[data-wt]').forEach(e=>e.onchange=()=>{ST.w.task=+e.dataset.wt;save();paper(k)});
+ if(wr&&$('#t1')){const ta=$('#t1'),c=()=>{$('#c1').textContent=`${cnt(ta.value)} Wörter${S.words?` (circa ${S.words[0]})`:''}`};ta.oninput=()=>{ST.w.t1=ta.value;save();c()};c()}
+ const open=()=>(rd?lItems().filter(i=>ST.l[i.n]==null).length:0)+(wr?(S.form?S.form.fields.filter(f=>f.n&&(ST.w['f'+f.n]==null||ST.w['f'+f.n]==='')).length:0)+(S.tasks&&ST.w.task==null?1:0)+(cnt(ST.w.t1)?0:1):0);
  submitBtn('#psub',open,k);startTimer(leftOf(k),()=>finish(k))}
 
 /* ---------- HÖREN ---------- */
@@ -357,12 +360,12 @@ async function hoerenRun(){const H=D.hoeren,total=H.teile.flatMap(t=>t.texts).le
  $('#app').innerHTML=`<div class="sheet"><span class="sec">${PN.h}</span><div class="prog"><i id="hp"></i></div><div class="say" id="hs" aria-live="polite">▶ Bitte hören Sie zu …</div>
  ${H.teile.map(t=>`<div data-teil><div class="teil"><b>Teil ${t.t}</b><span>${esc(t.rubric)}</span></div>${optList(t)}${t.texts.map(x=>`<div data-x="${x.id}">${x.items.map(i=>item(i,t,'h')).join('')}</div>`).join('')}</div>`).join('')}</div>`;
  bindMarks();const sayEl=$('#hs'),hp=$('#hp');
- const now=(x,txt)=>{$$('.now').forEach(e=>e.classList.remove('now'));if(x){const b=$(`[data-x="${x.id}"]`);b.querySelectorAll('.item,.rfrow,.mrow').forEach(e=>e.classList.add('now'));b.scrollIntoView({block:'center',behavior:FAST?'auto':'smooth'})}sayEl.textContent=txt};
+ const now=(x,txt)=>{$$('.now').forEach(e=>e.classList.remove('now'));if(x){const b=$(`[data-x="${x.id}"]`);if(b)b.querySelectorAll('.item,.rfrow,.mrow').forEach(e=>e.classList.add('now'));b&&b.scrollIntoView({block:'center',behavior:FAST?'auto':'smooth'})}sayEl.textContent=txt};
  await play(H.intro.id);
  for(const t of H.teile){if(abort)return;const one=t.texts.length===1;now(null,'Teil '+t.t);$$('.teil')[t.t-1].scrollIntoView({block:'start'});await play(t.say.id);if(abort)return;
   if(one||t.readAll){sayEl.textContent=`Teil ${t.t} · Lesen Sie die Aufgaben.`;await wait((t.readAll||t.read)*1000)}
   if(t.lead&&!abort){sayEl.textContent=`Teil ${t.t} · Hören Sie.`;await play(t.lead.id)}
-  for(const x of t.texts){if(abort)return;const i0=x.items[0],nm=i0.n?`Aufgabe ${i0.n}`:'Beispiel';
+  for(const x of t.texts){if(abort)return;const i0=x.items[0]||{},nm=i0.n?`Aufgabe ${i0.n}`:x.items.length?'Beispiel':'Meldung ohne Aufgabe';
    if(!one&&!t.readAll){now(x,`${nm} · Lesen Sie die Aufgabe.`);await wait(t.read*1000)}
    for(let p=0;p<t.plays;p++){if(abort)return;const m=p?'Sie hören den Text noch einmal.':'Hören Sie den Text.';if(one)sayEl.textContent=`Teil ${t.t} · ${m}`;else now(x,`${nm} · ${m}`);await play(x.id);await wait(p<t.plays-1?4000:6000)}
    doneN++;hp.style.width=Math.round(doneN/total*100)+'%'}}
