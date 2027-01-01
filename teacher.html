@@ -53,11 +53,15 @@ select{font:inherit;padding:10px;border:1px solid var(--line);border-radius:10px
 .leg{margin-top:12px}.leg summary{cursor:pointer}.leg dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:13.5px;margin:10px 0 0}.leg dt{font-weight:600}.leg dd{margin:0;color:var(--mute)}
 @media(max-width:600px){.leg dl{grid-template-columns:1fr}.leg dd{margin-bottom:6px}}
 @media(max-width:600px){h1{font-size:22px}main{padding:14px 10px 50px}.card{padding:14px}}
+.lg{max-width:480px;margin:30px auto}.lg label{display:block;font-size:13.5px;font-weight:600;margin:0 0 12px}.lg input{display:block;width:100%;margin-top:4px}.tabs{display:flex;gap:4px;background:var(--bg);border-radius:99px;padding:4px;margin:12px 0}.tabs button{flex:1;border:0;background:none;color:inherit;font:600 14px Inter;border-radius:99px;min-height:40px;cursor:pointer}.tabs [aria-selected=true]{background:var(--sea);color:#fff}
+.pick{margin-top:10px}.pick summary{cursor:pointer;padding:6px 0}.pick h4{margin:12px 0 4px;font:700 14px Inter}.its{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:2px 12px;max-height:280px;overflow:auto;border:1px solid var(--line);border-radius:12px;padding:8px}.its label{display:flex;gap:8px;align-items:flex-start;padding:6px 2px;font-size:14px}.its input,.hwparts input{min-height:0;width:18px;height:18px;flex:none}.wn input{width:90px}
+footer{max-width:1180px;margin:0 auto;padding:0 16px 30px;display:flex;gap:18px;flex-wrap:wrap}footer a{color:var(--sea)}
 </style>
 </head>
 <body>
-<header><img src="icons/logo-192.png" alt=""><b>Lernbegleiter · Teacher panel</b><span class="sp"></span><button id="out" hidden>Sign out</button></header>
+<header><img src="icons/logo-192.png" alt=""><b>Lernbegleiter · Teacher panel</b><span class="sp"></span><span id="who" class="small"></span><button id="out" hidden>Sign out</button></header>
 <main id="app"><p class="mute">Loading…</p></main>
+<footer class="small"><a href="./">App</a><a href="./#kontakt">Contact</a><a href="privacy.html">Privacy</a></footer>
 <script>window.NW={};</script>
 <script src="books.js" onerror="window.NW.books=[]"></script>
 <script>
@@ -75,13 +79,31 @@ const api=async(path,opt={})=>{const r=await fetch(API+path,{...opt,headers:{'Co
 const ago=t=>{if(!t)return'never';const d=Math.floor((Date.now()-t)/864e5);return d<=0?'today':d===1?'yesterday':d+' days ago'};
 const bar=(a,b)=>`<span class="bar"><i style="width:${b?Math.min(100,Math.round(a/b*100)):0}%"></i></span>`;
 
-function login(msg){$('#out').hidden=true;
- app.innerHTML=`<div class="card" style="max-width:460px;margin:30px auto"><h1>Teacher sign-in</h1><p class="mute">Enter your teacher key. It is remembered on this device.</p>
- <div class="row"><input type="password" id="k" placeholder="Teacher key" aria-label="Teacher key" style="flex:1"><button class="btn pri" id="go">Sign in</button></div><p class="small err" id="m">${esc(msg||'')}</p></div>`;
- const go=async()=>{KEY=$('#k').value.trim();try{await load();try{localStorage.setItem('lb-teacher',KEY)}catch(e){}}catch(e){KEY='';$('#m').textContent=e.auth?'Wrong teacher key.':'Could not reach the server.'}};
- $('#go').onclick=go;$('#k').onkeydown=e=>{if(e.key==='Enter')go()}}
+// Sign-in: teachers with their own account (email + password, approved by the admin), or the older teacher key
+const pub=async(path,body)=>{const r=await fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));if(!r.ok){const e=new Error(j.error||'HTTP '+r.status);e.srv=1;throw e}return j};
+const ST={pending:'Your account is waiting for approval. Please try again later.',blocked:'This account is blocked. Write to us if you think this is a mistake.'};
+const store=(k,n)=>{try{k?localStorage.setItem('lb-teacher',k):localStorage.removeItem('lb-teacher');n?localStorage.setItem('lb-teacher-name',n):localStorage.removeItem('lb-teacher-name')}catch(e){}};
+let NAME='';try{NAME=localStorage.getItem('lb-teacher-name')||''}catch(e){}
+function login(msg,tab){$('#out').hidden=true;tab=tab||(location.hash==='#register'?'reg':'in');
+ const F=(id,t,l,x='')=>`<label>${l}<input type="${t}" id="${id}" ${x}></label>`;
+ const V={in:`<p class="mute">Sign in with your teacher account.</p>${F('le','email','Email','autocomplete="username"')}${F('lp','password','Password','autocomplete="current-password"')}<button class="btn pri" id="go">Sign in</button><p class="small mute">Forgot your password? <a href="./#kontakt">Write to us</a>.</p>`,
+  reg:`<p class="mute">Create a teacher account. An admin checks it, then you can sign in, create classes and set homework. Free of charge.</p>${F('rn','text','Your name','autocomplete="name" maxlength="60"')}${F('re','email','Email','autocomplete="username"')}${F('rs','text','School or course (optional)','autocomplete="organization" maxlength="100"')}${F('rp','password','Password (at least 8 characters)','autocomplete="new-password"')}<button class="btn pri" id="go">Register</button><p class="small mute">We store your name, email, school and a hash of your password (never the password itself). <a href="privacy.html" target="_blank" rel="noopener">Privacy</a></p>`,
+  key:`<p class="mute">Enter your teacher key. It is remembered on this device.</p>${F('k','password','Teacher key','autocomplete="off"')}<button class="btn pri" id="go">Sign in</button>`}[tab];
+ app.innerHTML=`<div class="card lg"><h1>${tab==='reg'?'Register as a teacher':'Teacher sign-in'}</h1><div class="tabs" role="tablist">${[['in','Sign in'],['reg','Register'],['key','Teacher key']].map(x=>`<button role="tab" data-t="${x[0]}" aria-selected="${x[0]===tab}">${x[1]}</button>`).join('')}</div><form id="lf" novalidate>${V}</form><p class="small err" id="m" role="alert">${esc(msg||'')}</p></div>`;
+ $$('[data-t]').forEach(b=>b.onclick=()=>login('',b.dataset.t));
+ const v=i=>$(i).value.trim(),say=t=>$('#m').textContent=t;
+ $('#lf').onsubmit=async e=>{e.preventDefault();const b=$('#go');say('');
+  if(tab==='reg'){if(v('#rn').length<2)return say('Write your name.');if(!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v('#re')))return say('Write a valid email.');if($('#rp').value.length<8)return say('The password needs at least 8 characters.')}
+  if(tab==='in'&&(!v('#le')||!$('#lp').value))return say('Write your email and password.');
+  if(tab==='key'&&!v('#k'))return say('Enter your teacher key.');
+  b.disabled=true;
+  try{
+   if(tab==='reg'){await pub('/t/register',{name:v('#rn'),email:v('#re'),school:v('#rs'),password:$('#rp').value});app.innerHTML='<div class="card lg"><h1>✓ Thank you</h1><p>Your registration was sent. An admin checks it. After that you can sign in here with your email and password.</p><button class="btn" id="bk">Back to sign-in</button></div>';$('#bk').onclick=()=>{history.replaceState(null,'',location.pathname);login('','in')};return}
+   if(tab==='in'){const j=await pub('/t/login',{email:v('#le'),password:$('#lp').value});KEY=j.token;NAME=j.name}else{KEY=v('#k');NAME=''}
+   await load();store(KEY,NAME)}
+  catch(x){if(tab!=='reg')KEY='';if($('#go'))$('#go').disabled=false;say(x.auth?'Wrong teacher key.':x.srv?(ST[x.message]||x.message):'Could not reach the server.')}}}
 
-async function load(){const j=await api('/t/classes');CLS=j.classes;$('#out').hidden=false;home()}
+async function load(){const j=await api('/t/classes');CLS=j.classes;$('#out').hidden=false;$('#who').textContent=NAME;home()}
 
 function home(){
  app.innerHTML=`<h1>Your classes</h1>
@@ -90,11 +112,11 @@ function home(){
  <li><b>Send the join message</b> to your students (WhatsApp, Telegram…). Open the class and tap <b>Copy message</b>. Students tap the link, type their name and tap <b>Join</b>.</li>
  <li><b>Follow their progress</b> here. Numbers update when a student’s app syncs (a few seconds after studying, and when they open the app). Tap <b>↻ Refresh</b> to see the latest. Tap a student for details.</li></ol>
  <p class="small mute">Students see exactly what is shared with you (“What does my teacher see?” in the app). You never see their personal code, answers or notes. They can leave the class at any time.</p><p class="small"><a href="guides/class-guide-students.pdf" target="_blank" rel="noopener">📄 Student guide (PDF, English + Persian)</a>: print it or send it with the join message.</p></details>
- <div class="card"><div class="classes">${CLS.map(c=>`<button class="cl${CUR&&CUR.id===c.id?' on':''}" data-c="${esc(c.id)}"><b>${esc(c.name)}</b><span class="code">${esc(c.id)}</span><div class="small mute" style="margin-top:6px">${c.students} student${c.students===1?'':'s'}</div></button>`).join('')||'<p class="mute">No classes yet.</p>'}</div>
- <div class="row" style="margin-top:14px"><input id="cn" placeholder="New class name, e.g. A2 Abendkurs" aria-label="New class name" style="flex:1 1 240px" maxlength="60"><button class="btn pri" id="cc">Create class</button></div><p class="small err" id="cm"></p></div>
+ <div class="card"><div class="classes">${CLS.map(c=>`<button class="cl${CUR&&CUR.id===c.id?' on':''}" data-c="${esc(c.id)}"><b>${esc(c.name)}</b><span class="code">${esc(c.id)}</span><div class="small mute" style="margin-top:6px">${c.students} student${c.students===1?'':'s'}</div>${c.book||c.teacher?`<div class="small mute">${[c.book&&BT(c.book),c.teacher].filter(Boolean).map(esc).join(' · ')}</div>`:''}</button>`).join('')||'<p class="mute">No classes yet.</p>'}</div>
+ <div class="row" style="margin-top:14px"><input id="cn" placeholder="New class name, e.g. A2 Abendkurs" aria-label="New class name" style="flex:1 1 240px" maxlength="60"><select id="cb" aria-label="Book of the class"><option value="">Book (optional)</option>${(NW.books||[]).map(b=>`<option value="${esc(b.id)}">${esc(b.title)}</option>`).join('')}</select><button class="btn pri" id="cc">Create class</button></div><p class="small err" id="cm"></p></div>
  <div id="cls"></div>`;
  document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>openClass(b.dataset.c));
- $('#cc').onclick=async()=>{const n=$('#cn').value.trim();if(n.length<2){$('#cm').textContent='Give the class a name.';return}try{const c=await api('/t/classes',{method:'POST',body:JSON.stringify({name:n})});CLS.unshift(c);home();openClass(c.id)}catch(e){$('#cm').textContent=e.message}};
+ $('#cc').onclick=async()=>{const n=$('#cn').value.trim();if(n.length<2){$('#cm').textContent='Give the class a name.';return}try{const c=await api('/t/classes',{method:'POST',body:JSON.stringify({name:n,book:$('#cb').value||undefined})});CLS.unshift(c);home();openClass(c.id)}catch(e){$('#cm').textContent=e.message}};
  if(CUR)renderClass()}
 
 // keep the student count on the class card in step with the class just loaded
@@ -116,7 +138,7 @@ function renderClass(){const el=$('#cls');if(!el||!CUR)return;const R=rows(),S=C
  const avgs=S.map(s=>Object.values(s.books||{}).filter(m=>m&&m.avg!=null).map(m=>m.avg)).filter(a=>a.length).map(a=>a.reduce((x,y)=>x+y,0)/a.length),certs=R.filter(r=>r.m&&r.m.cert).length;
  const H=[['name','Student'],['book','Book'],['mastered','Words mastered'],['ex','Exercises'],['avg','Average'],['lis','Listening · Reading'],['week','This week'],['exam','Mock exam'],['goethe','Goethe test'],['last','Last synced'],['','Certificate']];const HT=Object.fromEntries(LEG.map(x=>[x[0],x[1]]));
  el.innerHTML=`<div class="card"><div class="row" style="justify-content:space-between"><div><h2 style="margin:0">${esc(CUR.name)}</h2><div class="small mute">Class code <span class="code">${esc(CUR.id)}</span> · ${S.length} student${S.length===1?'':'s'}</div><div class="small" style="margin-top:4px">Join link: <a href="${esc(joinURL())}" target="_blank" rel="noopener">${esc(joinURL())}</a> <button class="btn ghost small" id="cpl" style="min-height:32px;padding:4px 10px">Copy</button></div></div>
- <div class="row"><button class="btn pri" id="cpm">📋 Copy message</button><button class="btn ghost" id="rf">↻ Refresh</button><button class="btn" id="csv">Export CSV</button></div></div>
+ <div class="row"><button class="btn pri" id="cpm">📋 Copy message</button><button class="btn ghost" id="rf">↻ Refresh</button><button class="btn" id="csv">Export CSV</button><button class="btn ghost" id="cdel">Delete class</button></div></div>
  <div class="kpis"><div class="kpi"><b>${S.length}</b><span>students</span></div><div class="kpi"><b>${act}</b><span>studied in the last 7 days</span></div><div class="kpi"><b style="color:${ina?'var(--bad)':'inherit'}">${ina}</b><span>no study in 7 days</span></div><div class="kpi"><b>${avgs.length?Math.round(avgs.reduce((a,b)=>a+b,0)/avgs.length)+'%':'–'}</b><span>average exercise score (per student)</span></div><div class="kpi"><b>${certs}</b><span>certificates</span></div></div></div>
  ${hwCard()}
  <div class="card">${S.length?`<div class="tw"><table><thead><tr>${H.map(([k,t])=>`<th ${k?`data-k="${k}" aria-sort="${SORT.k===k?(SORT.d>0?'ascending':'descending'):'none'}"`:''} scope="col" title="${esc(HT[t]||'')}">${t}</th>`).join('')}</tr></thead><tbody>
@@ -132,7 +154,8 @@ function renderClass(){const el=$('#cls');if(!el||!CUR)return;const R=rows(),S=C
  el.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;SORT=SORT.k===k?{k,d:-SORT.d}:{k,d:k==='name'||k==='book'?1:-1};renderClass()});
  el.querySelectorAll('tr.st').forEach(tr=>{const t=()=>{OPEN[tr.dataset.r]=!OPEN[tr.dataset.r];renderClass()};tr.onclick=t;tr.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}}});
  el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=async e=>{e.stopPropagation();if(!confirmRm(b))return;await api('/t/classes/'+CUR.id+'/remove',{method:'POST',body:JSON.stringify({mid:b.dataset.rm})});openClass(CUR.id);const c=CLS.find(x=>x.id===CUR.id);if(c)c.students--});
- $$('.cpm').forEach(b=>b.onclick=()=>copyMsg(b));$('#cpm').onclick=()=>copyMsg($('#cpm'));wireHw();$('#rf').onclick=()=>openClass(CUR.id);$('#cpl').onclick=async()=>{try{await navigator.clipboard.writeText(joinURL());$('#cpl').textContent='Copied ✓'}catch(e){}};$('#csv').onclick=csv}
+ $$('.cpm').forEach(b=>b.onclick=()=>copyMsg(b));$('#cpm').onclick=()=>copyMsg($('#cpm'));wireHw();$('#cdel').onclick=async()=>{const b=$('#cdel');if(!b.dataset.sure){b.dataset.sure=1;b.textContent=`Tap again: delete class and homework${S.length?`, remove ${S.length} student${S.length===1?'':'s'}`:''}`;setTimeout(()=>{delete b.dataset.sure;b.textContent='Delete class'},5000);return}
+  b.disabled=true;try{await api('/t/classes/'+CUR.id+'/delete',{method:'POST',body:'{}'});CLS=CLS.filter(c=>c.id!==CUR.id);CUR=null;home()}catch(e){b.disabled=false;b.textContent=e.message}};$('#rf').onclick=()=>openClass(CUR.id);$('#cpl').onclick=async()=>{try{await navigator.clipboard.writeText(joinURL());$('#cpl').textContent='Copied ✓'}catch(e){}};$('#csv').onclick=csv}
 
 function joinMsg(){return `Join our class “${CUR.name}” in Lernbegleiter:\n1. Tap this link: ${joinURL()}\n2. Type your name and tap Join.\n\nYour progress (words, exercises, scores, study time) is then shared with me, so I can help you. Your answers and notes stay private.\n\nبه کلاس «${CUR.name}» در Lernbegleiter بپیوندید:\n۱. روی این لینک بزنید: ${joinURL()}\n۲. نام خود را بنویسید و روی Join بزنید.\n\nپیشرفت شما (کلمات، تمرین‌ها، نمره‌ها، زمان مطالعه) با من به اشتراک گذاشته می‌شود تا بتوانم کمکتان کنم. جواب‌ها و یادداشت‌های شما خصوصی می‌مانند.`}
 function joinURL(){return new URL('./?class='+CUR.id,location.href).href}
@@ -142,12 +165,12 @@ let HWOPEN={};
 function fmtDue(d){return new Date(d+'T12:00').toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'})}
 function hwCard(){const HW=CUR.homework||[],S=CUR.students;
  const counts={};S.forEach(s=>Object.keys(s.books).forEach(b=>counts[b]=(counts[b]||0)+1));
- const defB=Object.keys(counts).sort((a,b)=>counts[b]-counts[a])[0]||((NW.books||[])[0]||{}).id;
+ const defB=CUR.book||Object.keys(counts).sort((a,b)=>counts[b]-counts[a])[0]||((NW.books||[])[0]||{}).id;
  const d7=new Date(Date.now()+7*864e5).toISOString().slice(0,10),today=new Date().toISOString().slice(0,10);
  return `<div class="card"><h2>📝 Homework</h2>
  ${HW.length?HW.map(hw=>{const st=hw.students||{},n=S.length,done=S.filter(s=>(st[s.mid]||{}).pct>=100).length,late=hw.due<today?n-done:0,o=HWOPEN[hw.id];
   return `<div class="hw"><div class="row" style="justify-content:space-between"><div style="flex:1 1 260px"><b>Lektion ${hw.lesson}${hw.title?' · '+esc(hw.title):''}</b> <span class="small mute">${esc(BT(hw.book))} · due ${esc(fmtDue(hw.due))}</span>
-   <div class="small">${hw.parts.map(p=>HWP[p]).join(' · ')}${hw.note?` · 💬 ${esc(hw.note)}`:''}</div></div>
+   <div class="small">${hw.parts.map(p=>{const i=hw.items&&hw.items[p];return HWP[p]+(i?` (${p==='words'?'first '+i:i.length+' chosen'})`:'')}).join(' · ')}${hw.note?` · 💬 ${esc(hw.note)}`:''}</div></div>
    <div class="row"><span class="pill ${done===n&&n?'p-ok':'p-mute'}">${done} of ${n} done</span>${late?`<span class="pill p-bad">${late} late</span>`:''}<button class="btn ghost" data-hwo="${esc(hw.id)}" aria-expanded="${!!o}" style="min-height:36px;padding:6px 12px">${o?'Hide':'Students'}</button><button class="btn ghost" data-hwdel="${esc(hw.id)}" style="min-height:36px;padding:6px 12px">Delete</button></div></div>
    ${o?`<div class="hwst">${S.length?S.slice().sort((a,b)=>((st[a.mid]||{}).pct||0)-((st[b.mid]||{}).pct||0)).map(s=>{const x=st[s.mid]||{pct:0,parts:{}};return `<div class="hwr"><span style="flex:0 0 140px;overflow:hidden;text-overflow:ellipsis">${esc(s.name)}</span>${bar(x.pct,100)}<b style="flex:0 0 44px">${x.pct}%</b><span class="small mute">${Object.entries(x.parts).map(([p,v])=>`${HWP[p]} ${v[0]}/${v[1]}${p==='ex'&&x.exPass!=null?` (${x.exPass} passed)`:''}`).join(' · ')}</span>${x.pct>=100?'<span class="pill p-ok">done</span>':hw.due<today?'<span class="pill p-bad">late</span>':''}</div>`}).join(''):'<p class="small mute">No students yet.</p>'}</div>`:''}</div>`}).join(''):'<p class="mute small">No homework yet. Set the first one below: students see it on their Start page with a progress bar. Exercises count as done once tried; “passed” means 60% or more.</p>'}
  <details class="hwnew" ${HW.length?'':'open'}><summary><b>+ Set homework</b></summary>
@@ -155,15 +178,32 @@ function hwCard(){const HW=CUR.homework||[],S=CUR.students;
  <label>Lesson<select id="hwl">${Array.from({length:12},(_,i)=>`<option value="${i+1}">Lektion ${i+1}</option>`).join('')}</select></label>
  <label>Due date<input type="date" id="hwd" value="${d7}" min="${today}"></label></div>
  <fieldset class="hwparts"><legend class="small">What students should do in this lesson</legend>${Object.entries({ex:'All exercises',words:'Practise all words',lis:'Listening tasks (60%+)',rd:'Reading texts (60%+)'}).map(([k,t])=>`<label><input type="checkbox" value="${k}"${k==='ex'||k==='words'?' checked':''}> ${t}</label>`).join('')}</fieldset>
+ <details class="pick" id="pick"><summary class="small"><b>Choose exactly</b> <span class="mute">(single exercises, words or texts; without a choice it is everything)</span></summary><div id="pickb"></div></details>
  <input id="hwn" maxlength="300" placeholder="Note for students (optional), e.g. “Bring your questions on Thursday”" aria-label="Note for students" style="width:100%;margin:8px 0">
  <button class="btn pri" id="hwadd">Set homework</button> <span class="small err" id="hwm"></span></details></div>`}
+// the lesson's content, loaded the first time the homework form needs it
+let OUT=null;
+async function outline(){if(!OUT){const r=await fetch('books/outline.json');if(!r.ok)throw new Error('The lesson list could not be loaded.');OUT=await r.json()}return OUT}
+const lesson=()=>((OUT||{})[$('#hwb').value]||{})[$('#hwl').value];
+async function fillLessons(){const s=$('#hwl');if(!s)return;try{await outline()}catch(e){return}const L=OUT[$('#hwb').value];if(!L||!$('#hwl'))return;const v=s.value;s.innerHTML=Object.entries(L).map(([n,l])=>`<option value="${n}">${n} · ${esc(l.t)}</option>`).join('');if(L[v])s.value=v;if($('#pick').open)drawPick()}
+async function drawPick(){const el=$('#pickb');try{await outline()}catch(e){el.innerHTML=`<p class="small err">${esc(e.message)}</p>`;return}const l=lesson();if(!l){el.innerHTML='<p class="small mute">No lesson list for this book.</p>';return}
+ const on=k=>!!$(`.hwparts input[value="${k}"]`).checked,box=(k,id,t,x)=>`<label><input type="checkbox" data-it="${k}" value="${esc(id)}"> <span>${esc(t)}${x?` <span class="mute">· ${esc(x)}</span>`:''}</span></label>`;
+ const A=l.ex.filter(e=>!e[3]),B=l.ex.filter(e=>e[3]);
+ el.innerHTML=(on('ex')?`<h4>Exercises</h4><div class="its">${A.map(e=>box('ex',e[0],e[2],e[1])).join('')}</div>${B.length?`<h4>Arbeitsbuch</h4><div class="its">${B.map(e=>box('ex',e[0],e[2],e[0].slice(3))).join('')}</div>`:''}`:'')
+  +(on('words')?`<h4>Words</h4><label class="wn">The first <input type="number" id="hwwn" min="1" max="${l.words.length}" placeholder="${l.words.length}"> of ${l.words.length} words</label><p class="small mute" id="hwwl"></p>`:'')
+  +['lis','rd'].map(k=>on(k)?`<h4>${HWP[k]}</h4><div class="its">${l[k].map(x=>box(k,x[0],x[1])).join('')||'<span class="small mute">Nothing in this lesson.</span>'}</div>`:'').join('')||'<p class="small mute">Choose a part above first.</p>';
+ const w=$('#hwwn');if(w)w.oninput=()=>{const n=+w.value;$('#hwwl').textContent=n>0?'Last one: '+(l.words[Math.min(n,l.words.length)-1]||''):''}}
+function picked(parts){const it={};if(!$('#pick').open)return null;for(const k of ['ex','lis','rd'])if(parts.includes(k)){const v=$$(`[data-it="${k}"]:checked`).map(i=>i.value);if(v.length)it[k]=v}
+ const w=$('#hwwn');if(w&&parts.includes('words')&&w.value!==''){const n=+w.value;if(!Number.isInteger(n)||n<1)throw new Error('Write how many words, for example 20.');it.words=n}return Object.keys(it).length?it:null}
 function wireHw(){
+ if($('#hwb')){$('#hwb').onchange=fillLessons;$('#hwl').onchange=()=>{if($('#pick').open)drawPick()};$$('.hwparts input').forEach(i=>i.onchange=()=>{if($('#pick').open)drawPick()});$('#pick').ontoggle=()=>{if($('#pick').open)drawPick()};
+  const nw=$('.hwnew');if(nw.open)fillLessons();else nw.addEventListener('toggle',fillLessons,{once:true})}
  document.querySelectorAll('[data-hwo]').forEach(b=>b.onclick=()=>{HWOPEN[b.dataset.hwo]=!HWOPEN[b.dataset.hwo];renderClass()});
  document.querySelectorAll('[data-hwdel]').forEach(b=>b.onclick=async()=>{if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to delete';setTimeout(()=>{delete b.dataset.sure;b.textContent='Delete'},4000);return}
   await api('/t/classes/'+CUR.id+'/homework/delete',{method:'POST',body:JSON.stringify({id:b.dataset.hwdel})});openClass(CUR.id)});
  const a=$('#hwadd');if(a)a.onclick=async()=>{const parts=[...document.querySelectorAll('.hwparts input:checked')].map(i=>i.value);
-  if(!parts.length){$('#hwm').textContent='Choose at least one part.';return}a.disabled=true;
-  try{await api('/t/classes/'+CUR.id+'/homework',{method:'POST',body:JSON.stringify({book:$('#hwb').value,lesson:+$('#hwl').value,due:$('#hwd').value,parts,note:$('#hwn').value})});openClass(CUR.id)}
+  if(!parts.length){$('#hwm').textContent='Choose at least one part.';return}let items;try{items=picked(parts)}catch(e){$('#hwm').textContent=e.message;return}a.disabled=true;
+  try{await api('/t/classes/'+CUR.id+'/homework',{method:'POST',body:JSON.stringify({book:$('#hwb').value,lesson:+$('#hwl').value,due:$('#hwd').value,parts,...(items?{items}:{}),note:$('#hwn').value})});openClass(CUR.id)}
   catch(e){a.disabled=false;$('#hwm').textContent=e.message}}}
 function confirmRm(b){if(b.dataset.sure)return true;b.dataset.sure=1;b.textContent='Tap again to remove';setTimeout(()=>{delete b.dataset.sure;b.textContent='Remove from class'},4000);return false}
 
@@ -181,7 +221,7 @@ function csv(){const q=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"';
  for(const r of rows()){const m=r.m||{};L.push([r.s.name,r.book?BT(r.book):'',m.mastered,m.vocab,m.exDone,m.exTotal,m.avg,m.lis,m.rd,m.days7,m.min7,m.exam,m.goetheBest,r.s.synced?new Date(r.s.synced).toISOString().slice(0,10):'',m.cert?MEDAL[m.cert.level]:''])}
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+L.map(r=>r.map(q).join(',')).join('\n')],{type:'text/csv'}));a.download=`${CUR.name.replace(/[^\w-]+/g,'_')}-${new Date().toISOString().slice(0,10)}.csv`;a.click()}
 
-$('#out').onclick=()=>{try{localStorage.removeItem('lb-teacher')}catch(e){}KEY='';CUR=null;login()};
+$('#out').onclick=()=>{api('/t/logout',{method:'POST',body:'{}'}).catch(()=>{});store();KEY=NAME='';CUR=null;$('#who').textContent='';login('','in')};
 if(KEY)load().catch(e=>login(e.auth?'Please sign in again.':'Could not reach the server.'));else login();
 })();
 </script>

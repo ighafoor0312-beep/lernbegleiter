@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy · Lernbegleiter</title>
+<meta name="description" content="What data the Lernbegleiter stores and sends, and how to delete it.">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#10232b,#e6f0f3);--mute:light-dark(#53666f,#9db2bb);--line:light-dark(#dfe6ea,#24404c);--sea:light-dark(#0e5f78,#8fd0e2);--sun:#ffc531;--bg:light-dark(#f4f7f8,#0b1a22);--card:light-dark(#fff,#11252f)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}main{max-width:780px;margin:0 auto;padding:20px 16px 60px}
+header{display:flex;align-items:center;gap:12px}header img{width:40px;height:40px;border-radius:10px}header a{color:inherit;text-decoration:none;font:800 20px Outfit,sans-serif}
+h1{font:800 30px/1.2 Outfit,sans-serif;margin:22px 0 6px}h2{font:700 21px Outfit,sans-serif;margin:0 0 8px}h3{font-size:17px;margin:20px 0 4px}a{color:var(--sea)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:16px 0}.mute{color:var(--mute)}.small{font-size:14px}.fa{direction:rtl;font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
+.btn{display:inline-block;border:0;border-radius:99px;padding:12px 22px;min-height:46px;font:700 16px Inter,sans-serif;background:var(--sun);color:#10232b;cursor:pointer;text-decoration:none}
+ol{padding-inline-start:24px}li{margin:6px 0}.skip{display:flex;gap:16px;flex-wrap:wrap}[hidden]{display:none!important}
+</style>
+</head>
+<body><main>
+<header><img src="icons/logo-192.png" alt=""><a href="./">Lernbegleiter</a></header>
+<h1>Privacy</h1>
+<p class="mute small">Last updated: 1 January 2027</p>
+<p class="skip"><a href="#en">English</a><a href="#fa" lang="fa">دری</a></p>
+<section class="card" id="en"><h2>English</h2>
+<p>You can learn without an account. We do not ask learners for an email address or phone number. There are no ads and no analytics or tracking tools.</p>
+<h3>1. What stays on your device</h3>
+<p>Your progress, mistakes, settings, AI tutor conversations and recordings from the pronunciation exercises stay in this browser. Clearing the browser data deletes them.</p>
+<h3>2. What is saved on our server, only if you use it</h3>
+<ul>
+<li><b>Personal code (LB-…):</b> your progress is saved online, so you can use it on another device.</li>
+<li><b>Class:</b> the name you type and a summary of your progress are visible to your teacher and to the administrator. Your teacher does not see your personal code, answers, texts or notes.</li>
+<li><b>Certificate:</b> name, book, date, level and results. Anyone who has the certificate number or QR code can check them.</li>
+<li><b>Mock exams:</b> name, date and scores. The administrator can see them.</li>
+<li><b>Contact form:</b> name, email and message, until the message is answered and deleted.</li>
+<li><b>Teacher account:</b> name, email, school and a hash of the password, never the password itself.</li>
+</ul>
+<h3>3. Artificial intelligence</h3>
+<p><b>AI tutor:</b> your messages go to <b>Google Gemini</b>, or, if Gemini is busy, to an AI model at <b>Groq</b> or <b>Cloudflare</b>. The app also sends your level and book, your lesson with its grammar and words, the grammar topics of earlier lessons, and up to three weak topics with their percentage. It does not add your name or personal code. We do not store the conversation on our server.</p>
+<p><b>Mock exams:</b> if you agree before the test, Google Gemini scores your texts and recordings. The name field is not sent to Google.</p>
+<p>These companies process the data under their own rules: <a href="https://policies.google.com/privacy" rel="noopener">Google</a>, <a href="https://groq.com/privacy-policy/" rel="noopener">Groq</a>, <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare</a>. Please do not write private information (full name, address, phone number, passwords) in the AI tutor.</p>
+<h3>4. Microphone</h3>
+<p>It is used only if you allow it. Speech recognition is done by your browser, which may send the sound to its maker (Google in Chrome).</p>
+<h3>5. Limits and hosting</h3>
+<p>To prevent misuse, our servers count requests per day with a random device number and the internet (IP) address. These counters expire after about one day. The website is hosted by GitHub Pages and the server by Cloudflare; both may keep technical logs.</p>
+<h3>6. Delete your data</h3>
+<p>In the app: <b><a href="./#einstellungen">Einstellungen</a> › Delete my data</b>. It deletes your online progress, class membership, exam results and certificates. For a teacher account or a message, write to us with the <a href="./#kontakt">contact form</a>.</p>
+<h3>7. Children</h3>
+<p>Children should use the online functions (AI tutor, class, certificate) together with a parent or teacher.</p>
+</section>
+<section class="card fa" id="fa" lang="fa" dir="rtl"><h2>دری</h2>
+<p>بدون حساب کاربری درس خوانده می‌توانید. از شاگردان ایمیل یا شماره تلفن نمی‌خواهیم. برنامه اعلان تجارتی و ابزار ردیابی ندارد.</p>
+<h3>۱. چه چیز در دستگاه شما می‌ماند</h3><p>پیشرفت، اشتباهات، تنظیمات، گفتگو با معلم هوش مصنوعی و صداهای ضبط‌شده تمرین تلفظ در همین مرورگر می‌مانند.</p>
+<h3>۲. چه چیز در سرور ما ذخیره می‌شود، فقط اگر استفاده کنید</h3>
+<ul><li><b>کد شخصی (LB-…):</b> پیشرفت شما آنلاین ذخیره می‌شود.</li><li><b>کلاس:</b> نامی که می‌نویسید و خلاصه پیشرفت شما را معلم و مدیر برنامه می‌بینند. معلم کد شخصی، جواب‌ها و یادداشت‌های شما را نمی‌بیند.</li><li><b>گواهی‌نامه:</b> نام، کتاب، تاریخ، سطح و نتیجه. هر کسی که شماره یا کد QR را دارد، آن را دیده می‌تواند.</li><li><b>امتحان آزمایشی:</b> نام، تاریخ و نمره‌ها.</li><li><b>فورم تماس:</b> نام، ایمیل و پیام، تا وقتی که جواب داده و حذف شود.</li></ul>
+<h3>۳. هوش مصنوعی</h3><p>پیام‌های شما به معلم هوش مصنوعی به Google Gemini یا، اگر مصروف باشد، به یک مدل در Groq یا Cloudflare فرستاده می‌شود. سطح، کتاب، درس با گرامر و کلماتش، موضوعات گرامر درس‌های قبلی و حداکثر سه موضوع ضعیف شما هم فرستاده می‌شود. برنامه نام و کد شخصی شما را اضافه نمی‌کند. لطفاً معلومات شخصی ننویسید: نام کامل، آدرس، شماره تلفن، رمز.</p>
+<h3>۴. میکروفون</h3><p>فقط با اجازه شما استفاده می‌شود. تشخیص گفتار را مرورگر شما انجام می‌دهد و ممکن است صدا را به شرکت سازنده‌اش بفرستد.</p>
+<h3>۵. حذف معلومات</h3><p>در برنامه: <b><a href="./#einstellungen">Einstellungen</a> › Delete my data</b>. برای سوال‌ها از <a href="./#kontakt">فورم تماس</a> استفاده کنید.</p>
+</section></main></body></html>

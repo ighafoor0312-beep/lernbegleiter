@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Install the app · Lernbegleiter</title>
+<meta name="description" content="Install the Lernbegleiter for free on iPhone, Android or a computer.">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e5f78">
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#10232b,#e6f0f3);--mute:light-dark(#53666f,#9db2bb);--line:light-dark(#dfe6ea,#24404c);--sea:light-dark(#0e5f78,#8fd0e2);--sun:#ffc531;--bg:light-dark(#f4f7f8,#0b1a22);--card:light-dark(#fff,#11252f)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}main{max-width:780px;margin:0 auto;padding:20px 16px 60px}
+header{display:flex;align-items:center;gap:12px}header img{width:40px;height:40px;border-radius:10px}header a{color:inherit;text-decoration:none;font:800 20px Outfit,sans-serif}
+h1{font:800 30px/1.2 Outfit,sans-serif;margin:22px 0 6px}h2{font:700 21px Outfit,sans-serif;margin:0 0 8px}h3{font-size:17px;margin:20px 0 4px}a{color:var(--sea)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:16px 0}.mute{color:var(--mute)}.small{font-size:14px}.fa{direction:rtl;font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
+.btn{display:inline-block;border:0;border-radius:99px;padding:12px 22px;min-height:46px;font:700 16px Inter,sans-serif;background:var(--sun);color:#10232b;cursor:pointer;text-decoration:none}
+ol{padding-inline-start:24px}li{margin:6px 0}.skip{display:flex;gap:16px;flex-wrap:wrap}[hidden]{display:none!important}
+</style>
+</head>
+<body><main>
+<header><img src="icons/logo-192.png" alt=""><a href="./">Lernbegleiter</a></header>
+<h1>Install the app</h1>
+<p>Free, no app store needed. The app opens from your home screen and works offline for lessons you have saved. <span class="fa" lang="fa" dir="rtl">رایگان است و به اپ‌استور ضرورت ندارد.</span></p>
+<p><button class="btn" id="ins" hidden>Install now</button> <a href="./">Open in the browser ›</a></p><p id="st" role="status"></p>
+<section class="card" data-os="android"><h2>Android (Chrome)</h2><ol><li>Open <a href='./'>the app</a> in <b>Chrome</b>.<div class="fa small mute" lang="fa" dir="rtl">برنامه را در Chrome باز کنید.</div></li><li>Tap the menu <b>⋮</b> at the top right.<div class="fa small mute" lang="fa" dir="rtl">منوی ⋮ را در بالا سمت راست بزنید.</div></li><li>Tap <b>Add to Home screen</b> or <b>Install app</b>, then <b>Install</b>.<div class="fa small mute" lang="fa" dir="rtl">روی Add to Home screen یا Install app بزنید و بعد Install.</div></li></ol></section>
+<section class="card" data-os="ios"><h2>iPhone and iPad (Safari)</h2><ol><li>Open <a href='./'>the app</a> in <b>Safari</b>.<div class="fa small mute" lang="fa" dir="rtl">برنامه را در Safari باز کنید.</div></li><li>Tap the <b>Share</b> button (a square with an arrow).<div class="fa small mute" lang="fa" dir="rtl">دکمه Share (مربع با تیر) را بزنید.</div></li><li>Scroll down, tap <b>Add to Home Screen</b>, then <b>Add</b>.<div class="fa small mute" lang="fa" dir="rtl">پایین بروید، Add to Home Screen و بعد Add را بزنید.</div></li></ol></section>
+<section class="card" data-os="pc"><h2>Computer (Chrome or Edge)</h2><ol><li>Open <a href='./'>the app</a>.<div class="fa small mute" lang="fa" dir="rtl">برنامه را باز کنید.</div></li><li>Click the install icon at the right end of the address bar.<div class="fa small mute" lang="fa" dir="rtl">آیکن نصب را در آخر نوار آدرس کلیک کنید.</div></li><li>Click <b>Install</b>.<div class="fa small mute" lang="fa" dir="rtl">روی Install کلیک کنید.</div></li></ol></section>
+<p class="small mute"><b>Used the app in the browser before?</b> On iPhone the installed app starts empty. Get your personal code first (Einstellungen), then type it in the installed app to load your progress.</p>
+<p class="small"><a href="privacy.html">Privacy</a> · <a href="./#kontakt">Contact</a></p></main>
+<script>
+const ua=navigator.userAgent,os=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1)?'ios':/Android/.test(ua)?'android':'pc';
+const mine=document.querySelector(`[data-os="${os}"]`);document.querySelector('[data-os]').before(mine);
+let ev=null;const b=document.getElementById('ins'),st=document.getElementById('st');
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;b.hidden=false});addEventListener('appinstalled',()=>{b.hidden=true;st.textContent='✓ Installed. Open it from your home screen or app list.'});
+b.onclick=async()=>{if(!ev)return;ev.prompt();await ev.userChoice;ev=null;b.hidden=true};
+</script></body></html>
