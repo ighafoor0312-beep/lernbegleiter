@@ -357,7 +357,7 @@ function turn(key,el){const max=MAXS[key]||20;
 async function sprechen(){$('#tinfo').textContent='Sprechen';const P=D.sprechen;recs={};ST.cards={};
  const A=$('#app');const sheet=h=>{A.innerHTML=`<div class="sheet"><span class="sec">Sprechen</span><br><span class="sec2">circa 15 Minuten · Gruppenprüfung</span>${h}</div>`;return A.querySelector('.sheet')};
  sheet(`<p>Dieser Test hat drei Teile. In der Prüfung sprechen Sie in einer Gruppe. Hier spricht der Prüfer, und ein Partner aus der Gruppe fragt Sie. Wenn Sie dran sind, startet die Aufnahme automatisch. Sprechen Sie laut und deutlich und klicken Sie dann auf „Fertig“.</p>
- <div class="warn">Es gibt keine Vorbereitungszeit. Erlauben Sie das Mikrofon, wenn der Browser fragt. Ohne Aufnahme gibt es im Teil Sprechen 0 Punkte. Die Aufnahmen werden nur für die Bewertung an den Server und an einen KI-Dienst (Google Gemini) geschickt. Lernbegleiter speichert sie nicht. Wenn Sie die Seite verlassen, beginnt der Teil Sprechen von vorn.</div>
+ <div class="warn">Es gibt keine Vorbereitungszeit. Erlauben Sie das Mikrofon, wenn der Browser fragt. Ohne Aufnahme gibt es im Teil Sprechen 0 Punkte. Die Aufnahmen werden nur für die Bewertung an den Server und an einen KI-Dienst geschickt. Lernbegleiter speichert sie nicht. Wenn Sie die Seite verlassen, beginnt der Teil Sprechen von vorn.</div>
  <div id="micmsg" class="note"></div><button class="btn" id="sgo">Mikrofon erlauben und beginnen</button> <button class="btn ghost" data-go="home">Zurück</button>`);
  bindGo();await new Promise(r=>$('#sgo').onclick=r);
  if(!FAST&&navigator.mediaDevices&&window.MediaRecorder){try{mic=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true}})}catch(e){mic=null}}
